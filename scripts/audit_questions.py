@@ -17,6 +17,7 @@ from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "public" / "data"
+MATERIALS_DIR = ROOT_DIR / "public" / "materials"
 MATERI_DIR = ROOT_DIR.parent / "Materi"
 
 MODULE_SOURCES = [
@@ -251,6 +252,25 @@ def main() -> int:
                 print(f"       ... dan {len(report['errors']) - 10} error lainnya")
         for warn in report["warnings"]:
             print(f"       WARN : {warn}")
+
+    print("-" * 84)
+    # Verify downloadable material assets (.md and .pdf) for all 10 modules
+    missing_assets: list[str] = []
+    asset_count = 0
+    for fname, _ in MODULE_SOURCES:
+        slug = fname.removeprefix("bank_soal_").removesuffix(".json")
+        for ext in (".md", ".pdf"):
+            asset_path = MATERIALS_DIR / f"{slug}{ext}"
+            if not asset_path.exists() or asset_path.stat().st_size == 0:
+                missing_assets.append(f"{slug}{ext}")
+            else:
+                asset_count += 1
+
+    if missing_assets:
+        all_passed = False
+        print(f"[FAIL] Aset materi hilang/kosong: {', '.join(missing_assets)}")
+    else:
+        print(f"[PASS] Aset materi unduhan lengkap: {asset_count}/20 file (10 .md + 10 .pdf)")
 
     print("-" * 84)
     print(

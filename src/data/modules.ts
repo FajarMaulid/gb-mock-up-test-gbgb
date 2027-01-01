@@ -12,6 +12,12 @@ export const MODULES: ModuleMeta[] = [
     dataFile: '/data/bank_soal_pembukaan-penutupan-rekening.json',
     storageKey: 'gb_mock_pembukaan-penutupan-rekening_seen_v1',
     accentColor: '#1d4ed8',
+    materials: {
+      mdFile: '/materials/pembukaan-penutupan-rekening.md',
+      pdfFile: '/materials/pembukaan-penutupan-rekening.pdf',
+      mdDownloadName: 'Ringkasan Materi - Pembukaan dan Penutupan Rekening.md',
+      pdfDownloadName: 'Ringkasan Materi - Pembukaan dan Penutupan Rekening.pdf',
+    },
   },
   {
     slug: 'transaksi-tunai-non-tunai',
@@ -24,6 +30,12 @@ export const MODULES: ModuleMeta[] = [
     dataFile: '/data/bank_soal_transaksi-tunai-non-tunai.json',
     storageKey: 'gb_mock_transaksi-tunai-non-tunai_seen_v1',
     accentColor: '#0369a1',
+    materials: {
+      mdFile: '/materials/transaksi-tunai-non-tunai.md',
+      pdfFile: '/materials/transaksi-tunai-non-tunai.pdf',
+      mdDownloadName: 'Ringkasan Materi - Transaksi Keuangan Tunai dan Non-Tunai.md',
+      pdfDownloadName: 'Ringkasan Materi - Transaksi Keuangan Tunai dan Non-Tunai.pdf',
+    },
   },
   {
     slug: 'valuta-asing',
@@ -36,6 +48,12 @@ export const MODULES: ModuleMeta[] = [
     dataFile: '/data/bank_soal_valuta-asing.json',
     storageKey: 'gb_mock_valuta-asing_seen_v1',
     accentColor: '#0f766e',
+    materials: {
+      mdFile: '/materials/valuta-asing.md',
+      pdfFile: '/materials/valuta-asing.pdf',
+      mdDownloadName: 'Ringkasan Materi - Memproses Valuta Asing.md',
+      pdfDownloadName: 'Ringkasan Materi - Memproses Valuta Asing.pdf',
+    },
   },
   {
     slug: 'edukasi-nasabah',
@@ -48,6 +66,12 @@ export const MODULES: ModuleMeta[] = [
     dataFile: '/data/bank_soal_edukasi-nasabah.json',
     storageKey: 'gb_mock_edukasi-nasabah_seen_v1',
     accentColor: '#047857',
+    materials: {
+      mdFile: '/materials/edukasi-nasabah.md',
+      pdfFile: '/materials/edukasi-nasabah.pdf',
+      mdDownloadName: 'Ringkasan Materi - Edukasi Nasabah dan Calon Nasabah.md',
+      pdfDownloadName: 'Ringkasan Materi - Edukasi Nasabah dan Calon Nasabah.pdf',
+    },
   },
   {
     slug: 'pelayanan-informasi',
@@ -60,6 +84,12 @@ export const MODULES: ModuleMeta[] = [
     dataFile: '/data/bank_soal_pelayanan-informasi.json',
     storageKey: 'gb_mock_pelayanan-informasi_seen_v1',
     accentColor: '#4f46e5',
+    materials: {
+      mdFile: '/materials/pelayanan-informasi.md',
+      pdfFile: '/materials/pelayanan-informasi.pdf',
+      mdDownloadName: 'Ringkasan Materi - Pelayanan Informasi Produk dan Jasa Perbankan.md',
+      pdfDownloadName: 'Ringkasan Materi - Pelayanan Informasi Produk dan Jasa Perbankan.pdf',
+    },
   },
   {
     slug: 'pengaduan-nasabah',
@@ -72,6 +102,12 @@ export const MODULES: ModuleMeta[] = [
     dataFile: '/data/bank_soal_pengaduan-nasabah.json',
     storageKey: 'gb_mock_pengaduan-nasabah_seen_v1',
     accentColor: '#7c3aed',
+    materials: {
+      mdFile: '/materials/pengaduan-nasabah.md',
+      pdfFile: '/materials/pengaduan-nasabah.pdf',
+      mdDownloadName: 'Ringkasan Materi - Menangani Pengaduan Nasabah.md',
+      pdfDownloadName: 'Ringkasan Materi - Menangani Pengaduan Nasabah.pdf',
+    },
   },
   {
     slug: 'trade-service-finance',
@@ -84,6 +120,12 @@ export const MODULES: ModuleMeta[] = [
     dataFile: '/data/bank_soal_trade-service-finance.json',
     storageKey: 'gb_mock_trade-service-finance_seen_v1',
     accentColor: '#b45309',
+    materials: {
+      mdFile: '/materials/trade-service-finance.md',
+      pdfFile: '/materials/trade-service-finance.pdf',
+      mdDownloadName: 'Ringkasan Materi - Memproses Trade Service and Trade Finance.md',
+      pdfDownloadName: 'Ringkasan Materi - Memproses Trade Service and Trade Finance.pdf',
+    },
   },
   {
     slug: 'administrasi-perbankan',
@@ -96,6 +138,12 @@ export const MODULES: ModuleMeta[] = [
     dataFile: '/data/bank_soal_administrasi-perbankan.json',
     storageKey: 'gb_mock_administrasi-perbankan_seen_v1',
     accentColor: '#be123c',
+    materials: {
+      mdFile: '/materials/administrasi-perbankan.md',
+      pdfFile: '/materials/administrasi-perbankan.pdf',
+      mdDownloadName: 'Ringkasan Materi - Mengelola Administrasi Perbankan.md',
+      pdfDownloadName: 'Ringkasan Materi - Mengelola Administrasi Perbankan.pdf',
+    },
   },
   {
     slug: 'mengelola-akuntansi',
@@ -108,6 +156,12 @@ export const MODULES: ModuleMeta[] = [
     dataFile: '/data/bank_soal_mengelola-akuntansi.json',
     storageKey: 'gb_mock_mengelola-akuntansi_seen_v1',
     accentColor: '#0e7490',
+    materials: {
+      mdFile: '/materials/mengelola-akuntansi.md',
+      pdfFile: '/materials/mengelola-akuntansi.pdf',
+      mdDownloadName: 'Ringkasan Materi - Mengelola Akuntansi.md',
+      pdfDownloadName: 'Ringkasan Materi - Mengelola Akuntansi.pdf',
+    },
   },
   {
     slug: 'aspek-hukum',
@@ -120,6 +174,12 @@ export const MODULES: ModuleMeta[] = [
     dataFile: '/data/bank_soal_aspek-hukum.json',
     storageKey: 'gb_mock_aspek-hukum_seen_v1',
     accentColor: '#334155',
+    materials: {
+      mdFile: '/materials/aspek-hukum.md',
+      pdfFile: '/materials/aspek-hukum.pdf',
+      mdDownloadName: 'Ringkasan Materi - Mengelola Aspek Hukum.md',
+      pdfDownloadName: 'Ringkasan Materi - Mengelola Aspek Hukum.pdf',
+    },
   },
 ];
 

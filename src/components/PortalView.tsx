@@ -3,6 +3,8 @@ import {
   BookOpen,
   CheckCircle2,
   ChevronRight,
+  FileDown,
+  FileText,
   GraduationCap,
   Layers,
   Lock,
@@ -172,14 +174,40 @@ export function PortalView({ questionCounts, onSelectModule, onLockAccess }: Por
                   </div>
                 </div>
 
-                <button
-                  type="button"
-                  className="btn-primary module-launch-btn"
-                  onClick={() => onSelectModule(mod)}
-                >
-                  <span>Buka Mock Test</span>
-                  <ChevronRight size={18} />
-                </button>
+                <div className="module-card-actions">
+                  <button
+                    type="button"
+                    className="btn-primary module-launch-btn"
+                    onClick={() => onSelectModule(mod)}
+                  >
+                    <span>Buka Mock Test</span>
+                    <ChevronRight size={18} />
+                  </button>
+
+                  <div className="material-download-row" aria-label={`Unduh materi ${mod.shortTitle}`}>
+                    <span className="material-download-label">Unduh Materi:</span>
+                    <div className="material-download-links">
+                      <a
+                        href={mod.materials.mdFile}
+                        download={mod.materials.mdDownloadName}
+                        className="btn-download btn-download-md"
+                        title={`Unduh ${mod.materials.mdDownloadName}`}
+                      >
+                        <FileText size={14} />
+                        <span>MD</span>
+                      </a>
+                      <a
+                        href={mod.materials.pdfFile}
+                        download={mod.materials.pdfDownloadName}
+                        className="btn-download btn-download-pdf"
+                        title={`Unduh ${mod.materials.pdfDownloadName}`}
+                      >
+                        <FileDown size={14} />
+                        <span>PDF</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
               </article>
             );
           })}

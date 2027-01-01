@@ -6,6 +6,8 @@ import {
   BookOpen,
   CheckCircle2,
   Clock,
+  FileDown,
+  FileText,
   HelpCircle,
   RefreshCw,
   RotateCcw,
@@ -113,6 +115,22 @@ export function ResultReviewView({
             <button type="button" className="btn-secondary" onClick={onBackToSetup}>
               Atur Sesi Berikutnya
             </button>
+            <a
+              href={moduleMeta.materials.mdFile}
+              download={moduleMeta.materials.mdDownloadName}
+              className="btn-hero-download"
+            >
+              <FileText size={16} />
+              <span>Materi (.md)</span>
+            </a>
+            <a
+              href={moduleMeta.materials.pdfFile}
+              download={moduleMeta.materials.pdfDownloadName}
+              className="btn-hero-download"
+            >
+              <FileDown size={16} />
+              <span>Materi (.pdf)</span>
+            </a>
           </div>
         </div>
 

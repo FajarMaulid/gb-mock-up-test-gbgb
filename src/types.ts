@@ -17,6 +17,13 @@ export interface SessionQuestion extends RawQuestion {
   id: number;
 }
 
+export interface ModuleMaterials {
+  mdFile: string;
+  pdfFile: string;
+  mdDownloadName: string;
+  pdfDownloadName: string;
+}
+
 export interface ModuleMeta {
   slug: string;
   code: string;
@@ -27,6 +34,7 @@ export interface ModuleMeta {
   dataFile: string;
   storageKey: string;
   accentColor: string;
+  materials: ModuleMaterials;
 }
 
 export type QuizMode = 'exam' | 'practice';

@@ -3,6 +3,8 @@ import {
   ArrowLeft,
   BookOpenCheck,
   Clock,
+  FileDown,
+  FileText,
   Filter,
   Play,
   RotateCcw,
@@ -108,6 +110,31 @@ export function ModuleSetupView({
         </div>
         <h1>{moduleMeta.title}</h1>
         <p>{moduleMeta.description}</p>
+
+        <div className="setup-materials-bar">
+          <div className="setup-materials-info">
+            <strong>Materi Referensi Modul</strong>
+            <span>Unduh ringkasan materi resmi modul ini dalam format Markdown (.md) atau PDF (.pdf).</span>
+          </div>
+          <div className="setup-materials-actions">
+            <a
+              href={moduleMeta.materials.mdFile}
+              download={moduleMeta.materials.mdDownloadName}
+              className="btn-download btn-download-md btn-download-lg"
+            >
+              <FileText size={16} />
+              <span>Unduh Ringkasan (.md)</span>
+            </a>
+            <a
+              href={moduleMeta.materials.pdfFile}
+              download={moduleMeta.materials.pdfDownloadName}
+              className="btn-download btn-download-pdf btn-download-lg"
+            >
+              <FileDown size={16} />
+              <span>Unduh Ringkasan (.pdf)</span>
+            </a>
+          </div>
+        </div>
 
         <div className="snr-banner">
           <div className="snr-info">
