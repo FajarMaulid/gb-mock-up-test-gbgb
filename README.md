@@ -61,7 +61,7 @@ Website latihan ujian pilihan ganda interaktif berbasis **Vite + React + TypeScr
 ├── package.json                        # Dependensi & skrip npm
 ├── tsconfig.json                       # Konfigurasi TypeScript (strict)
 ├── vite.config.ts                      # Konfigurasi bundler Vite
-├── vercel.json                         # Konfigurasi SPA rewrite, headers & build Vercel
+├── vercel.json                         # Konfigurasi SPA rewrite & build Vercel
 ├── Panduan_dan_Spesifikasi_Mock_Test_Per_Modul.md
 ├── public/
 │   ├── data/                           # 10 bank soal JSON terpisah per modul (1.120 soal)
@@ -148,7 +148,7 @@ python scripts/audit_questions.py
 
 ## Panduan Hosting di Vercel
 
-Proyek ini sudah menyertakan [vercel.json](./vercel.json) dengan konfigurasi *Single-Page Application (SPA) rewrite* (mengecualikan `/assets/`, `/data/`, dan `/materials/`) serta header `Content-Type` khusus untuk file `.md` dan `.pdf`.
+Proyek ini sudah menyertakan [vercel.json](./vercel.json) dengan konfigurasi *Single-Page Application (SPA) rewrite* ke `/index.html` (file statis di `dist/assets/`, `dist/data/`, dan `dist/materials/` otomatis dilayani langsung oleh CDN Vercel sebelum aturan *rewrite*).
 
 ### Opsi 1: Deploy via GitHub (Direkomendasikan)
 1. Buka [vercel.com/new](https://vercel.com/new) dan impor repository `FajarMaulid/GB-Mock-Up-Test`.

@@ -3,29 +3,9 @@
   "framework": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "headers": [
-    {
-      "source": "/materials/(.*)\\.md",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
-        }
-      ]
-    },
-    {
-      "source": "/materials/(.*)\\.pdf",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "application/pdf"
-        }
-      ]
-    }
-  ],
   "rewrites": [
     {
-      "source": "/((?!assets/|data/|materials/).*)",
+      "source": "/(.*)",
       "destination": "/index.html"
     }
   ]
