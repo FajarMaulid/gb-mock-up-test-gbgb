@@ -1,0 +1,2102 @@
+[
+  {
+    "id": 1,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Mudah",
+    "question": "Kode unit kompetensi SKKNI untuk modul 'Memberikan Edukasi Nasabah dan Calon Nasabah' yang mencakup tiga elemen kompetensi dan sembilan KUK adalah ...",
+    "options": [
+      "K.64GEB00.001.1 tentang memproses pembukaan dan penutupan rekening",
+      "K.64GEB00.002.2 tentang memproses transaksi tunai dan non-tunai bank",
+      "K.64GEB00.007.1 tentang memberikan edukasi nasabah dan calon nasabah",
+      "K.64GEB00.003.2 tentang memproses transaksi valuta asing di cabang"
+    ],
+    "option_explanations": [
+      "Salah. K.64GEB00.001.1 bukan kode unit Memberikan Edukasi Nasabah dan Calon Nasabah.",
+      "Salah. K.64GEB00.002.2 bukan kode unit Memberikan Edukasi Nasabah dan Calon Nasabah.",
+      "Benar. Kode unit kompetensi resmi untuk Memberikan Edukasi Nasabah dan Calon Nasabah adalah K.64GEB00.007.1.",
+      "Salah. K.64GEB00.003.2 bukan kode unit Memberikan Edukasi Nasabah dan Calon Nasabah."
+    ],
+    "answer_index": 2,
+    "explanation": "Unit kompetensi Memberikan Edukasi Nasabah dan Calon Nasabah berkode K.64GEB00.007.1 dengan 3 elemen kompetensi dan 9 KUK.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 2,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Mudah",
+    "question": "Tiga elemen kompetensi yang membentuk siklus penuh unit kompetensi K.64GEB00.007.1 secara berurutan adalah ...",
+    "options": [
+      "Merencanakan edukasi keuangan, melaksanakan edukasi keuangan, dan membuat laporan kegiatan",
+      "Mengumpulkan data peserta, membuka rekening tabungan baru, dan menerbitkan laporan tahunan",
+      "Menetapkan denda pelanggaran, memasarkan produk perbankan, dan menyusun anggaran promosi",
+      "Menyiapkan materi digital, mengawasi kepatuhan cabang, dan mengevaluasi kinerja penjualan"
+    ],
+    "option_explanations": [
+      "Benar. Tiga elemen kompetensi K.64GEB00.007.1 adalah merencanakan edukasi keuangan, melaksanakan edukasi keuangan, dan membuat laporan kegiatan edukasi keuangan.",
+      "Salah. Pembukaan rekening tabungan baru bukan elemen kompetensi utama pada siklus edukasi keuangan ini.",
+      "Salah. Penetapan denda dan pemasaran produk bukan merupakan elemen kompetensi pada unit K.64GEB00.007.1.",
+      "Salah. Pengawasan kepatuhan cabang dan evaluasi kinerja penjualan bukan tiga elemen kompetensi dalam tabel SKKNI modul."
+    ],
+    "answer_index": 0,
+    "explanation": "Siklus penuh unit kompetensi K.64GEB00.007.1 terdiri atas tiga elemen: merencanakan, melaksanakan, dan membuat laporan kegiatan edukasi keuangan.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 3,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Berikut ini merupakan empat Kriteria Unjuk Kerja (KUK 1.1 hingga 1.4) pada Elemen Kompetensi 1 'Merencanakan edukasi keuangan', KECUALI ...",
+    "options": [
+      "Merencanakan segmen edukasi keuangan serta jadwal dan lokasinya",
+      "Menyiapkan sarana edukasi keuangan sesuai kebutuhan peserta",
+      "Merencanakan kerja sama pelaksanaan edukasi dengan pihak lain",
+      "Menetapkan tujuan edukasi keuangan sesuai prosedur yang berlaku"
+    ],
+    "option_explanations": [
+      "Salah. Merencanakan segmen (KUK 1.2) serta menyusun jadwal dan lokasi (KUK 1.3) termasuk dalam Elemen Kompetensi 1.",
+      "Benar. Menyiapkan sarana edukasi keuangan merupakan KUK 2.1 pada Elemen Kompetensi 2 (Melaksanakan edukasi keuangan), bukan Elemen 1.",
+      "Salah. Merencanakan kerja sama dengan pihak lain merupakan KUK 1.4 pada Elemen Kompetensi 1.",
+      "Salah. Menetapkan tujuan edukasi keuangan sesuai prosedur merupakan KUK 1.1 pada Elemen Kompetensi 1."
+    ],
+    "answer_index": 1,
+    "explanation": "Elemen 1 mencakup penetapan tujuan (1.1), segmen (1.2), jadwal & lokasi (1.3), dan kerja sama pihak lain (1.4); penyiapan sarana ada di Elemen 2 (2.1).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 4,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Dua Kriteria Unjuk Kerja (KUK 2.1 dan 2.2) yang termasuk dalam Elemen Kompetensi 2 'Melaksanakan edukasi keuangan' adalah ...",
+    "options": [
+      "Menetapkan segmen sasaran peserta dan membuat laporan kegiatan sesuai format yang ditentukan",
+      "Menyiapkan laporan kegiatan sesuai waktu dan mengevaluasi seluruh kegiatan edukasi keuangan",
+      "Menyiapkan sarana edukasi keuangan dan melaksanakannya sesuai tujuan, waktu, serta metode",
+      "Menyusun jadwal lokasi edukasi keuangan dan merencanakan kerja sama dengan pihak ketiga"
+    ],
+    "option_explanations": [
+      "Salah. Menetapkan segmen adalah KUK 1.2 dan membuat laporan sesuai format adalah KUK 3.3.",
+      "Salah. Menyiapkan laporan (KUK 3.1) dan mengevaluasi kegiatan (KUK 3.2) termasuk dalam Elemen Kompetensi 3.",
+      "Benar. KUK 2.1 adalah menyiapkan sarana edukasi keuangan dan KUK 2.2 adalah melaksanakan edukasi sesuai tujuan, waktu yang ditetapkan, dan metode yang berlaku.",
+      "Salah. Menyusun jadwal/lokasi (KUK 1.3) dan merencanakan kerja sama (KUK 1.4) termasuk dalam Elemen Kompetensi 1."
+    ],
+    "answer_index": 2,
+    "explanation": "Elemen Kompetensi 2 mencakup penyiapan sarana edukasi (KUK 2.1) dan pelaksanaan edukasi sesuai tujuan, waktu, serta metode berlaku (KUK 2.2).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 5,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Dalam Elemen Kompetensi 3 'Membuat laporan kegiatan edukasi keuangan', tujuan utama dari KUK 3.2 ('Mengevaluasi semua kegiatan edukasi keuangan') adalah ...",
+    "options": [
+      "Sebagai dasar perencanaan kegiatan edukasi keuangan pada masa mendatang",
+      "Sebagai dasar penghitungan bonus penjualan produk bagi petugas pelaksana",
+      "Sebagai syarat mutlak penutupan rekening peserta yang tidak aktif bertransaksi",
+      "Sebagai pengganti kewajiban penyampaian laporan rencana tahunan ke regulator"
+    ],
+    "option_explanations": [
+      "Benar. KUK 3.2 secara eksplisit menyatakan evaluasi semua kegiatan edukasi keuangan dilakukan sebagai dasar perencanaan kegiatan pada masa mendatang.",
+      "Salah. Evaluasi kegiatan edukasi tidak ditujukan untuk menghitung bonus penjualan produk perbankan.",
+      "Salah. Evaluasi kegiatan edukasi tidak berkaitan dengan penutupan rekening peserta.",
+      "Salah. Evaluasi tidak menggantikan kewajiban penyampaian laporan rencana tahunan kepada regulator."
+    ],
+    "answer_index": 0,
+    "explanation": "KUK 3.2 menekankan bahwa evaluasi seluruh kegiatan edukasi keuangan berfungsi sebagai dasar perencanaan kegiatan pada masa mendatang.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 6,
+    "topic": "Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Berikut ini termasuk dalam lima Tujuan Pembelajaran Umum modul Memberikan Edukasi Nasabah dan Calon Nasabah, KECUALI ...",
+    "options": [
+      "Meningkatkan kesadaran manajemen keuangan dan mendukung program tahunan bank",
+      "Mendorong partisipasi masyarakat dalam kegiatan keuangan yang bersifat formal",
+      "Meningkatkan target penjualan kredit konsumtif di luar agenda edukasi",
+      "Meningkatkan pengetahuan keuangan serta akses pemanfaatan produk keuangan"
+    ],
+    "option_explanations": [
+      "Salah. Kesadaran manajemen keuangan (poin 4) dan dukungan program tahunan literasi-inklusi bank (poin 5) termasuk Tujuan Pembelajaran Umum.",
+      "Salah. Mendorong partisipasi dalam kegiatan keuangan formal (poin 3) termasuk Tujuan Pembelajaran Umum.",
+      "Benar. Meningkatkan target penjualan produk di luar tujuan edukasi bukan Tujuan Pembelajaran Umum, bahkan termasuk hal yang harus dihindari.",
+      "Salah. Meningkatkan pengetahuan keuangan (poin 1) dan akses pemanfaatan produk secara tepat guna (poin 2) adalah Tujuan Pembelajaran Umum."
+    ],
+    "answer_index": 2,
+    "explanation": "Lima Tujuan Pembelajaran Umum mencakup peningkatan pengetahuan, akses produk tepat guna, partisipasi keuangan formal, kesadaran manajemen keuangan, dan dukungan program tahunan bank.",
+    "reference": "Bab 1.2 — Tujuan Pembelajaran Umum"
+  },
+  {
+    "id": 7,
+    "topic": "Pengertian dan Dasar Hukum",
+    "difficulty": "Mudah",
+    "question": "Pengertian Edukasi Keuangan yang dirumuskan dalam modul ini adalah ...",
+    "options": [
+      "Program pemberian bantuan dana tunai berkala kepada masyarakat berpenghasilan rendah di daerah",
+      "Proses atau kegiatan untuk meningkatkan Literasi Keuangan nasabah dan non-nasabah",
+      "Proses verifikasi identitas calon nasabah baru sebelum pembukaan rekening di sistem perbankan",
+      "Kegiatan pemasaran langsung produk simpanan dan kredit khusus bagi nasabah prioritas kantor cabang"
+    ],
+    "option_explanations": [
+      "Salah. Edukasi Keuangan berfokus pada peningkatan literasi keuangan, bukan pemberian bantuan dana tunai.",
+      "Benar. Modul mendefinisikan Edukasi Keuangan sebagai serangkaian proses atau kegiatan untuk meningkatkan Literasi Keuangan kepada nasabah dan non-nasabah.",
+      "Salah. Verifikasi identitas pembukaan rekening merupakan proses operasional pembukaan rekening, bukan Edukasi Keuangan.",
+      "Salah. Edukasi Keuangan bukan kegiatan pemasaran langsung produk dan sasarannya mencakup nasabah serta non-nasabah."
+    ],
+    "answer_index": 1,
+    "explanation": "Edukasi Keuangan adalah serangkaian proses atau kegiatan untuk meningkatkan Literasi Keuangan kepada nasabah dan non-nasabah.",
+    "reference": "Bab 2.1 — Pengertian Edukasi Keuangan"
+  },
+  {
+    "id": 8,
+    "topic": "Pengertian dan Dasar Hukum",
+    "difficulty": "Mudah",
+    "question": "Regulasi payung utama yang menjadi dasar hukum kewajiban perbankan dalam melaksanakan peningkatan literasi dan inklusi keuangan menurut modul adalah ...",
+    "options": [
+      "PBI Nomor 24/7/PBI/2022 tentang Transaksi di Pasar Valuta Asing Domestik",
+      "UU Nomor 7 Tahun 2011 tentang Kewajiban Penggunaan Mata Uang Rupiah NKRI",
+      "POJK Nomor 18 Tahun 2016 tentang Penerapan Manajemen Risiko bagi Bank Umum",
+      "POJK Nomor 3 Tahun 2023 tentang Peningkatan Literasi dan Inklusi Keuangan di SJK"
+    ],
+    "option_explanations": [
+      "Salah. PBI 24/7/PBI/2022 mengatur transaksi pasar valuta asing, bukan edukasi keuangan.",
+      "Salah. UU Nomor 7 Tahun 2011 mengatur mata uang, bukan kewajiban literasi dan inklusi keuangan PUJK.",
+      "Salah. POJK 18/2016 mengatur manajemen risiko bank umum, bukan dasar hukum utama edukasi keuangan pada modul ini.",
+      "Benar. Dasar hukum utama modul ini adalah POJK Nomor 3 Tahun 2023 tentang Peningkatan Literasi dan Inklusi Keuangan di Sektor Jasa Keuangan bagi Konsumen dan Masyarakat."
+    ],
+    "answer_index": 3,
+    "explanation": "Dasar hukum utama kegiatan edukasi keuangan dalam modul ini adalah POJK Nomor 3 Tahun 2023.",
+    "reference": "Bab 2.2 — Dasar Hukum Utama: POJK Nomor 3 Tahun 2023"
+  },
+  {
+    "id": 9,
+    "topic": "Pengertian dan Dasar Hukum",
+    "difficulty": "Mudah",
+    "question": "Berdasarkan POJK Nomor 3 Tahun 2023, berapakah frekuensi minimal kewajiban Pelaku Usaha Jasa Keuangan (PUJK) dalam melaksanakan kegiatan peningkatan Literasi Keuangan?",
+    "options": [
+      "Paling sedikit 1 kali dalam 1 triwulan atau minimal 4 kali dalam setahun",
+      "Paling sedikit 1 kali dalam 1 tahun buku atau minimal 1 kali dalam setahun",
+      "Paling sedikit 1 kali dalam 1 bulan kalender atau minimal 12 kali setahun",
+      "Paling sedikit 1 kali dalam 1 semester atau minimal 2 kali dalam setahun"
+    ],
+    "option_explanations": [
+      "Salah. Regulasi menetapkan batas minimal per semester, bukan per triwulan.",
+      "Salah. Kewajiban minimalnya adalah 1 kali setiap semester (2 kali setahun), bukan hanya 1 kali setahun.",
+      "Salah. Tidak ada kewajiban minimal 1 kali setiap bulan dalam POJK Nomor 3 Tahun 2023.",
+      "Benar. POJK Nomor 3 Tahun 2023 mewajibkan PUJK melaksanakan edukasi keuangan sebagai program tahunan paling sedikit 1 kali dalam 1 semester (minimal 2 kali setahun)."
+    ],
+    "answer_index": 3,
+    "explanation": "PUJK wajib melaksanakan kegiatan peningkatan Literasi Keuangan sebagai program tahunan paling sedikit 1 kali dalam 1 semester (minimal 2 kali setahun).",
+    "reference": "Bab 2.2 — Dasar Hukum Utama: POJK Nomor 3 Tahun 2023"
+  },
+  {
+    "id": 10,
+    "topic": "Pengertian dan Dasar Hukum",
+    "difficulty": "Sedang",
+    "question": "Dua kewajiban pokok perbankan selaku Pelaku Usaha Jasa Keuangan (PUJK) menurut POJK Nomor 3 Tahun 2023 yang ditekankan dalam modul adalah ...",
+    "options": [
+      "Menjalankan program tahunan literasi keuangan minimal satu kali setiap semester",
+      "Menghapus seluruh biaya administrasi rekening serta memberikan subsidi bunga bagi seluruh calon nasabah",
+      "Membuka kantor cabang fisik di setiap kecamatan serta menyediakan agen layanan di setiap kelurahan",
+      "Menyelenggarakan survei nasional literasi keuangan secara mandiri tanpa koordinasi dengan regulator"
+    ],
+    "option_explanations": [
+      "Benar. Dua kewajiban pokok PUJK dalam modul adalah melaksanakan kegiatan peningkatan Literasi Keuangan sebagai program tahunan dan minimal 1 kali dalam 1 semester.",
+      "Salah. Penghapusan biaya administrasi dan subsidi bunga bukan kewajiban pokok yang diatur dalam Bab 2.2 modul.",
+      "Salah. Pembukaan kantor cabang fisik di setiap kecamatan tidak tercantum sebagai kewajiban POJK 3/2023 pada modul.",
+      "Salah. Survei nasional bukan kewajiban mandiri tiap PUJK dalam Bab 2.2."
+    ],
+    "answer_index": 0,
+    "explanation": "Dua kewajiban pokok PUJK menurut POJK Nomor 3 Tahun 2023 adalah menyelenggarakan program tahunan literasi keuangan dengan frekuensi minimal 1 kali per semester.",
+    "reference": "Bab 2.2 — Dasar Hukum Utama: POJK Nomor 3 Tahun 2023"
+  },
+  {
+    "id": 11,
+    "topic": "Cakupan dan Target Hasil Edukasi",
+    "difficulty": "Mudah",
+    "question": "Tiga cakupan utama kegiatan Edukasi Keuangan yang tercantum dalam modul meliputi ...",
+    "options": [
+      "Sosialisasi produk/jasa keuangan, peningkatan literasi masyarakat, serta perlindungan konsumen dan pencegahan risiko",
+      "Pemasaran produk kredit baru, peningkatan target dana pihak ketiga, serta penagihan kredit bermasalah",
+      "Rekrutmen tenaga pemasaran cabang, pelatihan operasional teller, serta pembinaan agen pembayaran",
+      "Audit laporan keuangan tahunan, pengelolaan likuiditas valas, serta pengendalian suku bunga simpanan"
+    ],
+    "option_explanations": [
+      "Benar. Cakupan kegiatan edukasi meliputi sosialisasi & edukasi produk/jasa keuangan, peningkatan literasi keuangan masyarakat, serta perlindungan konsumen & pencegahan risiko.",
+      "Salah. Pemasaran kredit, target DPK, dan penagihan bukan cakupan kegiatan Edukasi Keuangan.",
+      "Salah. Rekrutmen dan pelatihan internal pegawai bukan cakupan Edukasi Keuangan bagi nasabah dan masyarakat.",
+      "Salah. Audit laporan keuangan dan pengelolaan likuiditas valas bukan bagian dari cakupan Edukasi Keuangan."
+    ],
+    "answer_index": 0,
+    "explanation": "Kegiatan edukasi keuangan mencakup sosialisasi produk/jasa keuangan, peningkatan literasi keuangan masyarakat, serta perlindungan konsumen dan pencegahan risiko.",
+    "reference": "Bab 2.3 — Cakupan Kegiatan dan Target Hasil"
+  },
+  {
+    "id": 12,
+    "topic": "Cakupan dan Target Hasil Edukasi",
+    "difficulty": "Mudah",
+    "question": "Target hasil ('Masyarakat Lebih Melek Keuangan') yang diharapkan tercapai melalui kegiatan Edukasi Keuangan adalah agar masyarakat mampu ...",
+    "options": [
+      "Mengajukan kredit tanpa agunan, memperoleh bebas biaya transfer, dan mendapatkan bunga deposito khusus",
+      "Menghafal seluruh pasal regulasi perbankan, menyusun laporan keuangan bank, dan mengawasi operasional cabang",
+      "Memahami produk secara objektif, memakai layanan secara bijak, dan hindari praktik merugikan",
+      "Membeli seluruh produk investasi berisiko tinggi, mengambil pinjaman maksimal, dan menghindari layanan digital"
+    ],
+    "option_explanations": [
+      "Salah. Fasilitas kredit atau bebas biaya bukan merupakan target hasil kegiatan Edukasi Keuangan.",
+      "Salah. Target hasil berfokus pada pemahaman produk dan perilaku finansial bijak, bukan menghafal pasal atau mengawasi cabang.",
+      "Benar. Tiga target hasil edukasi adalah memahami produk keuangan secara objektif, menggunakan layanan secara bijak, dan terhindar dari praktik merugikan.",
+      "Salah. Edukasi justru mendorong penggunaan layanan secara bijak sesuai kemampuan dan menghindari risiko merugikan."
+    ],
+    "answer_index": 2,
+    "explanation": "Target hasil edukasi adalah masyarakat memahami produk secara objektif, memakai layanan secara bijak, dan terhindar dari praktik merugikan seperti pinjaman ilegal dan penipuan digital.",
+    "reference": "Bab 2.3 — Cakupan Kegiatan dan Target Hasil"
+  },
+  {
+    "id": 13,
+    "topic": "Cakupan dan Target Hasil Edukasi",
+    "difficulty": "Sedang",
+    "question": "Salah satu contoh praktik merugikan yang ingin dicegah melalui cakupan 'Perlindungan Konsumen & Pencegahan Risiko' pada kegiatan Edukasi Keuangan adalah ...",
+    "options": [
+      "Keikutsertaan masyarakat dalam lokakarya literasi, pelatihan komunitas, dan program penjangkauan",
+      "Pinjaman ilegal, penipuan digital, investasi ilegal, dan kesalahan memilih produk keuangan",
+      "Penggunaan layanan perbankan formal, penyusunan anggaran keluarga, dan penempatan dana darurat",
+      "Pembukaan rekening tabungan resmi di bank, penggunaan transfer elektronik, dan pembayaran QRIS"
+    ],
+    "option_explanations": [
+      "Salah. Lokakarya, pelatihan komunitas, dan penjangkauan adalah bentuk pelaksanaan edukasi keuangan.",
+      "Benar. Modul menyebutkan perlindungan konsumen membekali masyarakat menghadapi penipuan digital, investasi ilegal, pinjaman ilegal, dan salah pilih produk.",
+      "Salah. Penggunaan layanan formal, anggaran keluarga, dan dana darurat justru merupakan perilaku keuangan sehat.",
+      "Salah. Pembukaan rekening resmi dan pembayaran QRIS merupakan bentuk inklusi keuangan positif, bukan praktik merugikan."
+    ],
+    "answer_index": 1,
+    "explanation": "Edukasi perlindungan konsumen bertujuan agar masyarakat terhindar dari praktik merugikan seperti pinjaman ilegal, investasi ilegal, penipuan digital, dan salah pilih produk.",
+    "reference": "Bab 2.3 — Cakupan Kegiatan dan Target Hasil"
+  },
+  {
+    "id": 14,
+    "topic": "Tugas dan Tanggung Jawab Unit Kerja",
+    "difficulty": "Mudah",
+    "question": "Pelaksanaan edukasi keuangan di bank melibatkan koordinasi terstruktur antara dua fungsi unit kerja utama, yaitu ...",
+    "options": [
+      "Unit Kerja Dealer Treasury Valuta Asing dan Unit Kerja Pengelola Risiko Pasar Modal",
+      "Unit Kerja Audit Eksternal Independen dan Unit Kerja Penagihan Kredit Bermasalah",
+      "Unit Kerja Pemasaran Produk Konsumtif dan Unit Kerja Pengembangan Jaringan ATM",
+      "Unit Kerja Pelaksana Edukasi Keuangan dan Unit Kerja Pelapor Edukasi Keuangan di Kantor Pusat"
+    ],
+    "option_explanations": [
+      "Salah. Dealer Treasury dan Risiko Pasar Modal bukan dua fungsi utama penyelenggaraan edukasi keuangan.",
+      "Salah. Audit Eksternal dan Penagihan Kredit tidak termasuk struktur dua unit kerja edukasi keuangan pada modul.",
+      "Salah. Pemasaran Produk dan Jaringan ATM bukan pembagian resmi peran unit kerja dalam Bab 3.1.",
+      "Benar. Modul membagi peran edukasi keuangan ke dalam dua fungsi utama: Unit Kerja Pelaksana dan Unit Kerja Pelapor di Kantor Pusat."
+    ],
+    "answer_index": 3,
+    "explanation": "Pengelolaan edukasi keuangan di bank terbagi antara Unit Kerja Pelaksana di lapangan dan Unit Kerja Pelapor di Kantor Pusat.",
+    "reference": "Bab 3.1 — Pembagian Peran Unit Pelaksana vs. Unit Pelapor"
+  },
+  {
+    "id": 15,
+    "topic": "Tugas dan Tanggung Jawab Unit Kerja",
+    "difficulty": "Sedang",
+    "question": "Pada dimensi Perencanaan dan Koordinasi, tanggung jawab utama Unit Kerja Pelaksana Edukasi Keuangan adalah ...",
+    "options": [
+      "Melaporkan rekomendasi pengembangan program edukasi secara langsung kepada Direksi bank",
+      "Menyampaikan laporan rencana edukasi keuangan secara langsung ke aplikasi SiPeduli milik OJK",
+      "Menetapkan denda administratif bagi kantor cabang yang belum melaksanakan kegiatan edukasi",
+      "Menyusun rencana pelaksanaan edukasi dan menyampaikannya ke Unit Kerja Koordinator Pelaporan"
+    ],
+    "option_explanations": [
+      "Salah. Pelaporan kepada Direksi beserta rekomendasi perbaikan merupakan tanggung jawab Unit Kerja Pelapor di Kantor Pusat.",
+      "Salah. Penyampaian pelaporan kepada regulator (OJK/BI) merupakan tugas Unit Kerja Pelapor di Kantor Pusat.",
+      "Salah. Penetapan denda administratif merupakan kewenangan regulator (OJK), bukan Unit Kerja Pelaksana.",
+      "Benar. Unit Kerja Pelaksana bertugas menyusun rencana pelaksanaan edukasi keuangan dan menyampaikannya kepada Unit Kerja Koordinator Pelaporan sesuai periode."
+    ],
+    "answer_index": 3,
+    "explanation": "Unit Kerja Pelaksana menyusun rencana edukasi dan menyampaikannya kepada Unit Kerja Koordinator Pelaporan pada periode yang ditetapkan.",
+    "reference": "Bab 3.1 — Pembagian Peran Unit Pelaksana vs. Unit Pelapor"
+  },
+  {
+    "id": 16,
+    "topic": "Tugas dan Tanggung Jawab Unit Kerja",
+    "difficulty": "Sedang",
+    "question": "Siapakah yang bertanggung jawab menyampaikan pelaporan rencana dan realisasi edukasi keuangan kepada regulator serta melaporkan implementasi dan rekomendasi kepada Direksi?",
+    "options": [
+      "Unit Kerja Pelapor Edukasi Keuangan di Kantor Pusat",
+      "Pihak ketiga atau komunitas yang diajak bekerja sama",
+      "Unit Kerja Pelaksana Edukasi Keuangan di Cabang",
+      "Person in Charge (PIC) di instansi mitra yang dikunjungi"
+    ],
+    "option_explanations": [
+      "Benar. Unit Kerja Pelapor di Kantor Pusat bertugas menyampaikan laporan kepada regulator dan melaporkan implementasi beserta rekomendasi perbaikan kepada Direksi.",
+      "Salah. Pihak ketiga mitra kolaborasi tidak memiliki tanggung jawab pelaporan regulasi bank.",
+      "Salah. Unit Kerja Pelaksana menyampaikan laporan pelaksanaannya kepada Unit Kerja Koordinator Pelaporan, bukan langsung ke regulator atau Direksi.",
+      "Salah. PIC instansi mitra bukan unit kerja internal bank yang bertugas melapor ke regulator dan Direksi."
+    ],
+    "answer_index": 0,
+    "explanation": "Unit Kerja Pelapor di Kantor Pusat berperan sebagai penghubung pelaporan resmi ke regulator (OJK & BI) serta penyampai laporan dan rekomendasi ke Direksi.",
+    "reference": "Bab 3.1 — Pembagian Peran Unit Pelaksana vs. Unit Pelapor"
+  },
+  {
+    "id": 17,
+    "topic": "Tugas dan Tanggung Jawab Unit Kerja",
+    "difficulty": "Sedang",
+    "question": "Perbedaan peran antara Unit Kerja Pelaksana dan Unit Kerja Pelapor pada dimensi 'Pelaksanaan & Monitoring' adalah ...",
+    "options": [
+      "Unit Pelaksana tidak melakukan monitoring dampak; seluruh evaluasi dan monitoring hanya dilakukan oleh regulator",
+      "Unit Pelaksana memonitor laporan seluruh bank ke OJK; Unit Pelapor hanya mengumpulkan daftar hadir peserta",
+      "Unit Pelaksana hanya memonitor pencapaian laporan; Unit Pelapor melaksanakan sosialisasi langsung di lapangan",
+      "Unit Pelaksana menjalankan kegiatan dan evaluasi dampak; Unit Pelapor memonitor laporan realisasi"
+    ],
+    "option_explanations": [
+      "Salah. Baik Unit Pelaksana maupun Unit Pelapor sama-sama memiliki fungsi monitoring sesuai lingkup masing-masing.",
+      "Salah. Pelaporan ke OJK adalah tugas Unit Pelapor, bukan Unit Pelaksana.",
+      "Salah. Perannya terbalik; pelaksanaan lapangan dijalankan Unit Pelaksana, sedangkan pemantauan pencapaian laporan dilakukan Unit Pelapor.",
+      "Benar. Unit Pelaksana melaksanakan kegiatan dan memonitor/mengevaluasi dampak di lapangan, sedangkan Unit Pelapor memonitor penyampaian pencapaian rencana dan realisasi dari Unit Pelaksana."
+    ],
+    "answer_index": 3,
+    "explanation": "Unit Pelaksana menjalankan kegiatan dan memonitor dampaknya, sedangkan Unit Pelapor memonitor penyampaian pencapaian rencana dan realisasi dari Unit Pelaksana.",
+    "reference": "Bab 3.1 — Pembagian Peran Unit Pelaksana vs. Unit Pelapor"
+  },
+  {
+    "id": 18,
+    "topic": "Tugas dan Tanggung Jawab Unit Kerja",
+    "difficulty": "Sedang",
+    "question": "Pada dimensi 'Administrasi', kewajiban yang sama-sama harus dijalankan oleh Unit Kerja Pelaksana maupun Unit Kerja Pelapor di Kantor Pusat adalah ...",
+    "options": [
+      "Mengadministrasikan dokumen terkait rencana dan pelaksanaan edukasi keuangan sesuai perannya",
+      "Menerbitkan surat peringatan tertulis bagi unit kerja yang terlambat mengirim daftar peserta",
+      "Menyetujui anggaran promosi produk perbankan yang dijual bersamaan dengan acara sosialisasi",
+      "Menyusun kurikulum nasional pendidikan keuangan untuk seluruh lembaga jasa keuangan lainnya"
+    ],
+    "option_explanations": [
+      "Benar. Unit Pelaksana mengadministrasikan dokumen rencana & pelaksanaannya, sedangkan Unit Pelapor mengadministrasikan dokumen yang disampaikan Unit Pelaksana.",
+      "Salah. Penerbitan peringatan tertulis tidak termasuk tugas dimensi Administrasi pada tabel Bab 3.1.",
+      "Salah. Penjualan produk di luar tujuan edukasi justru harus dihindari, bukan disetujui sebagai anggaran promosi.",
+      "Salah. Penyusunan kurikulum nasional untuk seluruh LJK bukan tugas administrasi unit kerja bank."
+    ],
+    "answer_index": 0,
+    "explanation": "Baik Unit Pelaksana maupun Unit Pelapor wajib mengadministrasikan dokumen terkait rencana dan pelaksanaan edukasi keuangan.",
+    "reference": "Bab 3.1 — Pembagian Peran Unit Pelaksana vs. Unit Pelapor"
+  },
+  {
+    "id": 19,
+    "topic": "Tugas dan Tanggung Jawab Unit Kerja",
+    "difficulty": "Sulit",
+    "question": "Perbedaan fokus pada dimensi 'Evaluasi' antara Unit Kerja Pelaksana dan Unit Kerja Pelapor di Kantor Pusat adalah ...",
+    "options": [
+      "Unit Pelaksana mengevaluasi dampak kegiatan di tingkat pelaksana; Unit Pelapor mengevaluasi pelaksanaan pascapenyampaian laporan rencana",
+      "Unit Pelaksana tidak memiliki tanggung jawab evaluasi; hanya Unit Pelapor yang wajib mengevaluasi dampak peserta",
+      "Unit Pelaksana mengevaluasi nilai penjualan produk tabungan; Unit Pelapor mengevaluasi jumlah brosur yang dibagikan",
+      "Unit Pelaksana mengevaluasi kepatuhan OJK dan BI; Unit Pelapor mengevaluasi kualitas materi presentasi milik pihak ketiga"
+    ],
+    "option_explanations": [
+      "Benar. Unit Pelaksana mengevaluasi dampak kegiatan di tingkat pelaksana sebagai bahan laporan dan perbaikan, sementara Unit Pelapor melakukan evaluasi pascapenyampaian pelaporan rencana.",
+      "Salah. Kedua unit kerja sama-sama memiliki peran evaluasi pada tingkatannya masing-masing.",
+      "Salah. Evaluasi edukasi berfokus pada dampak literasi dan kesesuaian rencana, bukan nilai penjualan tabungan atau jumlah brosur.",
+      "Salah. Unit Pelaksana tidak mengevaluasi kepatuhan regulator OJK dan BI."
+    ],
+    "answer_index": 0,
+    "explanation": "Unit Pelaksana mengevaluasi dampak kegiatan di tingkat pelaksana, sedangkan Unit Pelapor melakukan evaluasi pelaksanaan pascapenyampaian pelaporan rencana.",
+    "reference": "Bab 3.1 — Pembagian Peran Unit Pelaksana vs. Unit Pelapor"
+  },
+  {
+    "id": 20,
+    "topic": "Tugas dan Tanggung Jawab Unit Kerja",
+    "difficulty": "Mudah",
+    "question": "Kepada pihak mana Unit Kerja Pelaksana Edukasi Keuangan menyampaikan laporan hasil pelaksanaan kegiatan edukasi yang telah diselesaikannya?",
+    "options": [
+      "Langsung kepada Otoritas Jasa Keuangan tanpa melalui koordinasi Kantor Pusat",
+      "Langsung kepada Bank Indonesia pada akhir bulan pelaksanaan kegiatan selesai",
+      "Kepada pimpinan komunitas atau sekolah sasaran sebagai satu-satunya penerima",
+      "Kepada Unit Kerja Koordinator Pelaporan sesuai periode yang berlaku"
+    ],
+    "option_explanations": [
+      "Salah. Penyampaian laporan resmi ke OJK dilakukan oleh Unit Kerja Pelapor di Kantor Pusat.",
+      "Salah. Pelaporan ke Bank Indonesia merupakan tanggung jawab Unit Kerja Pelapor di Kantor Pusat.",
+      "Salah. Unit Pelaksana wajib melapor secara berjenjang ke Unit Kerja Koordinator Pelaporan internal bank.",
+      "Benar. Unit Kerja Pelaksana menyampaikan laporan pelaksanaan edukasi keuangan kepada Unit Kerja Koordinator Pelaporan sesuai periode laporan."
+    ],
+    "answer_index": 3,
+    "explanation": "Unit Kerja Pelaksana menyampaikan rencana dan laporan pelaksanaan edukasi keuangan kepada Unit Kerja Koordinator Pelaporan di Kantor Pusat.",
+    "reference": "Bab 3.1 — Pembagian Peran Unit Pelaksana vs. Unit Pelapor"
+  },
+  {
+    "id": 21,
+    "topic": "Perencanaan Edukasi Keuangan",
+    "difficulty": "Mudah",
+    "question": "Tiga prinsip utama yang wajib menjadi pijakan dalam setiap perencanaan kegiatan edukasi keuangan adalah ...",
+    "options": [
+      "Spontan & fleksibel, orientasi pada penjualan, dan bersifat insidental",
+      "Komersial & agresif, orientasi pada akuisisi cepat, dan sekali waktu",
+      "Terencana & terukur, orientasi pada pencapaian, dan berkelanjutan",
+      "Rahasia & terbatas, orientasi pada nasabah prima, dan berbayar tinggi"
+    ],
+    "option_explanations": [
+      "Salah. Kegiatan edukasi harus terencana dan berkelanjutan, bukan spontan, insidental, atau berorientasi penjualan.",
+      "Salah. Edukasi keuangan menghindari komersialisasi agresif dan harus berkelanjutan, bukan sekali waktu.",
+      "Benar. Tiga prinsip utama perencanaan edukasi keuangan adalah Terencana & Terukur, Orientasi pada Pencapaian, dan Berkelanjutan.",
+      "Salah. Edukasi keuangan tidak bersifat rahasia atau hanya berorientasi pada nasabah prima berbayar."
+    ],
+    "answer_index": 2,
+    "explanation": "Perencanaan edukasi keuangan wajib berpijak pada 3 prinsip: Terencana & Terukur, Orientasi pada Pencapaian, dan Berkelanjutan.",
+    "reference": "Bab 4.1 — Prinsip Kegiatan"
+  },
+  {
+    "id": 22,
+    "topic": "Perencanaan Edukasi Keuangan",
+    "difficulty": "Sedang",
+    "question": "Makna dari prinsip 'Orientasi pada Pencapaian' dalam perencanaan kegiatan edukasi keuangan adalah ...",
+    "options": [
+      "Fokus pada efisiensi anggaran dengan membatasi jumlah peserta yang boleh hadir",
+      "Fokus pada dampak nyata peningkatan pemahaman, sikap, dan perilaku keuangan peserta",
+      "Fokus pada pemenuhan kuota jumlah acara minimal per semester tanpa mengukur hasil",
+      "Fokus pada pencapaian target pembukaan rekening dan penjualan kartu kredit di lokasi"
+    ],
+    "option_explanations": [
+      "Salah. Membatasi jumlah peserta demi efisiensi anggaran bukan pengertian prinsip Orientasi pada Pencapaian.",
+      "Benar. Prinsip Orientasi pada Pencapaian berarti fokus pada dampak nyata berupa peningkatan pemahaman, sikap, dan perilaku keuangan peserta, bukan sekadar memenuhi kuota.",
+      "Salah. Sekadar memenuhi kuota kegiatan tanpa dampak nyata justru bertentangan dengan prinsip Orientasi pada Pencapaian.",
+      "Salah. Penjualan produk di luar tujuan edukasi merupakan hal yang harus dihindari, bukan makna prinsip ini."
+    ],
+    "answer_index": 1,
+    "explanation": "Orientasi pada Pencapaian menekankan dampak nyata terhadap peningkatan pemahaman, sikap, dan perilaku keuangan peserta, bukan sekadar kuota kegiatan.",
+    "reference": "Bab 4.1 — Prinsip Kegiatan"
+  },
+  {
+    "id": 23,
+    "topic": "Perencanaan Edukasi Keuangan",
+    "difficulty": "Sedang",
+    "question": "Alasan pentingnya prinsip 'Berkelanjutan' diterapkan dalam program edukasi keuangan bank adalah ...",
+    "options": [
+      "Agar perubahan perilaku finansial masyarakat terbentuk secara jangka panjang melalui pelaksanaan konsisten",
+      "Agar bank cukup mengadakan satu kali sosialisasi besar dan tidak perlu melapor di tahun berikutnya",
+      "Agar unit pelaksana dapat menunda penyusunan indikator evaluasi sampai akhir periode lima tahunan",
+      "Agar peserta wajib mengikuti seluruh rangkaian seminar berbayar hingga akhir masa kontrak kredit"
+    ],
+    "option_explanations": [
+      "Benar. Prinsip Berkelanjutan berarti dilaksanakan secara berkesinambungan dan konsisten dari waktu ke waktu agar perubahan perilaku finansial masyarakat bersifat jangka panjang.",
+      "Salah. Berkelanjutan menuntut kesinambungan program tahunan dan minimal per semester, bukan cukup satu kali acara.",
+      "Salah. Indikator evaluasi wajib ditetapkan sejak tahap perencanaan dan dilaporkan sesuai periode.",
+      "Salah. Edukasi keuangan tidak mensyaratkan peserta mengikuti seminar berbayar terkait kontrak kredit."
+    ],
+    "answer_index": 0,
+    "explanation": "Pelaksanaan yang berkesinambungan dan konsisten bertujuan membangun perubahan perilaku finansial masyarakat dalam jangka panjang.",
+    "reference": "Bab 4.1 — Prinsip Kegiatan"
+  },
+  {
+    "id": 24,
+    "topic": "Perencanaan Edukasi Keuangan",
+    "difficulty": "Mudah",
+    "question": "Berapakah jumlah komponen kunci yang wajib ditetapkan oleh unit pelaksana pada tahap perencanaan program edukasi keuangan?",
+    "options": [
+      "12 komponen perencanaan mencakup target penjualan dan komisi pemasaran",
+      "8 komponen mulai dari nama kegiatan hingga indikator evaluasi",
+      "5 komponen perencanaan berupa tema materi, lokasi, dan daftar hadir saja",
+      "3 komponen perencanaan berupa nama kegiatan, jadwal, dan anggaran biaya"
+    ],
+    "option_explanations": [
+      "Salah. Tidak ada 12 komponen perencanaan maupun target komisi pemasaran dalam Bab 4.2.",
+      "Benar. Tahap perencanaan wajib menetapkan 8 komponen kunci: nama, tujuan, bentuk, metode, materi, sasaran/jumlah peserta, jadwal/wilayah, serta indikator dan bentuk evaluasi.",
+      "Salah. Lima adalah jumlah alternatif tema materi, bukan jumlah komponen tahap perencanaan.",
+      "Salah. Tahap perencanaan mencakup 8 komponen kunci, bukan hanya 3 komponen."
+    ],
+    "answer_index": 1,
+    "explanation": "Unit pelaksana wajib menetapkan 8 elemen kunci pada tahap perencanaan program edukasi keuangan.",
+    "reference": "Bab 4.2 — Delapan Komponen Tahap Perencanaan"
+  },
+  {
+    "id": 25,
+    "topic": "Perencanaan Edukasi Keuangan",
+    "difficulty": "Sedang",
+    "question": "Berikut ini merupakan bagian dari delapan komponen tahap perencanaan edukasi keuangan, KECUALI ...",
+    "options": [
+      "Target nominal penjualan produk simpanan dan kredit pada akhir acara",
+      "Bentuk pelaksanaan, metode pelaksanaan, serta kurikulum materi edukasi",
+      "Sasaran dan/atau jumlah peserta serta jadwal dan/atau wilayah pelaksanaan",
+      "Nama kegiatan, tujuan kegiatan, serta indikator dan bentuk evaluasi"
+    ],
+    "option_explanations": [
+      "Benar. Target nominal penjualan produk bukan bagian dari delapan komponen perencanaan edukasi keuangan dan justru harus dihindari.",
+      "Salah. Bentuk pelaksanaan (3), metode pelaksanaan (4), dan materi (5) termasuk delapan komponen perencanaan.",
+      "Salah. Sasaran/jumlah peserta (6) serta jadwal/wilayah (7) termasuk delapan komponen perencanaan.",
+      "Salah. Nama kegiatan (1), tujuan kegiatan (2), serta indikator dan bentuk evaluasi (8) termasuk delapan komponen perencanaan."
+    ],
+    "answer_index": 0,
+    "explanation": "Delapan komponen perencanaan meliputi nama, tujuan, bentuk, metode, materi, sasaran/jumlah peserta, jadwal/wilayah, serta indikator & bentuk evaluasi.",
+    "reference": "Bab 4.2 — Delapan Komponen Tahap Perencanaan"
+  },
+  {
+    "id": 26,
+    "topic": "Perencanaan Edukasi Keuangan",
+    "difficulty": "Sedang",
+    "question": "Contoh implementasi komponen perencanaan ke-8 ('Indikator dan bentuk evaluasi') yang disebutkan dalam modul adalah ...",
+    "options": [
+      "Pencatatan alamat lengkap dan nomor rekening seluruh peserta yang menghadiri sesi",
+      "Penetapan jumlah narasumber eksternal dari kantor pusat yang hadir di lokasi acara",
+      "Pelaksanaan mini survey sebelum dan sesudah kegiatan untuk mengukur dampak pemahaman",
+      "Penghitungan total brosur promosi yang habis dibagikan kepada peserta selama seminar"
+    ],
+    "option_explanations": [
+      "Salah. Pencatatan nomor rekening peserta bukan bentuk pengukuran dampak edukasi keuangan.",
+      "Salah. Jumlah narasumber bukan merupakan indikator dan bentuk evaluasi dampak edukasi.",
+      "Benar. Modul mencontohkan indikator dan bentuk evaluasi melalui mini survey sebelum dan sesudah kegiatan untuk mengukur dampak pemahaman peserta.",
+      "Salah. Jumlah brosur promosi yang dibagikan tidak mengukur dampak pemahaman literasi keuangan peserta."
+    ],
+    "answer_index": 2,
+    "explanation": "Indikator dan bentuk evaluasi mengukur keberhasilan kegiatan, misalnya menggunakan mini survey sebelum dan sesudah kegiatan.",
+    "reference": "Bab 4.2 — Delapan Komponen Tahap Perencanaan"
+  },
+  {
+    "id": 27,
+    "topic": "Perencanaan Edukasi Keuangan",
+    "difficulty": "Mudah",
+    "question": "Dua hal utama yang secara tegas HARUS DIHINDARI dalam pelaksanaan kegiatan edukasi keuangan menurut modul adalah ...",
+    "options": [
+      "Pelaksanaan kegiatan secara daring melalui webinar dan kerja sama dengan komunitas atau regulator setempat",
+      "Penggunaan metode permainan interaktif untuk pelajar dan pelaksanaan mini survey sebelum acara dimulai",
+      "Penggunaan produk/layanan yang menimbulkan konflik kepentingan dan penjualan produk di luar tujuan edukasi",
+      "Penyampaian materi perpajakan terkait produk perbankan dan penjelasan risiko penipuan layanan digital"
+    ],
+    "option_explanations": [
+      "Salah. Metode daring/webinar dan kerja sama pihak ketiga justru merupakan metode dan format pelaksanaan yang diakui modul.",
+      "Salah. Permainan adalah salah satu bentuk pelaksanaan dan mini survey adalah alat evaluasi yang dianjurkan.",
+      "Benar. Modul menetapkan dua larangan utama: penggunaan produk/layanan tertentu yang menimbulkan konflik kepentingan serta penjualan produk/layanan tertentu di luar tujuan edukasi.",
+      "Salah. Perpajakan dan produk/layanan digital merupakan bagian dari 5 alternatif materi edukasi keuangan."
+    ],
+    "answer_index": 2,
+    "explanation": "Edukasi keuangan harus menghindari penggunaan produk/layanan yang menimbulkan konflik kepentingan serta penjualan produk di luar tujuan edukasi.",
+    "reference": "Bab 4.3 — Hal yang Harus Dihindari"
+  },
+  {
+    "id": 28,
+    "topic": "Perencanaan Edukasi Keuangan",
+    "difficulty": "Sulit",
+    "question": "Sebuah cabang merencanakan sesi edukasi keuangan bagi pelaku UMKM, namun seluruh isi presentasi diarahkan semata-mata untuk memaksa peserta membeli satu produk kredit komersial demi mengejar target cabang. Pelanggaran prinsip yang terjadi adalah ...",
+    "options": [
+      "Melanggar ketentuan metode pelaksanaan karena tidak dilakukan secara tatap muka",
+      "Melanggar batas maksimal jumlah peserta dalam satu kali program penjangkauan",
+      "Melanggar ketentuan format pelaksanaan mandiri karena tidak mengajak pihak ketiga",
+      "Menimbulkan konflik kepentingan dan melakukan penjualan produk di luar dari tujuan edukasi"
+    ],
+    "option_explanations": [
+      "Salah. Pelanggaran bukan terkait metode tatap muka atau daring, melainkan substansi komersialisasi di luar tujuan edukasi.",
+      "Salah. Modul tidak mengatur pelanggaran batas maksimal jumlah peserta dalam kasus ini.",
+      "Salah. Pelaksanaan secara mandiri diperbolehkan; masalah utamanya adalah komersialisasi dan konflik kepentingan.",
+      "Benar. Mengarahkan edukasi semata-mata demi target penjualan produk tertentu melanggar larangan konflik kepentingan dan penjualan produk di luar tujuan edukasi."
+    ],
+    "answer_index": 3,
+    "explanation": "Mengarahkan kegiatan edukasi untuk memaksa penjualan produk demi target komersial melanggar dua larangan utama pada Bab 4.3.",
+    "reference": "Bab 4.3 — Hal yang Harus Dihindari"
+  },
+  {
+    "id": 29,
+    "topic": "Pelaksanaan Edukasi Keuangan",
+    "difficulty": "Mudah",
+    "question": "Pelaksanaan edukasi keuangan dapat dikombinasikan secara fleksibel berdasarkan empat dimensi utama dalam modul, yaitu ...",
+    "options": [
+      "Bentuk pelaksanaan, alternatif materi, metode pelaksanaan, dan format pelaksanaan",
+      "Periode pelaporan, aplikasi pelaporan, nama penanggung jawab, dan lokasi kecamatan",
+      "Jenis produk kredit, suku bunga simpanan, tarif biaya transfer, dan batas setoran awal",
+      "Besaran anggaran, jenis sanksi denda, jumlah cabang, dan kategori nasabah prioritas"
+    ],
+    "option_explanations": [
+      "Benar. Empat dimensi pelaksanaan edukasi keuangan pada Bab 5.1 adalah Bentuk Pelaksanaan (6), Alternatif Materi (5), Metode Pelaksanaan (3), dan Format Pelaksanaan (2).",
+      "Salah. Periode, aplikasi, dan nama PIC berkaitan dengan pelaporan pada Bab 6, bukan empat dimensi pelaksanaan.",
+      "Salah. Suku bunga dan tarif transfer adalah fitur produk bank, bukan dimensi pelaksanaan edukasi.",
+      "Salah. Anggaran, denda, dan kategori nasabah prioritas bukan empat dimensi pelaksanaan pada Bab 5.1."
+    ],
+    "answer_index": 0,
+    "explanation": "Pelaksanaan edukasi keuangan bertumpu pada 4 dimensi: 6 bentuk pelaksanaan, 5 alternatif materi, 3 metode pelaksanaan, dan 2 format pelaksanaan.",
+    "reference": "Bab 5.1 — Bentuk, Alternatif Materi, Metode, dan Format Pelaksanaan"
+  },
+  {
+    "id": 30,
+    "topic": "Pelaksanaan Edukasi Keuangan",
+    "difficulty": "Sedang",
+    "question": "Enam bentuk pelaksanaan kegiatan edukasi keuangan yang tercantum secara resmi dalam modul meliputi ...",
+    "options": [
+      "Tatap muka, daring, webinar, live media sosial, pelaksanaan mandiri, dan kolaborasi pihak ketiga",
+      "Sosialisasi, lokakarya, pendampingan, pelatihan komunitas, penjangkauan, dan permainan",
+      "Pengelolaan keuangan, produk digital, perpajakan, sektor jasa keuangan, perbankan, dan evaluasi dampak",
+      "Sosialisasi, pameran penjualan produk, undian berhadiah, lelang aset, iklan televisi, dan brosur cetak"
+    ],
+    "option_explanations": [
+      "Salah. Tatap muka/daring/live adalah Metode Pelaksanaan, sedangkan mandiri/kerja sama adalah Format Pelaksanaan.",
+      "Benar. Enam bentuk pelaksanaan pada Bab 5.1 adalah sosialisasi, lokakarya/pelatihan, pendampingan, pelatihan komunitas, program penjangkauan, dan permainan.",
+      "Salah. Pengelolaan keuangan, produk digital, dan perpajakan termasuk Alternatif Materi, bukan Bentuk Pelaksanaan.",
+      "Salah. Pameran penjualan, undian berhadiah, dan lelang aset bukan termasuk enam bentuk pelaksanaan edukasi keuangan."
+    ],
+    "answer_index": 1,
+    "explanation": "Enam bentuk pelaksanaan edukasi keuangan terdiri atas sosialisasi, lokakarya/pelatihan, pendampingan, pelatihan komunitas, program penjangkauan, dan permainan.",
+    "reference": "Bab 5.1 — Bentuk, Alternatif Materi, Metode, dan Format Pelaksanaan"
+  },
+  {
+    "id": 31,
+    "topic": "Pelaksanaan Edukasi Keuangan",
+    "difficulty": "Sedang",
+    "question": "Manakah kelompok yang memuat kelima Alternatif Materi Edukasi Keuangan secara lengkap sesuai Bab 5.1 modul?",
+    "options": [
+      "Karakteristik SJK, strategi pemasaran kredit, pengelolaan aset properti, perdagangan saham harian, dan akuntansi biaya pabrik",
+      "Sosialisasi keuangan, lokakarya UMKM, pendampingan masyarakat, pelatihan komunitas, dan permainan edukasi",
+      "Karakteristik SJK, karakteristik produk/layanan perbankan, pengelolaan keuangan, produk/layanan digital, dan perpajakan terkait produk/layanan",
+      "Perencanaan anggaran cabang, pelaporan aplikasi SiPeduli, penilaian pihak utama, sanksi denda, dan evaluasi dampak"
+    ],
+    "option_explanations": [
+      "Salah. Strategi pemasaran kredit, perdagangan saham harian, dan akuntansi biaya pabrik bukan lima alternatif materi modul.",
+      "Salah. Sosialisasi, lokakarya, pendampingan, pelatihan komunitas, dan permainan adalah Bentuk Pelaksanaan, bukan Alternatif Materi.",
+      "Benar. Lima alternatif materi pada Bab 5.1 adalah Karakteristik SJK, Karakteristik Produk/Layanan Perbankan, Pengelolaan Keuangan, Produk/Layanan Digital, dan Perpajakan terkait produk/layanan.",
+      "Salah. Pelaporan SiPeduli dan sanksi denda adalah topik tata kelola internal bank (Bab 6), bukan lima alternatif materi bagi nasabah."
+    ],
+    "answer_index": 2,
+    "explanation": "Lima tema alternatif materi edukasi mencakup Karakteristik SJK, Karakteristik Produk/Layanan Perbankan, Pengelolaan Keuangan, Produk/Layanan Digital, dan Perpajakan terkait produk/layanan.",
+    "reference": "Bab 5.1 — Bentuk, Alternatif Materi, Metode, dan Format Pelaksanaan"
+  },
+  {
+    "id": 32,
+    "topic": "Pelaksanaan Edukasi Keuangan",
+    "difficulty": "Mudah",
+    "question": "Tiga metode pelaksanaan kegiatan edukasi keuangan yang tercantum dalam modul adalah ...",
+    "options": [
+      "Pengisian kuesioner prakegiatan, penyampaian materi lisan, dan pengunggahan dokumentasi foto",
+      "Pelaksanaan mandiri oleh bank, pelaksanaan bersama regulator, dan pelaksanaan bersama komunitas",
+      "Tatap muka/kehadiran fisik, tanpa tatap muka/online/daring, dan live event/webinar/live media sosial",
+      "Sosialisasi massal di lapangan, lokakarya praktik langsung, dan permainan edukasi interaktif"
+    ],
+    "option_explanations": [
+      "Salah. Pengisian kuesioner dan pengunggahan dokumentasi adalah bagian dari evaluasi dan pelaporan, bukan tiga metode pelaksanaan.",
+      "Salah. Mandiri dan bekerja sama dengan pihak ketiga (regulator/komunitas) termasuk Format Pelaksanaan, bukan Metode Pelaksanaan.",
+      "Benar. Tiga metode pelaksanaan pada Bab 5.1 adalah tatap muka/kehadiran fisik, tanpa tatap muka/online/daring, dan live event/webinar/live media sosial.",
+      "Salah. Sosialisasi, lokakarya, dan permainan termasuk Bentuk Pelaksanaan, bukan Metode Pelaksanaan."
+    ],
+    "answer_index": 2,
+    "explanation": "Tiga metode pelaksanaan edukasi keuangan adalah tatap muka, tanpa tatap muka (daring/online), dan live event/webinar/live media sosial.",
+    "reference": "Bab 5.1 — Bentuk, Alternatif Materi, Metode, dan Format Pelaksanaan"
+  },
+  {
+    "id": 33,
+    "topic": "Pelaksanaan Edukasi Keuangan",
+    "difficulty": "Mudah",
+    "question": "Dua format pelaksanaan kegiatan edukasi keuangan berdasarkan keterlibatan pihak penyelenggara adalah ...",
+    "options": [
+      "Tatap muka secara fisik di cabang dan tanpa tatap muka melalui media daring",
+      "Mandiri (dilaksanakan sendiri oleh bank) dan bekerja sama dengan pihak ketiga",
+      "Program tahunan wajib regulator dan program insidental atas permintaan nasabah",
+      "Edukasi khusus nasabah perorangan dan edukasi khusus nasabah badan hukum"
+    ],
+    "option_explanations": [
+      "Salah. Tatap muka dan tanpa tatap muka merupakan Metode Pelaksanaan, bukan Format Pelaksanaan.",
+      "Benar. Dua format pelaksanaan pada Bab 5.1 adalah Mandiri (oleh bank sendiri) dan Bekerja sama dengan pihak ketiga (Regulator, PUJK lain, Komunitas, dll.).",
+      "Salah. Program tahunan dan insidental bukan pembagian dua Format Pelaksanaan pada Bab 5.1.",
+      "Salah. Perorangan dan badan hukum adalah segmentasi peserta, bukan dua Format Pelaksanaan."
+    ],
+    "answer_index": 1,
+    "explanation": "Format pelaksanaan edukasi keuangan terdiri atas format Mandiri (oleh bank sendiri) dan format Bekerja sama dengan pihak ketiga.",
+    "reference": "Bab 5.1 — Bentuk, Alternatif Materi, Metode, dan Format Pelaksanaan"
+  },
+  {
+    "id": 34,
+    "topic": "Pelaksanaan Edukasi Keuangan",
+    "difficulty": "Sedang",
+    "question": "Contoh pihak ketiga yang secara eksplisit disebutkan modul dapat diajak bekerja sama dalam format pelaksanaan kolaboratif adalah ...",
+    "options": [
+      "Hanya kantor cabang lain dalam satu bank yang sama tanpa melibatkan pihak luar",
+      "Regulator, Pelaku Usaha Jasa Keuangan (PUJK) yang lain, dan komunitas",
+      "Hanya perusahaan periklanan komersial untuk menjual produk kredit konsumtif",
+      "Entitas pinjaman ilegal, penyelenggara investasi tidak berizin, dan perantara informal"
+    ],
+    "option_explanations": [
+      "Salah. Kantor cabang lain dalam satu bank yang sama tergolong pelaksanaan mandiri internal bank, bukan pihak ketiga.",
+      "Benar. Modul menyebutkan format bekerja sama dengan pihak ketiga meliputi Regulator, PUJK yang lain, Komunitas, dan mitra lainnya.",
+      "Salah. Perusahaan periklanan untuk penjualan kredit komersial bukan contoh pihak ketiga edukasi pada Bab 5.1.",
+      "Salah. Entitas ilegal justru merupakan pihak yang risikonya harus dicegah melalui edukasi perlindungan konsumen."
+    ],
+    "answer_index": 1,
+    "explanation": "Dalam format kolaboratif, bank dapat bekerja sama dengan pihak ketiga seperti Regulator, PUJK yang lain, dan Komunitas.",
+    "reference": "Bab 5.1 — Bentuk, Alternatif Materi, Metode, dan Format Pelaksanaan"
+  },
+  {
+    "id": 35,
+    "topic": "Pelaksanaan Edukasi Keuangan",
+    "difficulty": "Sedang",
+    "question": "Apabila sebuah kantor cabang menyelenggarakan sesi edukasi keuangan melalui siaran langsung Instagram bersama sebuah komunitas UMKM mengenai pengelolaan keuangan, kombinasi dimensi yang digunakan adalah ...",
+    "options": [
+      "Materi Karakteristik SJK, metode tanpa tatap muka rekaman, dan format mandiri cabang",
+      "Materi Pengelolaan Keuangan, metode live media sosial, dan format kerja sama pihak ketiga",
+      "Materi Perpajakan Produk, metode tatap muka fisik, dan format pelaksanaan mandiri bank",
+      "Materi Produk Digital, metode kunjungan fisik langsung, dan format kerja sama regulator"
+    ],
+    "option_explanations": [
+      "Salah. Topik yang dibahas adalah Pengelolaan Keuangan dan dilakukan secara live bersama komunitas, bukan format mandiri.",
+      "Benar. Sesi tersebut memadukan alternatif materi Pengelolaan Keuangan, metode live event/live media sosial, dan format bekerja sama dengan pihak ketiga (komunitas).",
+      "Salah. Siaran langsung Instagram bukan metode tatap muka fisik dan keterlibatan komunitas UMKM bukan format mandiri.",
+      "Salah. Kunjungan fisik langsung tidak sesuai dengan siaran langsung Instagram, dan mitranya adalah komunitas, bukan regulator."
+    ],
+    "answer_index": 1,
+    "explanation": "Siaran langsung media sosial bersama komunitas UMKM tentang pengelolaan keuangan merupakan kombinasi materi Pengelolaan Keuangan, metode live media sosial, dan format kerja sama pihak ketiga.",
+    "reference": "Bab 5.1 — Bentuk, Alternatif Materi, Metode, dan Format Pelaksanaan"
+  },
+  {
+    "id": 36,
+    "topic": "Evaluasi dan Pelaporan Edukasi",
+    "difficulty": "Mudah",
+    "question": "Kebutuhan pelaporan kegiatan edukasi keuangan oleh Unit Kerja Pelapor mencakup pihak eksternal dan internal, yaitu ...",
+    "options": [
+      "Eksternal kepada asosiasi perbankan swasta; internal hanya kepada kepala cabang wilayah",
+      "Eksternal hanya kepada Kementerian Keuangan; internal kepada seluruh nasabah cabang",
+      "Eksternal kepada OJK dan Bank Indonesia; internal kepada Board of Directors (Direksi)",
+      "Eksternal hanya kepada OJK tanpa Bank Indonesia; internal kepada komite pemasaran"
+    ],
+    "option_explanations": [
+      "Salah. Asosiasi perbankan bukan regulator wajib tujuan pelaporan, dan penerima internalnya adalah Direksi.",
+      "Salah. Regulator penerima laporan edukasi keuangan adalah OJK dan Bank Indonesia, bukan Kementerian Keuangan.",
+      "Benar. Kebutuhan pelaporan mencakup pihak eksternal (Otoritas Jasa Keuangan dan Bank Indonesia) serta pihak internal (Board of Directors/Direksi).",
+      "Salah. Pelaporan eksternal wajib disampaikan kepada kedua regulator, yaitu OJK dan Bank Indonesia."
+    ],
+    "answer_index": 2,
+    "explanation": "Unit Kerja Pelapor menyampaikan laporan secara eksternal kepada OJK dan Bank Indonesia, serta secara internal kepada Direksi (Board of Directors).",
+    "reference": "Bab 6.1 — Kebutuhan, Periode, dan Matriks Pelaporan"
+  },
+  {
+    "id": 37,
+    "topic": "Evaluasi dan Pelaporan Edukasi",
+    "difficulty": "Mudah",
+    "question": "Sarana pelaporan elektronik yang digunakan bank untuk menyampaikan Laporan Rencana dan Laporan Pelaksanaan edukasi/literasi keuangan kepada OJK adalah ...",
+    "options": [
+      "Folder bersama Share Folder 365 milik internal kantor cabang",
+      "Aplikasi BDS MMbV (Monitoring Pembelian Valas Cabang)",
+      "Portal pendaftaran izin usaha terintegrasi pemerintah daerah",
+      "Aplikasi SiPeduli (Sistem Informasi Pelaporan dan Perlindungan Konsumen)"
+    ],
+    "option_explanations": [
+      "Salah. Share Folder 365 digunakan untuk mengunggah tautan dokumentasi kunjungan pada form realisasi internal, bukan sarana lapor ke OJK.",
+      "Salah. BDS MMbV tidak berkaitan dengan pelaporan kegiatan edukasi keuangan ke OJK.",
+      "Salah. Portal pemerintah daerah bukan sarana pelaporan edukasi keuangan milik OJK.",
+      "Benar. Laporan Rencana dan Pelaksanaan edukasi/literasi keuangan kepada OJK disampaikan melalui aplikasi SiPeduli."
+    ],
+    "answer_index": 3,
+    "explanation": "Pelaporan rencana dan pelaksanaan edukasi keuangan kepada OJK disampaikan melalui aplikasi SiPeduli.",
+    "reference": "Bab 6.1 — Kebutuhan, Periode, dan Matriks Pelaporan"
+  },
+  {
+    "id": 38,
+    "topic": "Evaluasi dan Pelaporan Edukasi",
+    "difficulty": "Sedang",
+    "question": "Batas jatuh tempo penyampaian Laporan Rencana tahunan kegiatan edukasi keuangan kepada OJK maupun kepada Bank Indonesia adalah ...",
+    "options": [
+      "Akhir Januari setelah tahun berjalan",
+      "Akhir Februari setelah tahun pelaksanaan",
+      "Akhir Juli pada pertengahan tahun berjalan",
+      "Akhir November sebelum tahun berjalan"
+    ],
+    "option_explanations": [
+      "Salah. Akhir Januari merupakan batas jatuh tempo Laporan Pelaksanaan semesteran kepada OJK, bukan Laporan Rencana.",
+      "Salah. Akhir Februari merupakan batas jatuh tempo Laporan Pelaksanaan tahunan kepada Bank Indonesia.",
+      "Salah. Akhir Juli merupakan batas jatuh tempo Laporan Pelaksanaan Semester I kepada OJK.",
+      "Benar. Baik kepada OJK (via SiPeduli) maupun Bank Indonesia (via sarana BI), Laporan Rencana tahunan wajib disampaikan paling lambat akhir November sebelum tahun berjalan."
+    ],
+    "answer_index": 3,
+    "explanation": "Laporan Rencana tahunan edukasi keuangan kepada OJK dan Bank Indonesia sama-sama jatuh tempo pada akhir November sebelum tahun berjalan.",
+    "reference": "Bab 6.1 — Kebutuhan, Periode, dan Matriks Pelaporan"
+  },
+  {
+    "id": 39,
+    "topic": "Evaluasi dan Pelaporan Edukasi",
+    "difficulty": "Sedang",
+    "question": "Periode dan jatuh tempo penyampaian Laporan Pelaksanaan kegiatan edukasi/literasi keuangan kepada Otoritas Jasa Keuangan (OJK) adalah ...",
+    "options": [
+      "Tahunan dengan jatuh tempo setiap akhir November sebelum tahun berjalan",
+      "Semesteran dengan jatuh tempo setiap akhir Juli dan akhir Januari",
+      "Triwulanan dengan jatuh tempo setiap akhir Maret, Juni, September, dan Desember",
+      "Tahunan dengan jatuh tempo setiap akhir Februari setelah tahun pelaksanaan"
+    ],
+    "option_explanations": [
+      "Salah. Jatuh tempo akhir November adalah untuk Laporan Rencana tahunan, bukan Laporan Pelaksanaan.",
+      "Benar. Laporan Pelaksanaan kepada OJK disampaikan secara semesteran melalui SiPeduli dengan jatuh tempo akhir Juli dan akhir Januari.",
+      "Salah. Pelaporan pelaksanaan ke OJK bersifat semesteran, bukan triwulanan.",
+      "Salah. Periode tahunan dengan jatuh tempo akhir Februari adalah jadwal Laporan Pelaksanaan kepada Bank Indonesia, bukan OJK."
+    ],
+    "answer_index": 1,
+    "explanation": "Laporan Pelaksanaan edukasi keuangan ke OJK disampaikan secara semesteran pada akhir Juli dan akhir Januari melalui aplikasi SiPeduli.",
+    "reference": "Bab 6.1 — Kebutuhan, Periode, dan Matriks Pelaporan"
+  },
+  {
+    "id": 40,
+    "topic": "Evaluasi dan Pelaporan Edukasi",
+    "difficulty": "Sedang",
+    "question": "Perbedaan utama antara Laporan Pelaksanaan edukasi keuangan ke OJK dan Laporan Pelaksanaan edukasi keuangan ke Bank Indonesia (BI) terletak pada ...",
+    "options": [
+      "Ke OJK tidak perlu memuat evaluasi dampak, sedangkan ke BI wajib memuat rincian biaya konsumsi seluruh peserta",
+      "Ke OJK bersifat semesteran (akhir Juli & akhir Januari via SiPeduli), sedangkan ke BI bersifat tahunan (akhir Februari via sarana BI)",
+      "Ke OJK bersifat tahunan (akhir Februari via sarana BI), sedangkan ke BI bersifat semesteran (akhir Juli & akhir Januari via SiPeduli)",
+      "Ke OJK hanya melaporkan rencana tanpa realisasi, sedangkan ke BI hanya melaporkan realisasi tanpa rencana tahunan"
+    ],
+    "option_explanations": [
+      "Salah. Setiap laporan ke regulator wajib memuat rencana, pelaksanaan, hasil yang dicapai, dan evaluasi dampak.",
+      "Benar. Laporan Pelaksanaan ke OJK bersifat semesteran (akhir Juli & akhir Januari via SiPeduli), sedangkan ke BI bersifat tahunan (akhir Februari setelah tahun pelaksanaan via sarana BI).",
+      "Salah. Jadwal dan sarana pelaporan antara OJK dan Bank Indonesia pada pernyataan tersebut tertukar.",
+      "Salah. Baik OJK maupun BI sama-sama menerima Laporan Rencana tahunan dan Laporan Pelaksanaan."
+    ],
+    "answer_index": 1,
+    "explanation": "Laporan Pelaksanaan ke OJK disampaikan semesteran (akhir Juli & akhir Januari via SiPeduli), sedangkan ke BI disampaikan tahunan (akhir Februari via sarana BI).",
+    "reference": "Bab 6.1 — Kebutuhan, Periode, dan Matriks Pelaporan"
+  },
+  {
+    "id": 41,
+    "topic": "Evaluasi dan Pelaporan Edukasi",
+    "difficulty": "Mudah",
+    "question": "Empat cakupan informasi wajib yang harus termuat dalam setiap laporan kegiatan edukasi keuangan kepada regulator adalah ...",
+    "options": [
+      "Profil risiko kredit, rasio kecukupan modal, suku bunga acuan, serta kurs valuta asing",
+      "Daftar harga produk, target penjualan cabang, komisi petugas, serta laba bersih bank",
+      "Nama seluruh direksi, jumlah karyawan cabang, luas gedung, serta biaya perjalanan dinas",
+      "Rencana kegiatan, pelaksanaan, hasil yang dicapai, serta evaluasi dampak kegiatan"
+    ],
+    "option_explanations": [
+      "Salah. Rasio kecukupan modal dan kurs valas merupakan laporan keuangan/risiko, bukan cakupan laporan edukasi keuangan.",
+      "Salah. Target penjualan dan komisi petugas bukan cakupan wajib laporan edukasi keuangan.",
+      "Salah. Luas gedung dan biaya perjalanan dinas bukan empat cakupan wajib isi laporan edukasi keuangan.",
+      "Benar. Modul menegaskan setiap laporan wajib mencakup informasi mengenai rencana kegiatan, pelaksanaan, hasil yang dicapai, serta evaluasi dampak kegiatan tersebut."
+    ],
+    "answer_index": 3,
+    "explanation": "Setiap laporan edukasi keuangan wajib mencakup rencana kegiatan, pelaksanaan, hasil yang dicapai, dan evaluasi dampak.",
+    "reference": "Bab 6.1 — Kebutuhan, Periode, dan Matriks Pelaporan"
+  },
+  {
+    "id": 42,
+    "topic": "Sanksi Pelanggaran POJK",
+    "difficulty": "Mudah",
+    "question": "Berapakah batas maksimal sanksi administratif berupa denda yang dapat dikenakan atas pelanggaran ketentuan kewajiban edukasi keuangan dalam POJK?",
+    "options": [
+      "Maksimal Rp15 miliar (Rp15.000.000.000,00)",
+      "Maksimal Rp1 miliar (Rp1.000.000.000,00)",
+      "Maksimal Rp50 miliar (Rp50.000.000.000,00)",
+      "Maksimal Rp5 miliar (Rp5.000.000.000,00)"
+    ],
+    "option_explanations": [
+      "Benar. Pelanggaran ketentuan kewajiban literasi/edukasi keuangan dalam POJK dapat dikenai sanksi denda maksimal Rp15 miliar.",
+      "Salah. Rp1 miliar bukan batas maksimal denda pelanggaran ketentuan edukasi keuangan dalam POJK.",
+      "Salah. Batas maksimal denda yang tercantum dalam modul adalah Rp15 miliar, bukan Rp50 miliar.",
+      "Salah. Batas maksimal denda dalam POJK pada modul adalah Rp15 miliar, bukan Rp5 miliar."
+    ],
+    "answer_index": 0,
+    "explanation": "Sanksi administratif berupa denda atas pelanggaran ketentuan edukasi keuangan dalam POJK ditetapkan maksimal sebesar Rp15 miliar.",
+    "reference": "Bab 6.3 — Sanksi Administratif dan Denda Pelanggaran POJK"
+  },
+  {
+    "id": 43,
+    "topic": "Sanksi Pelanggaran POJK",
+    "difficulty": "Sedang",
+    "question": "Tiga jenis sanksi administratif yang dapat dikenakan kepada PUJK atas pelanggaran ketentuan kewajiban literasi/edukasi keuangan dalam POJK adalah ...",
+    "options": [
+      "Pembekuan seluruh rekening nasabah, pencabutan izin ekspor, dan/atau denda maksimal Rp1 miliar",
+      "Teguran lisan, pemotongan gaji petugas cabang, dan/atau penutupan sementara mesin ATM",
+      "Peringatan tertulis, denda maksimal Rp15 miliar, dan/atau larangan sebagai pihak utama LJK",
+      "Penghentian sementara layanan digital, kewajiban merger bank, dan/atau denda maksimal Rp5 miliar"
+    ],
+    "option_explanations": [
+      "Salah. Pembekuan rekening nasabah dan pencabutan izin ekspor bukan sanksi pelanggaran edukasi keuangan.",
+      "Salah. Pemotongan gaji petugas dan penutupan ATM bukan sanksi administratif yang diatur dalam Bab 6.3.",
+      "Benar. Tiga sanksi administratif pada Bab 6.3 adalah Peringatan Tertulis, Denda maksimal Rp15 miliar, dan/atau Larangan sebagai pihak utama sesuai POJK penilaian kembali pihak utama LJK.",
+      "Salah. Kewajiban merger bank dan denda Rp5 miliar tidak tercantum dalam ketentuan sanksi POJK pada modul."
+    ],
+    "answer_index": 2,
+    "explanation": "Pelanggaran kewajiban edukasi keuangan dalam POJK dikenai sanksi administratif berupa peringatan tertulis, denda maksimal Rp15 miliar, dan/atau larangan sebagai pihak utama.",
+    "reference": "Bab 6.3 — Sanksi Administratif dan Denda Pelanggaran POJK"
+  },
+  {
+    "id": 44,
+    "topic": "Sanksi Pelanggaran POJK",
+    "difficulty": "Sulit",
+    "question": "Bentuk sanksi administratif ketiga dalam POJK pelanggaran edukasi keuangan yang merujuk pada ketentuan penilaian kembali di Lembaga Jasa Keuangan adalah ...",
+    "options": [
+      "Larangan bekerja sama dengan komunitas lokal dalam penyelenggaraan program literasi",
+      "Larangan menggunakan aplikasi pelaporan elektronik SiPeduli selama dua tahun berturut-turut",
+      "Larangan merekrut nasabah baru pada seluruh produk tabungan selama satu semester penuh",
+      "Larangan sebagai pihak utama sesuai POJK mengenai penilaian kembali bagi pihak utama LJK"
+    ],
+    "option_explanations": [
+      "Salah. Tidak ada sanksi larangan bekerja sama dengan komunitas dalam ketentuan Bab 6.3.",
+      "Salah. PUJK justru tetap wajib melapor melalui SiPeduli; tidak ada sanksi larangan memakai SiPeduli.",
+      "Salah. Modul tidak mencantumkan larangan merekrut nasabah tabungan selama satu semester sebagai sanksi ketiga.",
+      "Benar. Sanksi ketiga secara persis adalah larangan sebagai pihak utama sesuai POJK mengenai penilaian kembali bagi pihak utama Lembaga Jasa Keuangan."
+    ],
+    "answer_index": 3,
+    "explanation": "Selain peringatan tertulis dan denda maksimal Rp15 miliar, sanksi ketiga adalah larangan sebagai pihak utama sesuai POJK penilaian kembali bagi pihak utama LJK.",
+    "reference": "Bab 6.3 — Sanksi Administratif dan Denda Pelanggaran POJK"
+  },
+  {
+    "id": 45,
+    "topic": "Form Laporan Realisasi Edukasi",
+    "difficulty": "Mudah",
+    "question": "Struktur Form Laporan Realisasi Pelaksanaan Edukasi Keuangan yang dilampirkan pada modul terdiri atas ...",
+    "options": [
+      "36 butir isian yang dikelompokkan ke dalam 7 kategori informasi",
+      "24 butir isian yang dikelompokkan ke dalam 5 kategori informasi",
+      "15 butir isian yang dikelompokkan ke dalam 3 kategori informasi",
+      "50 butir isian yang dikelompokkan ke dalam 10 kategori informasi"
+    ],
+    "option_explanations": [
+      "Benar. Form Laporan Realisasi Edukasi terdiri atas 36 butir isian dalam 7 kategori (Unit Pelaksana, Periode, Lokasi, Kegiatan, Peserta, Edukasi, dan Inklusi).",
+      "Salah. Form realisasi tidak terdiri atas 24 butir dalam 5 kategori.",
+      "Salah. Jumlah butir isian pada lampiran form adalah 36 butir dalam 7 kategori, bukan 15 butir dalam 3 kategori.",
+      "Salah. Form realisasi tidak terdiri atas 50 butir dalam 10 kategori."
+    ],
+    "answer_index": 0,
+    "explanation": "Form Laporan Realisasi Pelaksanaan Edukasi Keuangan mencakup 36 butir isian yang terbagi ke dalam 7 kategori.",
+    "reference": "Bab 6.5 — Lampiran: Struktur Form Laporan Realisasi Pelaksanaan Edukasi Keuangan"
+  },
+  {
+    "id": 46,
+    "topic": "Form Laporan Realisasi Edukasi",
+    "difficulty": "Sedang",
+    "question": "Bagaimana cara mengukur kolom 'Tingkat Edukasi keuangan peserta sebelum kegiatan (%)' dan 'setelah kegiatan (%)' pada kategori Kegiatan Edukasi Keuangan di Form Laporan Realisasi?",
+    "options": [
+      "Dilakukan dengan menghitung persentase peserta yang membuka rekening baru dan menyetor dana awal",
+      "Dilakukan melalui mini survey untuk mengukur proporsi peserta yang memahami materi sebelum dan setelah sesi",
+      "Dilakukan dengan membandingkan jumlah peserta yang hadir terhadap total penduduk di kecamatan lokasi",
+      "Dilakukan melalui perkiraan subjektif panitia berdasarkan tingkat antusiasme tepuk tangan peserta di ruangan"
+    ],
+    "option_explanations": [
+      "Salah. Pembukaan rekening dan setoran awal dicatat pada kategori Kegiatan Inklusi Keuangan, bukan persentase pemahaman edukasi.",
+      "Benar. Panduan form menegaskan kedua kolom persentase tersebut diukur melalui mini survey sebelum dan setelah sesi edukasi.",
+      "Salah. Rasio kehadiran terhadap total penduduk kecamatan bukan metode pengukuran tingkat edukasi peserta.",
+      "Salah. Pengukuran tidak boleh menggunakan perkiraan subjektif panitia melainkan harus melalui mini survey."
+    ],
+    "answer_index": 1,
+    "explanation": "Tingkat edukasi keuangan peserta sebelum dan setelah kegiatan (%) diukur secara objektif menggunakan mini survey.",
+    "reference": "Bab 6.5 — Lampiran: Struktur Form Laporan Realisasi Pelaksanaan Edukasi Keuangan"
+  },
+  {
+    "id": 47,
+    "topic": "Form Laporan Realisasi Edukasi",
+    "difficulty": "Sedang",
+    "question": "Pada kategori 'Kegiatan Inklusi Keuangan' di Form Laporan Realisasi, apa ketentuan pengisian kolom jumlah rekening dan nominal tarik tunai atau setor tunai apabila TIDAK ada kegiatan tersebut?",
+    "options": [
+      "Diisi estimasi rata-rata transaksi bulanan kantor cabang penyelenggara kegiatan",
+      "Diisi angka 0 (nol) pada kolom jumlah rekening dan nominal tarik/setor tunai terkait",
+      "Dikosongkan seluruh halaman kategori inklusi dan tidak perlu dikirim ke Kantor Pusat",
+      "Diisi tanda strip serta dihapus baris kolomnya dari templat resmi laporan realisasi"
+    ],
+    "option_explanations": [
+      "Salah. Pengisian tidak boleh memakai estimasi transaksi cabang di luar kegiatan edukasi/inklusi tersebut.",
+      "Benar. Panduan pengisian pada butir 29–32 secara eksplisit menginstruksikan untuk mengisi angka 0 apabila tidak ada kegiatan tarik tunai atau setor tunai.",
+      "Salah. Kolom tersebut tidak dibiarkan kosong tanpa panduan, melainkan diinstruksikan diisi angka 0.",
+      "Salah. Baris pada form standar tidak boleh dihapus; jika tidak ada kegiatan cukup diisi angka 0."
+    ],
+    "answer_index": 1,
+    "explanation": "Apabila tidak ada kegiatan tarik tunai atau setor tunai pada sesi inklusi, kolom terkait (butir 29–32) wajib diisi angka 0.",
+    "reference": "Bab 6.5 — Lampiran: Struktur Form Laporan Realisasi Pelaksanaan Edukasi Keuangan"
+  },
+  {
+    "id": 48,
+    "topic": "Form Laporan Realisasi Edukasi",
+    "difficulty": "Sedang",
+    "question": "Tiga instrumen perluasan akses layanan yang jumlah akuisisinya dicatat secara khusus pada butir 33–35 kategori Kegiatan Inklusi Keuangan di Form Laporan Realisasi adalah ...",
+    "options": [
+      "Kartu Kredit Prioritas, Safe Deposit Box, dan Giro Valas yang diterbitkan",
+      "Kantor Cabang Pembantu, Mobil Kas Keliling, dan Mesin ATM Setor Tunai",
+      "Polis Asuransi Jiwa, Kontrak Reksa Dana, dan Obligasi Pemerintah Ritel",
+      "Agen Laku Pandai, Mesin EDC, dan Merchant QRIS yang berhasil diakuisisi"
+    ],
+    "option_explanations": [
+      "Salah. Kartu Kredit Prioritas, SDB, dan Giro Valas bukan tiga butir akuisisi pada nomor 33–35 form realisasi.",
+      "Salah. KCP, Mobil Kas Keliling, dan ATM bukan tiga instrumen akuisisi yang dicatat pada butir 33–35.",
+      "Salah. Asuransi jiwa, reksa dana, dan obligasi bukan tiga instrumen akuisisi pada butir 33–35 form.",
+      "Benar. Butir 33–35 mencatat Jumlah Agen Laku Pandai yang Diakuisisi, Jumlah Mesin EDC yang Diakuisisi, dan Jumlah Merchant QRIS yang Diakuisisi."
+    ],
+    "answer_index": 3,
+    "explanation": "Butir 33–35 pada kategori Kegiatan Inklusi Keuangan mencatat jumlah akuisisi Agen Laku Pandai, Mesin EDC, dan Merchant QRIS.",
+    "reference": "Bab 6.5 — Lampiran: Struktur Form Laporan Realisasi Pelaksanaan Edukasi Keuangan"
+  },
+  {
+    "id": 49,
+    "topic": "Form Laporan Realisasi Edukasi",
+    "difficulty": "Mudah",
+    "question": "Pada butir ke-36 Form Laporan Realisasi Pelaksanaan Edukasi Keuangan, bagaimana ketentuan penyampaian 'Dokumentasi kunjungan' kegiatan?",
+    "options": [
+      "Diunggah dalam bentuk tautan/link yang tersedia pada Share Folder 365",
+      "Dicetak pada kertas foto berwarna dan dikirim melalui pos ke kantor OJK",
+      "Dikirim melalui pesan singkat media sosial kepada setiap peserta kegiatan",
+      "Disimpan secara pribadi pada ponsel PIC tanpa perlu dilampirkan pada form"
+    ],
+    "option_explanations": [
+      "Benar. Panduan butir ke-36 menyatakan dokumentasi kunjungan di-upload dalam bentuk tautan/link yang ada pada Share Folder 365.",
+      "Salah. Dokumentasi tidak dikirim berupa cetakan foto lewat pos ke OJK, melainkan via tautan Share Folder 365.",
+      "Salah. Pengiriman ke peserta tidak memenuhi ketentuan pelaporan dokumentasi kunjungan pada butir 36.",
+      "Salah. Dokumentasi wajib dilampirkan pada form realisasi agar dapat diverifikasi dan diarsipkan."
+    ],
+    "answer_index": 0,
+    "explanation": "Dokumentasi kunjungan pada butir 36 Form Laporan Realisasi diunggah dalam bentuk tautan/link yang ada pada Share Folder 365.",
+    "reference": "Bab 6.5 — Lampiran: Struktur Form Laporan Realisasi Pelaksanaan Edukasi Keuangan"
+  },
+  {
+    "id": 50,
+    "topic": "Form Laporan Realisasi Edukasi",
+    "difficulty": "Sulit",
+    "question": "Pada kategori 'Peserta' (butir 19–21) di Form Laporan Realisasi Edukasi, kolom 'Segmen Sasaran' (butir 20) memiliki ketentuan pengisian khusus, yaitu ...",
+    "options": [
+      "Wajib dikosongkan apabila kegiatan dilaksanakan dengan metode daring atau live webinar",
+      "Diisi secara bebas dengan nama lengkap setiap peserta yang hadir di lokasi kegiatan",
+      "Diisi dengan pilihan jawaban apabila pada butir Jenis Sasaran (butir 19) menjawab Umum",
+      "Hanya diisi apabila seluruh peserta yang hadir telah memiliki rekening tabungan di bank"
+    ],
+    "option_explanations": [
+      "Salah. Pengisian Segmen Sasaran bergantung pada jawaban Jenis Sasaran (Umum), bukan metode daring atau tatap muka.",
+      "Salah. Butir 20 bukan daftar nama lengkap peserta, melainkan pilihan jawaban segmen sasaran.",
+      "Benar. Panduan butir 20 pada Form Laporan Realisasi secara spesifik menyebutkan 'Pilihan jawaban jika menjawab Umum' pada butir Jenis Sasaran.",
+      "Salah. Edukasi keuangan menyasar nasabah dan non-nasabah, sehingga tidak disyaratkan harus sudah memiliki rekening."
+    ],
+    "answer_index": 2,
+    "explanation": "Pada kategori Peserta, kolom Segmen Sasaran (butir 20) menyediakan pilihan jawaban khusus apabila Jenis Sasaran (butir 19) dijawab Umum.",
+    "reference": "Bab 6.5 — Lampiran: Struktur Form Laporan Realisasi Pelaksanaan Edukasi Keuangan"
+  },
+  {
+    "id": 51,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Seorang petugas bank menetapkan sasaran peningkatan literasi sesuai prosedur lalu memetakan kelompok peserta UMKM yang akan diedukasi. Dua Kriteria Unjuk Kerja (KUK) yang sedang diterapkan adalah ...",
+    "options": [
+      "KUK 1.1 menetapkan tujuan edukasi dan KUK 1.2 merencanakan segmen edukasi",
+      "KUK 1.3 menyusun jadwal dan lokasi serta KUK 1.4 merencanakan kerja sama",
+      "KUK 2.1 menyiapkan sarana edukasi dan KUK 2.2 melaksanakan kegiatan edukasi",
+      "KUK 3.1 menyiapkan laporan kegiatan dan KUK 3.2 mengevaluasi seluruh kegiatan"
+    ],
+    "option_explanations": [
+      "Benar. KUK 1.1 mengatur penetapan tujuan edukasi keuangan sesuai prosedur dan KUK 1.2 mengatur perencanaan segmen edukasi keuangan.",
+      "Salah. KUK 1.3 dan KUK 1.4 mengatur penyusunan jadwal/lokasi dan kerja sama pihak lain, bukan tujuan dan segmen.",
+      "Salah. KUK 2.1 dan KUK 2.2 termasuk Elemen Kompetensi 2 tentang pelaksanaan edukasi, bukan tahap perencanaan awal.",
+      "Salah. KUK 3.1 dan KUK 3.2 termasuk Elemen Kompetensi 3 tentang evaluasi dan pelaporan, bukan penetapan tujuan dan segmen."
+    ],
+    "answer_index": 0,
+    "explanation": "Menetapkan tujuan sesuai prosedur merupakan KUK 1.1 dan merencanakan segmen peserta merupakan KUK 1.2 pada Elemen Kompetensi 1.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 52,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Pada Elemen Kompetensi 1 'Merencanakan edukasi keuangan', aktivitas menyusun waktu dan tempat kegiatan serta menjajaki kolaborasi dengan mitra eksternal masing-masing tercermin dalam ...",
+    "options": [
+      "KUK 1.1 (penetapan tujuan) serta KUK 1.2 (perencanaan segmen peserta)",
+      "KUK 1.3 (jadwal dan lokasi) serta KUK 1.4 (kerja sama dengan pihak lain)",
+      "KUK 3.2 (evaluasi kegiatan) serta KUK 3.3 (pembuatan laporan sesuai format)",
+      "KUK 2.1 (penyiapan sarana) serta KUK 2.2 (pelaksanaan sesuai metode)"
+    ],
+    "option_explanations": [
+      "Salah. KUK 1.1 dan KUK 1.2 berfokus pada tujuan dan segmen edukasi, bukan jadwal, lokasi, atau kerja sama pihak lain.",
+      "Benar. KUK 1.3 mengatur penyusunan jadwal dan lokasi edukasi keuangan, sedangkan KUK 1.4 mengatur perencanaan kerja sama dengan pihak lain.",
+      "Salah. KUK 3.2 dan KUK 3.3 berada pada Elemen Kompetensi 3 mengenai evaluasi dan penyerahan laporan kegiatan.",
+      "Salah. KUK 2.1 dan KUK 2.2 termasuk tahap pelaksanaan (Elemen Kompetensi 2), bukan penyusunan jadwal dan kerja sama."
+    ],
+    "answer_index": 1,
+    "explanation": "KUK 1.3 mencakup penyusunan jadwal dan lokasi edukasi keuangan, sementara KUK 1.4 mencakup perencanaan kerja sama dengan pihak lain.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 53,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Mudah",
+    "question": "Berdasarkan KUK 2.2 pada Elemen Kompetensi 2 'Melaksanakan edukasi keuangan', pelaksanaan kegiatan edukasi harus dijalankan sesuai dengan tiga acuan berikut, yaitu ...",
+    "options": [
+      "Target penjualan produk, besaran biaya promosi, dan jumlah agen baru",
+      "Tujuan yang ditetapkan, waktu yang ditetapkan, dan metode yang berlaku",
+      "Daftar instansi mitra, alamat surel penanggung jawab, dan tautan foto",
+      "Format pelaporan OJK, jenis sanksi administratif, dan nilai denda maksimal"
+    ],
+    "option_explanations": [
+      "Salah. Edukasi keuangan justru harus menghindari orientasi penjualan produk di luar tujuan edukasi.",
+      "Benar. KUK 2.2 secara eksplisit menyebutkan pelaksanaan edukasi keuangan dilakukan sesuai tujuan, waktu yang ditetapkan, dan metode yang berlaku.",
+      "Salah. Data instansi mitra, surel PIC, dan tautan dokumentasi merupakan isian Form Laporan Realisasi, bukan tiga acuan KUK 2.2.",
+      "Salah. Format pelaporan dan sanksi administratif merupakan aspek Bab 6, bukan tiga acuan pelaksanaan pada KUK 2.2."
+    ],
+    "answer_index": 1,
+    "explanation": "KUK 2.2 menetapkan bahwa edukasi keuangan dilaksanakan sesuai tujuan, waktu yang ditetapkan, dan metode yang berlaku.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 54,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Perbedaan fokus antara KUK 3.1 dan KUK 3.3 dalam Elemen Kompetensi 3 'Membuat laporan kegiatan edukasi keuangan' adalah ...",
+    "options": [
+      "KUK 3.1 menyampaikan denda kepada regulator; KUK 3.3 menerbitkan peringatan tertulis ke cabang",
+      "KUK 3.1 mengevaluasi dampak kegiatan masa lalu; KUK 3.3 merencanakan kerja sama pihak ketiga",
+      "KUK 3.1 menyusun jadwal dan lokasi kegiatan; KUK 3.3 menyiapkan sarana edukasi di lapangan",
+      "KUK 3.1 menyiapkan laporan sesuai jadwal/prosedur; KUK 3.3 menyusun format bagi pihak berkepentingan"
+    ],
+    "option_explanations": [
+      "Salah. Denda dan peringatan tertulis adalah sanksi administratif OJK, bukan cakupan KUK 3.1 dan KUK 3.3.",
+      "Salah. Evaluasi kegiatan adalah KUK 3.2 dan perencanaan kerja sama pihak lain adalah KUK 1.4.",
+      "Salah. Penyusunan jadwal/lokasi adalah KUK 1.3 dan penyiapan sarana edukasi adalah KUK 2.1, bukan bagian Elemen Kompetensi 3.",
+      "Benar. KUK 3.1 menekankan penyiapan laporan sesuai waktu dan prosedur, sedangkan KUK 3.3 menekankan pembuatan laporan sesuai format yang ditentukan untuk diserahkan kepada pihak berkepentingan."
+    ],
+    "answer_index": 3,
+    "explanation": "Pada Elemen 3, KUK 3.1 berfokus pada penyiapan laporan sesuai waktu dan prosedur, sedangkan KUK 3.3 pada pembuatan laporan sesuai format untuk diserahkan ke pihak berkepentingan.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 55,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Mudah",
+    "question": "Bagaimanakah sebaran sembilan Kriteria Unjuk Kerja (KUK) pada tiga elemen kompetensi unit K.64GEB00.007.1 (Merencanakan, Melaksanakan, dan Membuat Laporan) secara berurutan?",
+    "options": [
+      "2 KUK pada Elemen 1, 4 KUK pada Elemen 2, dan 3 KUK pada Elemen 3",
+      "4 KUK pada Elemen 1, 3 KUK pada Elemen 2, dan 2 KUK pada Elemen 3",
+      "3 KUK pada Elemen 1, 3 KUK pada Elemen 2, dan 3 KUK pada Elemen 3",
+      "4 KUK pada Elemen 1, 2 KUK pada Elemen 2, dan 3 KUK pada Elemen 3"
+    ],
+    "option_explanations": [
+      "Salah. Jumlah KUK Elemen 1 dan Elemen 2 tertukar; Elemen 1 memiliki 4 KUK sedangkan Elemen 2 memiliki 2 KUK.",
+      "Salah. Elemen 2 hanya memiliki 2 KUK (2.1–2.2), sedangkan Elemen 3 memiliki 3 KUK (3.1–3.3).",
+      "Salah. Sebaran KUK tidak merata 3-3-3; Elemen 1 memiliki 4 KUK dan Elemen 2 hanya memiliki 2 KUK.",
+      "Benar. Elemen 1 memiliki 4 KUK (1.1–1.4), Elemen 2 memiliki 2 KUK (2.1–2.2), dan Elemen 3 memiliki 3 KUK (3.1–3.3), total 9 KUK."
+    ],
+    "answer_index": 3,
+    "explanation": "Unit K.64GEB00.007.1 terdiri atas 4 KUK pada Elemen Perencanaan, 2 KUK pada Elemen Pelaksanaan, dan 3 KUK pada Elemen Pembuatan Laporan.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 56,
+    "topic": "Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Selain meningkatkan pengetahuan keuangan, dua capaian dalam Tujuan Pembelajaran Umum yang secara langsung mendorong inklusi masyarakat terhadap layanan perbankan adalah ...",
+    "options": [
+      "Menghapus seluruh biaya administrasi bank serta mewajibkan setiap peserta membuka rekening kredit",
+      "Meningkatkan akses dan pemanfaatan produk tepat guna serta mendorong partisipasi keuangan formal",
+      "Memfokuskan seluruh kegiatan hanya kepada nasabah prioritas serta mengejar target penjualan cabang",
+      "Menggantikan peran regulator dalam pemeriksaan bank serta menetapkan batas denda administratif"
+    ],
+    "option_explanations": [
+      "Salah. Edukasi keuangan tidak mewajibkan pembukaan kredit ataupun menghapus seluruh biaya administrasi bank.",
+      "Benar. Butir 2 dan 3 Tujuan Pembelajaran Umum mencakup peningkatan akses serta pemanfaatan produk secara tepat guna dan dorongan partisipasi dalam kegiatan keuangan formal.",
+      "Salah. Edukasi mencakup nasabah dan calon nasabah secara luas serta harus menghindari penjualan di luar tujuan edukasi.",
+      "Salah. Pemeriksaan bank dan penetapan sanksi merupakan kewenangan regulator, bukan Tujuan Pembelajaran Umum peserta."
+    ],
+    "answer_index": 1,
+    "explanation": "Tujuan Pembelajaran Umum meliputi peningkatan akses dan pemanfaatan produk keuangan secara tepat guna serta mendorong partisipasi dalam kegiatan keuangan formal.",
+    "reference": "Bab 1.2 — Tujuan Pembelajaran Umum"
+  },
+  {
+    "id": 57,
+    "topic": "Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Dua butir terakhir pada lima Tujuan Pembelajaran Umum modul Memberikan Edukasi Nasabah dan Calon Nasabah menekankan pada ...",
+    "options": [
+      "Kesadaran manajemen keuangan pribadi/usaha dan dukungan program tahunan literasi–inklusi bank",
+      "Penetapan tarif bunga simpanan tahunan dan penilaian kembali pengurus lembaga jasa keuangan",
+      "Pengelolaan portofolio saham korporasi dan penghitungan rasio kecukupan modal kantor pusat",
+      "Penyusunan kontrak derivatif valuta asing dan verifikasi dokumen impor di cabang operasional"
+    ],
+    "option_explanations": [
+      "Benar. Butir 4 dan 5 Tujuan Pembelajaran Umum adalah meningkatkan kesadaran manajemen keuangan pribadi/usaha dan mendukung program tahunan literasi dan inklusi keuangan bank.",
+      "Salah. Penetapan suku bunga dan penilaian kembali pengurus bukan bagian dari Tujuan Pembelajaran Umum modul ini.",
+      "Salah. Pengelolaan saham korporasi dan kecukupan modal tidak termasuk dalam Tujuan Pembelajaran Umum modul edukasi nasabah.",
+      "Salah. Transaksi derivatif valas dan dokumen impor adalah cakupan modul Valuta Asing, bukan modul Edukasi Nasabah."
+    ],
+    "answer_index": 0,
+    "explanation": "Butir 4 dan 5 Tujuan Pembelajaran Umum adalah meningkatkan kesadaran manajemen keuangan pribadi maupun usaha serta mendukung program tahunan literasi dan inklusi bank.",
+    "reference": "Bab 1.2 — Tujuan Pembelajaran Umum"
+  },
+  {
+    "id": 58,
+    "topic": "Pengertian dan Dasar Hukum",
+    "difficulty": "Mudah",
+    "question": "Berdasarkan pengertian Edukasi Keuangan pada Bab 2.1, siapa saja yang menjadi sasaran peningkatan Literasi Keuangan oleh bank?",
+    "options": [
+      "Hanya nasabah aktif yang telah memiliki rekening simpanan atau kredit di bank",
+      "Hanya pegawai internal bank yang bertugas sebagai frontliner di kantor cabang",
+      "Baik nasabah yang sudah memiliki layanan maupun non-nasabah (calon nasabah)",
+      "Hanya calon nasabah korporasi yang berencana mengajukan fasilitas pembiayaan besar"
+    ],
+    "option_explanations": [
+      "Salah. Sasaran Edukasi Keuangan tidak terbatas pada nasabah aktif saja, melainkan mencakup juga non-nasabah.",
+      "Salah. Pegawai bank adalah pelaksana pelatihan internal, sedangkan sasaran Edukasi Keuangan adalah nasabah dan non-nasabah.",
+      "Benar. Bab 2.1 mendefinisikan Edukasi Keuangan sebagai serangkaian proses atau kegiatan untuk meningkatkan Literasi Keuangan kepada nasabah dan non-nasabah.",
+      "Salah. Edukasi Keuangan menyasar seluruh nasabah maupun non-nasabah lintas segmen, bukan semata calon nasabah korporasi."
+    ],
+    "answer_index": 2,
+    "explanation": "Edukasi Keuangan merupakan serangkaian proses atau kegiatan untuk meningkatkan Literasi Keuangan kepada nasabah sekaligus non-nasabah.",
+    "reference": "Bab 2.1 — Pengertian Edukasi Keuangan"
+  },
+  {
+    "id": 59,
+    "topic": "Pengertian dan Dasar Hukum",
+    "difficulty": "Mudah",
+    "question": "Judul lengkap dari regulasi payung utama POJK Nomor 3 Tahun 2023 yang menjadi dasar hukum kewajiban edukasi keuangan perbankan dalam modul adalah ...",
+    "options": [
+      "Penilaian Kembali bagi Pihak Utama Lembaga Jasa Keuangan dan Penerapan Sanksi Denda",
+      "Tata Cara Penyampaian Laporan Realisasi Kegiatan Edukasi kepada Bank Indonesia dan Direksi",
+      "Pedoman Pemasaran Produk Perbankan Digital dan Pengembangan Jaringan Agen Laku Pandai",
+      "Peningkatan Literasi dan Inklusi Keuangan di Sektor Jasa Keuangan bagi Konsumen dan Masyarakat"
+    ],
+    "option_explanations": [
+      "Salah. Penilaian kembali bagi pihak utama diatur dalam POJK tersendiri, bukan judul POJK Nomor 3 Tahun 2023.",
+      "Salah. Pelaporan kepada Bank Indonesia diatur oleh ketentuan BI, bukan judul resmi POJK Nomor 3 Tahun 2023.",
+      "Salah. Pemasaran produk digital dan Laku Pandai bukan merupakan judul resmi POJK Nomor 3 Tahun 2023.",
+      "Benar. POJK Nomor 3 Tahun 2023 secara resmi berjudul Peningkatan Literasi dan Inklusi Keuangan di Sektor Jasa Keuangan bagi Konsumen dan Masyarakat."
+    ],
+    "answer_index": 3,
+    "explanation": "POJK Nomor 3 Tahun 2023 mengatur tentang Peningkatan Literasi dan Inklusi Keuangan di Sektor Jasa Keuangan bagi Konsumen dan Masyarakat.",
+    "reference": "Bab 2.2 — Dasar Hukum Utama: POJK Nomor 3 Tahun 2023"
+  },
+  {
+    "id": 60,
+    "topic": "Pengertian dan Dasar Hukum",
+    "difficulty": "Sedang",
+    "question": "Sebuah bank baru melaksanakan satu kali kegiatan edukasi keuangan pada bulan Maret (Semester I) dan TIDAK menyelenggarakan kegiatan edukasi lagi pada periode Juli–Desember (Semester II). Bagaimana status kepatuhannya terhadap POJK Nomor 3 Tahun 2023?",
+    "options": [
+      "Patuh selama bank tetap menyampaikan laporan rencana pada akhir bulan November",
+      "Patuh karena kewajiban program tahunan cukup dipenuhi dengan satu kegiatan per tahun",
+      "TIDAK patuh karena regulasi mewajibkan pelaksanaan edukasi paling sedikit 1 kali per bulan",
+      "TIDAK patuh karena wajib dilaksanakan paling sedikit 1 kali dalam 1 semester"
+    ],
+    "option_explanations": [
+      "Salah. Penyampaian laporan rencana tidak menggugurkan kewajiban pelaksanaan minimal 1 kali setiap semester.",
+      "Salah. Meskipun merupakan program tahunan, frekuensi minimalnya adalah paling sedikit 1 kali dalam 1 semester (bukan 1 kali setahun).",
+      "Salah. Kewajiban frekuensi minimal dalam POJK Nomor 3 Tahun 2023 adalah paling sedikit 1 kali per semester, bukan per bulan.",
+      "Benar. POJK Nomor 3 Tahun 2023 mewajibkan PUJK melaksanakan kegiatan peningkatan literasi paling sedikit 1 kali dalam 1 semester (minimal 2 kali setahun)."
+    ],
+    "answer_index": 3,
+    "explanation": "POJK Nomor 3 Tahun 2023 mewajibkan pelaksanaan edukasi minimal 1 kali dalam 1 semester (minimal 2 kali dalam setahun), sehingga absen di Semester II melanggar ketentuan.",
+    "reference": "Bab 2.2 — Dasar Hukum Utama: POJK Nomor 3 Tahun 2023"
+  },
+  {
+    "id": 61,
+    "topic": "Cakupan dan Target Hasil Edukasi",
+    "difficulty": "Sedang",
+    "question": "Dalam cakupan pertama kegiatan Edukasi Keuangan ('Sosialisasi & Edukasi Produk/Jasa Keuangan'), empat aspek layanan perbankan yang diperkenalkan agar masyarakat memahami produk secara objektif meliputi ...",
+    "options": [
+      "Target laba cabang, komisi tenaga penjual, bonus akuisisi, dan kuota pemasaran",
+      "Sanksi peringatan tertulis, denda maksimal, larangan pihak utama, dan jadwal laporan",
+      "Karakteristik, hak, kewajiban, dan manfaat dari layanan perbankan terkait",
+      "Nama grup kantor pusat, wilayah region, alamat surel PIC, dan tautan dokumentasi"
+    ],
+    "option_explanations": [
+      "Salah. Target laba dan komisi tenaga penjual bersifat komersial internal bank, bukan aspek edukasi objektif produk bagi masyarakat.",
+      "Salah. Sanksi administratif dan jadwal laporan adalah kewajiban regulasi PUJK (Bab 6), bukan aspek produk yang disosialisasikan.",
+      "Benar. Bab 2.3 menjelaskan Sosialisasi & Edukasi Produk/Jasa Keuangan memperkenalkan karakteristik, hak, kewajiban, dan manfaat layanan perbankan agar dipahami secara objektif.",
+      "Salah. Elemen tersebut merupakan kolom identitas unit pelaksana pada Form Laporan Realisasi, bukan aspek sosialisasi produk."
+    ],
+    "answer_index": 2,
+    "explanation": "Cakupan Sosialisasi & Edukasi Produk/Jasa Keuangan memperkenalkan karakteristik, hak, kewajiban, dan manfaat layanan perbankan secara objektif.",
+    "reference": "Bab 2.3 — Cakupan Kegiatan dan Target Hasil"
+  },
+  {
+    "id": 62,
+    "topic": "Cakupan dan Target Hasil Edukasi",
+    "difficulty": "Sedang",
+    "question": "Keterkaitan antara cakupan 'Peningkatan Literasi Keuangan Masyarakat' dan target hasil 'Menggunakan layanan keuangan secara bijak' dalam Bab 2.3 ditunjukkan oleh kemampuan masyarakat untuk ...",
+    "options": [
+      "Mengambil keputusan finansial berdasarkan promosi lisan tanpa memahami fitur dan risiko",
+      "Mengajukan seluruh jenis produk kredit yang ditawarkan bank tanpa mempertimbangkan risiko",
+      "Membangun pengelolaan keuangan sehat serta memilih layanan sesuai kebutuhan dan kemampuan",
+      "Menghindari seluruh lembaga keuangan formal dan menyimpan uang seluruhnya secara tunai"
+    ],
+    "option_explanations": [
+      "Salah. Target hasil edukasi menuntut pemahaman produk secara objektif sebelum memutuskan penggunaannya.",
+      "Salah. Penggunaan layanan secara bijak justru menuntut kesesuaian dengan kebutuhan dan kemampuan, bukan mengambil semua kredit.",
+      "Benar. Peningkatan Literasi Keuangan membangun kecakapan pengelolaan keuangan yang sehat sehingga masyarakat menggunakan layanan secara bijak sesuai kebutuhan dan kemampuan.",
+      "Salah. Tujuan edukasi keuangan adalah mendorong partisipasi bijak di sektor keuangan formal, bukan menjauhinya."
+    ],
+    "answer_index": 2,
+    "explanation": "Peningkatan literasi membangun kecakapan pengelolaan keuangan yang sehat sehingga masyarakat memanfaatkan layanan keuangan secara bijak sesuai kebutuhan dan kemampuan.",
+    "reference": "Bab 2.3 — Cakupan Kegiatan dan Target Hasil"
+  },
+  {
+    "id": 63,
+    "topic": "Tugas dan Tanggung Jawab Unit Kerja",
+    "difficulty": "Mudah",
+    "question": "Manakah pembagian kedudukan operasional yang tepat antara Unit Kerja Pelaksana Edukasi Keuangan dan Unit Kerja Pelapor Edukasi Keuangan di lingkungan bank?",
+    "options": [
+      "Unit Pelaksana berada khusus di Kantor Pusat; Unit Pelapor berada di setiap kantor cabang",
+      "Unit Pelaksana berasal dari instansi eksternal; Unit Pelapor adalah regulator OJK dan BI",
+      "Unit Pelaksana berada di unit bisnis/cabang/wilayah; Unit Pelapor berada di Kantor Pusat",
+      "Unit Pelaksana dan Unit Pelapor keduanya dirangkap oleh komunitas masyarakat sasaran"
+    ],
+    "option_explanations": [
+      "Salah. Pembagian tersebut terbalik: pelaksana berada di lapangan (unit bisnis/cabang/wilayah) dan koordinator pelapor di Kantor Pusat.",
+      "Salah. Baik Unit Pelaksana maupun Unit Pelapor merupakan unit kerja internal bank, bukan pihak eksternal atau regulator.",
+      "Benar. Bab 3.1 menjelaskan Unit Kerja Pelaksana meliputi unit bisnis/cabang/wilayah yang menjalankan kegiatan di lapangan, sedangkan Unit Kerja Pelapor berada di Kantor Pusat.",
+      "Salah. Komunitas masyarakat adalah sasaran atau mitra kolaborasi kegiatan, bukan unit kerja internal bank."
+    ],
+    "answer_index": 2,
+    "explanation": "Unit Kerja Pelaksana (unit bisnis/cabang/wilayah) melaksanakan kegiatan di lapangan, sedangkan Unit Kerja Pelapor di Kantor Pusat mengoordinasikan pelaporan ke regulator dan Direksi.",
+    "reference": "Bab 3.1 — Pembagian Peran Unit Pelaksana vs. Unit Pelapor"
+  },
+  {
+    "id": 64,
+    "topic": "Tugas dan Tanggung Jawab Unit Kerja",
+    "difficulty": "Sedang",
+    "question": "Pada dimensi 'Perencanaan & Koordinasi' dalam matriks pembagian peran Bab 3.1, tugas spesifik yang dijalankan oleh Unit Kerja Pelapor di Kantor Pusat adalah ...",
+    "options": [
+      "Menentukan sanksi denda administratif bagi cabang yang terlambat mengirim foto kunjungan",
+      "Berkoordinasi dengan Unit Pelaksana terkait rencana dan realisasi sesuai periode laporan",
+      "Menyusun sendiri seluruh jadwal kunjungan cabang tanpa melibatkan unit kerja di lapangan",
+      "Melaksanakan secara langsung seluruh kegiatan sosialisasi di kecamatan dan desa sasaran"
+    ],
+    "option_explanations": [
+      "Salah. Penetapan sanksi administratif POJK adalah kewenangan regulator OJK, bukan peran perencanaan Unit Kerja Pelapor.",
+      "Benar. Pada dimensi Perencanaan & Koordinasi, Unit Kerja Pelapor bertugas melakukan koordinasi dengan Unit Kerja Pelaksana terkait rencana dan realisasi kegiatan sesuai periode laporan.",
+      "Salah. Penyusunan rencana pelaksanaan kegiatan di lapangan dilakukan oleh Unit Kerja Pelaksana, lalu dikoordinasikan oleh Unit Pelapor.",
+      "Salah. Pelaksanaan kegiatan edukasi keuangan di lapangan merupakan tanggung jawab Unit Kerja Pelaksana."
+    ],
+    "answer_index": 1,
+    "explanation": "Pada dimensi Perencanaan & Koordinasi, Unit Kerja Pelapor di Kantor Pusat mengoordinasikan rencana dan realisasi kegiatan bersama Unit Kerja Pelaksana sesuai periode laporan.",
+    "reference": "Bab 3.1 — Pembagian Peran Unit Pelaksana vs. Unit Pelapor"
+  },
+  {
+    "id": 65,
+    "topic": "Tugas dan Tanggung Jawab Unit Kerja",
+    "difficulty": "Sedang",
+    "question": "Dalam dimensi 'Pelaporan', perbedaan materi yang disampaikan oleh Unit Kerja Pelapor di Kantor Pusat kepada Regulator dibandingkan dengan yang disampaikan kepada Direksi adalah ...",
+    "options": [
+      "Ke Regulator melaporkan rekomendasi pengembangan; ke Direksi hanya melaporkan jadwal kunjungan",
+      "Ke Regulator melaporkan rencana dan pelaksanaan; ke Direksi melaporkan implementasi dan rekomendasi",
+      "Ke Regulator melaporkan dokumen arsip mentah; ke Direksi melaporkan data akuisisi EDC saja",
+      "Ke Regulator melaporkan hasil survei per peserta; ke Direksi melaporkan sanksi denda POJK"
+    ],
+    "option_explanations": [
+      "Salah. Rekomendasi perbaikan dan pengembangan justru disampaikan Unit Pelapor kepada Direksi, bukan hanya jadwal kunjungan.",
+      "Benar. Unit Pelapor menyampaikan seluruh rencana dan pelaksanaan kepada regulator, serta melaporkan implementasi kegiatan sekaligus rekomendasi perbaikan dan pengembangan kepada Direksi.",
+      "Salah. Laporan ke regulator memuat rencana dan pelaksanaan resmi, sedangkan ke Direksi mencakup implementasi menyeluruh dan rekomendasi.",
+      "Salah. Pembagian peran Bab 3.1 menetapkan laporan rencana/pelaksanaan ke regulator dan laporan implementasi serta rekomendasi ke Direksi."
+    ],
+    "answer_index": 1,
+    "explanation": "Unit Pelapor menyampaikan laporan rencana dan pelaksanaan ke regulator (OJK/BI), serta melaporkan implementasi beserta rekomendasi perbaikan dan pengembangan ke Direksi.",
+    "reference": "Bab 3.1 — Pembagian Peran Unit Pelaksana vs. Unit Pelapor"
+  },
+  {
+    "id": 66,
+    "topic": "Tugas dan Tanggung Jawab Unit Kerja",
+    "difficulty": "Sulit",
+    "question": "Sebuah kantor cabang selesai mengadakan lokakarya literasi keuangan lalu berniat mengirim laporan realisasi secara langsung ke OJK tanpa melalui Kantor Pusat. Mengapa langkah cabang tersebut TIDAK sesuai pembagian peran pada modul?",
+    "options": [
+      "Cabang wajib mengirim laporan realisasi langsung kepada Direksi terlebih dahulu sebelum ke OJK",
+      "Cabang tidak perlu membuat laporan realisasi sama sekali karena sudah dievaluasi oleh peserta",
+      "Cabang melapor ke Unit Koordinator; pelaporan ke regulator dilakukan Unit Pelapor Kantor Pusat",
+      "Cabang seharusnya mengirim laporan langsung ke Bank Indonesia saja dan bukan kepada OJK"
+    ],
+    "option_explanations": [
+      "Salah. Pelaporan kepada Direksi maupun kepada regulator merupakan tugas Unit Kerja Pelapor di Kantor Pusat, bukan langsung oleh cabang.",
+      "Salah. Unit Kerja Pelaksana tetap wajib membuat dan menyampaikan laporan pelaksanaan kepada Unit Kerja Koordinator Pelaporan.",
+      "Benar. Sesuai Bab 3.1, Unit Kerja Pelaksana menyampaikan laporan pelaksanaan kepada Unit Kerja Koordinator Pelaporan, dan Unit Kerja Pelapor di Kantor Pusat yang melapor ke regulator.",
+      "Salah. Baik laporan ke OJK maupun ke Bank Indonesia sama-sama disampaikan melalui Unit Kerja Pelapor di Kantor Pusat."
+    ],
+    "answer_index": 2,
+    "explanation": "Unit Kerja Pelaksana (cabang) menyampaikan laporan pelaksanaan kepada Unit Kerja Koordinator Pelaporan, sedangkan pelaporan resmi ke regulator dilaksanakan Unit Kerja Pelapor di Kantor Pusat.",
+    "reference": "Bab 3.1 — Pembagian Peran Unit Pelaksana vs. Unit Pelapor"
+  },
+  {
+    "id": 67,
+    "topic": "Tugas dan Tanggung Jawab Unit Kerja",
+    "difficulty": "Sulit",
+    "question": "Pada dimensi 'Evaluasi' dalam matriks Bab 3.1, kapankah Unit Kerja Pelapor di Kantor Pusat melakukan evaluasi pelaksanaan edukasi yang dijalankan oleh Unit Kerja Pelaksana?",
+    "options": [
+      "Pascapenyampaian pelaporan rencana yang dilaksanakan oleh Unit Kerja Pelaksana",
+      "Hanya ketika OJK menjatuhkan sanksi peringatan tertulis atas keterlambatan laporan",
+      "Sebelum Unit Kerja Pelaksana menyusun rencana kegiatan tahunan pada awal tahun",
+      "Hanya pada akhir periode lima tahunan bersama dengan pembaruan standar SKKNI"
+    ],
+    "option_explanations": [
+      "Benar. Tabel Bab 3.1 menyatakan secara tegas bahwa Unit Kerja Pelapor melakukan evaluasi pelaksanaan edukasi pascapenyampaian pelaporan rencana yang dilaksanakan Unit Kerja Pelaksana.",
+      "Salah. Evaluasi dilakukan secara terstruktur pascapenyampaian pelaporan rencana, tidak menunggu datangnya sanksi regulator.",
+      "Salah. Evaluasi pelaksanaan tidak mungkin dilakukan sebelum rencana disusun dan dilaporkan oleh Unit Kerja Pelaksana.",
+      "Salah. Evaluasi dilakukan mengikuti siklus pelaporan rencana dan pelaksanaan tahunan/semesteran, bukan lima tahunan."
+    ],
+    "answer_index": 0,
+    "explanation": "Unit Kerja Pelapor di Kantor Pusat mengevaluasi pelaksanaan edukasi pascapenyampaian pelaporan rencana yang dijalankan oleh Unit Kerja Pelaksana.",
+    "reference": "Bab 3.1 — Pembagian Peran Unit Pelaksana vs. Unit Pelapor"
+  },
+  {
+    "id": 68,
+    "topic": "Tugas dan Tanggung Jawab Unit Kerja",
+    "difficulty": "Mudah",
+    "question": "Pihak yang berwenang menyampaikan rekomendasi untuk perbaikan dan pengembangan kegiatan edukasi keuangan beserta penerima rekomendasi tersebut adalah ...",
+    "options": [
+      "Unit Kerja Pelaksana di Cabang menyampaikan rekomendasi langsung kepada OJK",
+      "Otoritas Jasa Keuangan menyampaikan rekomendasi langsung kepada PIC di cabang",
+      "Pihak ketiga komunitas menyampaikan rekomendasi langsung kepada Bank Indonesia",
+      "Unit Kerja Pelapor di Kantor Pusat menyampaikan rekomendasi kepada Direksi"
+    ],
+    "option_explanations": [
+      "Salah. Cabang melapor ke Unit Koordinator Pelaporan, dan rekomendasi perbaikan internal ditujukan kepada Direksi, bukan OJK.",
+      "Salah. Rekomendasi perbaikan dan pengembangan internal bank disampaikan oleh Unit Kerja Pelapor Kantor Pusat kepada Direksi.",
+      "Salah. Pihak ketiga mitra kegiatan bukan unit internal yang bertanggung jawab menyampaikan rekomendasi tata kelola kepada BI.",
+      "Benar. Bab 3.1 menetapkan bahwa Unit Kerja Pelapor di Kantor Pusat melaporkan implementasi kegiatan sekaligus memberikan rekomendasi perbaikan dan pengembangan kepada Direksi."
+    ],
+    "answer_index": 3,
+    "explanation": "Unit Kerja Pelapor di Kantor Pusat melaporkan implementasi kegiatan sekaligus memberikan rekomendasi perbaikan dan pengembangan kepada Direksi.",
+    "reference": "Bab 3.1 — Pembagian Peran Unit Pelaksana vs. Unit Pelapor"
+  },
+  {
+    "id": 69,
+    "topic": "Perencanaan Edukasi Keuangan",
+    "difficulty": "Mudah",
+    "question": "Penjelasan yang paling tepat mengenai prinsip 'Terencana & Terukur' dalam perencanaan kegiatan edukasi keuangan adalah ...",
+    "options": [
+      "Berfokus pada peningkatan pemahaman, sikap, dan perilaku nyata bukan sekadar memenuhi kuota",
+      "Menghindari penjualan produk tertentu secara sepihak di luar tujuan kegiatan literasi",
+      "Disusun sistematis sesuai kebutuhan segmen dengan target capaian dan indikator terverifikasi",
+      "Dilaksanakan secara berulang sepanjang waktu agar perubahan perilaku bersifat jangka panjang"
+    ],
+    "option_explanations": [
+      "Salah. Fokus pada dampak nyata bukan sekadar memenuhi kuota merupakan definisi prinsip Orientasi pada Pencapaian.",
+      "Salah. Menghindari penjualan produk di luar tujuan edukasi termasuk dalam 'Hal yang Harus Dihindari' (Bab 4.3), bukan definisi prinsip Terencana & Terukur.",
+      "Benar. Prinsip Terencana & Terukur berarti kegiatan disusun sistematis berdasarkan kebutuhan segmen sasaran dengan target capaian dan indikator keberhasilan yang dapat diverifikasi.",
+      "Salah. Pelaksanaan berkesinambungan demi perubahan perilaku jangka panjang adalah makna prinsip Berkelanjutan, bukan Terencana & Terukur."
+    ],
+    "answer_index": 2,
+    "explanation": "Prinsip Terencana & Terukur mengharuskan penyusunan program sistematis sesuai kebutuhan segmen sasaran dengan target serta indikator keberhasilan yang dapat diverifikasi.",
+    "reference": "Bab 4.1 — Prinsip Kegiatan"
+  },
+  {
+    "id": 70,
+    "topic": "Perencanaan Edukasi Keuangan",
+    "difficulty": "Sulit",
+    "question": "Sebuah cabang mengadakan sesi sosialisasi secara mendadak tanpa menetapkan segmen sasaran, tanpa indikator keberhasilan, dan semata-mata demi memenuhi kuota kegiatan semesteran. Prinsip perencanaan apa yang dilanggar?",
+    "options": [
+      "Prinsip 'Peringatan tertulis' serta prinsip 'Penilaian kembali pihak utama' POJK",
+      "Prinsip 'Terencana & Terukur' serta prinsip 'Orientasi pada Pencapaian'",
+      "Prinsip 'Tatap muka' serta prinsip 'Tanpa tatap muka' dalam metode penyampaian",
+      "Prinsip 'Mandiri' serta prinsip 'Bekerja sama dengan pihak ketiga' dalam pelaksanaan"
+    ],
+    "option_explanations": [
+      "Salah. Peringatan tertulis dan larangan pihak utama adalah sanksi administratif POJK (Bab 6.3), bukan prinsip perencanaan.",
+      "Benar. Ketiadaan penyusunan sistematis, segmen, dan indikator melanggar 'Terencana & Terukur', sedangkan tujuan sekadar memenuhi kuota melanggar 'Orientasi pada Pencapaian'.",
+      "Salah. Tatap muka dan tanpa tatap muka merupakan Metode Pelaksanaan (Bab 5.1), bukan prinsip perencanaan kegiatan.",
+      "Salah. Mandiri dan bekerja sama dengan pihak ketiga merupakan Format Pelaksanaan (Bab 5.1), bukan tiga prinsip perencanaan kegiatan."
+    ],
+    "answer_index": 1,
+    "explanation": "Kegiatan mendadak tanpa indikator melanggar prinsip Terencana & Terukur, dan sikap sekadar memenuhi kuota melanggar prinsip Orientasi pada Pencapaian.",
+    "reference": "Bab 4.1 — Prinsip Kegiatan"
+  },
+  {
+    "id": 71,
+    "topic": "Perencanaan Edukasi Keuangan",
+    "difficulty": "Sedang",
+    "question": "Pada tabel delapan komponen tahap perencanaan Bab 4.2, empat contoh sasaran spesifik yang dapat dirumuskan dalam komponen ke-2 ('Tujuan kegiatan') mencakup ...",
+    "options": [
+      "Pelajar, pelaku UMKM, perempuan, penyandang disabilitas, dan masyarakat 3T",
+      "Provinsi, kabupaten/kota, kecamatan, serta bulan dan tanggal pelaksanaan",
+      "Pengetahuan, keterampilan, kesadaran risiko, atau dukungan program tahunan",
+      "Sosialisasi, lokakarya, pendampingan, pelatihan komunitas, dan permainan"
+    ],
+    "option_explanations": [
+      "Salah. Segmentasi audiens tersebut termasuk komponen ke-6 ('Sasaran dan/atau jumlah peserta'), bukan Tujuan kegiatan.",
+      "Salah. Sebaran wilayah dan waktu pelaksanaan merupakan komponen ke-7 ('Jadwal dan/atau wilayah'), bukan komponen Tujuan kegiatan.",
+      "Benar. Tabel Bab 4.2 merinci sasaran spesifik pada komponen Tujuan kegiatan meliputi pengetahuan, keterampilan, kesadaran risiko, atau dukungan program tahunan.",
+      "Salah. Pilihan format tersebut merupakan komponen ke-3 ('Bentuk pelaksanaan'), bukan rincian Tujuan kegiatan."
+    ],
+    "answer_index": 2,
+    "explanation": "Komponen ke-2 (Tujuan kegiatan) merumuskan sasaran spesifik berupa peningkatan pengetahuan, keterampilan, kesadaran risiko, atau dukungan program tahunan.",
+    "reference": "Bab 4.2 — Delapan Komponen Tahap Perencanaan"
+  },
+  {
+    "id": 72,
+    "topic": "Perencanaan Edukasi Keuangan",
+    "difficulty": "Sedang",
+    "question": "Dalam komponen perencanaan ke-6 ('Sasaran dan/atau jumlah peserta'), contoh kelompok segmentasi audiens yang secara eksplisit disebutkan pada tabel Bab 4.2 meliputi ...",
+    "options": [
+      "Otoritas Jasa Keuangan, Bank Indonesia, Dewan Direksi, dan PUJK pesaing",
+      "Agen Laku Pandai, pemilik mesin EDC, penyedia aplikasi daring, dan konsultan pajak",
+      "Kantor pusat, region, area, kantor cabang, serta penanggung jawab (PIC) bank",
+      "Nasabah, calon nasabah, pelajar, UMKM, perempuan, disabilitas, dan masyarakat 3T"
+    ],
+    "option_explanations": [
+      "Salah. OJK, BI, dan Direksi adalah tujuan pelaporan atau mitra kolaborasi, bukan segmentasi audiens sasaran peserta.",
+      "Salah. Agen Laku Pandai dan mesin EDC adalah metrik inklusi pada formulir realisasi, bukan daftar contoh segmentasi audiens Bab 4.2.",
+      "Salah. Struktur organisasi dan PIC merupakan bagian Informasi Unit Pelaksana Kegiatan pada formulir realisasi, bukan segmen peserta.",
+      "Benar. Tabel Bab 4.2 secara eksplisit mencontohkan segmentasi audiens: nasabah, calon nasabah, pelajar, UMKM, perempuan, disabilitas, masyarakat 3T, serta target kuantitasnya."
+    ],
+    "answer_index": 3,
+    "explanation": "Komponen ke-6 menetapkan target kuantitas dan segmentasi audiens seperti nasabah, calon nasabah, pelajar, UMKM, perempuan, disabilitas, dan masyarakat 3T.",
+    "reference": "Bab 4.2 — Delapan Komponen Tahap Perencanaan"
+  },
+  {
+    "id": 73,
+    "topic": "Perencanaan Edukasi Keuangan",
+    "difficulty": "Mudah",
+    "question": "Dua unsur utama yang harus dirinci dalam komponen perencanaan ke-7 ('Jadwal dan/atau wilayah') menurut tabel Bab 4.2 adalah ...",
+    "options": [
+      "Waktu pelaksanaan (bulan/tanggal) dan sebaran geografis (provinsi, kabupaten/kota, kecamatan)",
+      "Format mini survey sebelum kegiatan dan rekapitulasi persentase pemahaman sesudah sesi",
+      "Kurikulum substansi materi dan daftar narasumber resmi yang diundang dari kantor pusat",
+      "Identitas nama kegiatan literasi dan sasaran target kuantitas peserta yang hadir"
+    ],
+    "option_explanations": [
+      "Benar. Tabel Bab 4.2 menjelaskan komponen Jadwal dan/atau wilayah memuat waktu pelaksanaan (bulan/tanggal) serta sebaran geografis (provinsi, kabupaten/kota, kecamatan).",
+      "Salah. Mini survey sebelum dan sesudah kegiatan termasuk komponen ke-8 ('Indikator dan bentuk evaluasi').",
+      "Salah. Kurikulum dan topik substansi termasuk komponen ke-5 ('Materi'), bukan komponen Jadwal dan/atau wilayah.",
+      "Salah. Identitas kegiatan termasuk komponen ke-1 ('Nama kegiatan') dan target kuantitas termasuk komponen ke-6."
+    ],
+    "answer_index": 0,
+    "explanation": "Komponen ke-7 (Jadwal dan/atau wilayah) merinci waktu pelaksanaan (bulan/tanggal) dan sebaran geografis (provinsi, kabupaten/kota, kecamatan).",
+    "reference": "Bab 4.2 — Delapan Komponen Tahap Perencanaan"
+  },
+  {
+    "id": 74,
+    "topic": "Perencanaan Edukasi Keuangan",
+    "difficulty": "Sedang",
+    "question": "Perbedaan antara komponen perencanaan ke-3 ('Bentuk pelaksanaan') dan komponen perencanaan ke-4 ('Metode pelaksanaan') pada Bab 4.2 adalah ...",
+    "options": [
+      "Bentuk mencakup mekanisme tatap muka atau daring; Metode mencakup format sosialisasi atau permainan",
+      "Bentuk: format kegiatan (sosialisasi, permainan); Metode: cara penyampaian (tatap muka, daring)",
+      "Bentuk mencakup sasaran peserta dan wilayah; Metode mencakup tolok ukur evaluasi mini survey",
+      "Bentuk mencakup pemilihan mandiri atau kolaborasi; Metode mencakup pemilihan topik materi edukasi"
+    ],
+    "option_explanations": [
+      "Salah. Penjelasan tersebut terbalik: tatap muka/daring adalah Metode pelaksanaan, sedangkan sosialisasi/permainan adalah Bentuk pelaksanaan.",
+      "Benar. Bentuk pelaksanaan memilih format kegiatan (sosialisasi, lokakarya, pendampingan, pelatihan komunitas, penjangkauan, permainan), sedangkan Metode menentukan mekanisme penyampaian (tatap muka, daring, live event/webinar).",
+      "Salah. Sasaran peserta dan wilayah adalah komponen ke-6 dan ke-7, sedangkan mini survey adalah komponen ke-8.",
+      "Salah. Mandiri atau bekerja sama pihak ketiga adalah Format Pelaksanaan (Bab 5.1), dan pemilihan topik adalah komponen Materi."
+    ],
+    "answer_index": 1,
+    "explanation": "Bentuk pelaksanaan merujuk pada format kegiatan (sosialisasi, lokakarya, pendampingan, dll.), sedangkan Metode merujuk pada mekanisme penyampaian (tatap muka, daring, live event).",
+    "reference": "Bab 4.2 — Delapan Komponen Tahap Perencanaan"
+  },
+  {
+    "id": 75,
+    "topic": "Perencanaan Edukasi Keuangan",
+    "difficulty": "Mudah",
+    "question": "Penjelasan operasional dari komponen perencanaan ke-5 ('Materi') dalam penyusunan rencana program edukasi keuangan adalah ...",
+    "options": [
+      "Penetapan tolok ukur keberhasilan dan instrumen survei dampak pascakegiatan",
+      "Penetapan identitas judul kegiatan yang mencerminkan fokus literasi yang diusung",
+      "Penetapan saluran pelaporan digital SiPeduli beserta jadwal jatuh tempo laporan",
+      "Penetapan kurikulum dan topik substansi yang relevan dengan kebutuhan peserta"
+    ],
+    "option_explanations": [
+      "Salah. Tolok ukur keberhasilan dan pengukuran dampak merupakan komponen ke-8 ('Indikator dan bentuk evaluasi').",
+      "Salah. Identitas judul kegiatan merupakan penjelasan operasional komponen ke-1 ('Nama kegiatan').",
+      "Salah. Saluran pelaporan dan jatuh tempo merupakan ketentuan pelaporan Bab 6, bukan komponen Materi pada tahap perencanaan.",
+      "Benar. Tabel Bab 4.2 menjelaskan komponen ke-5 (Materi) sebagai kurikulum dan topik substansi yang relevan dengan kebutuhan peserta."
+    ],
+    "answer_index": 3,
+    "explanation": "Komponen Materi pada tahap perencanaan menetapkan kurikulum dan topik substansi edukasi yang relevan dengan kebutuhan peserta.",
+    "reference": "Bab 4.2 — Delapan Komponen Tahap Perencanaan"
+  },
+  {
+    "id": 76,
+    "topic": "Perencanaan Edukasi Keuangan",
+    "difficulty": "Sulit",
+    "question": "Dalam sesi edukasi pengelolaan keuangan untuk mahasiswa, pemateri menggunakan contoh satu produk investasi tertentu milik kerabatnya agar peserta menanamkan dana di sana. Sesuai Bab 4.3, hal yang dilanggar pemateri tersebut adalah ...",
+    "options": [
+      "Penggunaan produk/layanan tertentu yang menimbulkan konflik kepentingan",
+      "Kewajiban melaksanakan kegiatan secara mandiri tanpa mengundang mitra kampus",
+      "Larangan menyampaikan tema pengelolaan keuangan kepada segmen pelajar atau mahasiswa",
+      "Kewajiban menyelenggarakan kegiatan edukasi minimal dua kali setiap satu semester"
+    ],
+    "option_explanations": [
+      "Benar. Bab 4.3 secara tegas melarang penggunaan produk/layanan tertentu yang menimbulkan konflik kepentingan serta penjualan produk di luar tujuan edukasi.",
+      "Salah. Bank diperbolehkan melaksanakan edukasi secara mandiri maupun bekerja sama dengan pihak ketiga, bukan larangan Bab 4.3.",
+      "Salah. Pengelolaan keuangan justru termasuk lima tema materi resmi dan pelajar/mahasiswa merupakan segmen sasaran yang sah.",
+      "Salah. POJK mewajibkan minimal 1 kali per semester, dan masalah pada skenario ini adalah adanya konflik kepentingan."
+    ],
+    "answer_index": 0,
+    "explanation": "Mengarahkan peserta ke produk tertentu demi kepentingan pribadi atau komersial melanggar larangan penggunaan produk/layanan yang menimbulkan konflik kepentingan.",
+    "reference": "Bab 4.3 — Hal yang Harus Dihindari"
+  },
+  {
+    "id": 77,
+    "topic": "Pelaksanaan Edukasi Keuangan",
+    "difficulty": "Sedang",
+    "question": "Berikut ini merupakan bagian dari enam 'Bentuk Pelaksanaan' kegiatan edukasi keuangan yang tercantum dalam Bab 5.1 modul, KECUALI ...",
+    "options": [
+      "Penjualan langsung produk kredit melalui pameran komersial (sales booth)",
+      "Program penjangkauan serta pelatihan komunitas bagi kelompok sasaran",
+      "Pendampingan berkelanjutan serta metode permainan edukatif bagi peserta",
+      "Sosialisasi edukasi keuangan serta lokakarya atau pelatihan praktik"
+    ],
+    "option_explanations": [
+      "Benar. Penjualan produk di luar tujuan edukasi justru hal yang harus dihindari (Bab 4.3) dan BUKAN bagian dari enam bentuk pelaksanaan edukasi keuangan.",
+      "Salah. Program penjangkauan dan pelatihan komunitas secara resmi termasuk dalam enam Bentuk Pelaksanaan Bab 5.1.",
+      "Salah. Pendampingan dan permainan secara eksplisit tercantum dalam enam Bentuk Pelaksanaan Bab 5.1.",
+      "Salah. Sosialisasi edukasi keuangan dan lokakarya/pelatihan merupakan dua dari enam Bentuk Pelaksanaan resmi."
+    ],
+    "answer_index": 0,
+    "explanation": "Enam bentuk pelaksanaan resmi adalah sosialisasi, lokakarya/pelatihan, pendampingan, pelatihan komunitas, program penjangkauan, dan permainan — bukan penjualan komersial.",
+    "reference": "Bab 5.1 — Bentuk, Alternatif Materi, Metode, dan Format Pelaksanaan"
+  },
+  {
+    "id": 78,
+    "topic": "Pelaksanaan Edukasi Keuangan",
+    "difficulty": "Sedang",
+    "question": "Berikut ini merupakan bagian dari lima 'Alternatif Materi Edukasi Keuangan' yang tercantum dalam tabel Bab 5.1 modul, KECUALI ...",
+    "options": [
+      "Produk/Layanan Digital serta Perpajakan yang terkait produk atau layanan",
+      "Pengelolaan Keuangan pribadi maupun usaha bagi nasabah dan calon nasabah",
+      "Strategi penetapan target penjualan dan komisi tenaga pemasar bank",
+      "Karakteristik Sektor Jasa Keuangan serta Karakteristik Produk/Layanan Perbankan"
+    ],
+    "option_explanations": [
+      "Salah. Produk/Layanan Digital dan Perpajakan terkait produk/layanan termasuk dalam lima Alternatif Materi Bab 5.1.",
+      "Salah. Pengelolaan Keuangan merupakan alternatif materi ketiga yang tercantum resmi dalam tabel Bab 5.1.",
+      "Benar. Strategi target penjualan dan komisi tenaga pemasar adalah urusan komersial internal bank, BUKAN salah satu dari lima Alternatif Materi Edukasi Keuangan.",
+      "Salah. Karakteristik Sektor Jasa Keuangan dan Karakteristik Produk/Layanan Perbankan termasuk lima Alternatif Materi Bab 5.1."
+    ],
+    "answer_index": 2,
+    "explanation": "Lima alternatif materi edukasi adalah Karakteristik SJK, Karakteristik Produk/Layanan Perbankan, Pengelolaan Keuangan, Produk/Layanan Digital, dan Perpajakan terkait produk/layanan.",
+    "reference": "Bab 5.1 — Bentuk, Alternatif Materi, Metode, dan Format Pelaksanaan"
+  },
+  {
+    "id": 79,
+    "topic": "Pelaksanaan Edukasi Keuangan",
+    "difficulty": "Sulit",
+    "question": "Sebuah cabang secara mandiri mengadakan lokakarya tatap muka di aula cabang mengenai perpajakan terkait produk/layanan perbankan bagi nasabah. Kombinasi Bentuk, Materi, Metode, dan Format yang diterapkan secara berurutan adalah ...",
+    "options": [
+      "Lokakarya/pelatihan, Perpajakan terkait produk/layanan, Tatap muka, dan Mandiri",
+      "Sosialisasi, Karakteristik Sektor Jasa Keuangan, Tatap muka, dan Kerja sama pihak ketiga",
+      "Program penjangkauan, Produk/Layanan Digital, Live event/Webinar, dan Mandiri",
+      "Pendampingan, Pengelolaan Keuangan, Tanpa tatap muka/daring, dan Kolaboratif"
+    ],
+    "option_explanations": [
+      "Benar. Skenario tersebut memadukan Bentuk (Lokakarya/pelatihan), Materi (Perpajakan terkait produk/layanan), Metode (Tatap muka/kehadiran fisik), dan Format (Mandiri).",
+      "Salah. Kegiatan berbentuk lokakarya mandiri bertema perpajakan, bukan sosialisasi bersama pihak ketiga bertema karakteristik SJK.",
+      "Salah. Bentuknya adalah lokakarya (bukan penjangkauan), materinya perpajakan (bukan digital), dan metodenya tatap muka.",
+      "Salah. Kegiatan berlangsung secara lokakarya tatap muka, bertema perpajakan, dan diselenggarakan secara mandiri oleh bank."
+    ],
+    "answer_index": 0,
+    "explanation": "Kombinasi dimensi kegiatan tersebut adalah Lokakarya/pelatihan (Bentuk), Perpajakan terkait produk/layanan (Materi), Tatap muka (Metode), dan Mandiri (Format).",
+    "reference": "Bab 5.1 — Bentuk, Alternatif Materi, Metode, dan Format Pelaksanaan"
+  },
+  {
+    "id": 80,
+    "topic": "Pelaksanaan Edukasi Keuangan",
+    "difficulty": "Sedang",
+    "question": "Bank mengadakan program penjangkauan edukasi mengenai Karakteristik Sektor Jasa Keuangan bersama Regulator dan PUJK lain secara daring. Berdasarkan Bab 5.1, format pelaksanaan dan jenis metode yang digunakan adalah ...",
+    "options": [
+      "Format mandiri oleh bank serta metode tatap muka atau kehadiran fisik langsung",
+      "Format bekerja sama dengan pihak ketiga serta metode tanpa tatap muka (online/daring)",
+      "Format permainan edukasi serta metode lokakarya praktik langsung di lapangan",
+      "Format sosialisasi massal serta metode pendampingan khusus bagi komunitas lokal"
+    ],
+    "option_explanations": [
+      "Salah. Keterlibatan Regulator dan PUJK lain berarti format kolaboratif (bukan mandiri), dan pelaksanaannya secara daring (bukan tatap muka).",
+      "Benar. Kolaborasi bersama Regulator dan PUJK lain termasuk format bekerja sama dengan pihak ketiga, dan penyelenggaraan daring termasuk metode tanpa tatap muka/online.",
+      "Salah. Permainan dan lokakarya merupakan kategori Bentuk Pelaksanaan, bukan Format maupun Metode Pelaksanaan.",
+      "Salah. Sosialisasi dan pendampingan termasuk Bentuk Pelaksanaan, bukan pembagian Format dan Metode Pelaksanaan."
+    ],
+    "answer_index": 1,
+    "explanation": "Melibatkan Regulator dan PUJK lain menggunakan Format bekerja sama dengan pihak ketiga, sedangkan penyelenggaraan secara daring termasuk Metode tanpa tatap muka/online.",
+    "reference": "Bab 5.1 — Bentuk, Alternatif Materi, Metode, dan Format Pelaksanaan"
+  },
+  {
+    "id": 81,
+    "topic": "Pelaksanaan Edukasi Keuangan",
+    "difficulty": "Mudah",
+    "question": "Pada tabel dimensi pelaksanaan Bab 5.1, kegiatan webinar interaktif atau siaran langsung di media sosial dikelompokkan ke dalam metode pelaksanaan yang mana?",
+    "options": [
+      "Format kedua, yaitu Bekerja sama dengan pihak ketiga dari instansi eksternal",
+      "Bentuk keempat, yaitu Pelatihan komunitas melalui pertemuan kelompok rutin",
+      "Metode pertama, yaitu Tatap muka / kehadiran fisik bersama audiens di ruangan",
+      "Metode ketiga, yaitu Live event / Webinar / Live media sosial"
+    ],
+    "option_explanations": [
+      "Salah. Kerja sama pihak ketiga adalah Format Pelaksanaan berdasarkan penyelenggara, bukan metode penyampaian webinar.",
+      "Salah. Pelatihan komunitas merupakan kategori Bentuk Pelaksanaan, bukan kategori Metode Pelaksanaan untuk webinar.",
+      "Salah. Tatap muka/kehadiran fisik adalah metode pertama untuk pertemuan langsung, bukan webinar atau siaran langsung media sosial.",
+      "Benar. Bab 5.1 memisahkan metode ketiga secara khusus sebagai 'Live event / Webinar / Live media sosial', di samping tatap muka dan tanpa tatap muka/online/daring."
+    ],
+    "answer_index": 3,
+    "explanation": "Tabel Bab 5.1 mengelompokkan Live event / Webinar / Live media sosial sebagai metode pelaksanaan ketiga di luar tatap muka dan daring biasa.",
+    "reference": "Bab 5.1 — Bentuk, Alternatif Materi, Metode, dan Format Pelaksanaan"
+  },
+  {
+    "id": 82,
+    "topic": "Pelaksanaan Edukasi Keuangan",
+    "difficulty": "Mudah",
+    "question": "Apa yang membedakan dua pilihan dalam dimensi 'Format Pelaksanaan' kegiatan edukasi keuangan pada Bab 5.1?",
+    "options": [
+      "Dilaksanakan menggunakan media permainan atau menggunakan modul presentasi",
+      "Dilaksanakan di wilayah perkotaan saja atau di wilayah perdesaan terpencil",
+      "Dilaksanakan sendiri oleh bank (Mandiri) atau bekerja sama dengan pihak ketiga",
+      "Dilaporkan secara semesteran kepada OJK atau secara tahunan kepada Bank Indonesia"
+    ],
+    "option_explanations": [
+      "Salah. Permainan termasuk Bentuk Pelaksanaan, bukan pembeda dimensi Format Pelaksanaan.",
+      "Salah. Wilayah pelaksanaan termasuk komponen geografis (provinsi/kabupaten/kecamatan), bukan pembeda Format Pelaksanaan.",
+      "Benar. Dimensi Format Pelaksanaan membedakan penyelenggaraan secara Mandiri (dilaksanakan sendiri oleh bank) dan Bekerja sama dengan pihak ketiga (Regulator, PUJK lain, Komunitas, dll.).",
+      "Salah. Frekuensi laporan ke OJK dan BI merupakan ketentuan pelaporan (Bab 6.1), bukan Format Pelaksanaan."
+    ],
+    "answer_index": 2,
+    "explanation": "Format Pelaksanaan dibedakan menjadi dua: Mandiri (dilaksanakan sendiri oleh bank) dan Bekerja sama dengan pihak ketiga (Regulator, PUJK lain, Komunitas, dll.).",
+    "reference": "Bab 5.1 — Bentuk, Alternatif Materi, Metode, dan Format Pelaksanaan"
+  },
+  {
+    "id": 83,
+    "topic": "Evaluasi dan Pelaporan Edukasi",
+    "difficulty": "Mudah",
+    "question": "Dalam matriks pelaporan Bab 6.1, berapakah jumlah total jenis laporan resmi kegiatan edukasi keuangan yang wajib disampaikan bank kepada regulator (OJK dan Bank Indonesia)?",
+    "options": [
+      "4 jenis laporan: Rencana dan Pelaksanaan ke OJK serta Rencana dan Pelaksanaan ke BI",
+      "3 jenis laporan, yaitu Rencana dan Pelaksanaan ke OJK serta hanya Pelaksanaan ke BI",
+      "2 jenis laporan, yaitu hanya Laporan Pelaksanaan ke OJK dan Laporan Pelaksanaan ke BI",
+      "6 jenis laporan, karena seluruh laporan rencana dan pelaksanaan disampaikan per kuartal"
+    ],
+    "option_explanations": [
+      "Benar. Matriks Bab 6.1 merinci 4 jenis laporan resmi: (1) Rencana ke OJK, (2) Pelaksanaan ke OJK, (3) Rencana ke BI, dan (4) Pelaksanaan ke BI.",
+      "Salah. Bank wajib menyampaikan Laporan Rencana sekaligus Laporan Pelaksanaan kepada Bank Indonesia, sehingga total 4 jenis laporan.",
+      "Salah. Selain Laporan Pelaksanaan, bank juga wajib menyampaikan Laporan Rencana tahunan baik kepada OJK maupun kepada BI.",
+      "Salah. Tidak ada laporan kuartalan dalam matriks Bab 6.1; periodenya adalah Tahunan dan Semesteran dengan total 4 jenis laporan."
+    ],
+    "answer_index": 0,
+    "explanation": "Terdapat 4 jenis laporan resmi kepada regulator: Laporan Rencana dan Laporan Pelaksanaan kepada OJK, serta Laporan Rencana dan Laporan Pelaksanaan kepada Bank Indonesia.",
+    "reference": "Bab 6.1 — Kebutuhan, Periode, dan Matriks Pelaporan"
+  },
+  {
+    "id": 84,
+    "topic": "Evaluasi dan Pelaporan Edukasi",
+    "difficulty": "Sedang",
+    "question": "Bagaimanakah ketentuan periode dan batas jatuh tempo penyampaian Laporan Pelaksanaan kegiatan edukasi keuangan kepada Bank Indonesia (BI)?",
+    "options": [
+      "Periode Bulanan dengan jatuh tempo setiap akhir bulan pada tahun pelaksanaan berjalan",
+      "Periode Semesteran dengan jatuh tempo akhir Juli dan akhir Januari setiap tahun",
+      "Periode Tahunan dengan jatuh tempo akhir November sebelum tahun pelaksanaan berjalan",
+      "Periode Tahunan dengan jatuh tempo akhir Februari setelah tahun pelaksanaan"
+    ],
+    "option_explanations": [
+      "Salah. Tidak terdapat kewajiban Laporan Pelaksanaan bulanan ke Bank Indonesia dalam matriks Bab 6.1.",
+      "Salah. Periode Semesteran (akhir Juli dan akhir Januari) berlaku untuk Laporan Pelaksanaan ke OJK, bukan ke Bank Indonesia.",
+      "Salah. Jatuh tempo akhir November sebelum tahun berjalan berlaku untuk Laporan Rencana (OJK & BI), bukan Laporan Pelaksanaan.",
+      "Benar. Matriks Bab 6.1 menetapkan Laporan Pelaksanaan ke Bank Indonesia bersifat Tahunan dengan jatuh tempo akhir Februari setelah tahun pelaksanaan."
+    ],
+    "answer_index": 3,
+    "explanation": "Laporan Pelaksanaan kegiatan edukasi keuangan ke Bank Indonesia disampaikan secara Tahunan paling lambat akhir Februari setelah tahun pelaksanaan.",
+    "reference": "Bab 6.1 — Kebutuhan, Periode, dan Matriks Pelaporan"
+  },
+  {
+    "id": 85,
+    "topic": "Evaluasi dan Pelaporan Edukasi",
+    "difficulty": "Mudah",
+    "question": "Perbedaan sarana pelaporan resmi yang digunakan bank saat menyampaikan laporan edukasi keuangan kepada OJK dibandingkan kepada Bank Indonesia (BI) menurut tabel Bab 6.1 adalah ...",
+    "options": [
+      "Ke OJK melalui Aplikasi SiPeduli; ke BI melalui sarana pelaporan dari Bank Indonesia",
+      "Ke OJK memakai Share Folder 365; ke BI memakai Aplikasi SiPeduli secara langsung",
+      "Ke OJK dikirim via surat cetak; ke BI dikirim langsung melalui akun media sosial resmi",
+      "Ke OJK dan ke BI keduanya wajib disampaikan melalui satu portal Aplikasi SiPeduli"
+    ],
+    "option_explanations": [
+      "Benar. Tabel Bab 6.1 menyebutkan pelaporan ke OJK melalui Aplikasi SiPeduli, sedangkan pelaporan ke BI melalui sarana pelaporan yang disediakan oleh Bank Indonesia.",
+      "Salah. Share Folder 365 adalah tautan dokumentasi kunjungan internal pada form realisasi, dan SiPeduli adalah aplikasi milik OJK.",
+      "Salah. Pelaporan ke OJK dilakukan melalui Aplikasi SiPeduli dan ke BI melalui sarana pelaporan resmi Bank Indonesia.",
+      "Salah. Aplikasi SiPeduli hanya untuk pelaporan ke OJK, sedangkan BI memiliki sarana pelaporan tersendiri."
+    ],
+    "answer_index": 0,
+    "explanation": "Laporan ke OJK disampaikan melalui Aplikasi SiPeduli, sedangkan laporan ke Bank Indonesia disampaikan melalui sarana pelaporan yang disediakan oleh Bank Indonesia.",
+    "reference": "Bab 6.1 — Kebutuhan, Periode, dan Matriks Pelaporan"
+  },
+  {
+    "id": 86,
+    "topic": "Evaluasi dan Pelaporan Edukasi",
+    "difficulty": "Sulit",
+    "question": "Untuk program edukasi keuangan yang akan dijalankan sepanjang tahun 2027, kapankah batas jatuh tempo penyampaian Laporan Rencana (ke OJK & BI) serta Laporan Pelaksanaan Semester I tahun 2027 ke OJK?",
+    "options": [
+      "Laporan Rencana paling lambat akhir Januari 2027; Pelaksanaan Semester I akhir Juni 2027",
+      "Laporan Rencana paling lambat akhir Februari 2027; Pelaksanaan Semester I akhir Agustus 2027",
+      "Laporan Rencana paling lambat akhir Desember 2026; Pelaksanaan Semester I akhir Januari 2028",
+      "Laporan Rencana paling lambat akhir November 2026; Pelaksanaan Semester I akhir Juli 2027"
+    ],
+    "option_explanations": [
+      "Salah. Akhir Januari adalah jatuh tempo Pelaksanaan Semester II tahun sebelumnya ke OJK, bukan Laporan Rencana.",
+      "Salah. Akhir Februari adalah jatuh tempo Laporan Pelaksanaan tahunan ke BI, bukan batas Laporan Rencana.",
+      "Salah. Laporan Rencana jatuh tempo akhir November (bukan Desember), dan Semester I jatuh tempo akhir Juli 2027 (bukan Januari 2028).",
+      "Benar. Laporan Rencana disampaikan akhir November sebelum tahun berjalan (November 2026), dan Laporan Pelaksanaan Semester I ke OJK disampaikan akhir Juli tahun berjalan (Juli 2027)."
+    ],
+    "answer_index": 3,
+    "explanation": "Laporan Rencana tahun 2027 jatuh tempo akhir November 2026 (sebelum tahun berjalan), sedangkan Laporan Pelaksanaan Semester I 2027 ke OJK jatuh tempo akhir Juli 2027.",
+    "reference": "Bab 6.1 — Kebutuhan, Periode, dan Matriks Pelaporan"
+  },
+  {
+    "id": 87,
+    "topic": "Evaluasi dan Pelaporan Edukasi",
+    "difficulty": "Sulit",
+    "question": "Setelah seluruh kegiatan edukasi keuangan tahun 2026 berakhir, kapankah batas jatuh tempo penyampaian Laporan Pelaksanaan Semester II ke OJK dan Laporan Pelaksanaan tahunan ke Bank Indonesia secara berurutan?",
+    "options": [
+      "Akhir Juli 2027 untuk OJK dan akhir November 2027 untuk Bank Indonesia",
+      "Akhir Februari 2027 untuk OJK dan akhir Januari 2027 untuk Bank Indonesia",
+      "Akhir Januari 2027 untuk OJK dan akhir Februari 2027 untuk Bank Indonesia",
+      "Akhir November 2026 untuk OJK dan akhir Desember 2026 untuk Bank Indonesia"
+    ],
+    "option_explanations": [
+      "Salah. Akhir Juli 2027 adalah jatuh tempo Pelaksanaan Semester I tahun 2027, bukan Semester II tahun 2026.",
+      "Salah. Jatuh tempo tersebut tertukar: OJK Semester II adalah akhir Januari, sedangkan BI tahunan adalah akhir Februari.",
+      "Benar. Laporan Pelaksanaan Semester II tahun 2026 ke OJK jatuh tempo akhir Januari 2027, sedangkan Laporan Pelaksanaan tahunan ke BI jatuh tempo akhir Februari 2027.",
+      "Salah. Akhir November 2026 adalah jatuh tempo Laporan Rencana tahun 2027, bukan Laporan Pelaksanaan tahun 2026."
+    ],
+    "answer_index": 2,
+    "explanation": "Untuk realisasi kegiatan tahun 2026, Laporan Pelaksanaan Semester II ke OJK jatuh tempo akhir Januari 2027 dan Laporan Pelaksanaan tahunan ke BI jatuh tempo akhir Februari 2027.",
+    "reference": "Bab 6.1 — Kebutuhan, Periode, dan Matriks Pelaporan"
+  },
+  {
+    "id": 88,
+    "topic": "Evaluasi dan Pelaporan Edukasi",
+    "difficulty": "Mudah",
+    "question": "Pada tabel Bab 6.1, kepanjangan dari aplikasi 'SiPeduli' beserta pihak internal bank yang menjadi penerima kebutuhan pelaporan kegiatan edukasi keuangan adalah ...",
+    "options": [
+      "Sistem Pemantauan Data Inklusi Nasional; penerima internal adalah Komunitas Mitra",
+      "Sistem Informasi Pelaporan dan Perlindungan Konsumen; penerima internal adalah Direksi (BOD)",
+      "Sistem Informasi Pendidikan Keuangan Perbankan; penerima internal adalah PIC Lapangan",
+      "Sistem Pengawasan Denda dan Literasi Umum; penerima internal adalah Unit Kerja Cabang"
+    ],
+    "option_explanations": [
+      "Salah. Komunitas mitra adalah pihak eksternal dan bukan penerima laporan internal; penerima internalnya adalah Direksi (BOD).",
+      "Benar. Pada matriks Bab 6.1 SiPeduli ditulis 'Sistem Informasi Pelaporan dan Perlindungan Konsumen', dan kebutuhan pelaporan internal ditujukan kepada Board of Directors (Direksi).",
+      "Salah. Kepanjangan SiPeduli di tabel Bab 6.1 adalah Sistem Informasi Pelaporan dan Perlindungan Konsumen dengan penerima internal Direksi.",
+      "Salah. Kepanjangan SiPeduli dan pihak penerima internal pada Bab 6.1 adalah Board of Directors (Direksi), bukan cabang."
+    ],
+    "answer_index": 1,
+    "explanation": "Tabel Bab 6.1 mencatat SiPeduli sebagai Sistem Informasi Pelaporan dan Perlindungan Konsumen dan menetapkan Board of Directors (Direksi) sebagai penerima pelaporan internal.",
+    "reference": "Bab 6.1 — Kebutuhan, Periode, dan Matriks Pelaporan"
+  },
+  {
+    "id": 89,
+    "topic": "Form Laporan Realisasi Edukasi",
+    "difficulty": "Sulit",
+    "question": "Manakah urutan ketujuh kategori pada struktur Form Laporan Realisasi Pelaksanaan Edukasi Keuangan (36 butir isian) dalam Bab 6.5 yang tepat?",
+    "options": [
+      "Unit Pelaksana, Tujuan, Materi, Metode, Format, Evaluasi Dampak, dan Anggaran Biaya",
+      "Unit Pelaksana, Periode, Lokasi, Kegiatan, Peserta, Kegiatan Edukasi, dan Kegiatan Inklusi",
+      "Lokasi, Periode, Peserta, Unit Pelaksana, Inklusi, Dokumentasi, dan Sanksi POJK",
+      "Perencanaan, Pelaksanaan, Monitoring, Evaluasi, Pelaporan, Sanksi, dan Rekomendasi"
+    ],
+    "option_explanations": [
+      "Salah. Tujuan, Materi, Metode, dan Format adalah komponen perencanaan/pelaksanaan, bukan tujuh kategori Form Laporan Realisasi.",
+      "Benar. Tujuh kategori Form Laporan Realisasi secara berurutan adalah: (1) Informasi Unit Pelaksana Kegiatan, (2) Periode Pelaksanaan, (3) Lokasi Pelaksanaan, (4) Kegiatan, (5) Peserta, (6) Kegiatan Edukasi Keuangan, dan (7) Kegiatan Inklusi Keuangan.",
+      "Salah. Urutan tersebut keliru dan Sanksi POJK tidak menjadi kategori dalam Form Laporan Realisasi.",
+      "Salah. Urutan tersebut menyerupai siklus umum tata kelola, bukan tujuh kategori isian pada Form Laporan Realisasi Bab 6.5."
+    ],
+    "answer_index": 1,
+    "explanation": "Form Laporan Realisasi terdiri atas 7 kategori berurutan: Informasi Unit Pelaksana Kegiatan, Periode Pelaksanaan, Lokasi Pelaksanaan, Kegiatan, Peserta, Kegiatan Edukasi Keuangan, dan Kegiatan Inklusi Keuangan.",
+    "reference": "Bab 6.5 — Lampiran: Struktur Form Laporan Realisasi Pelaksanaan Edukasi Keuangan"
+  },
+  {
+    "id": 90,
+    "topic": "Form Laporan Realisasi Edukasi",
+    "difficulty": "Mudah",
+    "question": "Pada Kategori 1 ('Informasi Unit Pelaksana Kegiatan', butir 6–9) di Form Laporan Realisasi Edukasi, data penanggung jawab kegiatan dan sasaran kunjungan yang wajib diisi meliputi ...",
+    "options": [
+      "Nomor rekening PIC, besaran honorarium pemateri, dan daftar tanda tangan peserta",
+      "Nama pimpinan OJK daerah, alamat kantor BI setempat, dan nomor surat peringatan",
+      "Nama PIC, Email PIC, No Telp (HP), serta Nama Instansi/Kelompok yang Dikunjungi",
+      "Jumlah peserta hadir, segmen sasaran umum, dan hasil persentase mini survey"
+    ],
+    "option_explanations": [
+      "Salah. Formulir realisasi tidak meminta nomor rekening PIC maupun honorarium pemateri pada butir 6–9.",
+      "Salah. Butir 6–9 mencatat data kontak PIC pelaksana bank dan nama instansi/kelompok yang dikunjungi, bukan pimpinan regulator.",
+      "Benar. Butir 6–9 Kategori 1 Form Laporan Realisasi mencakup Nama PIC, Email PIC, No Telp (HP), dan Nama Instansi/Kelompok yang Dikunjungi.",
+      "Salah. Jumlah peserta dan segmen sasaran berada pada Kategori 5 (Peserta), sedangkan mini survey pada Kategori 6."
+    ],
+    "answer_index": 2,
+    "explanation": "Butir 6–9 Kategori 1 pada Form Laporan Realisasi mencatat identitas kontak PIC (Nama, Email, No Telp/HP) dan Nama Instansi/Kelompok yang Dikunjungi.",
+    "reference": "Bab 6.5 — Lampiran: Struktur Form Laporan Realisasi Pelaksanaan Edukasi Keuangan"
+  },
+  {
+    "id": 91,
+    "topic": "Form Laporan Realisasi Edukasi",
+    "difficulty": "Sedang",
+    "question": "Lima butir pertama (butir 1–5) pada Kategori 'Informasi Unit Pelaksana Kegiatan' di Form Laporan Realisasi mencatat hierarki struktur organisasi pelaksana secara berurutan, yaitu ...",
+    "options": [
+      "Direksi, Unit Pelapor, Unit Pelaksana, Mitra Eksternal, dan Peserta Kegiatan",
+      "Provinsi, Kabupaten/Kota, Kecamatan, Kelurahan/Desa, dan Nama Instansi",
+      "Nama Kegiatan, Jenis Kegiatan, Metode Pelaksanaan, Inisiator, dan Jumlah Peserta",
+      "Kantor Pusat (Nama Group), Unit Kerja, Region, Area, dan Cabang"
+    ],
+    "option_explanations": [
+      "Salah. Susunan tata kelola tersebut bukan lima kolom isian struktur organisasi pada butir 1–5 Form Laporan Realisasi.",
+      "Salah. Provinsi, Kabupaten/Kota, dan Kecamatan termasuk Kategori 3 ('Lokasi Pelaksanaan', butir 12–14), bukan butir 1–5.",
+      "Salah. Nama Kegiatan hingga Inisiator berada pada Kategori 4 (butir 15–18) dan Jumlah Peserta pada Kategori 5 (butir 21).",
+      "Benar. Butir 1–5 pada Kategori 1 Form Laporan Realisasi secara berurutan adalah Kantor Pusat (Nama Group), Unit Kerja, Region, Area, dan Cabang."
+    ],
+    "answer_index": 3,
+    "explanation": "Butir 1–5 Form Laporan Realisasi mencatat hierarki unit pelaksana secara berurutan: Kantor Pusat (Nama Group), Unit Kerja, Region, Area, dan Cabang.",
+    "reference": "Bab 6.5 — Lampiran: Struktur Form Laporan Realisasi Pelaksanaan Edukasi Keuangan"
+  },
+  {
+    "id": 92,
+    "topic": "Form Laporan Realisasi Edukasi",
+    "difficulty": "Mudah",
+    "question": "Rincian kolom isian pada Kategori 2 ('Periode Pelaksanaan', butir 10–11) dan Kategori 3 ('Lokasi Pelaksanaan', butir 12–14) dalam Form Laporan Realisasi Edukasi secara berurutan adalah ...",
+    "options": [
+      "Semester I dan Semester II; kemudian Negara, Provinsi, dan Kode Pos Lokasi",
+      "Bulan dan Tahun; kemudian Provinsi, Kabupaten/Kota, dan Kecamatan",
+      "Tanggal dan Jam Mulai; kemudian Region, Area, dan Nama Cabang Pelaksana",
+      "Triwulan dan Tahun; kemudian Alamat Lengkap, RT/RW, dan Tautan Peta Digital"
+    ],
+    "option_explanations": [
+      "Salah. Kolom isian pada Form Laporan Realisasi Bab 6.5 adalah Bulan dan Tahun serta Provinsi, Kabupaten/Kota, dan Kecamatan.",
+      "Benar. Kategori Periode Pelaksanaan terdiri atas Bulan dan Tahun (butir 10–11), sedangkan Lokasi Pelaksanaan terdiri atas Provinsi, Kabupaten/Kota, dan Kecamatan (butir 12–14).",
+      "Salah. Periode hanya mencatat Bulan dan Tahun, sementara Region/Area/Cabang termasuk Kategori 1 (Informasi Unit Pelaksana).",
+      "Salah. Form Laporan Realisasi Bab 6.5 mencatat Bulan dan Tahun serta Provinsi, Kabupaten/Kota, dan Kecamatan."
+    ],
+    "answer_index": 1,
+    "explanation": "Kategori Periode Pelaksanaan mencatat Bulan dan Tahun (butir 10–11), sedangkan Kategori Lokasi Pelaksanaan mencatat Provinsi, Kabupaten/Kota, dan Kecamatan (butir 12–14).",
+    "reference": "Bab 6.5 — Lampiran: Struktur Form Laporan Realisasi Pelaksanaan Edukasi Keuangan"
+  },
+  {
+    "id": 93,
+    "topic": "Form Laporan Realisasi Edukasi",
+    "difficulty": "Sedang",
+    "question": "Empat butir isian yang tergabung dalam Kategori 4 ('Kegiatan', butir 15–18) pada Form Laporan Realisasi Pelaksanaan Edukasi Keuangan meliputi ...",
+    "options": [
+      "Jenis Sasaran, Segmen Sasaran, Jumlah Peserta, dan Nama Instansi Dikunjungi",
+      "Jumlah Rekening Baru, Nominal Setoran Awal, Agen Laku Pandai, dan Merchant QRIS",
+      "Nama Kegiatan, Jenis Kegiatan, Metode Pelaksanaan, dan Inisiator",
+      "Klasifikasi Kegiatan, Pemahaman Sebelum, Pemahaman Setelah, dan Bentuk Inklusi"
+    ],
+    "option_explanations": [
+      "Salah. Jenis Sasaran, Segmen Sasaran, dan Jumlah Peserta termasuk Kategori 5 (Peserta, butir 19–21).",
+      "Salah. Seluruh metrik akuisisi tersebut merupakan bagian dari Kategori 7 ('Kegiatan Inklusi Keuangan').",
+      "Benar. Kategori 4 (Kegiatan, butir 15–18) memuat Nama Kegiatan, Jenis Kegiatan (pilihan jawaban), Metode Pelaksanaan (pilihan jawaban), dan Inisiator (pilihan jawaban).",
+      "Salah. Klasifikasi Kegiatan dan tingkat pemahaman sebelum/setelah termasuk Kategori 6, sedangkan Bentuk Inklusi termasuk Kategori 7."
+    ],
+    "answer_index": 2,
+    "explanation": "Kategori 4 (Kegiatan) pada Form Laporan Realisasi terdiri atas Nama Kegiatan, Jenis Kegiatan, Metode Pelaksanaan, dan Inisiator.",
+    "reference": "Bab 6.5 — Lampiran: Struktur Form Laporan Realisasi Pelaksanaan Edukasi Keuangan"
+  },
+  {
+    "id": 94,
+    "topic": "Form Laporan Realisasi Edukasi",
+    "difficulty": "Sedang",
+    "question": "Pada Form Laporan Realisasi Pelaksanaan Edukasi Keuangan, tiga butir isian (butir 22–24) yang membentuk Kategori 6 ('Kegiatan Edukasi Keuangan') terdiri atas ...",
+    "options": [
+      "Klasifikasi Kegiatan, Tingkat Edukasi peserta sebelum (%), dan setelah kegiatan (%)",
+      "Jenis Sasaran, Segmen Sasaran Umum, serta Total Jumlah Peserta yang hadir",
+      "Klasifikasi Kegiatan Inklusi, Bentuk Inklusi, serta Dokumentasi kunjungan 365",
+      "Nama Kegiatan, Metode Pelaksanaan, serta Inisiator kegiatan edukasi keuangan"
+    ],
+    "option_explanations": [
+      "Benar. Kategori 6 memuat butir 22 (Klasifikasi Kegiatan), butir 23 (Tingkat Edukasi keuangan peserta sebelum kegiatan %), dan butir 24 (setelah kegiatan %).",
+      "Salah. Ketiga kolom tersebut merupakan isi dari Kategori 5 ('Peserta', butir 19–21), bukan Kategori 6.",
+      "Salah. Klasifikasi Inklusi, Bentuk Inklusi, dan Dokumentasi kunjungan merupakan bagian dari Kategori 7 ('Kegiatan Inklusi Keuangan').",
+      "Salah. Nama Kegiatan, Metode Pelaksanaan, dan Inisiator merupakan kolom isian pada Kategori 4 ('Kegiatan')."
+    ],
+    "answer_index": 0,
+    "explanation": "Kategori 6 (Kegiatan Edukasi Keuangan) mencakup Klasifikasi Kegiatan serta persentase Tingkat Edukasi keuangan peserta sebelum dan setelah kegiatan.",
+    "reference": "Bab 6.5 — Lampiran: Struktur Form Laporan Realisasi Pelaksanaan Edukasi Keuangan"
+  },
+  {
+    "id": 95,
+    "topic": "Form Laporan Realisasi Edukasi",
+    "difficulty": "Sulit",
+    "question": "Pada Kategori 7 ('Kegiatan Inklusi Keuangan', butir 25–36) di Form Laporan Realisasi, kapan kategori ini diisi dan apa ketentuan pengisian kolom 'Bentuk Inklusi' (butir 26)?",
+    "options": [
+      "Wajib diisi pada setiap kegiatan edukasi; butir 26 hanya diisi jika ada pembukaan rekening kredit",
+      "Diisi hanya bila jumlah peserta melebihi seratus orang; butir 26 diisi dengan tautan Share Folder",
+      "Diisi khusus oleh Kantor Pusat; butir 26 diisi jika jenis sasaran peserta dijawab Umum",
+      "Diisi bila inklusi dilakukan bersamaan; butir 26 dipilih jika menjawab perluasan akses segmen tertentu"
+    ],
+    "option_explanations": [
+      "Salah. Kategori 7 bersifat kondisional bila inklusi dilakukan bersamaan, dan butir 26 terkait jawaban perluasan akses bagi segmen tertentu.",
+      "Salah. Pengunggahan tautan Share Folder 365 adalah ketentuan butir 36 ('Dokumentasi kunjungan'), bukan butir 26.",
+      "Salah. Ketentuan 'jika menjawab Umum' berlaku untuk butir 20 ('Segmen Sasaran'), bukan untuk butir 26 ('Bentuk Inklusi').",
+      "Benar. Kategori 7 diisi bila kegiatan inklusi dilakukan bersamaan dengan edukasi, dan butir 26 (Bentuk Inklusi) berupa pilihan jawaban jika menjawab perluasan akses layanan keuangan bagi masyarakat segmen tertentu."
+    ],
+    "answer_index": 3,
+    "explanation": "Kategori Kegiatan Inklusi Keuangan diisi bila dilakukan bersamaan dengan edukasi, dengan butir 26 (Bentuk Inklusi) diisi jika menjawab perluasan akses layanan bagi segmen tertentu.",
+    "reference": "Bab 6.5 — Lampiran: Struktur Form Laporan Realisasi Pelaksanaan Edukasi Keuangan"
+  },
+  {
+    "id": 96,
+    "topic": "Form Laporan Realisasi Edukasi",
+    "difficulty": "Sedang",
+    "question": "Pada Kategori 'Kegiatan Inklusi Keuangan' (butir 27–32) di Form Laporan Realisasi, tiga pasang metrik transaksi perbankan (jumlah rekening dan nominalnya) yang dicatat secara berurutan adalah ...",
+    "options": [
+      "Pengajuan kredit konsumsi, pencairan kredit modal kerja, serta pelunasan kartu kredit",
+      "Akuisisi Agen Laku Pandai, penempatan Mesin EDC, serta pendaftaran Merchant QRIS",
+      "Pembukaan rekening dan setoran awal, transaksi tarik tunai, serta transaksi setor tunai",
+      "Penjualan valuta asing, pengiriman Telegraphic Transfer, serta transaksi kliring harian"
+    ],
+    "option_explanations": [
+      "Salah. Butir 27–32 mencatat pembukaan rekening/setoran awal, tarik tunai, dan setor tunai — bukan penyaluran kredit.",
+      "Salah. Agen Laku Pandai, Mesin EDC, dan Merchant QRIS merupakan butir 33–35 (jumlah unit/agen), bukan tiga pasang metrik rekening/nominal pada butir 27–32.",
+      "Benar. Butir 27–32 mencatat tiga pasang metrik rekening dan nominal: (1) jumlah rekening dibuka & nominal setoran awal, (2) rekening & nominal tarik tunai, serta (3) rekening & nominal setor tunai.",
+      "Salah. Transaksi valuta asing, TT, dan kliring tidak tercatat dalam butir 27–32 Form Laporan Realisasi Edukasi."
+    ],
+    "answer_index": 2,
+    "explanation": "Butir 27–32 Form Laporan Realisasi mencatat jumlah rekening dan nominal untuk pembukaan rekening (setoran awal), tarik tunai, dan setor tunai.",
+    "reference": "Bab 6.5 — Lampiran: Struktur Form Laporan Realisasi Pelaksanaan Edukasi Keuangan"
+  },
+  {
+    "id": 97,
+    "topic": "Form Laporan Realisasi Edukasi",
+    "difficulty": "Sulit",
+    "question": "Hasil mini survey pada sebuah kegiatan edukasi menunjukkan tingkat pemahaman peserta meningkat dari 40% sebelum kegiatan (butir 23) menjadi 85% setelah kegiatan (butir 24). Data kenaikan 45 poin persentase tersebut menjadi bukti pemenuhan prinsip perencanaan ...",
+    "options": [
+      "Penghindaran konflik kepentingan dan larangan penggunaan merek produk tertentu",
+      "Pelaksanaan kolaboratif bersama pihak ketiga dan kewajiban akuisisi Merchant QRIS",
+      "Pelaporan semesteran ke Bank Indonesia dan pelaporan tahunan melalui SiPeduli",
+      "Terencana & Terukur serta Orientasi pada Pencapaian dampak pemahaman peserta"
+    ],
+    "option_explanations": [
+      "Salah. Kenaikan skor mini survey mengukur efektivitas peningkatan literasi peserta, bukan secara langsung menguji ada tidaknya konflik kepentingan.",
+      "Salah. Mini survey mengukur peningkatan pemahaman edukasi dan tidak mensyaratkan kolaborasi pihak ketiga maupun akuisisi QRIS.",
+      "Salah. Periode tersebut justru terbalik (OJK semesteran via SiPeduli; BI tahunan) dan bukan merupakan prinsip perencanaan.",
+      "Benar. Pengukuran mini survey sebelum dan sesudah membuktikan indikator yang dapat diverifikasi ('Terencana & Terukur') sekaligus dampak nyata peningkatan pemahaman ('Orientasi pada Pencapaian')."
+    ],
+    "answer_index": 3,
+    "explanation": "Pengukuran persentase pemahaman sebelum dan sesudah kegiatan melalui mini survey membuktikan keterukuran indikator serta orientasi pada pencapaian dampak nyata.",
+    "reference": "Bab 4.1 — Prinsip Kegiatan & Bab 6.5 — Lampiran: Struktur Form Laporan Realisasi Pelaksanaan Edukasi Keuangan"
+  },
+  {
+    "id": 98,
+    "topic": "Evaluasi dan Pelaporan Edukasi",
+    "difficulty": "Sedang",
+    "question": "Urutan empat tahap siklus tahunan edukasi keuangan pada Ringkasan Alur End-to-End (Bab 7) beserta aktor utama pada tahap terakhir adalah ...",
+    "options": [
+      "Perencanaan, Pelaksanaan, Evaluasi & Dokumentasi, serta Pelaporan & Rekomendasi oleh Unit Pelapor",
+      "Pelaksanaan, Perencanaan, Pelaporan ke OJK, serta Pengenaan Sanksi oleh Unit Pelaksana",
+      "Perencanaan, Evaluasi Awal, Pengunggahan Dokumentasi, serta Pelaporan langsung oleh Cabang",
+      "Sosialisasi, Penjualan Produk, Akuisisi Rekening, serta Evaluasi Dampak oleh Pihak Ketiga"
+    ],
+    "option_explanations": [
+      "Benar. Bab 7 merangkum siklus 4 tahap: (1) Perencanaan, (2) Pelaksanaan, (3) Evaluasi & Dokumentasi (Unit Pelaksana), dan (4) Pelaporan & Rekomendasi oleh Unit Pelapor di Kantor Pusat.",
+      "Salah. Perencanaan harus mendahului pelaksanaan, dan pengenaan sanksi bukan tahap siklus kerja Unit Pelaksana.",
+      "Salah. Tahap pelaksanaan tidak boleh dilewati, dan pelaporan akhir ke regulator/Direksi dilakukan Unit Pelapor Kantor Pusat, bukan langsung cabang.",
+      "Salah. Penjualan produk justru harus dihindari dalam edukasi dan evaluasi/pelaporan adalah tanggung jawab unit internal bank."
+    ],
+    "answer_index": 0,
+    "explanation": "Siklus tahunan end-to-end edukasi keuangan berjalan melalui tahap Perencanaan, Pelaksanaan, Evaluasi & Dokumentasi, hingga Pelaporan & Rekomendasi oleh Unit Pelapor di Kantor Pusat.",
+    "reference": "Bab 7 — Ringkasan Alur End-to-End (Referensi Cepat)"
+  },
+  {
+    "id": 99,
+    "topic": "Perencanaan Edukasi Keuangan",
+    "difficulty": "Mudah",
+    "question": "Berdasarkan Glosarium modul, pengertian istilah 'Konflik Kepentingan (Conflict of Interest)' dalam penyelenggaraan kegiatan edukasi keuangan adalah ...",
+    "options": [
+      "Situasi ketika dua unit kerja cabang saling bekerja sama menyelenggarakan satu lokakarya",
+      "Situasi ketika kepentingan pribadi atau target komersial berpotensi mengganggu objektivitas edukasi",
+      "Situasi ketika peserta edukasi memiliki latar belakang tingkat literasi awal yang berbeda-beda",
+      "Situasi ketika jadwal pelaksanaan kegiatan edukasi cabang berbenturan dengan jadwal regulator"
+    ],
+    "option_explanations": [
+      "Salah. Kerja sama antar unit kerja atau dengan pihak ketiga adalah hal yang diperbolehkan selama menjaga objektivitas.",
+      "Benar. Glosarium Bab 8 mendefinisikan Konflik Kepentingan sebagai situasi ketika kepentingan pribadi atau target komersial berpotensi mengganggu objektivitas penyampaian edukasi.",
+      "Salah. Perbedaan tingkat literasi awal peserta diukur melalui mini survey dan bukan merupakan Konflik Kepentingan.",
+      "Salah. Benturan jadwal pelaksanaan bukan definisi Konflik Kepentingan dalam Glosarium modul."
+    ],
+    "answer_index": 1,
+    "explanation": "Konflik Kepentingan terjadi saat kepentingan pribadi atau target komersial (seperti target penjualan produk) berpotensi mengganggu objektivitas penyampaian materi edukasi.",
+    "reference": "Bab 8 — Glosarium Istilah Teknis"
+  },
+  {
+    "id": 100,
+    "topic": "Pengertian dan Dasar Hukum",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan Glosarium modul, manakah pembeda yang paling tepat antara 'Literasi Keuangan' dan 'Inklusi Keuangan'?",
+    "options": [
+      "Literasi berfokus pada pengetahuan dan keyakinan; Inklusi pada akses dan pemanfaatan layanan",
+      "Literasi hanya berlaku bagi calon nasabah belum punya rekening; Inklusi hanya bagi nasabah korporasi",
+      "Literasi berfokus pada ketersediaan akses rekening bank; Inklusi berfokus pada teori pengelolaan anggaran",
+      "Literasi dilaporkan secara tahunan ke Bank Indonesia; Inklusi hanya dilaporkan internal ke PIC cabang"
+    ],
+    "option_explanations": [
+      "Benar. Glosarium Bab 8 membedakan Literasi Keuangan (pengetahuan, keterampilan, dan keyakinan yang memengaruhi sikap/perilaku) dengan Inklusi Keuangan (ketersediaan akses dan pemanfaatan produk/layanan formal).",
+      "Salah. Baik Literasi maupun Inklusi Keuangan ditujukan bagi seluruh lapisan masyarakat (nasabah maupun non-nasabah).",
+      "Salah. Definisi tersebut terbalik: akses dan pemanfaatan produk adalah Inklusi Keuangan, sedangkan pengetahuan dan keterampilan adalah Literasi Keuangan.",
+      "Salah. Pembeda konseptual keduanya terletak pada aspek pengetahuan/perilaku vs akses/pemanfaatan layanan, bukan saluran laporan."
+    ],
+    "answer_index": 0,
+    "explanation": "Literasi Keuangan mencakup pengetahuan, keterampilan, dan keyakinan untuk pengambilan keputusan finansial, sedangkan Inklusi Keuangan mencakup ketersediaan akses dan pemanfaatan layanan formal.",
+    "reference": "Bab 8 — Glosarium Istilah Teknis"
+  }
+]

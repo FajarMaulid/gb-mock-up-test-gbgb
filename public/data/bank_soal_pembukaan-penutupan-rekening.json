@@ -1,0 +1,2312 @@
+[
+  {
+    "id": 1,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Mudah",
+    "question": "Kode unit kompetensi SKKNI untuk modul Memproses Pembukaan dan Penutupan Rekening adalah...",
+    "options": [
+      "K.64GEB00.005.1",
+      "K.64GEB00.001.1",
+      "K.64GEB00.001.2",
+      "K.64GEB00.002.1"
+    ],
+    "option_explanations": [
+      "Salah. Kode K.64GEB00.005.1 tidak sesuai dengan kode unit kompetensi pembukaan dan penutupan rekening.",
+      "Benar. Kode unit kompetensi resmi untuk Memproses Pembukaan dan Penutupan Rekening adalah K.64GEB00.001.1.",
+      "Salah. Versi terakhir pada kode unit kompetensi modul ini adalah angka 1 di akhir, bukan angka 2.",
+      "Salah. Kode K.64GEB00.002.1 bukan merupakan kode unit kompetensi untuk modul pembukaan dan penutupan rekening."
+    ],
+    "answer_index": 1,
+    "explanation": "Modul Memproses Pembukaan dan Penutupan Rekening memiliki kode unit kompetensi K.64GEB00.001.1.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 2,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Mudah",
+    "question": "Berapakah jumlah elemen kompetensi dan Kriteria Unjuk Kerja (KUK) yang tercakup dalam unit K.64GEB00.001.1?",
+    "options": [
+      "5 elemen kompetensi dan 12 KUK",
+      "6 elemen kompetensi dan 15 KUK",
+      "4 elemen kompetensi dan 12 KUK",
+      "5 elemen kompetensi dan 15 KUK"
+    ],
+    "option_explanations": [
+      "Salah. Meskipun jumlah elemennya lima, total KUK pada unit ini berjumlah 15 butir, bukan 12 butir.",
+      "Salah. Jumlah elemen kompetensi dalam unit ini adalah lima elemen, bukan enam elemen kompetensi.",
+      "Salah. Jumlah elemen kompetensi dalam unit ini adalah lima elemen, bukan empat elemen dengan 12 KUK.",
+      "Benar. Unit kompetensi K.64GEB00.001.1 terdiri atas 5 elemen kompetensi yang dirinci ke dalam 15 KUK."
+    ],
+    "answer_index": 3,
+    "explanation": "Unit K.64GEB00.001.1 mencakup 5 elemen kompetensi dengan total 15 Kriteria Unjuk Kerja (KUK).",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 3,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Mudah",
+    "question": "Manakah yang BUKAN merupakan bagian dari lima elemen kompetensi pada peta materi modul pembukaan dan penutupan rekening?",
+    "options": [
+      "Melakukan audit kepatuhan terhadap rekening pasif nasabah",
+      "Melakukan penutupan rekening berdasarkan prosedur berlaku",
+      "Mengadministrasikan dokumen hasil pembukaan dan penutupan",
+      "Menyiapkan pembukaan rekening sesuai ketentuan produk bank"
+    ],
+    "option_explanations": [
+      "Benar. Audit kepatuhan terhadap rekening pasif bukan termasuk dalam lima elemen kompetensi inti modul ini.",
+      "Salah. Melakukan penutupan rekening adalah Elemen Kompetensi 4 yang termasuk dalam peta materi modul.",
+      "Salah. Mengadministrasikan dokumen hasil proses pembukaan dan penutupan rekening adalah Elemen Kompetensi 5.",
+      "Salah. Menyiapkan pembukaan rekening adalah Elemen Kompetensi 1 yang menjadi bagian peta materi modul."
+    ],
+    "answer_index": 0,
+    "explanation": "Lima elemen kompetensi meliputi menyiapkan pembukaan, melakukan pembukaan, menyiapkan penutupan, melakukan penutupan, dan mengadministrasikan dokumen.",
+    "reference": "Bab 1.1 — Peta Materi (Main Points)"
+  },
+  {
+    "id": 4,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Sedang",
+    "question": "Pada Elemen Kompetensi 1 (Menyiapkan pembukaan rekening), kegiatan memverifikasi jenis-jenis produk rekening mengacu pada...",
+    "options": [
+      "Kartu contoh tanda tangan pengurus bank",
+      "Daftar riwayat transaksi nasabah lama",
+      "Product manual yang berlaku di bank",
+      "Surat referensi dari institusi keuangan"
+    ],
+    "option_explanations": [
+      "Salah. Kartu contoh tanda tangan adalah spesimen nasabah badan usaha, bukan pedoman jenis produk bank.",
+      "Salah. Daftar riwayat transaksi nasabah lama tidak dijadikan acuan utama verifikasi jenis produk rekening.",
+      "Benar. Sesuai KUK 1.1, jenis-jenis produk rekening diverifikasi mengacu pada product manual bank.",
+      "Salah. Surat referensi institusi keuangan merupakan dokumen pendukung nasabah, bukan acuan produk bank."
+    ],
+    "answer_index": 2,
+    "explanation": "KUK 1.1 menyatakan bahwa jenis-jenis produk rekening diverifikasi sesuai dengan product manual bank.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 5,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Sedang",
+    "question": "Kegiatan meminta otorisasi hasil input data nasabah kepada pejabat berwenang pada proses pembukaan rekening termasuk dalam...",
+    "options": [
+      "Elemen Kompetensi 4 pada KUK 4.4",
+      "Elemen Kompetensi 2 pada KUK 2.4",
+      "Elemen Kompetensi 1 pada KUK 1.3",
+      "Elemen Kompetensi 2 pada KUK 2.3"
+    ],
+    "option_explanations": [
+      "Salah. KUK 4.4 memang tentang otorisasi pejabat berwenang, tetapi berlaku pada proses penutupan rekening.",
+      "Salah. KUK 2.4 mengatur pembuatan dokumen bukti kepemilikan rekening untuk diserahkan kepada nasabah.",
+      "Salah. KUK 1.3 membahas penyiapan dokumen pembukaan rekening, bukan permintaan otorisasi hasil input.",
+      "Benar. KUK 2.3 mengatur bahwa hasil input pembukaan rekening dimintakan otorisasi kepada pejabat berwenang."
+    ],
+    "answer_index": 3,
+    "explanation": "Permintaan otorisasi hasil input pada pembukaan rekening tercantum dalam Elemen Kompetensi 2, KUK 2.3.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 6,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Sedang",
+    "question": "Pada Elemen Kompetensi 4 (Melakukan penutupan rekening), manakah urutan KUK yang paling tepat sebelum penutupan di-input?",
+    "options": [
+      "Menyerahkan bukti kepemilikan rekening lalu mengidentifikasi penyebab penutupan",
+      "Mengidentifikasi penyebab penutupan lalu memverifikasi identitas nasabah",
+      "Meminta otorisasi pejabat berwenang lalu mengidentifikasi penyebab penutupan",
+      "Menyimpan dokumen penutupan lalu memverifikasi identitas nasabah di sistem"
+    ],
+    "option_explanations": [
+      "Salah. Penyerahan bukti kepemilikan rekening adalah tahap pada pembukaan rekening, bukan penutupan rekening.",
+      "Benar. KUK 4.1 mengidentifikasi penyebab penutupan dan KUK 4.2 memverifikasi identitas nasabah sebelum KUK 4.3.",
+      "Salah. Permintaan otorisasi pejabat berwenang (KUK 4.4) dilakukan setelah proses input penutupan selesai.",
+      "Salah. Penyimpanan dokumen penutupan merupakan bagian Elemen Kompetensi 5, bukan sebelum proses input."
+    ],
+    "answer_index": 1,
+    "explanation": "Dalam Elemen 4, petugas mengidentifikasi penyebab penutupan (KUK 4.1) dan memverifikasi identitas nasabah (KUK 4.2) sebelum meng-input penutupan (KUK 4.3).",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 7,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Mudah",
+    "question": "Elemen Kompetensi 5 tentang mengadministrasikan dokumen hasil pembukaan dan penutupan rekening terdiri atas dua KUK, yaitu...",
+    "options": [
+      "Menyiapkan formulir penutupan dan meminta otorisasi pejabat bank",
+      "Memverifikasi identitas nasabah dan mencetak bukti setoran awal",
+      "Mengadministrasikan dokumen dan menyimpan dokumen sesuai prosedur",
+      "Menjelaskan syarat umum rekening dan mengklasifikasi jenis produk"
+    ],
+    "option_explanations": [
+      "Salah. Penyiapan formulir dan otorisasi pejabat termasuk dalam Elemen Kompetensi 3 dan 4 tentang penutupan.",
+      "Salah. Verifikasi identitas dan pencetakan bukti setoran awal merupakan bagian dari proses pembukaan rekening.",
+      "Benar. KUK 5.1 mencakup pengadministrasian dokumen dan KUK 5.2 mencakup penyimpanan dokumen sesuai prosedur.",
+      "Salah. Penjelasan syarat umum dan produk termasuk dalam Elemen Kompetensi 1 tentang persiapan pembukaan."
+    ],
+    "answer_index": 2,
+    "explanation": "Elemen Kompetensi 5 terdiri atas KUK 5.1 (dokumen diadministrasikan sesuai prosedur) dan KUK 5.2 (dokumen disimpan sesuai prosedur).",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 8,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Mudah",
+    "question": "Setelah mengikuti pelatihan modul ini dengan baik, peserta diharapkan mencapai tiga Tujuan Pembelajaran Umum, KECUALI...",
+    "options": [
+      "Melakukan pembukaan rekening nasabah sesuai ketentuan bank",
+      "Melakukan penutupan rekening nasabah sesuai prosedur berlaku",
+      "Menetapkan kebijakan suku bunga simpanan bagi nasabah bank",
+      "Mengadministrasikan dokumen pembukaan dan penutupan rekening"
+    ],
+    "option_explanations": [
+      "Salah. Melakukan pembukaan rekening adalah butir pertama dalam Tujuan Pembelajaran Umum modul ini.",
+      "Salah. Melakukan penutupan rekening adalah butir kedua dalam Tujuan Pembelajaran Umum modul ini.",
+      "Benar. Menetapkan kebijakan suku bunga simpanan bukan merupakan bagian dari tiga Tujuan Pembelajaran Umum modul ini.",
+      "Salah. Mengadministrasikan dokumen terkait pembukaan dan penutupan rekening adalah butir ketiga tujuan umum."
+    ],
+    "answer_index": 2,
+    "explanation": "Tiga Tujuan Pembelajaran Umum adalah melakukan pembukaan rekening, melakukan penutupan rekening, dan mengadministrasikan dokumen terkait.",
+    "reference": "Bab 1.3 — Tujuan Pembelajaran Umum"
+  },
+  {
+    "id": 9,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Urutan yang tepat dari tiga tahapan persiapan pembukaan rekening adalah...",
+    "options": [
+      "Menjelaskan ketentuan umum, menjelaskan dokumen, menentukan jenis rekening",
+      "Menjelaskan dokumen, menentukan jenis rekening, menjelaskan ketentuan umum",
+      "Menentukan jenis rekening, menjelaskan ketentuan umum, menjelaskan dokumen",
+      "Menentukan jenis rekening, menjelaskan dokumen, menjelaskan ketentuan umum"
+    ],
+    "option_explanations": [
+      "Salah. Penentuan jenis rekening harus dilakukan lebih dahulu sebelum menyampaikan ketentuan umum dan dokumen.",
+      "Salah. Penjelasan dokumen dilakukan paling akhir setelah jenis rekening dan ketentuan umum dipahami nasabah.",
+      "Benar. Persiapan diawali menentukan jenis rekening (KUK 1.1), ketentuan umum (KUK 1.2), lalu dokumen (KUK 1.3).",
+      "Salah. Penjelasan ketentuan umum dilakukan pada tahap kedua sebelum menjelaskan dokumen yang diperlukan."
+    ],
+    "answer_index": 2,
+    "explanation": "Tiga tahap persiapan pembukaan rekening berurutan dari menentukan jenis rekening, menjelaskan ketentuan umum, hingga menjelaskan dokumen.",
+    "reference": "Bab 2.1 — Tiga Tahapan Persiapan"
+  },
+  {
+    "id": 10,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Dalam tahap menentukan jenis produk, alur kerja petugas bank yang tepat adalah...",
+    "options": [
+      "Otorisasi pejabat berwenang dilanjutkan identifikasi kebutuhan nasabah",
+      "Penyediaan informasi produk dilanjutkan pencetakan buku tabungan",
+      "Identifikasi kebutuhan nasabah dilanjutkan penyediaan informasi produk",
+      "Pengumpulan dokumen identitas dilanjutkan aktivasi layanan digital"
+    ],
+    "option_explanations": [
+      "Salah. Identifikasi kebutuhan nasabah dilakukan di awal persiapan, jauh sebelum tahap otorisasi pejabat.",
+      "Salah. Pencetakan buku tabungan dilakukan pada tahap akses sistem bank setelah data di-input dan diotorisasi.",
+      "Benar. Penentuan produk mengikuti alur identifikasi kebutuhan nasabah terlebih dahulu, lalu penyediaan informasi produk.",
+      "Salah. Pengumpulan dokumen dan aktivasi digital merupakan bagian dari proses pembukaan, bukan penentuan produk."
+    ],
+    "answer_index": 2,
+    "explanation": "Petugas menggali tujuan dan kebutuhan nasabah terlebih dahulu, baru kemudian menyediakan informasi produk yang sesuai.",
+    "reference": "Bab 2.2 — Menentukan Jenis Produk dan Critical Point"
+  },
+  {
+    "id": 11,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Manakah kombinasi critical point yang wajib dijelaskan petugas saat menawarkan produk Tabungan (saving account)?",
+    "options": [
+      "Jangka waktu, penentuan bunga, penarikan sebelum jatuh tempo, setoran minimum",
+      "KYC dan identifikasi, setoran awal, suku bunga dan biaya, fitur tambahan",
+      "Setoran minimum, penggunaan warkat cek, jangka waktu penempatan, fitur tambahan",
+      "Jenis nasabah, setoran awal dan saldo minimum, bunga dan biaya, cek atau BG"
+    ],
+    "option_explanations": [
+      "Salah. Jangka waktu dan penarikan sebelum jatuh tempo merupakan critical point khusus untuk produk Deposito.",
+      "Benar. Keempat poin tersebut merupakan critical point produk Tabungan yang wajib dijelaskan kepada calon nasabah.",
+      "Salah. Kombinasi ini mencampurkan critical point dari produk Deposito, Giro, dan Tabungan secara tidak tepat.",
+      "Salah. Penggunaan cek atau bilyet giro dan jenis nasabah merupakan critical point khusus untuk produk Giro."
+    ],
+    "answer_index": 1,
+    "explanation": "Critical point produk Tabungan meliputi KYC dan identifikasi, setoran awal, suku bunga dan biaya administrasi, serta fitur tambahan.",
+    "reference": "Bab 2.2 — Menentukan Jenis Produk dan Critical Point"
+  },
+  {
+    "id": 12,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Seorang pemilik perusahaan ingin membuka rekening untuk keperluan transaksi usaha memakai warkat pembayaran. Critical point produk Giro yang wajib dijelaskan meliputi...",
+    "options": [
+      "Jangka waktu penempatan, penentuan bunga, penarikan sebelum jatuh tempo, setoran",
+      "KYC dan identifikasi, setoran awal, suku bunga administrasi, layanan fitur tambahan",
+      "Usia minimum nasabah, formulir persetujuan data, pemblokiran rekening, kartu debit",
+      "Jenis nasabah, setoran awal dan saldo minimum, bunga dan biaya, penggunaan Cek/BG"
+    ],
+    "option_explanations": [
+      "Salah. Jangka waktu dan penarikan sebelum jatuh tempo adalah critical point untuk produk Deposito berjangka.",
+      "Salah. Keempat butir tersebut adalah daftar critical point untuk produk Tabungan, bukan produk Giro.",
+      "Salah. Usia minimum dan pemblokiran termasuk dalam syarat dan ketentuan umum, bukan critical point khusus Giro.",
+      "Benar. Critical point Giro mencakup jenis nasabah, setoran awal dan saldo minimum, bunga dan biaya, serta Cek/BG."
+    ],
+    "answer_index": 3,
+    "explanation": "Produk Giro memiliki empat critical point: jenis nasabah, setoran awal dan saldo minimum, bunga dan biaya, serta penggunaan Cek/BG.",
+    "reference": "Bab 2.2 — Menentukan Jenis Produk dan Critical Point"
+  },
+  {
+    "id": 13,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Hal berikut ini merupakan critical point yang wajib dijelaskan petugas untuk produk Deposito (time deposit), KECUALI...",
+    "options": [
+      "Penentuan bunga dan setoran minimum",
+      "Jangka waktu penempatan dana",
+      "Penarikan sebelum jatuh tempo",
+      "Penggunaan cek dan bilyet giro"
+    ],
+    "option_explanations": [
+      "Salah. Penentuan bunga dan setoran minimum keduanya termasuk dalam daftar critical point produk Deposito.",
+      "Salah. Jangka waktu merupakan salah satu critical point utama yang wajib dijelaskan pada produk Deposito.",
+      "Salah. Penarikan sebelum jatuh tempo merupakan critical point penting pada produk Deposito berjangka.",
+      "Benar. Penggunaan cek dan bilyet giro merupakan critical point produk Giro, bukan produk Deposito."
+    ],
+    "answer_index": 3,
+    "explanation": "Critical point Deposito adalah jangka waktu, penentuan bunga, penarikan sebelum jatuh tempo, dan setoran minimum.",
+    "reference": "Bab 2.2 — Menentukan Jenis Produk dan Critical Point"
+  },
+  {
+    "id": 14,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Perbedaan mendasar antara Syarat-Syarat Umum dan Ketentuan Umum dalam pembukaan rekening adalah...",
+    "options": [
+      "Syarat umum bersifat opsional nasabah; ketentuan umum hanya berlaku untuk deposito",
+      "Syarat umum dipenuhi agar rekening dibuka; ketentuan umum mengatur hubungan berjalan",
+      "Syarat umum disampaikan saat penutupan; ketentuan umum dijelaskan saat verifikasi",
+      "Syarat umum berlaku untuk badan usaha; ketentuan umum hanya berlaku bagi perorangan"
+    ],
+    "option_explanations": [
+      "Salah. Syarat umum bersifat wajib dipenuhi calon nasabah, dan ketentuan umum berlaku bagi semua jenis rekening.",
+      "Benar. Syarat umum harus dipenuhi agar rekening dapat dibuka, sedangkan ketentuan umum adalah aturan selama berjalan.",
+      "Salah. Keduanya sama-sama wajib dijelaskan kepada calon nasabah pada tahap persiapan pembukaan rekening.",
+      "Salah. Baik syarat umum maupun ketentuan umum berlaku untuk pembukaan rekening nasabah secara umum."
+    ],
+    "answer_index": 1,
+    "explanation": "Syarat umum adalah hal yang harus dipenuhi agar rekening dapat dibuka, sementara ketentuan umum adalah aturan main selama rekening berjalan.",
+    "reference": "Bab 2.4 — Syarat Umum dan Ketentuan Umum"
+  },
+  {
+    "id": 15,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Manakah butir berikut yang termasuk dalam kelompok Syarat-Syarat Umum pembukaan rekening?",
+    "options": [
+      "Hak dan kewajiban nasabah, suku bunga, layanan tambahan, dan perlindungan data",
+      "Suku bunga, pemblokiran rekening, penangguhan rekening, dan layanan tambahan",
+      "Identitas nasabah, setoran awal, usia minimum, pengisian formulir, dan KYC",
+      "Saldo minimum, biaya administrasi, penutupan rekening, dan pemblokiran rekening"
+    ],
+    "option_explanations": [
+      "Salah. Hak dan kewajiban, suku bunga, layanan tambahan, dan perlindungan data termasuk dalam Ketentuan Umum.",
+      "Salah. Seluruh butir pada pilihan ini merupakan bagian dari Ketentuan Umum, bukan Syarat-Syarat Umum.",
+      "Benar. Kelima butir tersebut merupakan daftar lengkap Syarat-Syarat Umum yang harus dipenuhi calon nasabah.",
+      "Salah. Saldo minimum, biaya administrasi, penutupan, dan pemblokiran rekening termasuk dalam Ketentuan Umum."
+    ],
+    "answer_index": 2,
+    "explanation": "Lima Syarat-Syarat Umum terdiri dari identitas nasabah, setoran awal, usia minimum, persetujuan dan pengisian formulir, serta verifikasi KYC.",
+    "reference": "Bab 2.4 — Syarat Umum dan Ketentuan Umum"
+  },
+  {
+    "id": 16,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Di antara butir berikut, manakah yang BUKAN merupakan bagian dari tujuh Ketentuan Umum pembukaan rekening?",
+    "options": [
+      "Pemblokiran dan penangguhan rekening",
+      "Usia minimum calon nasabah",
+      "Saldo minimum dan biaya administrasi",
+      "Perlindungan data pribadi nasabah"
+    ],
+    "option_explanations": [
+      "Salah. Pemblokiran dan penangguhan rekening merupakan butir kelima dalam daftar Ketentuan Umum.",
+      "Benar. Usia minimum termasuk dalam kelompok Syarat-Syarat Umum, bukan dalam tujuh Ketentuan Umum.",
+      "Salah. Saldo minimum dan biaya administrasi merupakan butir kedua dalam daftar Ketentuan Umum.",
+      "Salah. Perlindungan data nasabah merupakan butir ketujuh dalam daftar Ketentuan Umum pembukaan rekening."
+    ],
+    "answer_index": 1,
+    "explanation": "Tujuh Ketentuan Umum mencakup hak dan kewajiban, saldo minimum dan biaya administrasi, suku bunga, penutupan rekening, pemblokiran/penangguhan, layanan tambahan, dan perlindungan data.",
+    "reference": "Bab 2.4 — Syarat Umum dan Ketentuan Umum"
+  },
+  {
+    "id": 17,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Dokumen yang diperlukan untuk pembukaan rekening bagi nasabah Perorangan WNI terdiri atas...",
+    "options": [
+      "KTP, NPWP, surat referensi bank, dan akta",
+      "KTP, NIB, Anggaran Dasar, dan surat kuasa",
+      "KTP, NPWP, Kartu Keluarga, dan pasfoto",
+      "Paspor, KITAS, KITAP, dan referensi keuangan"
+    ],
+    "option_explanations": [
+      "Salah. Akta dan surat referensi bank termasuk dokumen badan usaha, bukan persyaratan standar perorangan WNI.",
+      "Salah. NIB, Anggaran Dasar, dan surat kuasa merupakan dokumen yang diperuntukkan bagi nasabah badan usaha.",
+      "Benar. Keempat dokumen tersebut merupakan persyaratan dokumen pembukaan rekening bagi perorangan WNI.",
+      "Salah. Paspor, KITAS, KITAP, dan referensi institusi keuangan adalah dokumen untuk perorangan WNA."
+    ],
+    "answer_index": 2,
+    "explanation": "Dokumen yang diperlukan bagi perorangan WNI meliputi KTP, NPWP, Kartu Keluarga, dan pasfoto.",
+    "reference": "Bab 2.6 — Dokumen yang Diperlukan"
+  },
+  {
+    "id": 18,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Calon nasabah Perorangan WNA yang hendak membuka rekening wajib menyiapkan dokumen berikut, KECUALI...",
+    "options": [
+      "Referensi institusi keuangan",
+      "KITAS atau KITAP",
+      "Paspor yang berlaku",
+      "Kartu Keluarga (KK)"
+    ],
+    "option_explanations": [
+      "Salah. Referensi institusi keuangan tercantum sebagai salah satu dokumen yang diperlukan bagi perorangan WNA.",
+      "Salah. KITAS (Kartu Izin Tinggal Terbatas) dan KITAP (Kartu Izin Tinggal Tetap) adalah dokumen wajib WNA.",
+      "Salah. Paspor merupakan dokumen identitas utama yang wajib disiapkan oleh calon nasabah perorangan WNA.",
+      "Benar. Kartu Keluarga (KK) adalah dokumen persyaratan bagi perorangan WNI, bukan bagi perorangan WNA."
+    ],
+    "answer_index": 3,
+    "explanation": "Dokumen untuk perorangan WNA meliputi Paspor, KITAS, KITAP, dan Referensi Institusi Keuangan.",
+    "reference": "Bab 2.6 — Dokumen yang Diperlukan"
+  },
+  {
+    "id": 19,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Dalam pembukaan rekening Badan Usaha, dokumen manakah yang masuk kategori Dokumen Perusahaan?",
+    "options": [
+      "KTP pengurus perusahaan, surat kuasa perwakilan, dan pasfoto pengurus resmi",
+      "Akta Pendirian dan Perubahan, SK Menkumham, NPWP, NIB, dan Anggaran Dasar",
+      "Surat Pernyataan Asal Usul Dana, surat referensi bank, dan kartu keluarga",
+      "Paspor pengurus, KITAS atau KITAP, surat kuasa, serta buku tabungan lama"
+    ],
+    "option_explanations": [
+      "Salah. KTP pengurus, surat kuasa, dan foto termasuk dalam kategori Identitas Pengurus, bukan Dokumen Perusahaan.",
+      "Benar. Kelima dokumen tersebut adalah rincian resmi kategori Dokumen Perusahaan bagi nasabah badan usaha.",
+      "Salah. Surat Pernyataan Asal Usul Dana dan surat referensi bank termasuk kategori Dokumen Pendukung badan usaha.",
+      "Salah. Paspor dan KITAS/KITAP merupakan dokumen perorangan WNA, sedangkan buku tabungan bukan syarat pembukaan."
+    ],
+    "answer_index": 1,
+    "explanation": "Dokumen Perusahaan untuk badan usaha mencakup Akta Pendirian & Perubahan Terakhir, SK Menteri Hukum dan HAM, NPWP perusahaan, NIB, dan Anggaran Dasar.",
+    "reference": "Bab 2.6 — Dokumen yang Diperlukan"
+  },
+  {
+    "id": 20,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Surat Pernyataan Asal Usul Dana dan Surat Referensi Bank pada pembukaan rekening Badan Usaha dikelompokkan sebagai...",
+    "options": [
+      "Dokumen Pendukung badan usaha",
+      "Formulir Khusus rekening giro",
+      "Identitas Pengurus badan usaha",
+      "Dokumen Perusahaan badan usaha"
+    ],
+    "option_explanations": [
+      "Benar. Keduanya merupakan dua butir dalam kategori Dokumen Pendukung bagi calon nasabah badan usaha.",
+      "Salah. Keduanya bukan formulir khusus giro, melainkan dokumen pendukung pembukaan rekening badan usaha.",
+      "Salah. Identitas Pengurus badan usaha terdiri atas KTP pengurus, surat kuasa (jika ada), dan foto pengurus.",
+      "Salah. Dokumen Perusahaan mencakup akta pendirian, SK pengesahan, NPWP perusahaan, NIB, dan anggaran dasar."
+    ],
+    "answer_index": 0,
+    "explanation": "Dokumen pendukung badan usaha terdiri atas Surat Pernyataan Asal Usul Dana dan Surat Referensi Bank.",
+    "reference": "Bab 2.6 — Dokumen yang Diperlukan"
+  },
+  {
+    "id": 21,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Dokumen yang termasuk kategori Identitas Pengurus pada pembukaan rekening Badan Usaha adalah...",
+    "options": [
+      "Surat Referensi Bank, KTP, dan Kartu Keluarga",
+      "Anggaran Dasar, SK pengesahan, dan pasfoto",
+      "KTP pengurus, Surat Kuasa (jika ada), dan foto",
+      "Akta Pendirian, NIB, dan NPWP perusahaan"
+    ],
+    "option_explanations": [
+      "Salah. Surat Referensi Bank masuk Dokumen Pendukung, sedangkan Kartu Keluarga adalah dokumen perorangan WNI.",
+      "Salah. Anggaran Dasar dan SK pengesahan badan hukum termasuk dalam kategori Dokumen Perusahaan.",
+      "Benar. Kategori Identitas Pengurus badan usaha terdiri dari KTP pengurus, Surat Kuasa (jika ada), dan foto.",
+      "Salah. Akta Pendirian, NIB, dan NPWP perusahaan masuk kategori Dokumen Perusahaan, bukan Identitas Pengurus."
+    ],
+    "answer_index": 2,
+    "explanation": "Identitas pengurus badan usaha yang diperlukan meliputi KTP pengurus, Surat Kuasa (jika ada), dan foto.",
+    "reference": "Bab 2.6 — Dokumen yang Diperlukan"
+  },
+  {
+    "id": 22,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Sulit",
+    "question": "Seorang calon nasabah badan usaha membawa Akta Pendirian, SK Menkumham, NPWP, NIB, Anggaran Dasar, KTP pengurus, dan foto. Agar seluruh kategori dokumen badan usaha terpenuhi lengkap, dokumen apa yang masih perlu diminta?",
+    "options": [
+      "Formulir penutupan rekening lama dan surat pernyataan saldo",
+      "Kartu Keluarga pengurus dan paspor seluruh direksi aktif",
+      "Surat Pernyataan Asal Usul Dana dan Surat Referensi Bank",
+      "Buku tabungan pribadi direktur dan bukti setoran kliring"
+    ],
+    "option_explanations": [
+      "Salah. Formulir penutupan rekening lama hanya relevan untuk proses penutupan rekening, bukan pembukaan baru.",
+      "Salah. Kartu Keluarga adalah syarat perorangan WNI dan paspor adalah syarat WNA, bukan kategori pendukung badan usaha.",
+      "Benar. Kedua dokumen tersebut adalah kategori Dokumen Pendukung badan usaha yang belum dibawa calon nasabah.",
+      "Salah. Buku tabungan pribadi direktur dan bukti setoran kliring tidak termasuk persyaratan dokumen badan usaha."
+    ],
+    "answer_index": 2,
+    "explanation": "Selain Dokumen Perusahaan dan Identitas Pengurus, badan usaha juga memerlukan Dokumen Pendukung berupa Surat Pernyataan Asal Usul Dana dan Surat Referensi Bank.",
+    "reference": "Bab 2.6 — Dokumen yang Diperlukan"
+  },
+  {
+    "id": 23,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Berapakah jumlah tahapan utama dalam proses pembukaan rekening dari permohonan hingga aktivasi layanan digital?",
+    "options": [
+      "5 tahap utama",
+      "4 tahap utama",
+      "6 tahap utama",
+      "7 tahap utama"
+    ],
+    "option_explanations": [
+      "Salah. Lima adalah jumlah elemen kompetensi atau jumlah syarat umum, bukan jumlah tahap proses pembukaan.",
+      "Salah. Empat adalah jumlah langkah utama pada proses penutupan rekening, bukan pada proses pembukaan rekening.",
+      "Salah. Enam adalah jumlah sub-langkah mengakses sistem bank atau jumlah syarat penutupan, bukan tahap pembukaan.",
+      "Benar. Proses pembukaan rekening terdiri dari 7 tahap mulai dari permohonan hingga aktivitas layanan digital."
+    ],
+    "answer_index": 3,
+    "explanation": "Proses pembukaan rekening mencakup 7 tahap berurutan mulai dari permohonan hingga aktivitas layanan digital.",
+    "reference": "Bab 3.1 — Tujuh Tahap Proses Pembukaan Rekening"
+  },
+  {
+    "id": 24,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Urutan yang tepat untuk Tahap 3, Tahap 4, dan Tahap 5 dalam proses pembukaan rekening adalah...",
+    "options": [
+      "Pengumpulan dokumen, akses sistem bank, verifikasi dokumen dan formulir",
+      "Verifikasi dokumen dan formulir, pengisian lengkap formulir, akses sistem bank",
+      "Pengisian lengkap formulir, verifikasi dokumen dan formulir, akses sistem bank",
+      "Pengisian lengkap formulir, akses sistem bank, penyerahan bukti kepemilikan"
+    ],
+    "option_explanations": [
+      "Salah. Pengumpulan dokumen adalah Tahap 2, dan verifikasi wajib dilakukan sebelum mengakses sistem bank.",
+      "Salah. Formulir harus diisi lengkap lebih dahulu pada Tahap 3 sebelum diverifikasi bersama dokumen pada Tahap 4.",
+      "Benar. Tahap 3 adalah pengisian lengkap formulir, Tahap 4 verifikasi dokumen dan formulir, dan Tahap 5 akses sistem bank.",
+      "Salah. Urutan ini melewatkan Tahap 4 (verifikasi dokumen dan formulir) yang wajib dilakukan sebelum akses sistem."
+    ],
+    "answer_index": 2,
+    "explanation": "Setelah pengumpulan dokumen (Tahap 2), proses berlanjut ke pengisian formulir (Tahap 3), verifikasi (Tahap 4), dan akses sistem bank (Tahap 5).",
+    "reference": "Bab 3.1 — Tujuh Tahap Proses Pembukaan Rekening"
+  },
+  {
+    "id": 25,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Pada Tahap 1 (Menerima Permohonan Pembukaan Rekening), dua cara yang dapat ditempuh calon nasabah untuk mengajukan pembukaan rekening adalah...",
+    "options": [
+      "Datang ke kantor cabang atau mengakses layanan digital bank",
+      "Menghubungi pejabat otorisasi atau mencetak bukti setoran",
+      "Mengisi buku tabungan atau meminta surat referensi bank",
+      "Mengirim surat kuasa atau menyerahkan kartu keluarga asli"
+    ],
+    "option_explanations": [
+      "Benar. Pada Tahap 1, nasabah dapat datang langsung ke cabang atau mengakses layanan digital seperti Livin' by Mandiri.",
+      "Salah. Otorisasi pejabat dan cetak bukti setoran terjadi pada Tahap 5 saat petugas mengakses sistem bank.",
+      "Salah. Buku tabungan diserahkan pada Tahap 6, sedangkan surat referensi bank adalah dokumen pendukung badan usaha.",
+      "Salah. Surat kuasa dan kartu keluarga merupakan dokumen persyaratan, bukan kanal pengajuan permohonan rekening."
+    ],
+    "answer_index": 0,
+    "explanation": "Permohonan pembukaan rekening dapat diajukan dengan datang ke cabang atau melalui layanan digital, lalu nasabah memilih jenis rekening.",
+    "reference": "Bab 3.2 — Tahap 1 dan 2: Menerima Permohonan dan Pengumpulan Dokumen"
+  },
+  {
+    "id": 26,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Pada Tahap 2 (Pengumpulan Dokumen), manakah pasangan contoh yang tepat untuk Dokumen Pendukung?",
+    "options": [
+      "e-KTP, paspor yang berlaku, dan kartu identitas resmi lainnya",
+      "Rekening koran, NIB, dokumen keuangan, dan bukti penghasilan",
+      "Buku tabungan, kartu ATM/debit, dan bilyet deposito berjangka",
+      "Formulir penutupan rekening, surat pernyataan, dan kartu debit"
+    ],
+    "option_explanations": [
+      "Salah. e-KTP, paspor, dan kartu identitas lain termasuk dalam kelompok Dokumen Identitas, bukan Dokumen Pendukung.",
+      "Benar. Rekening koran (bank statement), NIB, dokumen keuangan, dan bukti penghasilan adalah contoh Dokumen Pendukung.",
+      "Salah. Buku tabungan, kartu ATM/debit, dan bilyet merupakan dokumen bukti kepemilikan yang diserahkan pada Tahap 6.",
+      "Salah. Formulir penutupan dan surat pernyataan merupakan dokumen yang diperlukan pada persiapan penutupan rekening."
+    ],
+    "answer_index": 1,
+    "explanation": "Tahap 2 membedakan Dokumen Identitas (e-KTP, paspor, kartu identitas lain) dan Dokumen Pendukung (rekening koran, NIB, dokumen keuangan, bukti penghasilan).",
+    "reference": "Bab 3.2 — Tahap 1 dan 2: Menerima Permohonan dan Pengumpulan Dokumen"
+  },
+  {
+    "id": 27,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Pada Tahap 3 (Pengisian Lengkap Formulir), informasi yang diisi nasabah dikelompokkan ke dalam empat kelompok data, yaitu...",
+    "options": [
+      "Data pribadi, riwayat penutupan rekening, data referensi, serta bukti setoran",
+      "Data identitas, data pengurus perusahaan, saldo minimum, serta suku bunga",
+      "Data alamat rumah, data layanan digital, data otorisasi, serta nomor kartu",
+      "Data pribadi, pekerjaan dan penghasilan, jenis produk, serta detail tambahan"
+    ],
+    "option_explanations": [
+      "Salah. Riwayat penutupan rekening dan bukti setoran bukan merupakan empat kelompok data pada formulir pembukaan.",
+      "Salah. Saldo minimum dan suku bunga merupakan ketentuan produk dari bank, bukan kelompok isian data nasabah.",
+      "Salah. Data otorisasi dan nomor kartu dihasilkan saat pemrosesan sistem, bukan kelompok isian formulir nasabah.",
+      "Benar. Empat kelompok data formulir adalah Data Pribadi, Pekerjaan & Sumber Penghasilan, Jenis Produk, dan Detail Tambahan."
+    ],
+    "answer_index": 3,
+    "explanation": "Formulir pembukaan rekening memuat empat kelompok data: Data Pribadi, Pekerjaan & Sumber Penghasilan, Jenis Produk, dan Detail Tambahan.",
+    "reference": "Bab 3.3 — Tahap 3: Pengisian Lengkap Formulir"
+  },
+  {
+    "id": 28,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Tujuan pembukaan rekening dan informasi setoran awal pada Tahap 3 termasuk ke dalam kelompok data...",
+    "options": [
+      "Data Pribadi",
+      "Jenis Produk",
+      "Detail Tambahan",
+      "Pekerjaan & Sumber Penghasilan"
+    ],
+    "option_explanations": [
+      "Salah. Data Pribadi berisi nama lengkap, NIK (Nomor Induk Kependudukan), serta tempat dan tanggal lahir.",
+      "Salah. Jenis Produk berisi pilihan produk simpanan seperti Tabungan atau Deposito dan varian produknya.",
+      "Benar. Tujuan pembukaan rekening dan setoran awal tercantum dalam kelompok keempat, yaitu Detail Tambahan.",
+      "Salah. Pekerjaan & Sumber Penghasilan berisi jenis pekerjaan, nama perusahaan atau usaha, dan sumber penghasilan."
+    ],
+    "answer_index": 2,
+    "explanation": "Kelompok Detail Tambahan pada formulir mencakup tujuan pembukaan rekening, setoran awal, dan keterangan tambahan lainnya.",
+    "reference": "Bab 3.3 — Tahap 3: Pengisian Lengkap Formulir"
+  },
+  {
+    "id": 29,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sulit",
+    "question": "Manakah perbedaan perangkat formulir antara nasabah Perorangan dan nasabah Badan Usaha pada Tahap 3?",
+    "options": [
+      "Perorangan memakai Aplikasi Produk Non Perorangan; Badan Usaha memakai contoh tanda tangan tunggal",
+      "Perorangan memakai Formulir Persetujuan Data Pribadi; Badan Usaha memakai Kartu Contoh Tanda Tangan",
+      "Perorangan tidak memerlukan SUPR; Badan Usaha tidak memerlukan Ketentuan dan Syarat Khusus",
+      "Perorangan wajib melampirkan Anggaran Dasar; Badan Usaha cukup mengisi Formulir Data Pribadi"
+    ],
+    "option_explanations": [
+      "Salah. Aplikasi Produk Dana Non Perorangan ditujukan bagi Badan Usaha, bukan bagi nasabah Perorangan.",
+      "Benar. Perangkat Perorangan memuat Formulir Persetujuan Penggunaan Data Pribadi, sedangkan Badan Usaha memuat Kartu Contoh Tanda Tangan.",
+      "Salah. Baik nasabah Perorangan maupun Badan Usaha sama-sama memerlukan SUPR serta Ketentuan dan Syarat Khusus.",
+      "Salah. Anggaran Dasar adalah dokumen perusahaan Badan Usaha, sedangkan Formulir Persetujuan Data Pribadi untuk Perorangan."
+    ],
+    "answer_index": 1,
+    "explanation": "Perangkat formulir Perorangan mencakup Formulir Persetujuan Penggunaan Data Pribadi, sedangkan Badan Usaha mencakup Kartu Contoh Tanda Tangan sesuai kewenangan bertindak.",
+    "reference": "Bab 3.3 — Tahap 3: Pengisian Lengkap Formulir"
+  },
+  {
+    "id": 30,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sulit",
+    "question": "Mengapa Kartu Contoh Tanda Tangan pada perangkat formulir Badan Usaha harus sesuai dengan kewenangan bertindak?",
+    "options": [
+      "Karena spesimen tersebut menjadi acuan validasi setiap instruksi transaksi selanjutnya",
+      "Karena spesimen tersebut hanya dipakai saat nasabah mengajukan penutupan rekening",
+      "Karena spesimen tersebut menggantikan fungsi Akta Pendirian dan NIB perusahaan",
+      "Karena spesimen tersebut digunakan untuk menerbitkan password sementara internet banking"
+    ],
+    "option_explanations": [
+      "Benar. Kartu Contoh Tanda Tangan sesuai anggaran dasar/surat kuasa menjadi acuan validasi setiap instruksi transaksi.",
+      "Salah. Spesimen tanda tangan digunakan pada setiap instruksi transaksi selama rekening berjalan, tidak hanya saat penutupan.",
+      "Salah. Spesimen tanda tangan tidak menggantikan Akta Pendirian dan NIB sebagai dokumen legalitas perusahaan.",
+      "Salah. Username dan password sementara layanan digital diberikan pada Tahap 7 untuk aktivasi login pertama kali."
+    ],
+    "answer_index": 0,
+    "explanation": "Kartu Contoh Tanda Tangan badan usaha mencerminkan kewenangan bertindak sesuai anggaran dasar atau surat kuasa dan menjadi acuan validasi instruksi transaksi.",
+    "reference": "Bab 3.3 — Tahap 3: Pengisian Lengkap Formulir"
+  },
+  {
+    "id": 31,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Manakah yang BUKAN merupakan bagian dari empat aspek pemeriksaan pada Tahap 4 (Verifikasi Dokumen dan Formulir)?",
+    "options": [
+      "Deteksi risiko pencucian uang atau kegiatan ilegal",
+      "Pemeriksaan keaslian dokumen identitas seperti e-KTP",
+      "Pencetakan buku tabungan dan penerbitan kartu debit",
+      "Verifikasi alamat, kontak, pekerjaan, dan penghasilan"
+    ],
+    "option_explanations": [
+      "Salah. Risiko terkait pencucian uang atau kegiatan ilegal merupakan aspek ketiga dalam verifikasi Tahap 4.",
+      "Salah. Keaslian dokumen identitas (e-KTP, paspor WNA) adalah aspek pertama dalam verifikasi Tahap 4.",
+      "Benar. Pencetakan buku tabungan dan penerbitan kartu debit dilakukan pada Tahap 5 (Mengakses Sistem Bank).",
+      "Salah. Informasi nasabah (alamat, kontak, pekerjaan, penghasilan dicocokkan dengan database) adalah aspek kedua."
+    ],
+    "answer_index": 2,
+    "explanation": "Empat aspek verifikasi pada Tahap 4 adalah keaslian dokumen identitas, informasi nasabah, risiko pencucian uang/kegiatan ilegal, dan pengecekan silang.",
+    "reference": "Bab 3.4 — Tahap 4: Verifikasi Dokumen dan Formulir"
+  },
+  {
+    "id": 32,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sulit",
+    "question": "Pada Tahap 4 (Verifikasi Dokumen dan Formulir), kondisi manakah yang secara khusus mensyaratkan dilakukannya Pengecekan Silang?",
+    "options": [
+      "Pembukaan rekening oleh Badan Usaha atau Setoran Awal nominal besar",
+      "Pembukaan rekening dengan setoran awal kecil atau nasabah lama",
+      "Pembukaan rekening Tabungan pelajar atau aktivasi mobile banking",
+      "Penyerahan bukti setoran awal atau pencetakan bilyet deposito"
+    ],
+    "option_explanations": [
+      "Benar. Pengecekan silang pada Tahap 4 dilakukan khusus untuk nasabah Badan Usaha atau Setoran Awal bernominal besar.",
+      "Salah. Setoran awal bernominal kecil tidak menjadi kondisi khusus pengecekan silang pada aspek keempat Tahap 4.",
+      "Salah. Pembukaan rekening biasa atau aktivasi mobile banking tidak disebut sebagai pemicu khusus pengecekan silang.",
+      "Salah. Penyerahan bukti setoran dan cetak bilyet terjadi pada Tahap 5 dan 6 setelah verifikasi selesai."
+    ],
+    "answer_index": 0,
+    "explanation": "Aspek keempat verifikasi pada Tahap 4 menetapkan bahwa Pengecekan Silang dilakukan untuk Badan Usaha atau Setoran Awal dengan nominal besar.",
+    "reference": "Bab 3.4 — Tahap 4: Verifikasi Dokumen dan Formulir"
+  },
+  {
+    "id": 33,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Urutan tiga langkah pertama pada Tahap 5 (Mengakses Sistem Bank) adalah...",
+    "options": [
+      "Permintaan otorisasi, cetak bukti setoran, lalu input data nasabah",
+      "Validasi data nasabah, pembuatan dokumen kepemilikan, lalu input data",
+      "Input data nasabah, pembuatan dokumen kepemilikan, lalu review pejabat",
+      "Input data nasabah, validasi data yang di-input, lalu permintaan otorisasi"
+    ],
+    "option_explanations": [
+      "Salah. Permintaan otorisasi dan cetak bukti setoran tidak dapat dilakukan sebelum data nasabah di-input ke sistem.",
+      "Salah. Validasi dilakukan setelah data di-input, sedangkan dokumen kepemilikan dibuat setelah otorisasi disetujui.",
+      "Salah. Pembuatan dokumen kepemilikan dilakukan pada langkah ke-5 setelah review dan otorisasi pejabat berwenang.",
+      "Benar. Tiga langkah awal Tahap 5 adalah input data nasabah, validasi data yang di-input, dan permintaan otorisasi."
+    ],
+    "answer_index": 3,
+    "explanation": "Enam langkah Tahap 5 berurutan: input data, validasi data, permintaan otorisasi, review dan otorisasi pejabat, pembuatan dokumen kepemilikan, dan cetak bukti setoran.",
+    "reference": "Bab 3.6 — Tahap 5: Mengakses Sistem Bank"
+  },
+  {
+    "id": 34,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Pada langkah ke-4 Tahap 5 (Review dan otorisasi pejabat berwenang), empat aspek yang diperiksa oleh pejabat seperti manager atau supervisor adalah...",
+    "options": [
+      "Kelengkapan data, kesesuaian prosedur internal, kepatuhan regulasi, dan KYC",
+      "Jangka waktu deposito, contoh tanda tangan, nota tunai, dan surat kuasa",
+      "Saldo minimum, biaya penutupan rekening, bukti setoran, dan pasfoto asli",
+      "Nomor telepon, alamat email, pilihan layanan digital, dan jenis kartu ATM"
+    ],
+    "option_explanations": [
+      "Benar. Pejabat berwenang me-review kelengkapan data, kesesuaian prosedur internal, kepatuhan regulasi, dan KYC.",
+      "Salah. Nota tunai bukan bagian dari review pembukaan rekening, dan tiga butir lainnya bukan cakupan langkah ke-4.",
+      "Salah. Biaya penutupan rekening tidak termasuk aspek review pejabat pada proses pembukaan rekening.",
+      "Salah. Nomor telepon dan email merupakan rincian yang dimasukkan petugas pada langkah ke-1 (input data nasabah)."
+    ],
+    "answer_index": 0,
+    "explanation": "Saat melakukan review dan otorisasi, pejabat berwenang memeriksa kelengkapan data, kesesuaian prosedur internal, kepatuhan regulasi, dan KYC.",
+    "reference": "Bab 3.6 — Tahap 5: Mengakses Sistem Bank"
+  },
+  {
+    "id": 35,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sulit",
+    "question": "Apabila hasil review pejabat berwenang pada Tahap 5 menyatakan permohonan DITOLAK, tindakan apa yang wajib dilakukan petugas?",
+    "options": [
+      "Langsung mencetak bukti setoran awal tanpa persetujuan pejabat",
+      "Menghapus seluruh arsip formulir dan menutup akun digital nasabah",
+      "Menyerahkan kartu ATM kepada nasabah sambil menunggu perbaikan",
+      "Melakukan permintaan perbaikan dan mengulang proses verifikasi"
+    ],
+    "option_explanations": [
+      "Salah. Pencetakan bukti setoran tidak boleh dilakukan apabila otorisasi dari pejabat berwenang belum disetujui.",
+      "Salah. Prosedur saat ditolak bukan langsung menghapus arsip, melainkan permintaan perbaikan dan verifikasi ulang.",
+      "Salah. Dokumen kepemilikan seperti kartu ATM hanya boleh diterbitkan dan diserahkan setelah otorisasi disetujui.",
+      "Benar. Jika hasil review pejabat berwenang ditolak, dilakukan permintaan perbaikan dan proses ulang verifikasi."
+    ],
+    "answer_index": 3,
+    "explanation": "Jika review pejabat berwenang berujung penolakan, petugas harus melakukan permintaan perbaikan dan proses ulang verifikasi.",
+    "reference": "Bab 3.6 — Tahap 5: Mengakses Sistem Bank"
+  },
+  {
+    "id": 36,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Dua metode persetujuan yang dapat digunakan pejabat berwenang saat mengotorisasi pembukaan rekening pada Tahap 5 adalah...",
+    "options": [
+      "Persetujuan Lisan atau Persetujuan Telepon",
+      "Persetujuan Sementara atau Persetujuan Berkala",
+      "Persetujuan Digital atau Persetujuan Manual",
+      "Persetujuan Nasabah atau Persetujuan Notaris"
+    ],
+    "option_explanations": [
+      "Salah. Otorisasi perbankan tidak dilakukan hanya secara lisan atau melalui telepon tanpa bukti persetujuan resmi.",
+      "Salah. Modul tidak mengenal kategori persetujuan sementara atau berkala dalam mekanisme otorisasi Tahap 5.",
+      "Benar. Metode persetujuan pejabat berwenang pada Tahap 5 terdiri atas Persetujuan Digital atau Persetujuan Manual.",
+      "Salah. Otorisasi sistem bank diberikan oleh pejabat berwenang bank (supervisor/manager), bukan nasabah atau notaris."
+    ],
+    "answer_index": 2,
+    "explanation": "Metode persetujuan oleh pejabat berwenang dalam sistem bank dapat berupa Persetujuan Digital atau Persetujuan Manual.",
+    "reference": "Bab 3.6 — Tahap 5: Mengakses Sistem Bank"
+  },
+  {
+    "id": 37,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Pada Tahap 6 (Penyerahan Dokumen Bukti Kepemilikan Rekening), dokumen bukti kepemilikan yang diserahkan untuk produk Tabungan adalah...",
+    "options": [
+      "Bilyet Deposito dan Sertifikat Deposito",
+      "Kartu Contoh Tanda Tangan dan SUPR",
+      "Buku Tabungan dan Kartu ATM/Debit",
+      "Warkat Cek dan Bilyet Giro kosong"
+    ],
+    "option_explanations": [
+      "Salah. Bilyet dan sertifikat merupakan dokumen bukti kepemilikan untuk produk Deposito atau Giro, bukan Tabungan.",
+      "Salah. Kartu Contoh Tanda Tangan dan SUPR adalah perangkat formulir yang diisi pada Tahap 3, bukan bukti kepemilikan.",
+      "Benar. Untuk produk Tabungan, dokumen bukti kepemilikan yang diserahkan adalah Buku Tabungan dan Kartu ATM/Debit.",
+      "Salah. Warkat cek dan bilyet giro merupakan instrumen penarikan khusus produk Giro, bukan produk Tabungan."
+    ],
+    "answer_index": 2,
+    "explanation": "Bukti kepemilikan yang diserahkan pada Tahap 6 untuk Tabungan adalah Buku Tabungan dan Kartu ATM/Debit.",
+    "reference": "Bab 3.7 — Tahap 6: Penyerahan Dokumen Bukti Kepemilikan Rekening"
+  },
+  {
+    "id": 38,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Dokumen yang wajib diserahkan kepada nasabah pada Tahap 6 untuk SEMUA jenis produk (Tabungan, Deposito, maupun Giro) adalah...",
+    "options": [
+      "Bilyet atau sertifikat berjangka yang ditandatangani pejabat cabang",
+      "Bukti Setoran Awal berupa aplikasi setoran, transfer, kliring, atau inkaso",
+      "Kartu ATM/Debit beserta amplop PIN rahasia yang masih tersegel rapi",
+      "Buku Tabungan fisik yang telah dicetak lengkap dengan nomor rekening"
+    ],
+    "option_explanations": [
+      "Salah. Bilyet atau sertifikat merupakan dokumen kepemilikan khusus bagi produk Deposito atau Giro.",
+      "Benar. Untuk semua produk, nasabah menerima Bukti Setoran Awal (aplikasi setoran/transfer/kliring/inkaso).",
+      "Salah. Kartu ATM/Debit merupakan bukti kepemilikan khusus produk Tabungan, bukan untuk semua jenis produk.",
+      "Salah. Buku Tabungan hanya diberikan kepada nasabah produk Tabungan, tidak untuk Deposito maupun Giro."
+    ],
+    "answer_index": 1,
+    "explanation": "Selain dokumen kepemilikan spesifik produk, semua produk menerima Bukti Setoran Awal (aplikasi setoran/transfer/kliring/inkaso).",
+    "reference": "Bab 3.7 — Tahap 6: Penyerahan Dokumen Bukti Kepemilikan Rekening"
+  },
+  {
+    "id": 39,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Pada Tahap 7 (Aktivitas Layanan Digital), dua kanal layanan perbankan digital yang diperkenalkan dalam modul ini adalah...",
+    "options": [
+      "Sistem pengarsipan fisik dan pemeriksaan audit internal berkala",
+      "Mesin ATM Setor Tunai dan layanan pengantaran buku tabungan cabang",
+      "Layanan kliring manual dan penerbitan warkat bilyet giro berjangka",
+      "Mobile Banking (Livin') dan Internet Banking (portal web seperti Kopra)"
+    ],
+    "option_explanations": [
+      "Salah. Pengarsipan fisik dan audit berkala merupakan bagian dari Bab 6 tentang administrasi dan penyimpanan dokumen.",
+      "Salah. Mesin ATM setor tunai dan pengantaran buku tabungan bukan dua kanal digital yang dibahas pada Tahap 7.",
+      "Salah. Kliring manual dan penerbitan warkat bilyet giro bukan bagian dari aktivitas layanan digital Tahap 7.",
+      "Benar. Tahap 7 mencakup aktivasi Mobile Banking Livin' (aplikasi ponsel) dan Internet Banking (portal web/Kopra)."
+    ],
+    "answer_index": 3,
+    "explanation": "Tahap 7 meliputi aktivasi Mobile Banking (Livin' by Mandiri) dan Internet Banking melalui portal web (seperti Kopra by Mandiri untuk nasabah bisnis).",
+    "reference": "Bab 3.8 — Tahap 7: Aktivitas Layanan Digital"
+  },
+  {
+    "id": 40,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Bantuan kunci yang diberikan petugas bank kepada nasabah pada Tahap 7 agar dapat melakukan login pertama kali di layanan digital adalah...",
+    "options": [
+      "Memberikan username dan password sementara untuk aktivasi awal",
+      "Mencetak ulang bilyet deposito sebagai kode akses portal web",
+      "Menyimpan PIN permanen nasabah pada berkas formulir pembukaan",
+      "Mengaktifkan rekening tanpa perlu melakukan verifikasi identitas"
+    ],
+    "option_explanations": [
+      "Benar. Petugas bank membantu memberikan username dan password sementara untuk aktivasi pertama kali login.",
+      "Salah. Bilyet deposito adalah bukti kepemilikan deposito, bukan kode akses untuk masuk ke portal internet banking.",
+      "Salah. Petugas tidak menyimpan PIN permanen nasabah di formulir pembukaan karena melanggar keamanan akses.",
+      "Salah. Verifikasi identitas sudah wajib diselesaikan pada Tahap 4 sebelum rekening dibuka dan diaktivasi."
+    ],
+    "answer_index": 0,
+    "explanation": "Pada Tahap 7, petugas membantu memberikan username dan password sementara bagi nasabah untuk aktivasi login pertama kali.",
+    "reference": "Bab 3.8 — Tahap 7: Aktivitas Layanan Digital"
+  },
+  {
+    "id": 41,
+    "topic": "Persiapan Penutupan Rekening",
+    "difficulty": "Mudah",
+    "question": "Berapakah jumlah syarat dan ketentuan penutupan rekening yang wajib dijelaskan petugas pada tahap persiapan penutupan?",
+    "options": [
+      "5 syarat dan ketentuan",
+      "6 syarat dan ketentuan",
+      "7 syarat dan ketentuan",
+      "4 syarat dan ketentuan"
+    ],
+    "option_explanations": [
+      "Salah. Lima adalah jumlah dokumen penutupan rekening yang harus disiapkan, bukan jumlah syarat dan ketentuannya.",
+      "Benar. Persiapan penutupan rekening memuat 6 syarat dan ketentuan: prosedur, dokumen, sisa saldo, biaya, konsekuensi, waktu.",
+      "Salah. Tujuh adalah jumlah ketentuan umum pembukaan rekening atau jumlah langkah administrasi dan penyimpanan dokumen.",
+      "Salah. Empat adalah jumlah langkah utama pada proses penutupan rekening, bukan jumlah syarat dan ketentuannya."
+    ],
+    "answer_index": 1,
+    "explanation": "Terdapat 6 syarat dan ketentuan penutupan rekening: prosedur penutupan, dokumen, sisa saldo, biaya-biaya, konsekuensi penutupan, dan waktu proses.",
+    "reference": "Bab 4.1 — Enam Syarat dan Ketentuan Penutupan Rekening"
+  },
+  {
+    "id": 42,
+    "topic": "Persiapan Penutupan Rekening",
+    "difficulty": "Sedang",
+    "question": "Manakah yang BUKAN merupakan bagian dari enam syarat dan ketentuan penutupan rekening?",
+    "options": [
+      "Pengambilan sisa saldo di rekening",
+      "Pemilihan jenis layanan digital baru",
+      "Pembayaran biaya penutupan rekening",
+      "Pemahaman konsekuensi penutupan rekening"
+    ],
+    "option_explanations": [
+      "Salah. Sisa saldo (mengambil sisa saldo di rekening) merupakan butir ketiga syarat dan ketentuan penutupan.",
+      "Benar. Pemilihan layanan digital baru bukan bagian dari enam syarat dan ketentuan persiapan penutupan rekening.",
+      "Salah. Biaya-biaya (membayar biaya penutupan atau biaya lain) merupakan butir keempat syarat dan ketentuan.",
+      "Salah. Konsekuensi penutupan (poin, produk terhubung, dll.) merupakan butir kelima syarat dan ketentuan."
+    ],
+    "answer_index": 1,
+    "explanation": "Enam syarat dan ketentuan penutupan meliputi prosedur penutupan, dokumen, sisa saldo, biaya-biaya, konsekuensi penutupan, dan waktu proses.",
+    "reference": "Bab 4.1 — Enam Syarat dan Ketentuan Penutupan Rekening"
+  },
+  {
+    "id": 43,
+    "topic": "Persiapan Penutupan Rekening",
+    "difficulty": "Sedang",
+    "question": "Pada persiapan penutupan rekening, penjelasan mengenai dampaknya terhadap poin nasabah dan produk terhubung termasuk dalam aspek...",
+    "options": [
+      "Prosedur Penutupan",
+      "Biaya-biaya",
+      "Waktu Proses",
+      "Konsekuensi Penutupan"
+    ],
+    "option_explanations": [
+      "Salah. Prosedur Penutupan berkaitan dengan pemenuhan tata cara penutupan rekening yang ditetapkan oleh bank.",
+      "Salah. Biaya-biaya berkaitan dengan kewajiban membayar biaya penutupan atau biaya administrasi lain yang berlaku.",
+      "Salah. Waktu Proses berkaitan dengan informasi berapa lama proses penutupan rekening berlangsung hingga selesai.",
+      "Benar. Memahami dampak terhadap poin, produk terhubung, dan hal terkait lainnya termasuk aspek Konsekuensi Penutupan."
+    ],
+    "answer_index": 3,
+    "explanation": "Aspek Konsekuensi Penutupan memastikan nasabah memahami dampak penutupan rekening terhadap poin, produk terhubung, dan lainnya.",
+    "reference": "Bab 4.1 — Enam Syarat dan Ketentuan Penutupan Rekening"
+  },
+  {
+    "id": 44,
+    "topic": "Persiapan Penutupan Rekening",
+    "difficulty": "Mudah",
+    "question": "Dokumen yang diperlukan pada tahap persiapan penutupan rekening meliputi lima item berikut, KECUALI...",
+    "options": [
+      "Surat Referensi Bank lain",
+      "Formulir Penutupan dan Surat Pernyataan",
+      "Kartu Identitas nasabah",
+      "Buku Rekening atau Kartu ATM/Debit"
+    ],
+    "option_explanations": [
+      "Benar. Surat Referensi Bank merupakan dokumen pendukung pembukaan rekening badan usaha, bukan penutupan rekening.",
+      "Salah. Formulir Penutupan Rekening dan Surat Pernyataan keduanya termasuk dalam lima dokumen penutupan rekening.",
+      "Salah. Kartu Identitas merupakan dokumen pertama yang wajib disiapkan nasabah saat mengajukan penutupan rekening.",
+      "Salah. Buku Rekening atau Kartu ATM/Debit merupakan dokumen kedua yang diperlukan pada proses penutupan rekening."
+    ],
+    "answer_index": 0,
+    "explanation": "Lima dokumen penutupan rekening adalah Kartu Identitas, Buku Rekening/Kartu ATM/Debit, Formulir Penutupan Rekening, Surat Pernyataan, dan Dokumen Pendukung lain.",
+    "reference": "Bab 4.2 — Dokumen yang Diperlukan"
+  },
+  {
+    "id": 45,
+    "topic": "Persiapan Penutupan Rekening",
+    "difficulty": "Sedang",
+    "question": "Penjelasan syarat dan ketentuan penutupan rekening kepada nasabah serta penyiapan dokumennya masing-masing sesuai dengan...",
+    "options": [
+      "KUK 5.1 dan KUK 5.2",
+      "KUK 4.1 dan KUK 4.2",
+      "KUK 1.2 dan KUK 1.3",
+      "KUK 3.1 dan KUK 3.2"
+    ],
+    "option_explanations": [
+      "Salah. KUK 5.1 dan KUK 5.2 mengatur pengadministrasian dan penyimpanan dokumen hasil pembukaan serta penutupan.",
+      "Salah. KUK 4.1 dan KUK 4.2 mengatur identifikasi penyebab penutupan dan verifikasi identitas pada pelaksanaan penutupan.",
+      "Salah. KUK 1.2 dan KUK 1.3 berlaku untuk tahap persiapan pembukaan rekening, bukan persiapan penutupan rekening.",
+      "Benar. KUK 3.1 mengatur penjelasan syarat dan ketentuan penutupan, sedangkan KUK 3.2 mengatur penyiapan dokumennya."
+    ],
+    "answer_index": 3,
+    "explanation": "Elemen Kompetensi 3 (Menyiapkan penutupan rekening) terdiri atas KUK 3.1 (menjelaskan syarat & ketentuan) dan KUK 3.2 (menyiapkan dokumen).",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 46,
+    "topic": "Persiapan Penutupan Rekening",
+    "difficulty": "Sulit",
+    "question": "Seorang nasabah datang ke cabang ingin menutup tabungan dan sudah membawa KTP serta buku tabungan. Sebelum memproses input penutupan, dua hal utama yang wajib dipastikan petugas pada tahap persiapan adalah...",
+    "options": [
+      "Mengarsipkan buku tabungan di ruang arsip dan menghapus data nasabah di sistem",
+      "Menjelaskan enam syarat ketentuan penutupan dan melengkapi lima dokumen wajib",
+      "Menawarkan produk deposito berjangka dan mencetak ulang kartu debit nasabah",
+      "Meminta otorisasi pejabat berwenang dan langsung mengubah status jadi tutup"
+    ],
+    "option_explanations": [
+      "Salah. Pengarsipan dokumen dilakukan pada tahap administrasi setelah proses penutupan rekening selesai diproses.",
+      "Benar. Tahap persiapan mewajibkan penjelasan 6 syarat/ketentuan (termasuk biaya & konsekuensi) dan kelengkapan 5 dokumen.",
+      "Salah. Menawarkan deposito atau mencetak ulang kartu debit tidak termasuk prosedur wajib persiapan penutupan rekening.",
+      "Salah. Otorisasi pejabat dan perubahan status menjadi closed dilakukan pada tahap proses penutupan, bukan persiapan."
+    ],
+    "answer_index": 1,
+    "explanation": "Persiapan penutupan rekening menuntut petugas menjelaskan 6 syarat dan ketentuan serta memastikan seluruh 5 dokumen penutupan telah lengkap.",
+    "reference": "Bab 4.1 — Enam Syarat dan Ketentuan Penutupan Rekening"
+  },
+  {
+    "id": 47,
+    "topic": "Proses Penutupan Rekening",
+    "difficulty": "Mudah",
+    "question": "Urutan yang benar dari empat langkah utama dalam Proses Penutupan Rekening adalah...",
+    "options": [
+      "Input penutupan, tarik sisa saldo, minta otorisasi pejabat, ubah status rekening",
+      "Input penutupan, minta otorisasi pejabat, ubah status rekening, tarik sisa saldo",
+      "Ubah status rekening, input penutupan, tarik sisa saldo, minta otorisasi pejabat",
+      "Tarik sisa saldo, ubah status rekening, input penutupan, minta otorisasi pejabat"
+    ],
+    "option_explanations": [
+      "Salah. Otorisasi pejabat berwenang (Langkah 2) wajib diperoleh sebelum mengubah status dan menyerahkan sisa saldo.",
+      "Benar. Proses penutupan berurutan dari input penutupan, otorisasi pejabat, ubah status ke closed, lalu penarikan saldo.",
+      "Salah. Status rekening tidak dapat diubah ke closed sebelum data penutupan di-input dan diotorisasi pejabat berwenang.",
+      "Salah. Penarikan sisa saldo merupakan langkah keempat setelah otorisasi disetujui dan status rekening diubah tutup."
+    ],
+    "answer_index": 1,
+    "explanation": "Empat langkah penutupan rekening berurutan: input penutupan, meminta otorisasi pejabat berwenang, mengubah status ke tutup/closed, dan penarikan sisa saldo.",
+    "reference": "Bab 5.1 — Empat Langkah Utama Penutupan Rekening"
+  },
+  {
+    "id": 48,
+    "topic": "Proses Penutupan Rekening",
+    "difficulty": "Sedang",
+    "question": "Pada Langkah 1 Proses Penutupan Rekening (Melakukan Input Penutupan Rekening), terdapat enam sub-langkah. Manakah yang BUKAN termasuk sub-langkah tersebut?",
+    "options": [
+      "Input alasan dan tanggal penutupan",
+      "Pencatatan sisa saldo dan transaksi terakhir",
+      "Mencari rekening yang akan ditutup",
+      "Aktivasi ulang layanan mobile banking"
+    ],
+    "option_explanations": [
+      "Salah. Input alasan penutupan (sub-langkah d) dan tanggal penutupan (sub-langkah e) termasuk dalam Langkah 1.",
+      "Salah. Pencatatan sisa saldo dan transaksi terakhir merupakan sub-langkah keenam dalam Langkah 1 penutupan.",
+      "Salah. Mencari rekening yang akan ditutup adalah sub-langkah kedua setelah petugas mengakses sistem bank.",
+      "Benar. Aktivasi layanan mobile banking adalah tahap akhir pembukaan rekening, bukan sub-langkah input penutupan."
+    ],
+    "answer_index": 3,
+    "explanation": "Enam sub-langkah input penutupan adalah akses sistem, cari rekening, verifikasi informasi nasabah, input alasan penutupan, input tanggal penutupan, dan catat sisa saldo & transaksi terakhir.",
+    "reference": "Bab 5.1 — Empat Langkah Utama Penutupan Rekening"
+  },
+  {
+    "id": 49,
+    "topic": "Proses Penutupan Rekening",
+    "difficulty": "Sedang",
+    "question": "Pada Langkah 3 Proses Penutupan Rekening, perubahan status rekening yang terjadi pada sistem bank adalah...",
+    "options": [
+      "Dari status Aktif menjadi status Tutup (Closed)",
+      "Dari status Tutup menjadi status Menunggu Verifikasi",
+      "Dari status Aktif menjadi status Layanan Digital",
+      "Dari status Aktif menjadi status Rekening Baru"
+    ],
+    "option_explanations": [
+      "Benar. Pada Langkah 3 setelah otorisasi disetujui, status rekening diubah dari Aktif menjadi Tutup (Closed).",
+      "Salah. Status rekening tidak diubah dari Tutup ke Menunggu Verifikasi dalam proses penutupan rekening.",
+      "Salah. Tidak ada status Layanan Digital dalam proses perubahan status penutupan rekening di sistem bank.",
+      "Salah. Rekening yang sedang ditutup diubah menjadi Tutup (Closed), bukan menjadi status Rekening Baru."
+    ],
+    "answer_index": 0,
+    "explanation": "Langkah 3 mengubah status rekening pada sistem bank dari status Aktif menjadi status Tutup/Closed.",
+    "reference": "Bab 5.1 — Empat Langkah Utama Penutupan Rekening"
+  },
+  {
+    "id": 50,
+    "topic": "Proses Penutupan Rekening",
+    "difficulty": "Mudah",
+    "question": "Pada Langkah 4 Proses Penutupan Rekening (Penarikan Sisa Saldo Rekening), bagaimana sisa saldo diserahkan kepada nasabah?",
+    "options": [
+      "Hanya melalui penerbitan bilyet deposito baru",
+      "Secara otomatis dikonversi menjadi poin hadiah",
+      "Secara tunai atau melalui pemindahbukuan",
+      "Hanya dengan ditahan sebagai biaya administrasi"
+    ],
+    "option_explanations": [
+      "Salah. Sisa saldo tidak wajib dijadikan bilyet deposito baru, melainkan diserahkan tunai atau pemindahbukuan.",
+      "Salah. Poin hadiah bukan media penyerahan sisa saldo rekening nasabah yang sedang ditutup.",
+      "Benar. Sisa saldo pada Langkah 4 diserahkan kepada nasabah baik secara tunai maupun melalui pemindahbukuan.",
+      "Salah. Sisa saldo merupakan hak nasabah yang wajib diserahkan setelah memperhitungkan biaya penutupan yang berlaku."
+    ],
+    "answer_index": 2,
+    "explanation": "Pada Langkah 4, sisa saldo rekening diserahkan kepada nasabah secara tunai atau melalui pemindahbukuan.",
+    "reference": "Bab 5.1 — Empat Langkah Utama Penutupan Rekening"
+  },
+  {
+    "id": 51,
+    "topic": "Proses Penutupan Rekening",
+    "difficulty": "Sedang",
+    "question": "Langkah 2 dalam Proses Penutupan Rekening, yaitu meminta otorisasi kepada pejabat berwenang, merupakan pemenuhan dari...",
+    "options": [
+      "KUK 4.4",
+      "KUK 4.2",
+      "KUK 4.1",
+      "KUK 4.3"
+    ],
+    "option_explanations": [
+      "Benar. KUK 4.4 secara spesifik menyatakan bahwa hasil input penutupan dimintakan otorisasi kepada pejabat berwenang.",
+      "Salah. KUK 4.2 berkaitan dengan verifikasi identitas nasabah sesuai data bank pada Langkah 1.",
+      "Salah. KUK 4.1 berkaitan dengan identifikasi penyebab penutupan rekening yang dilakukan pada Langkah 1.",
+      "Salah. KUK 4.3 berkaitan dengan proses input penutupan rekening, perubahan status, dan penarikan sisa saldo."
+    ],
+    "answer_index": 0,
+    "explanation": "Permintaan otorisasi kepada pejabat berwenang pada proses penutupan rekening merujuk langsung pada KUK 4.4.",
+    "reference": "Bab 5.1 — Empat Langkah Utama Penutupan Rekening"
+  },
+  {
+    "id": 52,
+    "topic": "Proses Penutupan Rekening",
+    "difficulty": "Sulit",
+    "question": "Setelah petugas mengakses sistem bank dan menemukan rekening yang akan ditutup pada Langkah 1, urutan sub-langkah berikutnya sebelum meminta otorisasi adalah...",
+    "options": [
+      "Verifikasi informasi nasabah, input alasan, input tanggal, catat sisa saldo dan transaksi terakhir",
+      "Input tanggal penutupan, serahkan sisa saldo tunai, verifikasi nasabah, lalu input alasan penutupan",
+      "Catat sisa saldo, verifikasi informasi nasabah, ubah status ke closed, lalu input tanggal penutupan",
+      "Ubah status ke closed, input alasan penutupan, catat transaksi terakhir, lalu verifikasi informasi"
+    ],
+    "option_explanations": [
+      "Benar. Sub-langkah c sampai f berurutan: verifikasi informasi, input alasan, input tanggal, dan catat sisa saldo/transaksi terakhir.",
+      "Salah. Penyerahan sisa saldo adalah Langkah 4 paling akhir, bukan dilakukan di tengah sub-langkah input data.",
+      "Salah. Pengubahan status ke closed baru dilakukan pada Langkah 3 setelah otorisasi pejabat berwenang disetujui.",
+      "Salah. Status rekening tidak boleh diubah ke closed sebelum verifikasi informasi dan otorisasi pejabat selesai."
+    ],
+    "answer_index": 0,
+    "explanation": "Sub-langkah Langkah 1 adalah akses sistem, cari rekening, verifikasi informasi nasabah, input alasan, input tanggal, dan catat sisa saldo serta transaksi terakhir.",
+    "reference": "Bab 5.1 — Empat Langkah Utama Penutupan Rekening"
+  },
+  {
+    "id": 53,
+    "topic": "Administrasi & Penyimpanan Dokumen",
+    "difficulty": "Mudah",
+    "question": "Dalam piramida administrasi dokumen, dua lapisan fondasi yang menjadi dasar pengelolaan dokumen pembukaan dan penutupan rekening adalah...",
+    "options": [
+      "Otorisasi Pejabat dan Aktivasi Layanan Digital",
+      "Verifikasi Identitas dan Pencetakan Bukti Setoran",
+      "Pemusnahan Dokumen dan Audit Internal Dokumen",
+      "Pengumpulan Dokumen dan Klasifikasi Dokumen"
+    ],
+    "option_explanations": [
+      "Salah. Otorisasi pejabat dan aktivasi layanan digital merupakan tahapan dalam proses pembukaan rekening.",
+      "Salah. Verifikasi identitas dan pencetakan bukti setoran adalah bagian dari proses pembukaan rekening di Bab 3.",
+      "Salah. Pemusnahan dan audit bukan dua lapisan fondasi piramida, melainkan bagian akhir penyimpanan dan administrasi.",
+      "Benar. Piramida administrasi dokumen memiliki dua fondasi: Pengumpulan Dokumen (dasar) dan Klasifikasi Dokumen."
+    ],
+    "answer_index": 3,
+    "explanation": "Dua fondasi administrasi dokumen adalah Pengumpulan Dokumen (lapis dasar) diikuti Klasifikasi Dokumen (lapis berikutnya).",
+    "reference": "Bab 6.1 — Dua Fondasi: Pengumpulan dan Klasifikasi Dokumen"
+  },
+  {
+    "id": 54,
+    "topic": "Administrasi & Penyimpanan Dokumen",
+    "difficulty": "Sedang",
+    "question": "Pada fondasi Klasifikasi Dokumen, pengelompokan dokumen pembukaan dan penutupan rekening dilakukan berdasarkan empat kriteria, yaitu...",
+    "options": [
+      "Jangka waktu deposito, jumlah saldo akhir, lokasi ATM, dan jenis kartu",
+      "Jenis nasabah, jenis produk, jenis transaksi, dan tingkat kerahasiaan",
+      "Usia nasabah, besaran setoran awal, nama cabang, dan nomor telepon",
+      "Nama pejabat otorisasi, warna map arsip, metode login, dan biaya admin"
+    ],
+    "option_explanations": [
+      "Salah. Jangka waktu deposito, lokasi ATM, dan jenis kartu bukan empat dasar klasifikasi dokumen pembukaan/penutupan.",
+      "Benar. Dokumen diklasifikasikan menurut jenis nasabah, jenis produk, jenis transaksi (pembukaan/penutupan), dan tingkat kerahasiaan.",
+      "Salah. Usia nasabah, besaran setoran awal, dan nomor telepon bukan kriteria klasifikasi arsip dokumen dalam modul.",
+      "Salah. Warna map, metode login, dan biaya admin bukan kriteria resmi pengelompokan dokumen pada Bab 6.1."
+    ],
+    "answer_index": 1,
+    "explanation": "Klasifikasi dokumen dilakukan menurut jenis nasabah, jenis produk, jenis transaksi (pembukaan/penutupan), dan tingkat kerahasiaan.",
+    "reference": "Bab 6.1 — Dua Fondasi: Pengumpulan dan Klasifikasi Dokumen"
+  },
+  {
+    "id": 55,
+    "topic": "Administrasi & Penyimpanan Dokumen",
+    "difficulty": "Sedang",
+    "question": "Dalam tujuh langkah Administrasi Dokumen, langkah manakah yang berstatus opsional dalam modul ini?",
+    "options": [
+      "Sistem Manajemen Data Digital",
+      "Keamanan dan Kerahasiaan data",
+      "Dokumentasi Lengkap dokumen",
+      "Pemeriksaan atau Audit dokumen"
+    ],
+    "option_explanations": [
+      "Benar. Langkah ke-3, Sistem Manajemen Data Digital (memindai dan mengunggah ke arsip elektronik), berstatus opsional.",
+      "Salah. Keamanan dan Kerahasiaan merupakan langkah wajib ke-6 untuk membatasi akses hanya kepada petugas berwenang.",
+      "Salah. Dokumentasi Lengkap (checklist kelengkapan) merupakan langkah wajib ke-2 agar tidak ada dokumen tertinggal.",
+      "Salah. Pemeriksaan/Audit merupakan langkah wajib ke-7 agar dokumen siap diperiksa auditor internal, eksternal, atau regulator."
+    ],
+    "answer_index": 0,
+    "explanation": "Pada tujuh langkah administrasi dokumen, Sistem Manajemen Data Digital (langkah ke-3) dicantumkan sebagai langkah opsional.",
+    "reference": "Bab 6.2 — Tujuh Langkah Administrasi Dokumen"
+  },
+  {
+    "id": 56,
+    "topic": "Administrasi & Penyimpanan Dokumen",
+    "difficulty": "Sedang",
+    "question": "Kegiatan memelihara dan memperbarui dokumen nasabah saat terjadi perubahan data atau pengkinian data KYC berkala termasuk dalam langkah administrasi dokumen urutan ke...",
+    "options": [
+      "Urutan ke-5: Pemeliharaan & Pembaharuan Dokumen",
+      "Urutan ke-4: Pencatatan Data dalam Register",
+      "Urutan ke-6: Keamanan & Kerahasiaan Dokumen",
+      "Urutan ke-2: Dokumentasi Lengkap Dokumen"
+    ],
+    "option_explanations": [
+      "Benar. Pemeliharaan & Pembaharuan Dokumen berada di urutan ke-5 untuk memperbarui dokumen saat ada perubahan data.",
+      "Salah. Urutan ke-4 (Pencatatan Data) berfokus pada mencatat dokumen dalam register atau log agar mudah ditelusuri.",
+      "Salah. Urutan ke-6 (Keamanan & Kerahasiaan) berfokus pada pembatasan akses dokumen hanya untuk petugas berwenang.",
+      "Salah. Urutan ke-2 (Dokumentasi Lengkap) berfokus pada memastikan tidak ada dokumen yang tertinggal lewat checklist."
+    ],
+    "answer_index": 0,
+    "explanation": "Langkah ke-5 administrasi dokumen adalah Pemeliharaan & Pembaharuan Dokumen untuk mengkinikan data saat terjadi perubahan.",
+    "reference": "Bab 6.2 — Tujuh Langkah Administrasi Dokumen"
+  },
+  {
+    "id": 57,
+    "topic": "Administrasi & Penyimpanan Dokumen",
+    "difficulty": "Sedang",
+    "question": "Tujuan utama dari langkah ke-4 Administrasi Dokumen (Pencatatan Data) adalah...",
+    "options": [
+      "Memindai seluruh formulir fisik menjadi berkas elektronik berenkripsi",
+      "Memusnahkan dokumen yang telah melewati batas masa simpan resmi",
+      "Membatasi akses ruang arsip hanya kepada auditor eksternal bank",
+      "Mencatat dokumen dalam register atau log agar mudah ditelusuri"
+    ],
+    "option_explanations": [
+      "Salah. Pemindaian dan pengunggahan berkas ke arsip elektronik merupakan bagian dari Sistem Manajemen Data Digital.",
+      "Salah. Pemusnahan dokumen setelah masa retensi termasuk dalam langkah Jangka Waktu Penyimpanan pada Bab 6.3.",
+      "Salah. Pembatasan akses hanya kepada petugas berwenang merupakan makna dari langkah Keamanan & Kerahasiaan.",
+      "Benar. Pencatatan Data dilakukan dengan mencatat dokumen dalam register/log agar keberadaannya mudah ditelusuri."
+    ],
+    "answer_index": 3,
+    "explanation": "Langkah Pencatatan Data memastikan setiap dokumen tercatat dalam register atau log agar mudah ditelusuri kembali.",
+    "reference": "Bab 6.2 — Tujuh Langkah Administrasi Dokumen"
+  },
+  {
+    "id": 58,
+    "topic": "Administrasi & Penyimpanan Dokumen",
+    "difficulty": "Sedang",
+    "question": "Dalam tujuh langkah Penyimpanan Dokumen, langkah ke-2 (Format Penyimpanan Fisik/Digital) secara praktis diwujudkan melalui...",
+    "options": [
+      "Memeriksa kondisi fisik dan kelengkapan arsip secara rutin dan berkala",
+      "Menentukan media simpan berupa lemari tahan api atau repositori digital",
+      "Mengelompokkan dokumen berdasarkan jenis transaksi dan nomor rekening",
+      "Mencatat setiap peminjaman dan pengembalian arsip pada buku pelacakan"
+    ],
+    "option_explanations": [
+      "Salah. Memeriksa kondisi dan kelengkapan arsip secara berkala merupakan langkah ke-7, yaitu Pemeriksaan Rutin.",
+      "Benar. Format Penyimpanan menentukan media simpan fisik (lemari/ruang arsip tahan api) atau repositori digital.",
+      "Salah. Mengelompokkan dokumen berdasarkan kategori, nomor rekening/CIF, atau tanggal adalah langkah ke-1.",
+      "Salah. Mencatat peminjaman dan pengembalian arsip merupakan langkah ke-5, yaitu Pencatatan & Pelacakan."
+    ],
+    "answer_index": 1,
+    "explanation": "Format Penyimpanan (langkah ke-2) menentukan apakah dokumen disimpan pada media fisik (lemari/ruang tahan api) atau repositori digital.",
+    "reference": "Bab 6.3 — Tujuh Langkah Penyimpanan Dokumen"
+  },
+  {
+    "id": 59,
+    "topic": "Administrasi & Penyimpanan Dokumen",
+    "difficulty": "Sulit",
+    "question": "Seorang petugas arsip meminjam berkas pembukaan rekening korporasi untuk keperluan pengecekan internal. Agar keberadaan berkas selalu terlacak, langkah Penyimpanan Dokumen manakah yang sedang diterapkan?",
+    "options": [
+      "Pencatatan & Pelacakan (langkah ke-5)",
+      "Jangka Waktu Penyimpanan (langkah ke-6)",
+      "Pengelompokkan Dokumen (langkah ke-1)",
+      "Kepatuhan terhadap Kebijakan (langkah ke-4)"
+    ],
+    "option_explanations": [
+      "Benar. Pencatatan & Pelacakan (langkah ke-5) mencatat setiap peminjaman dan pengembalian arsip agar selalu terlacak.",
+      "Salah. Jangka Waktu Penyimpanan (langkah ke-6) mengatur penyimpanan sesuai masa retensi dan pemusnahan dengan berita acara.",
+      "Salah. Pengelompokkan Dokumen (langkah ke-1) mengatur penyusunan arsip menurut kategori, nomor rekening/CIF, atau tanggal.",
+      "Salah. Kepatuhan terhadap Kebijakan (langkah ke-4) memastikan penyimpanan mengikuti kebijakan internal dan regulasi."
+    ],
+    "answer_index": 0,
+    "explanation": "Langkah ke-5 penyimpanan dokumen (Pencatatan & Pelacakan) berfungsi mencatat peminjaman/pengembalian arsip agar posisinya selalu terlacak.",
+    "reference": "Bab 6.3 — Tujuh Langkah Penyimpanan Dokumen"
+  },
+  {
+    "id": 60,
+    "topic": "Administrasi & Penyimpanan Dokumen",
+    "difficulty": "Sulit",
+    "question": "Ketika masa retensi suatu berkas rekening telah berakhir sesuai ketentuan pada langkah ke-6 Penyimpanan Dokumen, bagaimana prosedur penyelesaian arsip yang tepat?",
+    "options": [
+      "Dimusnahkan secara resmi disertai dengan pembuatan berita acara",
+      "Diserahkan kembali kepada nasabah tanpa pencatatan pada log arsip",
+      "Dihapus langsung dari register tanpa memerlukan dokumentasi apa pun",
+      "Dipindahkan ke ruangan terbuka tanpa kunci agar mudah diambil"
+    ],
+    "option_explanations": [
+      "Benar. Sesuai langkah ke-6 (Jangka Waktu Penyimpanan), setelah masa retensi berakhir dokumen dimusnahkan dengan berita acara.",
+      "Salah. Dokumen arsip bank tidak diserahkan kembali begitu saja kepada nasabah tanpa mekanisme pemusnahan resmi.",
+      "Salah. Penghapusan tanpa dokumentasi melanggar prosedur karena pemusnahan wajib dilengkapi berita acara resmi.",
+      "Salah. Memindahkan dokumen ke ruangan terbuka tanpa kunci melanggar prinsip keamanan data dan kerahasiaan arsip."
+    ],
+    "answer_index": 0,
+    "explanation": "Dokumen disimpan sesuai masa retensi dan apabila masa simpan berakhir, pemusnahan wajib dilakukan dengan berita acara.",
+    "reference": "Bab 6.3 — Tujuh Langkah Penyimpanan Dokumen"
+  },
+  {
+    "id": 61,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Sedang",
+    "question": "Dalam struktur unit K.64GEB00.001.1, elemen kompetensi manakah yang masing-masing memuat empat Kriteria Unjuk Kerja (KUK)?",
+    "options": [
+      "Menyiapkan penutupan rekening dan mengadministrasikan dokumen",
+      "Menyiapkan pembukaan rekening dan mengadministrasikan dokumen",
+      "Melakukan pembukaan rekening dan melakukan penutupan rekening",
+      "Menyiapkan pembukaan rekening dan menyiapkan penutupan rekening"
+    ],
+    "option_explanations": [
+      "Salah. Elemen 3 dan Elemen 5 masing-masing hanya terdiri atas dua butir KUK, bukan empat butir KUK.",
+      "Salah. Elemen 1 terdiri atas tiga KUK dan Elemen 5 terdiri atas dua KUK, bukan masing-masing empat KUK.",
+      "Benar. Elemen 2 (Melakukan pembukaan) memiliki KUK 2.1–2.4 dan Elemen 4 (Melakukan penutupan) memiliki KUK 4.1–4.4.",
+      "Salah. Elemen 1 memiliki tiga KUK (1.1–1.3), sedangkan Elemen 3 hanya memiliki dua KUK (3.1–3.2)."
+    ],
+    "answer_index": 2,
+    "explanation": "Elemen 2 (Melakukan pembukaan rekening) dan Elemen 4 (Melakukan penutupan rekening) masing-masing memuat empat KUK.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 62,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Sedang",
+    "question": "Seorang petugas memeriksa kelengkapan data formulir nasabah lalu meng-input data tersebut ke sistem sesuai prosedur. Dua KUK yang sedang dilaksanakan adalah...",
+    "options": [
+      "KUK 2.1 dan KUK 2.2",
+      "KUK 1.1 dan KUK 1.2",
+      "KUK 4.2 dan KUK 4.3",
+      "KUK 2.3 dan KUK 2.4"
+    ],
+    "option_explanations": [
+      "Benar. KUK 2.1 memeriksa kelengkapan data nasabah dan KUK 2.2 meng-input data nasabah sesuai prosedur berlaku.",
+      "Salah. KUK 1.1 dan 1.2 berkaitan dengan verifikasi produk dan penjelasan syarat ketentuan pada tahap persiapan.",
+      "Salah. KUK 4.2 dan 4.3 merupakan bagian dari Elemen 4 yang khusus mengatur proses penutupan rekening nasabah.",
+      "Salah. KUK 2.3 dan 2.4 membahas permintaan otorisasi pejabat serta pembuatan dokumen bukti kepemilikan rekening."
+    ],
+    "answer_index": 0,
+    "explanation": "Pemeriksaan kelengkapan data termasuk KUK 2.1, sedangkan peng-input-an data nasabah ke sistem termasuk KUK 2.2.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 63,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Mudah",
+    "question": "Pembuatan dokumen bukti kepemilikan rekening untuk diserahkan kepada nasabah sesuai prosedur tercantum secara khusus dalam...",
+    "options": [
+      "KUK 2.4 pada Elemen Kompetensi 2",
+      "KUK 3.2 pada Elemen Kompetensi 3",
+      "KUK 5.1 pada Elemen Kompetensi 5",
+      "KUK 1.3 pada Elemen Kompetensi 1"
+    ],
+    "option_explanations": [
+      "Benar. KUK 2.4 menyatakan bahwa dokumen bukti kepemilikan rekening dibuat untuk diserahkan kepada nasabah sesuai prosedur.",
+      "Salah. KUK 3.2 mengatur penyiapan dokumen yang dibutuhkan dalam persiapan proses penutupan rekening.",
+      "Salah. KUK 5.1 mengatur pengadministrasian dokumen hasil proses pembukaan dan penutupan rekening.",
+      "Salah. KUK 1.3 mengatur penyiapan dokumen yang diperlukan calon nasabah sebelum proses pembukaan dimulai."
+    ],
+    "answer_index": 0,
+    "explanation": "Pembuatan dokumen bukti kepemilikan rekening untuk diserahkan kepada nasabah merupakan isi dari KUK 2.4.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 64,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Sulit",
+    "question": "Terdapat catatan penyelarasan substansi pada KUK 3.1 di modul mengenai pihak yang diberi penjelasan syarat penutupan rekening, yaitu...",
+    "options": [
+      "Ditujukan kepada auditor internal saat memeriksa arsip dokumen",
+      "Ditujukan kepada nasabah pemilik rekening, bukan calon nasabah",
+      "Ditujukan khusus kepada calon nasabah baru sebelum menyetor dana",
+      "Ditujukan hanya kepada pejabat berwenang saat melakukan otorisasi"
+    ],
+    "option_explanations": [
+      "Salah. Auditor internal bertugas memeriksa kelengkapan dokumen arsip pada tahap administrasi dan penyimpanan.",
+      "Benar. Meski slide menulis calon nasabah, secara substansi penjelasan penutupan ditujukan kepada nasabah pemilik rekening.",
+      "Salah. Calon nasabah baru belum memiliki rekening aktif untuk ditutup sehingga tidak sesuai secara substansi.",
+      "Salah. Pejabat berwenang berperan memberikan review dan otorisasi, bukan pihak penerima penjelasan syarat penutupan."
+    ],
+    "answer_index": 1,
+    "explanation": "Catatan modul menegaskan bahwa secara substansi KUK 3.1 ditujukan kepada nasabah yang sudah memiliki rekening.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 65,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Sulit",
+    "question": "Pada tabel pemetaan tujuh tahap proses pembukaan rekening terhadap KUK, tahap manakah yang TIDAK memiliki pemetaan langsung ke nomor KUK tertentu?",
+    "options": [
+      "Tahap 7: Aktivitas layanan digital",
+      "Tahap 2: Pengumpulan dokumen nasabah",
+      "Tahap 6: Penyerahan bukti kepemilikan",
+      "Tahap 4: Verifikasi dokumen dan formulir"
+    ],
+    "option_explanations": [
+      "Benar. Dalam tabel Bab 3.1, Tahap 7 (Aktivitas layanan digital) tidak dipetakan ke nomor KUK tertentu (bertanda strip).",
+      "Salah. Tahap 2 (Pengumpulan dokumen) dipetakan langsung ke KUK 1.3 mengenai penyiapan dokumen pembukaan.",
+      "Salah. Tahap 6 (Penyerahan dokumen bukti kepemilikan rekening) dipetakan langsung ke KUK 2.4.",
+      "Salah. Tahap 4 (Verifikasi dokumen dan formulir) bersama Tahap 3 dipetakan langsung ke KUK 2.1."
+    ],
+    "answer_index": 0,
+    "explanation": "Tahap 1 hingga Tahap 6 dipetakan langsung ke KUK 1.1–2.4, sedangkan Tahap 7 (Aktivitas layanan digital) bertanda tanpa KUK langsung.",
+    "reference": "Bab 3.1 — Tujuh Tahap Proses Pembukaan Rekening"
+  },
+  {
+    "id": 66,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Sedang",
+    "question": "Keterkaitan antara tiga tahapan persiapan pembukaan rekening dengan Kriteria Unjuk Kerja (KUK) yang tepat adalah...",
+    "options": [
+      "Tahap 1 ke KUK 1.1, Tahap 2 ke KUK 1.2, Tahap 3 ke KUK 1.3",
+      "Tahap 1 ke KUK 1.3, Tahap 2 ke KUK 1.1, Tahap 3 ke KUK 1.2",
+      "Tahap 1 ke KUK 1.2, Tahap 2 ke KUK 1.3, Tahap 3 ke KUK 1.1",
+      "Tahap 1 ke KUK 2.1, Tahap 2 ke KUK 2.2, Tahap 3 ke KUK 2.3"
+    ],
+    "option_explanations": [
+      "Benar. Menentukan jenis rekening terkait KUK 1.1, menjelaskan ketentuan umum KUK 1.2, dan dokumen diperlukan KUK 1.3.",
+      "Salah. KUK 1.3 adalah tahap ketiga mengenai penyiapan dokumen, bukan tahap pertama penentuan jenis rekening.",
+      "Salah. Menentukan jenis rekening mengacu pada KUK 1.1, bukan KUK 1.2 yang menjelaskan syarat dan ketentuan umum.",
+      "Salah. KUK 2.1 sampai 2.3 merupakan bagian Elemen 2 (Melakukan pembukaan), bukan tiga tahap persiapan."
+    ],
+    "answer_index": 0,
+    "explanation": "Tiga tahapan persiapan pada Bab 2.1 selaras berurutan dengan KUK 1.1, KUK 1.2, dan KUK 1.3.",
+    "reference": "Bab 2.1 — Tiga Tahapan Persiapan"
+  },
+  {
+    "id": 67,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Padanan istilah bahasa Inggris yang tepat bagi ketiga jenis produk simpanan Tabungan, Giro, dan Deposito secara berurutan adalah...",
+    "options": [
+      "Time deposit, saving account, dan current account",
+      "Saving account, time deposit, dan current account",
+      "Saving account, current account, dan time deposit",
+      "Current account, time deposit, dan saving account"
+    ],
+    "option_explanations": [
+      "Salah. Time deposit merupakan padanan untuk Deposito berjangka, bukan padanan istilah bagi produk Tabungan.",
+      "Salah. Posisi Giro dan Deposito tertukar; Giro berpadanan dengan current account dan Deposito dengan time deposit.",
+      "Benar. Dalam modul, Tabungan disebut saving account, Giro disebut current account, dan Deposito disebut time deposit.",
+      "Salah. Current account adalah Giro dan time deposit adalah Deposito, sehingga urutannya tidak sesuai Tabungan-Giro-Deposito."
+    ],
+    "answer_index": 2,
+    "explanation": "Tiga produk utama simpanan berpadanan dengan saving account (Tabungan), current account (Giro), dan time deposit (Deposito).",
+    "reference": "Bab 2.2 — Menentukan Jenis Produk dan Critical Point"
+  },
+  {
+    "id": 68,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Seorang calon nasabah menyampaikan tujuannya untuk berinvestasi dalam jangka waktu tertentu. Produk yang paling sesuai ditawarkan petugas beserta salah satu titik kritisnya adalah...",
+    "options": [
+      "Giro dengan titik kritis jenis nasabah perorangan atau badan",
+      "Giro dengan titik kritis penggunaan warkat cek dan bilyet giro",
+      "Deposito dengan titik kritis penarikan sebelum jatuh tempo",
+      "Tabungan dengan titik kritis fitur tambahan layanan nasabah"
+    ],
+    "option_explanations": [
+      "Salah. Giro berfokus pada transaksi usaha perorangan atau badan usaha, bukan tujuan investasi jangka waktu tertentu.",
+      "Salah. Produk Giro diperuntukkan bagi kebutuhan transaksi usaha memakai cek/BG, bukan investasi berjangka waktu tertentu.",
+      "Benar. Nasabah yang bertujuan berinvestasi jangka waktu tertentu tepat ditawarkan Deposito, dengan critical point penarikan sebelum jatuh tempo.",
+      "Salah. Produk Tabungan lebih cocok untuk kebutuhan menabung rutin, bukan penempatan investasi berjangka waktu tertentu."
+    ],
+    "answer_index": 2,
+    "explanation": "Petugas menggali tujuan nasabah (menabung, transaksi usaha, atau investasi jangka waktu tertentu) lalu menawarkan Deposito untuk investasi berjangka.",
+    "reference": "Bab 2.2 — Menentukan Jenis Produk dan Critical Point"
+  },
+  {
+    "id": 69,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Sulit",
+    "question": "Membandingkan tabel critical point ketiga produk simpanan, unsur manakah yang secara spesifik hanya tercantum pada produk Tabungan?",
+    "options": [
+      "KYC dan identifikasi serta fitur tambahan",
+      "Jenis nasabah serta saldo minimum dana",
+      "Penentuan bunga serta setoran minimum",
+      "Setoran awal serta suku bunga dan biaya"
+    ],
+    "option_explanations": [
+      "Benar. Pada tabel Bab 2.2, butir KYC dan identifikasi serta Fitur Tambahan hanya tercantum pada kolom critical point Tabungan.",
+      "Salah. Jenis nasabah dan saldo minimum tercantum secara khusus pada daftar critical point produk Giro.",
+      "Salah. Penentuan bunga dan setoran minimum tercantum sebagai critical point khusus untuk produk Deposito.",
+      "Salah. Setoran awal serta bunga dan biaya juga tercantum dalam daftar critical point untuk produk Giro."
+    ],
+    "answer_index": 0,
+    "explanation": "Tabel critical point menempatkan KYC & identifikasi serta Fitur Tambahan secara khusus di produk Tabungan.",
+    "reference": "Bab 2.2 — Menentukan Jenis Produk dan Critical Point"
+  },
+  {
+    "id": 70,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Dalam daftar tujuh Ketentuan Umum pembukaan rekening, aturan yang melindungi informasi pribadi nasabah selama hubungan rekening berjalan tercantum pada butir...",
+    "options": [
+      "Identitas Resmi Nasabah",
+      "Perlindungan Data Nasabah",
+      "Persetujuan Pengisian Formulir",
+      "Verifikasi Identitas (KYC)"
+    ],
+    "option_explanations": [
+      "Salah. Identitas Nasabah adalah butir pertama Syarat-Syarat Umum yang harus dipenuhi sebelum rekening dibuka.",
+      "Benar. Perlindungan Data Nasabah merupakan butir ketujuh dalam daftar Ketentuan Umum yang wajib dipahami nasabah sejak awal.",
+      "Salah. Persetujuan dan Pengisian Formulir adalah butir keempat dalam Syarat-Syarat Umum, bukan dalam Ketentuan Umum.",
+      "Salah. Verifikasi Identitas (KYC) termasuk kelompok Syarat-Syarat Umum yang harus dipenuhi agar rekening dapat dibuka."
+    ],
+    "answer_index": 1,
+    "explanation": "Perlindungan Data Nasabah merupakan bagian dari tujuh Ketentuan Umum yang berlaku selama hubungan rekening berjalan.",
+    "reference": "Bab 2.4 — Syarat Umum dan Ketentuan Umum"
+  },
+  {
+    "id": 71,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Mengapa aturan mengenai Penutupan Rekening serta Pemblokiran dan Penangguhan Rekening sudah disampaikan pada tahap persiapan pembukaan rekening?",
+    "options": [
+      "Karena keduanya termasuk Ketentuan Umum yang wajib dipahami sejak awal",
+      "Karena rekening nasabah baru selalu otomatis diblokir setelah dibuka",
+      "Karena aturan tersebut hanya berlaku bagi nasabah badan usaha saja",
+      "Karena keduanya merupakan Syarat Umum agar formulir dapat dicetak"
+    ],
+    "option_explanations": [
+      "Benar. Ketentuan Umum adalah aturan main selama hubungan rekening berjalan (termasuk penutupan dan pemblokiran) yang wajib dipahami sejak awal.",
+      "Salah. Rekening yang baru dibuka berstatus aktif setelah diotorisasi, tidak otomatis mengalami pemblokiran.",
+      "Salah. Ketentuan Umum berlaku untuk hubungan rekening nasabah secara umum, tidak terbatas pada badan usaha.",
+      "Salah. Penutupan serta pemblokiran termasuk dalam tujuh Ketentuan Umum, bukan lima Syarat-Syarat Umum."
+    ],
+    "answer_index": 0,
+    "explanation": "Penutupan rekening dan pemblokiran/penangguhan termasuk Ketentuan Umum yang wajib dipahami calon nasabah sejak pembukaan.",
+    "reference": "Bab 2.4 — Syarat Umum dan Ketentuan Umum"
+  },
+  {
+    "id": 72,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Seorang warga negara asing (WNA) datang membawa Paspor dan KITAS yang masih berlaku untuk membuka rekening. Merujuk daftar dokumen WNA, berkas tambahan apakah yang masih diperlukan?",
+    "options": [
+      "Nomor Induk Berusaha (NIB)",
+      "Surat Keputusan Menkumham",
+      "Kartu Keluarga dan pasfoto",
+      "Referensi Institusi Keuangan"
+    ],
+    "option_explanations": [
+      "Salah. Nomor Induk Berusaha (NIB) merupakan salah satu Dokumen Perusahaan untuk calon nasabah Badan Usaha.",
+      "Salah. Surat Keputusan Menteri Hukum dan HAM adalah dokumen pengesahan badan hukum bagi nasabah Badan Usaha.",
+      "Salah. Kartu Keluarga dan pasfoto tercantum dalam persyaratan dokumen bagi Perorangan WNI, bukan Perorangan WNA.",
+      "Benar. Daftar dokumen Perorangan WNA mencakup Paspor, KITAS/KITAP, dan Referensi Institusi Keuangan."
+    ],
+    "answer_index": 3,
+    "explanation": "Dokumen pembukaan rekening untuk Perorangan WNA terdiri atas Paspor, KITAS, KITAP, dan Referensi Institusi Keuangan.",
+    "reference": "Bab 2.6 — Dokumen yang Diperlukan"
+  },
+  {
+    "id": 73,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Kepanjangan yang tepat dari dokumen izin tinggal WNA berupa KITAS dan KITAP adalah...",
+    "options": [
+      "Kartu Identitas Tetap Asing dan Kartu Izin Transaksi Asing",
+      "Kartu Izin Transaksi Sementara dan Kartu Identitas Tinggal Permanen",
+      "Kartu Izin Tinggal Terbatas dan Kartu Izin Tinggal Tetap",
+      "Kartu Izin Tinggal Tahunan dan Kartu Izin Tinggal Sementara"
+    ],
+    "option_explanations": [
+      "Salah. Keduanya bukan singkatan dari identitas tetap asing maupun izin transaksi asing dalam ketentuan keimigrasian.",
+      "Salah. KITAS dan KITAP adalah dokumen izin tinggal di Indonesia, bukan kartu izin transaksi perbankan.",
+      "Benar. KITAS berarti Kartu Izin Tinggal Terbatas dan KITAP berarti Kartu Izin Tinggal Tetap bagi WNA di Indonesia.",
+      "Salah. Singkatan yang baku adalah Terbatas (KITAS) dan Tetap (KITAP), bukan Tahunan dan Sementara."
+    ],
+    "answer_index": 2,
+    "explanation": "KITAS adalah Kartu Izin Tinggal Terbatas dan KITAP adalah Kartu Izin Tinggal Tetap sebagai dokumen izin tinggal WNA.",
+    "reference": "Bab 8 — Glosarium Istilah Teknis"
+  },
+  {
+    "id": 74,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Dalam pembukaan rekening Badan Usaha, seorang manajer datang mewakili direksi untuk mengurus pembukaan rekening. Dokumen Identitas Pengurus manakah yang secara khusus wajib dilengkapi?",
+    "options": [
+      "Formulir Persetujuan Data selain buku tabungan",
+      "Surat Kuasa selain KTP pengurus dan foto",
+      "Surat Referensi Bank selain NIB dan akta",
+      "Kartu Keluarga selain NPWP pribadi dan paspor"
+    ],
+    "option_explanations": [
+      "Salah. Formulir Persetujuan Penggunaan Data Pribadi adalah perangkat formulir khusus bagi nasabah Perorangan.",
+      "Benar. Kategori Identitas Pengurus badan usaha mencakup KTP pengurus, Surat Kuasa (jika ada perwakilan), dan foto.",
+      "Salah. Surat Referensi Bank adalah Dokumen Pendukung, sedangkan NIB dan akta termasuk Dokumen Perusahaan.",
+      "Salah. Kartu Keluarga merupakan syarat WNI perorangan dan paspor untuk WNA, bukan kategori Identitas Pengurus."
+    ],
+    "answer_index": 1,
+    "explanation": "Kategori Identitas Pengurus badan usaha mewajibkan KTP pengurus, Surat Kuasa (jika ada), dan foto.",
+    "reference": "Bab 2.6 — Dokumen yang Diperlukan"
+  },
+  {
+    "id": 75,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Sulit",
+    "question": "Apa perbedaan peran antara Akta Pendirian Perusahaan dan Anggaran Dasar Perusahaan dalam Dokumen Perusahaan nasabah Badan Usaha?",
+    "options": [
+      "Akta Pendirian hanya untuk perorangan WNA; Anggaran Dasar hanya untuk perorangan WNI",
+      "Akta Pendirian diterbitkan oleh bank; Anggaran Dasar diterbitkan oleh pejabat otorisasi",
+      "Akta Pendirian memuat identitas dasar perusahaan; Anggaran Dasar memuat aturan pokok kewenangan",
+      "Akta Pendirian mencatat sumber dana setoran; Anggaran Dasar mencatat riwayat bank lama"
+    ],
+    "option_explanations": [
+      "Salah. Baik Akta Pendirian maupun Anggaran Dasar keduanya merupakan Dokumen Perusahaan bagi nasabah Badan Usaha.",
+      "Salah. Keduanya bukan dokumen yang diterbitkan oleh bank atau pejabat otorisasi, melainkan dokumen legalitas badan usaha.",
+      "Benar. Akta Pendirian (akta notaris) memuat nama, tujuan usaha, modal, dan pengurus; Anggaran Dasar memuat aturan pokok termasuk pihak berwenang mewakili perusahaan.",
+      "Salah. Sumber dana dicatat dalam Surat Pernyataan Asal Usul Dana dan rekam jejak bank dalam Surat Referensi Bank."
+    ],
+    "answer_index": 2,
+    "explanation": "Akta Pendirian memuat data kelahiran perusahaan (nama, modal, pengurus), sedangkan Anggaran Dasar memuat aturan pokok termasuk kewenangan bertindak.",
+    "reference": "Bab 8 — Glosarium Istilah Teknis"
+  },
+  {
+    "id": 76,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Dalam Dokumen Perusahaan bagi Badan Usaha, dokumen yang berfungsi sebagai pengesahan badan hukum perusahaan adalah...",
+    "options": [
+      "Surat Keputusan Menteri Hukum & HAM",
+      "Nomor Induk Berusaha (NIB) resmi",
+      "Surat Pernyataan Asal Usul Dana",
+      "Surat Referensi dari Bank Lain"
+    ],
+    "option_explanations": [
+      "Benar. Tabel Bab 2.6 secara tegas menyebutkan Surat Keputusan Menteri Hukum dan HAM sebagai dokumen pengesahan badan hukum.",
+      "Salah. NIB (Nomor Induk Berusaha) adalah identitas resmi pelaku usaha, bukan surat keputusan pengesahan badan hukum.",
+      "Salah. Surat Pernyataan Asal Usul Dana merupakan Dokumen Pendukung berisi pernyataan tertulis mengenai sumber dana.",
+      "Salah. Surat Referensi Bank merupakan Dokumen Pendukung berupa keterangan rekam jejak perbankan calon nasabah."
+    ],
+    "answer_index": 0,
+    "explanation": "Surat Keputusan Menteri Hukum dan HAM tercantum dalam Dokumen Perusahaan sebagai bukti pengesahan badan hukum.",
+    "reference": "Bab 2.6 — Dokumen yang Diperlukan"
+  },
+  {
+    "id": 77,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Dalam Tahap 2 (Pengumpulan Dokumen), rekening koran (bank statement) dan bukti penghasilan dikelompokkan sebagai...",
+    "options": [
+      "Dokumen Bukti Kepemilikan",
+      "Dokumen Pendukung nasabah",
+      "Dokumen Penutupan Rekening",
+      "Dokumen Identitas nasabah"
+    ],
+    "option_explanations": [
+      "Salah. Dokumen Bukti Kepemilikan (buku tabungan, kartu ATM, bilyet) diserahkan bank kepada nasabah pada Tahap 6.",
+      "Benar. Tahap 2 mengelompokkan rekening koran, NIB, dokumen keuangan, dan bukti penghasilan ke dalam Dokumen Pendukung.",
+      "Salah. Dokumen Penutupan Rekening digunakan saat nasabah mengakhiri rekening pada Bab 4, bukan saat pembukaan.",
+      "Salah. Dokumen Identitas pada Tahap 2 terdiri atas e-KTP, paspor, dan kartu identitas resmi lainnya."
+    ],
+    "answer_index": 1,
+    "explanation": "Tahap 2 memisahkan Dokumen Identitas (e-KTP, paspor) dari Dokumen Pendukung (rekening koran, NIB, dokumen keuangan, bukti penghasilan).",
+    "reference": "Bab 3.2 — Tahap 1 dan 2: Menerima Permohonan dan Pengumpulan Dokumen"
+  },
+  {
+    "id": 78,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Pada Tahap 3 (Pengisian Lengkap Formulir), informasi mengenai nama lengkap, NIK, serta tempat dan tanggal lahir dimasukkan pada kelompok data...",
+    "options": [
+      "Detail Tambahan pembukaan",
+      "Data Pribadi calon nasabah",
+      "Jenis Produk simpanan bank",
+      "Pekerjaan & Sumber Penghasilan"
+    ],
+    "option_explanations": [
+      "Salah. Detail Tambahan memuat tujuan pembukaan rekening, setoran awal, dan keterangan tambahan lainnya.",
+      "Benar. Kelompok pertama, Data Pribadi, memuat nama lengkap, NIK (Nomor Induk Kependudukan), serta tempat dan tanggal lahir.",
+      "Salah. Jenis Produk memuat pilihan kategori seperti Tabungan atau Deposito beserta varian produknya.",
+      "Salah. Pekerjaan & Sumber Penghasilan memuat jenis pekerjaan, nama perusahaan atau usaha, dan sumber penghasilan."
+    ],
+    "answer_index": 1,
+    "explanation": "Nama lengkap, NIK, serta tempat dan tanggal lahir merupakan rincian kelompok pertama, yaitu Data Pribadi.",
+    "reference": "Bab 3.3 — Tahap 3: Pengisian Lengkap Formulir"
+  },
+  {
+    "id": 79,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Jenis pekerjaan, nama perusahaan atau usaha, serta sumber penghasilan pada Tahap 3 (Pengisian Lengkap Formulir) termasuk ke dalam kelompok...",
+    "options": [
+      "Jenis Produk Simpanan Bank",
+      "Detail Tambahan Pembukaan",
+      "Data Pribadi Calon Nasabah",
+      "Pekerjaan & Sumber Penghasilan"
+    ],
+    "option_explanations": [
+      "Salah. Jenis Produk hanya memuat pilihan produk rekening seperti Tabungan, Deposito, dan jenis produknya.",
+      "Salah. Detail Tambahan mencakup tujuan pembukaan rekening, besaran setoran awal, dan keterangan tambahan lain.",
+      "Salah. Data Pribadi hanya mencakup nama lengkap, NIK, serta tempat dan tanggal lahir calon nasabah.",
+      "Benar. Kelompok kedua pada tabel Bab 3.3 adalah Pekerjaan & Sumber Penghasilan dengan rincian jenis pekerjaan, nama usaha, dan sumber penghasilan."
+    ],
+    "answer_index": 3,
+    "explanation": "Rincian jenis pekerjaan, nama perusahaan/usaha, dan sumber penghasilan diisi pada kelompok Pekerjaan & Sumber Penghasilan.",
+    "reference": "Bab 3.3 — Tahap 3: Pengisian Lengkap Formulir"
+  },
+  {
+    "id": 80,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Perangkat formulir yang WAJIB disiapkan khusus untuk pembukaan rekening nasabah Perorangan pada Tahap 3 terdiri atas empat dokumen, KECUALI...",
+    "options": [
+      "Kartu Contoh Tanda Tangan sesuai kewenangan bertindak",
+      "Syarat Umum Pemegang Rekening (SUPR) dan Ketentuan Khusus",
+      "Formulir Persetujuan Penggunaan Data Pribadi Calon Nasabah",
+      "Aplikasi Pembukaan Rekening Dana Perorangan dan contoh tanda tangan"
+    ],
+    "option_explanations": [
+      "Benar. Kartu Contoh Tanda Tangan sesuai kewenangan bertindak merupakan perangkat formulir khusus bagi nasabah Badan Usaha.",
+      "Salah. SUPR serta Ketentuan dan Syarat Khusus Rekening merupakan bagian perangkat formulir nasabah Perorangan.",
+      "Salah. Formulir Persetujuan Penggunaan Data Pribadi Calon Nasabah merupakan butir keempat perangkat formulir Perorangan.",
+      "Salah. Aplikasi Pembukaan Rekening Dana Perorangan (termasuk contoh tanda tangan nasabah) adalah formulir utama Perorangan."
+    ],
+    "answer_index": 0,
+    "explanation": "Perangkat Perorangan meliputi Aplikasi Dana Perorangan, SUPR, Ketentuan Khusus, dan Formulir Persetujuan Penggunaan Data Pribadi.",
+    "reference": "Bab 3.3 — Tahap 3: Pengisian Lengkap Formulir"
+  },
+  {
+    "id": 81,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Apa pengertian dan fungsi dari SUPR dalam perangkat formulir pembukaan rekening Perorangan maupun Badan Usaha?",
+    "options": [
+      "Buku pedoman internal bank berisi fitur dan biaya setiap produk",
+      "Daftar bukti setoran awal melalui transfer, kliring, atau inkaso",
+      "Perjanjian baku mengenai hak dan kewajiban nasabah serta bank",
+      "Surat keterangan dari bank lain mengenai rekam jejak transaksi"
+    ],
+    "option_explanations": [
+      "Salah. Buku pedoman internal bank tentang fitur, syarat, biaya, dan prosedur produk disebut Product Manual.",
+      "Salah. Aplikasi setoran, transfer, kliring, atau inkaso adalah Bukti Setoran Awal yang diserahkan pada Tahap 6.",
+      "Benar. SUPR (Syarat Umum Pemegang Rekening / Syarat-Syarat Umum Pembukaan Rekening) adalah perjanjian baku hak dan kewajiban nasabah dan bank.",
+      "Salah. Surat keterangan dari bank lain mengenai rekam jejak hubungan perbankan adalah Surat Referensi Bank."
+    ],
+    "answer_index": 2,
+    "explanation": "SUPR merupakan perjanjian baku hak dan kewajiban antara nasabah dan bank, baik untuk perorangan maupun badan usaha.",
+    "reference": "Bab 8 — Glosarium Istilah Teknis"
+  },
+  {
+    "id": 82,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Pada Tahap 4 (Verifikasi Dokumen dan Formulir), bagaimana petugas memastikan validitas data pekerjaan dan penghasilan nasabah?",
+    "options": [
+      "Menyerahkan kartu ATM sementara sambil menunggu laporan tahunan",
+      "Memverifikasi alamat, kontak, dan mencocokkan data dengan database",
+      "Mencetak buku tabungan terlebih dahulu lalu meminta persetujuan lisan",
+      "Mengabaikan verifikasi alamat selama e-KTP terlihat masih baru"
+    ],
+    "option_explanations": [
+      "Salah. Kartu ATM tidak boleh diserahkan sebelum proses verifikasi, input sistem, dan otorisasi disetujui.",
+      "Benar. Pada aspek kedua Tahap 4 (Informasi Nasabah), petugas memverifikasi alamat & kontak serta mencocokkan data pekerjaan dan penghasilan dengan database.",
+      "Salah. Pencetakan buku tabungan dilakukan pada Tahap 5 setelah seluruh verifikasi dan otorisasi pejabat selesai.",
+      "Salah. Verifikasi alamat dan kontak tetap wajib dilakukan sebagai bagian dari pemeriksaan Informasi Nasabah."
+    ],
+    "answer_index": 1,
+    "explanation": "Aspek Informasi Nasabah pada Tahap 4 mencakup verifikasi alamat & kontak serta pencocokan data pekerjaan dan penghasilan dengan database.",
+    "reference": "Bab 3.4 — Tahap 4: Verifikasi Dokumen dan Formulir"
+  },
+  {
+    "id": 83,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Pada aspek pertama Tahap 4 (Keaslian Dokumen Identitas), dokumen apa yang diperiksa keaslian dan validitasnya khusus bagi calon nasabah WNA?",
+    "options": [
+      "Nomor Induk Berusaha yang asli",
+      "Paspor asli dan masih valid",
+      "Kartu Keluarga asli dan valid",
+      "Buku tabungan lama yang aktif"
+    ],
+    "option_explanations": [
+      "Salah. Nomor Induk Berusaha (NIB) adalah dokumen legalitas usaha bagi Badan Usaha, bukan identitas pribadi WNA.",
+      "Benar. Aspek Keaslian Dokumen Identitas memeriksa kesesuaian e-KTP, memeriksa paspor (bagi WNA), serta memastikan dokumen asli dan valid.",
+      "Salah. Kartu Keluarga merupakan dokumen persyaratan bagi Perorangan WNI, bukan identitas utama bagi WNA.",
+      "Salah. Buku tabungan lama bukan merupakan dokumen identitas resmi yang diverifikasi pada aspek pertama Tahap 4."
+    ],
+    "answer_index": 1,
+    "explanation": "Pada aspek Keaslian Dokumen Identitas di Tahap 4, petugas memeriksa e-KTP, paspor bagi WNA, serta memastikan keaslian dan validitasnya.",
+    "reference": "Bab 3.4 — Tahap 4: Verifikasi Dokumen dan Formulir"
+  },
+  {
+    "id": 84,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Dua sasaran utama dari pemeriksaan aspek ketiga pada Tahap 4 (Risiko Terkait Pencucian Uang / Kegiatan Ilegal) adalah...",
+    "options": [
+      "Mengelompokkan arsip berdasarkan tanggal dan memusnahkan berkas lama",
+      "Menentukan besaran suku bunga tabungan dan biaya penutupan rekening",
+      "Mendeteksi aktivitas mencurigakan dan memastikan bebas kegiatan ilegal",
+      "Mengaktifkan aplikasi mobile banking dan mencetak password sementara"
+    ],
+    "option_explanations": [
+      "Salah. Pengelompokan arsip dan pemusnahan berkas merupakan bagian dari penyimpanan dokumen pada Bab 6.",
+      "Salah. Suku bunga dan biaya penutupan merupakan ketentuan produk pada Bab 2 dan Bab 4, bukan sasaran verifikasi risiko.",
+      "Benar. Aspek ketiga Tahap 4 bertujuan mendeteksi aktivitas mencurigakan dan memastikan calon nasabah tidak terlibat kegiatan ilegal.",
+      "Salah. Aktivasi mobile banking dan password sementara dilakukan pada Tahap 7 setelah rekening resmi dibuka."
+    ],
+    "answer_index": 2,
+    "explanation": "Pemeriksaan risiko pencucian uang pada Tahap 4 bertujuan mendeteksi aktivitas mencurigakan dan memastikan nasabah tidak terlibat kegiatan ilegal.",
+    "reference": "Bab 3.4 — Tahap 4: Verifikasi Dokumen dan Formulir"
+  },
+  {
+    "id": 85,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Pada langkah ke-1 Tahap 5 (Input Data Nasabah ke Sistem Bank), lima kelompok informasi yang di-input petugas meliputi...",
+    "options": [
+      "Identitas, alasan penutupan, sisa saldo, transaksi terakhir, serta tanggal tutup",
+      "Identitas, alamat, telepon & email, pekerjaan & penghasilan, serta produk",
+      "Nomor arsip, jadwal audit, masa retensi, lokasi brankas, serta berita acara",
+      "Password permanen, nomor PIN kartu, nama pejabat, bilyet, serta nomor antrean"
+    ],
+    "option_explanations": [
+      "Salah. Alasan penutupan, sisa saldo, dan tanggal tutup merupakan data yang di-input pada proses penutupan rekening di Bab 5.",
+      "Benar. Langkah 1 Tahap 5 meng-input data identitas, alamat, nomor telepon & email, data pekerjaan & penghasilan, dan produk rekening.",
+      "Salah. Nomor arsip, jadwal audit, dan masa retensi adalah bagian dari administrasi serta penyimpanan dokumen pada Bab 6.",
+      "Salah. Password permanen dan PIN merupakan kredensial rahasia nasabah yang tidak di-input petugas pada langkah ke-1."
+    ],
+    "answer_index": 1,
+    "explanation": "Input data nasabah pada Tahap 5 mencakup data identitas, alamat, nomor telepon & email, pekerjaan & penghasilan, serta produk rekening.",
+    "reference": "Bab 3.6 — Tahap 5: Mengakses Sistem Bank"
+  },
+  {
+    "id": 86,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Tiga tujuan utama pelaksanaan langkah ke-2 pada Tahap 5 (Validasi Data yang Di-input) sebelum meminta otorisasi adalah...",
+    "options": [
+      "Akurasi data, mencegah kesalahan input, dan kepatuhan prosedur",
+      "Penutupan rekening, perubahan status closed, dan tarik saldo",
+      "Cetak buku tabungan, terbit kartu debit, dan cetak bukti setoran",
+      "Aktivasi mobile banking, ganti password, dan kirim notifikasi"
+    ],
+    "option_explanations": [
+      "Benar. Langkah ke-2 Tahap 5 memvalidasi data yang di-input demi akurasi data, mencegah kesalahan input, dan kepatuhan terhadap prosedur.",
+      "Salah. Penutupan rekening, status closed, dan penarikan saldo merupakan tahapan pada Bab 5, bukan validasi pembukaan.",
+      "Salah. Cetak buku tabungan, terbit kartu debit, dan cetak bukti setoran adalah langkah ke-5 dan ke-6 setelah otorisasi.",
+      "Salah. Aktivasi mobile banking termasuk dalam Tahap 7 (Aktivitas Layanan Digital) setelah dokumen kepemilikan diserahkan."
+    ],
+    "answer_index": 0,
+    "explanation": "Validasi data yang di-input pada Tahap 5 bertujuan menjaga akurasi data, mencegah kesalahan input, dan memastikan kepatuhan prosedur.",
+    "reference": "Bab 3.6 — Tahap 5: Mengakses Sistem Bank"
+  },
+  {
+    "id": 87,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Setelah pejabat berwenang memberikan otorisasi pada Tahap 5, tiga dokumen kepemilikan rekening yang dibuat pada langkah ke-5 meliputi...",
+    "options": [
+      "Cetak daftar audit internal, register log arsip, dan peta lokasi cabang",
+      "Cetak formulir penutupan, surat pernyataan, dan berita acara pemusnahan",
+      "Terbit akta pendirian, surat keputusan pengesahan, dan anggaran dasar",
+      "Cetak buku tabungan, terbit kartu ATM/debit, dan surat informasi rekening"
+    ],
+    "option_explanations": [
+      "Salah. Daftar audit dan register log arsip merupakan bagian administrasi dokumen pada Bab 6, bukan bukti kepemilikan.",
+      "Salah. Formulir penutupan dan surat pernyataan digunakan pada proses penutupan, sedangkan berita acara pada pemusnahan arsip.",
+      "Salah. Akta pendirian, SK pengesahan, dan anggaran dasar merupakan dokumen perusahaan yang dibawa calon nasabah badan usaha.",
+      "Benar. Langkah ke-5 Tahap 5 (Pembuatan dokumen kepemilikan rekening) meliputi cetak buku tabungan, terbit kartu ATM/debit, dan surat informasi rekening."
+    ],
+    "answer_index": 3,
+    "explanation": "Pembuatan dokumen kepemilikan pada langkah ke-5 Tahap 5 mencakup pencetakan buku tabungan, penerbitan kartu ATM/debit, dan surat informasi rekening.",
+    "reference": "Bab 3.6 — Tahap 5: Mengakses Sistem Bank"
+  },
+  {
+    "id": 88,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sulit",
+    "question": "Pada Tahap 5, seorang petugas lupa mencetak bukti setoran awal padahal nasabah sudah melakukan penyetoran. Langkah urutan keberapakah yang terlewat dan apa kaitannya dengan Tahap 6?",
+    "options": [
+      "Langkah ke-1 Tahap 5 terlewat; bukti setoran baru boleh diserahkan saat nasabah menutup rekening",
+      "Langkah ke-2 Tahap 5 terlewat; bukti setoran hanya diserahkan khusus untuk nasabah giro saja",
+      "Langkah ke-6 Tahap 5 terlewat; bukti setoran wajib diserahkan pada Tahap 6 untuk semua produk",
+      "Langkah ke-4 Tahap 5 terlewat; bukti setoran hanya diperlukan jika nasabah mengaktifkan digital"
+    ],
+    "option_explanations": [
+      "Salah. Langkah ke-1 adalah input data nasabah, dan bukti setoran wajib diserahkan saat pembukaan pada Tahap 6.",
+      "Salah. Langkah ke-2 adalah validasi data yang di-input, dan bukti setoran awal berlaku untuk semua produk, bukan hanya giro.",
+      "Benar. Cetak bukti setoran adalah langkah ke-6 pada Tahap 5, dan Bukti Setoran Awal wajib diserahkan pada Tahap 6 untuk semua jenis produk.",
+      "Salah. Langkah ke-4 adalah review dan otorisasi pejabat berwenang, sedangkan bukti setoran tidak bergantung pada layanan digital."
+    ],
+    "answer_index": 2,
+    "explanation": "Cetak bukti setoran merupakan langkah ke-6 di Tahap 5, yang kemudian diserahkan kepada nasabah pada Tahap 6 untuk semua produk.",
+    "reference": "Bab 3.6 — Tahap 5: Mengakses Sistem Bank"
+  },
+  {
+    "id": 89,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Ketika nasabah membuka produk Deposito atau Giro, bentuk bukti kepemilikan apakah yang wajib diserahkan bank pada tahap keenam?",
+    "options": [
+      "Username dan password sementara portal digital",
+      "Formulir persetujuan penggunaan data pribadi",
+      "Buku tabungan fisik dilengkapi kartu ATM/debit",
+      "Bilyet atau sertifikat sesuai jenis produknya"
+    ],
+    "option_explanations": [
+      "Salah. Username dan password sementara merupakan bantuan aktivasi pada Tahap 7 untuk login pertama kali layanan digital.",
+      "Salah. Formulir persetujuan penggunaan data pribadi diisi oleh nasabah perorangan pada Tahap 3, bukan bukti kepemilikan.",
+      "Salah. Buku tabungan dan kartu ATM/debit merupakan dokumen bukti kepemilikan khusus bagi produk Tabungan.",
+      "Benar. Tabel Bab 3.7 menyebutkan dokumen bukti kepemilikan Deposito/Giro berupa Bilyet atau Sertifikat (bilyet deposito, sertifikat deposito, atau bilyet giro)."
+    ],
+    "answer_index": 3,
+    "explanation": "Untuk produk Deposito atau Giro, dokumen bukti kepemilikan yang diserahkan pada Tahap 6 berupa Bilyet atau Sertifikat.",
+    "reference": "Bab 3.7 — Tahap 6: Penyerahan Dokumen Bukti Kepemilikan Rekening"
+  },
+  {
+    "id": 90,
+    "topic": "Proses Pembukaan Rekening",
+    "difficulty": "Sedang",
+    "question": "Pada Tahap 7 (Aktivitas Layanan Digital), perbedaan sasaran antara Livin' by Mandiri dan Kopra by Mandiri yang ditampilkan dalam modul adalah...",
+    "options": [
+      "Livin' hanya untuk produk deposito; Kopra hanya untuk cetak bukti setoran awal",
+      "Livin' untuk portal web badan usaha; Kopra untuk aplikasi ponsel nasabah perorangan",
+      "Livin' khusus untuk penutupan rekening; Kopra khusus untuk pengarsipan fisik cabang",
+      "Livin' untuk mobile banking aplikasi ponsel; Kopra untuk portal web nasabah bisnis"
+    ],
+    "option_explanations": [
+      "Salah. Livin' dan Kopra adalah kanal transaksi digital nasabah secara luas, bukan terbatas pada deposito atau cetak bukti setoran.",
+      "Salah. Perannya terbalik; Livin' merupakan aplikasi mobile banking di ponsel, sedangkan Kopra merupakan portal web untuk nasabah bisnis.",
+      "Salah. Keduanya merupakan kanal layanan perbankan digital pada Tahap 7 pembukaan, bukan untuk penutupan atau arsip fisik.",
+      "Benar. Bab 3.8 menjelaskan Livin' by Mandiri sebagai mobile banking melalui aplikasi ponsel, sedangkan Kopra by Mandiri sebagai portal internet banking nasabah bisnis."
+    ],
+    "answer_index": 3,
+    "explanation": "Modul menampilkan Livin' by Mandiri sebagai layanan mobile banking ponsel dan Kopra by Mandiri sebagai portal internet banking nasabah bisnis.",
+    "reference": "Bab 3.8 — Tahap 7: Aktivitas Layanan Digital"
+  },
+  {
+    "id": 91,
+    "topic": "Persiapan Penutupan Rekening",
+    "difficulty": "Mudah",
+    "question": "Pada tabel enam syarat dan ketentuan penutupan rekening, contoh berkas yang disebutkan dalam aspek 'Dokumen' meliputi...",
+    "options": [
+      "Akta pendirian, NIB, dan anggaran dasar",
+      "Bilyet deposito, surat kuasa, dan pasfoto",
+      "KTP, buku tabungan, dan kartu debit",
+      "Paspor, KITAS, dan referensi keuangan"
+    ],
+    "option_explanations": [
+      "Salah. Akta pendirian, NIB, dan anggaran dasar merupakan Dokumen Perusahaan pada persiapan pembukaan rekening badan usaha.",
+      "Salah. Surat kuasa dan pasfoto merupakan dokumen pembukaan rekening, bukan contoh spesifik pada tabel Bab 4.1.",
+      "Benar. Butir kedua pada tabel Bab 4.1 (Dokumen) mencontohkan dokumen yang disyaratkan berupa KTP, buku tabungan, kartu debit, dan lainnya.",
+      "Salah. Paspor, KITAS, dan referensi institusi keuangan adalah persyaratan dokumen pembukaan rekening bagi perorangan WNA."
+    ],
+    "answer_index": 2,
+    "explanation": "Aspek Dokumen pada Bab 4.1 mencontohkan KTP, buku tabungan, kartu debit, dan kelengkapan terkait lainnya.",
+    "reference": "Bab 4.1 — Enam Syarat dan Ketentuan Penutupan Rekening"
+  },
+  {
+    "id": 92,
+    "topic": "Persiapan Penutupan Rekening",
+    "difficulty": "Mudah",
+    "question": "Aspek keenam dalam enam syarat dan ketentuan penutupan rekening, yakni 'Waktu Proses', bertujuan agar nasabah mengetahui...",
+    "options": [
+      "Batas waktu penukaran password sementara layanan internet banking",
+      "Jadwal pemeriksaan rutin ruang arsip oleh petugas administrasi",
+      "Jangka waktu penyimpanan arsip setelah rekening resmi ditutup",
+      "Berapa lama proses penutupan rekening berlangsung hingga selesai"
+    ],
+    "option_explanations": [
+      "Salah. Aktivasi menggunakan username dan password sementara merupakan bagian dari Tahap 7 pembukaan rekening.",
+      "Salah. Jadwal pemeriksaan rutin arsip adalah langkah ke-7 pada penyimpanan dokumen di Bab 6.3.",
+      "Salah. Jangka waktu penyimpanan arsip merupakan langkah ke-6 pada penyimpanan dokumen di Bab 6.3, bukan Waktu Proses penutupan.",
+      "Benar. Tabel Bab 4.1 menjelaskan Waktu Proses sebagai kejelasan mengenai berapa lama proses penutupan rekening hingga selesai."
+    ],
+    "answer_index": 3,
+    "explanation": "Waktu Proses memastikan nasabah mengetahui estimasi lamanya penyelesaian penutupan rekening hingga tuntas.",
+    "reference": "Bab 4.1 — Enam Syarat dan Ketentuan Penutupan Rekening"
+  },
+  {
+    "id": 93,
+    "topic": "Persiapan Penutupan Rekening",
+    "difficulty": "Sedang",
+    "question": "Seorang nasabah hendak menutup rekening tabungan dan baru menyerahkan Kartu Identitas serta Buku Rekening. Mengacu daftar lima dokumen penutupan, berkas utama apa yang masih harus dilengkapi di cabang?",
+    "options": [
+      "Aplikasi Pembukaan Perorangan, SUPR, dan Formulir Data Pribadi",
+      "Formulir Penutupan, Surat Pernyataan, dan Dokumen Pendukung lain",
+      "Surat Pernyataan Asal Usul Dana, Referensi Bank, dan NIB usaha",
+      "Kartu Contoh Tanda Tangan, Anggaran Dasar, dan SK pengesahan"
+    ],
+    "option_explanations": [
+      "Salah. Aplikasi Pembukaan, SUPR, dan Formulir Data Pribadi merupakan perangkat formulir pada proses pembukaan rekening.",
+      "Benar. Selain Kartu Identitas dan Buku Rekening/Kartu ATM, Bab 4.2 mensyaratkan Formulir Penutupan, Surat Pernyataan, dan Dokumen Pendukung lain.",
+      "Salah. Surat Pernyataan Asal Usul Dana, Surat Referensi Bank, dan NIB adalah dokumen pembukaan rekening Badan Usaha.",
+      "Salah. Kartu Contoh Tanda Tangan, Anggaran Dasar, dan SK pengesahan merupakan dokumen pembukaan bagi Badan Usaha."
+    ],
+    "answer_index": 1,
+    "explanation": "Lima dokumen penutupan terdiri atas Kartu Identitas, Buku Rekening/Kartu ATM, Formulir Penutupan, Surat Pernyataan, dan Dokumen Pendukung lain.",
+    "reference": "Bab 4.2 — Dokumen yang Diperlukan"
+  },
+  {
+    "id": 94,
+    "topic": "Proses Penutupan Rekening",
+    "difficulty": "Mudah",
+    "question": "Dua sub-langkah paling awal yang dikerjakan petugas pada Langkah 1 Proses Penutupan Rekening (Melakukan Input Penutupan Rekening) adalah...",
+    "options": [
+      "Meng-input tanggal penutupan lalu meminta otorisasi pejabat cabang",
+      "Mengakses sistem bank lalu mencari rekening yang akan ditutup",
+      "Mengubah status menjadi closed lalu menyerahkan sisa saldo tunai",
+      "Mencatat transaksi terakhir lalu memusnahkan buku tabungan lama"
+    ],
+    "option_explanations": [
+      "Salah. Peng-input-an tanggal adalah sub-langkah (e), sedangkan otorisasi pejabat adalah Langkah 2 setelah seluruh input selesai.",
+      "Benar. Sub-langkah (a) dan (b) pada Langkah 1 adalah mengakses sistem bank terlebih dahulu, kemudian mencari rekening yang akan ditutup.",
+      "Salah. Pengubahan status menjadi closed dan penyerahan sisa saldo adalah Langkah 3 dan Langkah 4 setelah otorisasi disetujui.",
+      "Salah. Pencatatan transaksi terakhir merupakan sub-langkah terakhir (f) pada Langkah 1 sebelum permintaan otorisasi."
+    ],
+    "answer_index": 1,
+    "explanation": "Langkah 1 penutupan diawali dengan mengakses sistem bank (a) dan mencari rekening yang akan ditutup (b).",
+    "reference": "Bab 5.1 — Empat Langkah Utama Penutupan Rekening"
+  },
+  {
+    "id": 95,
+    "topic": "Proses Penutupan Rekening",
+    "difficulty": "Sulit",
+    "question": "Pada tabel empat langkah utama proses penutupan rekening, langkah manakah yang sekaligus mencakup tiga KUK (KUK 4.1, KUK 4.2, dan KUK 4.3)?",
+    "options": [
+      "Langkah 2: Meminta Otorisasi kepada Pejabat Berwenang",
+      "Langkah 4: Melakukan Penarikan Sisa Saldo Rekening",
+      "Langkah 3: Mengubah Status Rekening menjadi Closed",
+      "Langkah 1: Melakukan Input Penutupan Rekening"
+    ],
+    "option_explanations": [
+      "Salah. Langkah 2 (Meminta Otorisasi kepada Pejabat yang Berwenang) hanya dipetakan pada KUK 4.4.",
+      "Salah. Langkah 4 (Penarikan Sisa Saldo Rekening) hanya dipetakan pada KUK 4.3.",
+      "Salah. Langkah 3 (Mengubah Status Rekening dari Aktif ke Closed) hanya dipetakan pada KUK 4.3.",
+      "Benar. Tabel Bab 5.1 memetakan Langkah 1 (6 sub-langkah input penutupan) pada KUK 4.1, 4.2, dan 4.3 sekaligus."
+    ],
+    "answer_index": 3,
+    "explanation": "Langkah 1 penutupan mencakup identifikasi alasan (KUK 4.1), verifikasi nasabah (KUK 4.2), dan input penutupan (KUK 4.3).",
+    "reference": "Bab 5.1 — Empat Langkah Utama Penutupan Rekening"
+  },
+  {
+    "id": 96,
+    "topic": "Proses Penutupan Rekening",
+    "difficulty": "Sedang",
+    "question": "Dalam tabel empat langkah proses penutupan rekening, Langkah 3 (Mengubah Status Rekening) dan Langkah 4 (Penarikan Sisa Saldo) keduanya merupakan perwujudan dari...",
+    "options": [
+      "KUK 4.3",
+      "KUK 4.4",
+      "KUK 4.1",
+      "KUK 4.2"
+    ],
+    "option_explanations": [
+      "Benar. Pada tabel Bab 5.1, baik Langkah 3 maupun Langkah 4 dipetakan pada KUK 4.3 mengenai pelaksanaan input/proses penutupan rekening.",
+      "Salah. KUK 4.4 hanya dipetakan pada Langkah 2 mengenai permintaan otorisasi kepada pejabat yang berwenang.",
+      "Salah. KUK 4.1 hanya berkaitan dengan identifikasi penyebab penutupan rekening pada Langkah 1.",
+      "Salah. KUK 4.2 hanya berkaitan dengan verifikasi identitas nasabah sesuai data bank pada Langkah 1."
+    ],
+    "answer_index": 0,
+    "explanation": "Langkah 3 (ubah status ke closed) dan Langkah 4 (penarikan sisa saldo) sama-sama terkait dengan KUK 4.3.",
+    "reference": "Bab 5.1 — Empat Langkah Utama Penutupan Rekening"
+  },
+  {
+    "id": 97,
+    "topic": "Proses Penutupan Rekening",
+    "difficulty": "Sulit",
+    "question": "Seorang petugas langsung menyerahkan sisa saldo secara tunai kepada nasabah tepat setelah selesai meng-input alasan dan tanggal penutupan, tanpa meminta review pejabat. Pelanggaran prosedur apakah yang terjadi?",
+    "options": [
+      "Melewatkan Tahap 6 (penyerahan bukti setoran awal) dan Tahap 7 (aktivasi digital)",
+      "Melewatkan Langkah 4 (penarikan sisa saldo) dan sub-langkah cari rekening",
+      "Melewatkan klasifikasi dokumen dan pemusnahan arsip dengan berita acara",
+      "Melewatkan Langkah 2 (otorisasi pejabat) dan Langkah 3 (ubah status ke closed)"
+    ],
+    "option_explanations": [
+      "Salah. Tahap 6 dan Tahap 7 adalah bagian dari proses pembukaan rekening di Bab 3, bukan proses penutupan rekening.",
+      "Salah. Petugas justru mendahulukan Langkah 4 secara tidak sah sebelum otorisasi pejabat dan perubahan status selesai.",
+      "Salah. Klasifikasi dokumen dan pemusnahan arsip dilakukan pada tahap administrasi dan penyimpanan pascapenutupan.",
+      "Benar. Setelah Langkah 1 selesai, petugas wajib melalui Langkah 2 (meminta otorisasi pejabat berwenang) dan Langkah 3 (mengubah status ke Closed) sebelum menyerahkan saldo."
+    ],
+    "answer_index": 3,
+    "explanation": "Penarikan sisa saldo (Langkah 4) hanya sah dilakukan setelah otorisasi pejabat (Langkah 2) dan pengubahan status rekening menjadi Closed (Langkah 3).",
+    "reference": "Bab 5.1 — Empat Langkah Utama Penutupan Rekening"
+  },
+  {
+    "id": 98,
+    "topic": "Proses Penutupan Rekening",
+    "difficulty": "Sedang",
+    "question": "Sub-langkah keenam (terakhir) yang dilakukan petugas pada Langkah 1 Proses Penutupan Rekening sebelum meminta otorisasi pejabat adalah...",
+    "options": [
+      "Melakukan penyerahan uang tunai langsung ke nasabah",
+      "Melakukan pencatatan sisa saldo & transaksi terakhir",
+      "Melakukan pengubahan status rekening menjadi tertutup",
+      "Melakukan pemindaian berkas ke arsip digital cabang"
+    ],
+    "option_explanations": [
+      "Salah. Penyerahan sisa saldo kepada nasabah merupakan Langkah 4 paling akhir dalam proses penutupan rekening.",
+      "Benar. Sub-langkah (f) pada Langkah 1 adalah melakukan pencatatan sisa saldo dan transaksi terakhir nasabah sebelum meminta otorisasi.",
+      "Salah. Pengubahan status dari Aktif menjadi Closed merupakan Langkah 3 yang dilakukan setelah otorisasi disetujui.",
+      "Salah. Pemindaian berkas ke arsip digital merupakan langkah opsional pada administrasi dokumen di Bab 6.2."
+    ],
+    "answer_index": 1,
+    "explanation": "Sub-langkah terakhir pada Langkah 1 (sub-langkah f) adalah mencatat sisa saldo dan transaksi terakhir.",
+    "reference": "Bab 5.1 — Empat Langkah Utama Penutupan Rekening"
+  },
+  {
+    "id": 99,
+    "topic": "Persiapan Penutupan Rekening",
+    "difficulty": "Sedang",
+    "question": "Manakah pasangan kegiatan berikut yang membedakan secara tepat antara fase Persiapan Penutupan (Bab 4) dan fase Proses Penutupan (Bab 5)?",
+    "options": [
+      "Bab 4 melakukan pemusnahan berkas lama; Bab 5 melakukan pengelompokan dokumen berdasarkan nomor rekening",
+      "Bab 4 meminta otorisasi pejabat berwenang; Bab 5 menyerahkan buku tabungan baru dan mengaktifkan mobile banking",
+      "Bab 4 mengubah status rekening ke closed; Bab 5 menjelaskan biaya penutupan dan mengumpulkan kartu identitas",
+      "Bab 4 menjelaskan enam syarat & menyiapkan lima dokumen; Bab 5 meng-input, otorisasi, ubah status, dan serah saldo"
+    ],
+    "option_explanations": [
+      "Salah. Pemusnahan berkas dan pengelompokan arsip keduanya merupakan bagian dari penyimpanan dokumen pada Bab 6.",
+      "Salah. Otorisasi penutupan berada di Bab 5, sedangkan penyerahan buku tabungan dan aktivasi digital adalah proses pembukaan.",
+      "Salah. Urutannya terbalik; penjelasan biaya dan dokumen berada di Bab 4, sedangkan perubahan status ke closed berada di Bab 5.",
+      "Benar. Bab 4 berfokus pada penjelasan 6 syarat/ketentuan dan penyiapan 5 dokumen, sedangkan Bab 5 berfokus pada 4 langkah eksekusi penutupan di sistem."
+    ],
+    "answer_index": 3,
+    "explanation": "Persiapan penutupan (Bab 4) menyiapkan pemahaman syarat dan dokumen, sedangkan proses penutupan (Bab 5) mengeksekusi penutupan di sistem hingga serah saldo.",
+    "reference": "Bab 4.1 — Enam Syarat dan Ketentuan Penutupan Rekening"
+  },
+  {
+    "id": 100,
+    "topic": "Administrasi & Penyimpanan Dokumen",
+    "difficulty": "Mudah",
+    "question": "Dalam piramida administrasi dokumen, manakah urutan lapisan yang benar dari lapis paling dasar menuju lapis berikutnya?",
+    "options": [
+      "Pemeriksaan Audit di lapis dasar, diikuti Pemusnahan Dokumen",
+      "Keamanan Data di lapis dasar, diikuti Sistem Manajemen Digital",
+      "Klasifikasi Dokumen di lapis dasar, diikuti Pengumpulan Dokumen",
+      "Pengumpulan Dokumen di lapis dasar, diikuti Klasifikasi Dokumen"
+    ],
+    "option_explanations": [
+      "Salah. Pemeriksaan audit dan pemusnahan merupakan tahap akhir, bukan dua lapis fondasi piramida administrasi.",
+      "Salah. Keamanan data dan sistem digital termasuk langkah operasional pada Bab 6.2 dan 6.3, bukan dua fondasi piramida.",
+      "Salah. Dokumen harus dikumpulkan lengkap terlebih dahulu sebagai lapis dasar sebelum dapat diklasifikasikan.",
+      "Benar. Bab 6.1 menggambarkan Pengumpulan Dokumen sebagai lapis dasar piramida, lalu Klasifikasi Dokumen pada lapis berikutnya."
+    ],
+    "answer_index": 3,
+    "explanation": "Piramida administrasi dokumen berdiri di atas dua lapis fondasi: Pengumpulan Dokumen (dasar) dan Klasifikasi Dokumen (berikutnya).",
+    "reference": "Bab 6.1 — Dua Fondasi: Pengumpulan dan Klasifikasi Dokumen"
+  },
+  {
+    "id": 101,
+    "topic": "Administrasi & Penyimpanan Dokumen",
+    "difficulty": "Sedang",
+    "question": "Contoh berkas yang dihimpun pada langkah ke-1 Administrasi Dokumen (Pengumpulan Dokumen) terdiri atas...",
+    "options": [
+      "Username sementara, password digital, notifikasi aplikasi, dan struk belanja",
+      "Buku tabungan nasabah, kartu ATM fisik, kode PIN, dan bilyet asli",
+      "Formulir, fotokopi identitas, spesimen tanda tangan, dan bukti setoran",
+      "Berita acara pemusnahan, peta lokasi ATM, brosur produk, dan jadwal libur"
+    ],
+    "option_explanations": [
+      "Salah. Username dan password sementara digunakan untuk aktivasi layanan digital nasabah, bukan berkas yang dikumpulkan di arsip.",
+      "Salah. Buku tabungan, kartu ATM, dan bilyet asli diserahkan kepada nasabah pada Tahap 6, bukan dihimpun sebagai arsip cabang.",
+      "Benar. Tabel Bab 6.2 merinci Pengumpulan Dokumen meliputi formulir, fotokopi identitas, spesimen tanda tangan, dan bukti setoran.",
+      "Salah. Brosur produk dan peta lokasi ATM bukan berkas transaksi nasabah yang dihimpun dalam administrasi dokumen rekening."
+    ],
+    "answer_index": 2,
+    "explanation": "Langkah ke-1 administrasi menghimpun formulir, fotokopi identitas, spesimen tanda tangan, dan bukti setoran.",
+    "reference": "Bab 6.2 — Tujuh Langkah Administrasi Dokumen"
+  },
+  {
+    "id": 102,
+    "topic": "Administrasi & Penyimpanan Dokumen",
+    "difficulty": "Mudah",
+    "question": "Cara praktis memastikan seluruh berkas pembukaan atau penutupan terkumpul lengkap tanpa ada yang tertinggal pada langkah ke-2 Administrasi Dokumen adalah menggunakan...",
+    "options": [
+      "Persetujuan manual pejabat",
+      "Berita acara pemusnahan arsip",
+      "Checklist kelengkapan dokumen",
+      "Username dan password sementara"
+    ],
+    "option_explanations": [
+      "Salah. Persetujuan manual merupakan metode otorisasi pejabat pada Tahap 5 mengakses sistem bank.",
+      "Salah. Berita acara pemusnahan dibuat pada langkah ke-6 penyimpanan ketika masa retensi arsip telah berakhir.",
+      "Benar. Tabel Bab 6.2 menyatakan langkah ke-2 (Dokumentasi Lengkap) dijalankan dengan checklist kelengkapan agar tidak ada dokumen tertinggal.",
+      "Salah. Username dan password sementara dipakai pada Tahap 7 untuk membantu aktivasi layanan digital nasabah."
+    ],
+    "answer_index": 2,
+    "explanation": "Langkah Dokumentasi Lengkap menggunakan checklist kelengkapan untuk memastikan seluruh berkas telah terhimpun tanpa ada yang tertinggal.",
+    "reference": "Bab 6.2 — Tujuh Langkah Administrasi Dokumen"
+  },
+  {
+    "id": 103,
+    "topic": "Administrasi & Penyimpanan Dokumen",
+    "difficulty": "Sedang",
+    "question": "Pada langkah ke-6 (Keamanan & Kerahasiaan) dan langkah ke-7 (Pemeriksaan/Audit) Administrasi Dokumen, dua praktik yang wajib dijalankan petugas adalah...",
+    "options": [
+      "Membuka akses arsip bagi seluruh nasabah dan menyerahkan berkas asli ke kantor notaris",
+      "Memindai berkas ke ponsel pribadi petugas dan menghapus register log setiap akhir bulan",
+      "Menyimpan dokumen tanpa klasifikasi dan memusnahkan seluruh berkas setelah satu minggu",
+      "Membatasi akses bagi petugas berwenang dan menyiapkan dokumen untuk auditor serta regulator"
+    ],
+    "option_explanations": [
+      "Salah. Akses dokumen rekening wajib dibatasi secara ketat hanya untuk petugas berwenang, tidak boleh terbuka bagi semua pihak.",
+      "Salah. Memindai ke ponsel pribadi dan menghapus register melanggar keamanan, kerahasiaan, dan kesiapan penelusuran audit.",
+      "Salah. Dokumen wajib diklasifikasi, disimpan sesuai masa retensi, dan dijaga kelengkapannya agar selalu siap diaudit.",
+      "Benar. Langkah ke-6 membatasi akses hanya bagi petugas berwenang, sedangkan langkah ke-7 memastikan dokumen siap diperiksa auditor internal, eksternal, maupun regulator."
+    ],
+    "answer_index": 3,
+    "explanation": "Langkah ke-6 membatasi akses dokumen bagi petugas berwenang dan langkah ke-7 memastikan kesiapan pemeriksaan oleh auditor internal, eksternal, serta regulator.",
+    "reference": "Bab 6.2 — Tujuh Langkah Administrasi Dokumen"
+  },
+  {
+    "id": 104,
+    "topic": "Administrasi & Penyimpanan Dokumen",
+    "difficulty": "Sulit",
+    "question": "Urutan yang tepat dari tiga langkah terakhir (langkah ke-5, ke-6, dan ke-7) pada Tujuh Langkah Administrasi Dokumen adalah...",
+    "options": [
+      "Keamanan & Kerahasiaan, Pemeliharaan & Pembaharuan, lalu Pencatatan Data",
+      "Pemeliharaan & Pembaharuan, Keamanan & Kerahasiaan, lalu Pemeriksaan/Audit",
+      "Pencatatan Data, Sistem Manajemen Digital, lalu Dokumentasi Lengkap",
+      "Pemeriksaan/Audit, Keamanan & Kerahasiaan, lalu Pengumpulan Dokumen"
+    ],
+    "option_explanations": [
+      "Salah. Pencatatan Data berada di urutan ke-4, mendahului Pemeliharaan & Pembaharuan (5) dan Keamanan & Kerahasiaan (6).",
+      "Benar. Urutan langkah 5–7 administrasi dokumen adalah Pemeliharaan & Pembaharuan Dokumen, Keamanan & Kerahasiaan, dan Pemeriksaan/Audit.",
+      "Salah. Dokumentasi Lengkap (2), Sistem Manajemen Digital (3), dan Pencatatan Data (4) adalah langkah awal hingga tengah.",
+      "Salah. Pengumpulan Dokumen adalah langkah pertama (1), sedangkan Pemeriksaan/Audit merupakan langkah penutup (7)."
+    ],
+    "answer_index": 1,
+    "explanation": "Tiga langkah akhir administrasi dokumen berurutan: Pemeliharaan & Pembaharuan (5), Keamanan & Kerahasiaan (6), dan Pemeriksaan/Audit (7).",
+    "reference": "Bab 6.2 — Tujuh Langkah Administrasi Dokumen"
+  },
+  {
+    "id": 105,
+    "topic": "Administrasi & Penyimpanan Dokumen",
+    "difficulty": "Sedang",
+    "question": "Pada langkah ke-1 Penyimpanan Dokumen (Pengelompokkan Dokumen), tiga dasar penyusunan arsip yang digunakan bank adalah...",
+    "options": [
+      "Berdasarkan suku bunga, lama antrean, atau metode login",
+      "Berdasarkan usia nasabah, besaran gaji, atau alamat kantor",
+      "Berdasarkan jumlah saldo, warna kartu ATM, atau nama cabang",
+      "Berdasarkan kategori, nomor rekening/CIF, atau tanggal"
+    ],
+    "option_explanations": [
+      "Salah. Suku bunga, lama antrean, dan metode login tidak dipakai sebagai dasar pengelompokan berkas di ruang arsip.",
+      "Salah. Usia nasabah, besaran gaji, dan alamat kantor bukan merupakan dasar pengelompokan arsip pada langkah ke-1 penyimpanan.",
+      "Salah. Jumlah saldo, warna kartu ATM, dan nama cabang bukan kriteria pengelompokan arsip penyimpanan dokumen.",
+      "Benar. Tabel Bab 6.3 menjelaskan Pengelompokkan Dokumen dilakukan berdasarkan kategori, nomor rekening/CIF, atau tanggal."
+    ],
+    "answer_index": 3,
+    "explanation": "Pengelompokkan dokumen pada langkah ke-1 penyimpanan disusun menurut kategori, nomor rekening/CIF, atau tanggal.",
+    "reference": "Bab 6.3 — Tujuh Langkah Penyimpanan Dokumen"
+  },
+  {
+    "id": 106,
+    "topic": "Administrasi & Penyimpanan Dokumen",
+    "difficulty": "Sedang",
+    "question": "Bentuk pengendalian konkret yang diterapkan pada langkah ke-3 Penyimpanan Dokumen (Keamanan Data) untuk melindungi arsip dari kehilangan, kerusakan, dan akses tanpa izin adalah...",
+    "options": [
+      "Penggunaan berita acara, bukti setoran, serta username sementara",
+      "Penggunaan checklist formulir, surat kuasa, serta buku tabungan",
+      "Penggunaan kunci fisik, enkripsi, serta pengaturan hak akses",
+      "Penggunaan kartu contoh tanda tangan, pasfoto, serta kartu keluarga"
+    ],
+    "option_explanations": [
+      "Salah. Berita acara dipakai saat pemusnahan berkas, sedangkan username sementara dipakai pada aktivasi layanan digital.",
+      "Salah. Checklist formulir termasuk Dokumentasi Lengkap, sedangkan surat kuasa dan buku tabungan bukan kontrol keamanan arsip.",
+      "Benar. Tabel Bab 6.3 secara eksplisit mencantumkan kunci, enkripsi, dan hak akses sebagai wujud langkah Keamanan Data.",
+      "Salah. Spesimen tanda tangan, pasfoto, dan kartu keluarga merupakan berkas persyaratan pembukaan rekening nasabah."
+    ],
+    "answer_index": 2,
+    "explanation": "Keamanan Data pada penyimpanan dokumen diwujudkan melalui penguncian fisik, enkripsi, dan pembatasan hak akses.",
+    "reference": "Bab 6.3 — Tujuh Langkah Penyimpanan Dokumen"
+  },
+  {
+    "id": 107,
+    "topic": "Administrasi & Penyimpanan Dokumen",
+    "difficulty": "Mudah",
+    "question": "Langkah ketujuh (terakhir) dalam Tujuh Langkah Penyimpanan Dokumen berupa 'Pemeriksaan Rutin' memiliki makna praktis untuk...",
+    "options": [
+      "Mengikuti kebijakan internal bank dan regulasi masa retensi",
+      "Memeriksa kondisi dan kelengkapan arsip secara berkala",
+      "Menentukan media simpan fisik tahan api atau repositori digital",
+      "Mencatat peminjaman dan pengembalian berkas dari lemari arsip"
+    ],
+    "option_explanations": [
+      "Salah. Mengikuti kebijakan internal dan regulasi retensi merupakan makna praktis dari langkah ke-4 (Kepatuhan terhadap Kebijakan).",
+      "Benar. Tabel Bab 6.3 merinci Pemeriksaan Rutin sebagai kegiatan memeriksa kondisi dan kelengkapan arsip secara berkala.",
+      "Salah. Menentukan media simpan fisik atau repositori digital merupakan makna praktis dari langkah ke-2 (Format Penyimpanan).",
+      "Salah. Mencatat peminjaman dan pengembalian arsip merupakan makna praktis dari langkah ke-5 (Pencatatan & Pelacakan)."
+    ],
+    "answer_index": 1,
+    "explanation": "Pemeriksaan Rutin (langkah ke-7 penyimpanan) bertujuan memastikan kondisi fisik/digital dan kelengkapan arsip tetap terjaga secara berkala.",
+    "reference": "Bab 6.3 — Tujuh Langkah Penyimpanan Dokumen"
+  },
+  {
+    "id": 108,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Dalam terminologi perbankan pada modul ini, dokumen internal bank yang menjadi pedoman resmi mengenai fitur, syarat, biaya, dan prosedur setiap produk disebut...",
+    "options": [
+      "Customer Information File",
+      "Surat Referensi Bank",
+      "Critical Point",
+      "Product Manual"
+    ],
+    "option_explanations": [
+      "Salah. Customer Information File (CIF) adalah data induk nasabah di sistem bank yang menghubungkan seluruh rekening milik satu nasabah.",
+      "Salah. Surat Referensi Bank adalah surat keterangan dari bank lain mengenai rekam jejak hubungan perbankan calon nasabah.",
+      "Salah. Critical Point adalah poin penting suatu produk yang wajib dijelaskan petugas agar calon nasabah tidak salah paham.",
+      "Benar. Glosarium modul mendefinisikan Product Manual sebagai buku pedoman internal bank tentang fitur, syarat, biaya, dan prosedur setiap produk."
+    ],
+    "answer_index": 3,
+    "explanation": "Product Manual merupakan buku pedoman internal bank yang memuat fitur, syarat, biaya, dan prosedur setiap produk rekening.",
+    "reference": "Bab 8 — Glosarium Istilah Teknis"
+  },
+  {
+    "id": 109,
+    "topic": "Administrasi & Penyimpanan Dokumen",
+    "difficulty": "Sedang",
+    "question": "Pada pengelompokan arsip dan sistem perbankan, apa fungsi utama dari CIF (Customer Information File)?",
+    "options": [
+      "Data induk nasabah yang menghubungkan seluruh rekening milik satu nasabah",
+      "Surat perintah tertulis untuk memindahbukukan dana dari rekening giro",
+      "Batas saldo terendah yang wajib tetap mengendap di rekening nasabah",
+      "Dokumen perjanjian baku mengenai hak dan kewajiban pemegang rekening"
+    ],
+    "option_explanations": [
+      "Benar. Glosarium mendefinisikan CIF sebagai data induk nasabah di sistem bank yang menghubungkan seluruh rekening milik satu nasabah.",
+      "Salah. Surat perintah pemindahbukuan dana dari rekening giro ke rekening penerima merupakan pengertian Bilyet Giro.",
+      "Salah. Batas saldo terendah yang harus tetap mengendap pada rekening merupakan pengertian Saldo Minimum.",
+      "Salah. Perjanjian baku mengenai hak dan kewajiban nasabah dan bank merupakan pengertian dari SUPR."
+    ],
+    "answer_index": 0,
+    "explanation": "CIF (Customer Information File) adalah data induk nasabah di sistem bank yang menyatukan seluruh rekening milik satu nasabah.",
+    "reference": "Bab 8 — Glosarium Istilah Teknis"
+  },
+  {
+    "id": 110,
+    "topic": "Persiapan Pembukaan Rekening",
+    "difficulty": "Mudah",
+    "question": "Perbedaan fungsi antara Surat Pernyataan Asal Usul Dana dan Surat Referensi Bank bagi calon nasabah Badan Usaha adalah...",
+    "options": [
+      "Asal Usul Dana menerangkan sumber dana setoran; Referensi Bank menerangkan rekam jejak perbankan",
+      "Asal Usul Dana memuat susunan pengurus PT; Referensi Bank memuat batas saldo minimum",
+      "Asal Usul Dana dipakai saat penutupan rekening; Referensi Bank dipakai saat aktivasi digital",
+      "Asal Usul Dana diterbitkan notaris; Referensi Bank diterbitkan pejabat otorisasi cabang"
+    ],
+    "option_explanations": [
+      "Benar. Surat Pernyataan Asal Usul Dana menyatakan sumber dana yang disetorkan, sedangkan Surat Referensi Bank berisi keterangan bank lain tentang rekam jejak perbankan.",
+      "Salah. Susunan pengurus perusahaan termuat dalam Akta Pendirian/Perubahan, sedangkan saldo minimum termuat dalam ketentuan produk.",
+      "Salah. Keduanya merupakan Dokumen Pendukung pada persiapan pembukaan rekening Badan Usaha, bukan penutupan atau aktivasi digital.",
+      "Salah. Surat Pernyataan Asal Usul Dana dibuat tertulis oleh nasabah, bukan notaris, dan Referensi Bank diterbitkan oleh bank lain."
+    ],
+    "answer_index": 0,
+    "explanation": "Surat Pernyataan Asal Usul Dana menjelaskan sumber dana setoran, sementara Surat Referensi Bank menerangkan rekam jejak hubungan perbankan di bank lain.",
+    "reference": "Bab 8 — Glosarium Istilah Teknis"
+  }
+]

@@ -1,0 +1,2312 @@
+[
+  {
+    "id": 1,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Mudah",
+    "question": "Kode unit kompetensi SKKNI untuk modul General Banking 'Memproses Valuta Asing' yang mencakup dua elemen kompetensi dan enam KUK adalah ...",
+    "options": [
+      "K.64GEB00.003.2 dengan fokus kurs dan transaksi valas",
+      "K.64GEB00.002.2 dengan fokus transaksi tunai dan non-tunai",
+      "K.64GEB00.007.1 dengan fokus edukasi keuangan nasabah",
+      "K.64GEB00.001.1 dengan fokus pembukaan rekening nasabah"
+    ],
+    "option_explanations": [
+      "Benar. Kode unit kompetensi resmi untuk Memproses Valuta Asing pada modul ini adalah K.64GEB00.003.2.",
+      "Salah. K.64GEB00.002.2 adalah kode unit transaksi keuangan tunai dan non-tunai, bukan Memproses Valuta Asing.",
+      "Salah. K.64GEB00.007.1 bukan kode unit Memproses Valuta Asing melainkan kode unit kompetensi lain.",
+      "Salah. K.64GEB00.001.1 bukan kode unit Memproses Valuta Asing melainkan kode unit kompetensi lain."
+    ],
+    "answer_index": 0,
+    "explanation": "Unit kompetensi Memproses Valuta Asing memiliki kode K.64GEB00.003.2 yang terdiri atas 2 elemen kompetensi dan 6 Kriteria Unjuk Kerja (KUK).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 2,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Mudah",
+    "question": "Elemen Kompetensi 1 pada unit kompetensi Memproses Valuta Asing ('Menginformasikan kurs valuta asing kepada nasabah') terdiri atas dua KUK, yaitu ...",
+    "options": [
+      "Menentukan batas threshold bulanan dan memantau profil risiko transaksi nasabah",
+      "Menyiapkan kurs terkini sesuai prosedur dan menginformasikannya kepada nasabah",
+      "Memeriksa nilai transaksi nasabah dan memverifikasi dokumen pendukung transaksi",
+      "Menegosiasikan permintaan kurs ke pejabat berwenang dan memverifikasi formulir"
+    ],
+    "option_explanations": [
+      "Salah. Penentuan threshold dan pemantauan profil bukan rumusan dua KUK pada Elemen Kompetensi 1.",
+      "Benar. KUK 1.1 adalah menyiapkan kurs valas terkini sesuai prosedur, dan KUK 1.2 adalah menginformasikannya kepada nasabah yang membutuhkan.",
+      "Salah. Pemeriksaan nilai transaksi (KUK 2.3) dan verifikasi dokumen pendukung (KUK 2.4) merupakan bagian dari Elemen Kompetensi 2.",
+      "Salah. Negosiasi permintaan kurs (KUK 2.1) dan verifikasi formulir (KUK 2.2) termasuk dalam Elemen Kompetensi 2."
+    ],
+    "answer_index": 1,
+    "explanation": "Elemen Kompetensi 1 berfokus pada penyiapan kurs valas terkini sesuai prosedur (KUK 1.1) dan penyampaian informasi kurs kepada nasabah (KUK 1.2).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 3,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Manakah urutan empat Kriteria Unjuk Kerja (KUK 2.1 hingga 2.4) pada Elemen Kompetensi 2 dalam pelaksanaan transaksi valuta asing dengan nasabah?",
+    "options": [
+      "Negosiasi kurs ke pejabat berwenang, verifikasi formulir, periksa nilai, cek dokumen",
+      "Verifikasi dokumen pendukung, periksa nilai transaksi, verifikasi formulir, negosiasi kurs",
+      "Siapkan kurs terkini, informasikan kurs ke nasabah, verifikasi formulir, periksa nilai",
+      "Periksa nilai transaksi, negosiasi kurs spesial, verifikasi dokumen, cetak bukti validasi"
+    ],
+    "option_explanations": [
+      "Benar. KUK 2.1 negosiasi permintaan kurs, KUK 2.2 verifikasi formulir, KUK 2.3 pemeriksaan nilai transaksi, dan KUK 2.4 verifikasi dokumen pendukung.",
+      "Salah. Urutan tersebut terbalik dari KUK 2.4 ke KUK 2.1 sehingga tidak sesuai urutan resmi elemen kompetensi.",
+      "Salah. Penyiapan dan penyampaian kurs adalah KUK 1.1 dan 1.2 pada Elemen Kompetensi 1, bukan Elemen Kompetensi 2.",
+      "Salah. Urutan KUK 2.1 sampai 2.4 dimulai dari negosiasi permintaan kurs dan tidak mencantumkan pencetakan bukti validasi sebagai KUK 2.4."
+    ],
+    "answer_index": 0,
+    "explanation": "Empat KUK pada Elemen Kompetensi 2 mencakup negosiasi kurs (2.1), verifikasi formulir (2.2), pemeriksaan nilai transaksi (2.3), dan verifikasi dokumen pendukung (2.4).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 4,
+    "topic": "Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Dua capaian utama yang ditetapkan sebagai Tujuan Pembelajaran Umum dalam modul Memproses Valuta Asing adalah ...",
+    "options": [
+      "Memproses transaksi valas secara teliti, akurat, dan memverifikasinya sesuai aturan",
+      "Menyusun kontrak derivatif antarbank serta melakukan perdagangan arbitrase lintas pasar",
+      "Menghitung kurs tengah harian secara mandiri serta menerbitkan papan kurs kantor cabang",
+      "Mengelola sistem pembayaran elektronik korporasi serta menetapkan batas limit bulanan"
+    ],
+    "option_explanations": [
+      "Benar. Tujuan Pembelajaran Umum modul ini adalah melakukan proses transaksi valas secara teliti dan akurat serta melakukan verifikasi sesuai ketentuan.",
+      "Salah. Penyusunan kontrak derivatif antarbank dan arbitrase tidak termasuk Tujuan Pembelajaran Umum modul.",
+      "Salah. Penerbitan papan kurs bukan merupakan rumusan Tujuan Pembelajaran Umum dalam modul ini.",
+      "Salah. Pengelolaan sistem kanal korporasi merupakan peran ECO Group, bukan rumusan Tujuan Pembelajaran Umum."
+    ],
+    "answer_index": 0,
+    "explanation": "Tujuan Pembelajaran Umum menekankan ketelitian dan keakuratan pemrosesan transaksi valas serta verifikasi sesuai ketentuan yang berlaku.",
+    "reference": "Bab 1.2 — Tujuan Pembelajaran (Umum dan Khusus)"
+  },
+  {
+    "id": 5,
+    "topic": "Tujuan Pembelajaran",
+    "difficulty": "Sedang",
+    "question": "Berikut ini merupakan bagian dari lima Tujuan Pembelajaran Khusus modul Memproses Valuta Asing, KECUALI ...",
+    "options": [
+      "Menetapkan kebijakan moneter dan kurs referensi valuta asing nasional",
+      "Memahami prosedur pengisian aplikasi dan melakukan transaksi valas dengan nasabah",
+      "Menginformasikan kurs valuta asing yang berlaku kepada nasabah secara akurat",
+      "Memahami dasar transaksi valuta asing dan dokumen underlying nasabah"
+    ],
+    "option_explanations": [
+      "Benar. Penetapan kebijakan moneter dan kurs referensi nasional bukan bagian dari Tujuan Pembelajaran Khusus modul ini.",
+      "Salah. Memahami prosedur pengisian aplikasi (poin 4) dan melakukan transaksi valas dengan nasabah (poin 5) termasuk Tujuan Pembelajaran Khusus.",
+      "Salah. Menginformasikan kurs valas yang berlaku secara akurat (poin 3) termasuk Tujuan Pembelajaran Khusus.",
+      "Salah. Memahami dasar transaksi valas (poin 1) dan memahami dokumen underlying (poin 2) termasuk Tujuan Pembelajaran Khusus."
+    ],
+    "answer_index": 0,
+    "explanation": "Lima Tujuan Pembelajaran Khusus mencakup dasar transaksi valas, dokumen underlying, informasi kurs akurat, pengisian aplikasi, dan pelaksanaan transaksi dengan nasabah.",
+    "reference": "Bab 1.2 — Tujuan Pembelajaran (Umum dan Khusus)"
+  },
+  {
+    "id": 6,
+    "topic": "Konsep Dasar Valuta Asing",
+    "difficulty": "Mudah",
+    "question": "Berdasarkan modul, pengertian transaksi valuta asing (valas/FX) yang tepat adalah ...",
+    "options": [
+      "Penilaian aset tetap perusahaan menggunakan kurs rata-rata tahunan pada laporan akhir",
+      "Perdagangan mata uang satu negara dengan mata uang negara lain pada waktu tertentu",
+      "Penitipan dana tunai dalam mata uang lokal pada rekening giro milik badan usaha",
+      "Pengiriman surat berharga antarlembaga kliring domestik dengan penyelesaian langsung"
+    ],
+    "option_explanations": [
+      "Salah. Penilaian aset tetap pada laporan keuangan adalah proses akuntansi, bukan definisi transaksi valas.",
+      "Benar. Modul mendefinisikan transaksi valuta asing sebagai perdagangan mata uang satu negara dengan mata uang negara lain pada suatu waktu tertentu.",
+      "Salah. Penitipan dana tunai dalam mata uang lokal adalah aktivitas simpanan biasa, bukan perdagangan antar mata uang negara.",
+      "Salah. Pengiriman surat berharga kliring domestik tidak mencerminkan definisi transaksi valuta asing."
+    ],
+    "answer_index": 1,
+    "explanation": "Transaksi valuta asing adalah perdagangan mata uang satu negara dengan mata uang negara lain yang terjadi pada suatu waktu tertentu.",
+    "reference": "Bab 2.1 — Pengertian Transaksi Valuta Asing"
+  },
+  {
+    "id": 7,
+    "topic": "Konsep Dasar Valuta Asing",
+    "difficulty": "Mudah",
+    "question": "Mengapa dokumen underlying dinyatakan sangat penting dalam mendukung pelaksanaan transaksi valuta asing di bank?",
+    "options": [
+      "Untuk membebaskan nasabah dari kewajiban membayar komisi dan biaya bank koresponden",
+      "Untuk menggantikan fungsi tanda tangan nasabah pada formulir aplikasi transaksi cabang",
+      "Untuk menentukan jam operasional sesi perdagangan pasar valas global di setiap negara",
+      "Untuk menjamin keabsahan dan legalitas transaksi valuta asing yang dilakukan nasabah"
+    ],
+    "option_explanations": [
+      "Salah. Dokumen underlying bertujuan memastikan kepatuhan dan legalitas, bukan membebaskan biaya transfer.",
+      "Salah. Dokumen underlying tidak menggantikan pengesahan tanda tangan nasabah pada formulir transaksi.",
+      "Salah. Jam operasional sesi pasar valas global ditentukan oleh zona waktu pusat keuangan, bukan dokumen underlying.",
+      "Benar. Modul menegaskan bahwa dokumen underlying sangat penting guna menjamin keabsahan dan legalitas transaksi valas."
+    ],
+    "answer_index": 3,
+    "explanation": "Dokumen underlying berperan penting mendukung transaksi valas guna menjamin keabsahan dan legalitas transaksi yang dilakukan.",
+    "reference": "Bab 2.1 — Pengertian Transaksi Valuta Asing"
+  },
+  {
+    "id": 8,
+    "topic": "Jenis Transaksi Valuta Asing",
+    "difficulty": "Mudah",
+    "question": "Transaksi pertukaran mata uang secara langsung menggunakan harga pasar saat itu (spot rate) dengan penyelesaian dalam waktu 2 hari kerja (T+2) disebut ...",
+    "options": [
+      "Transaksi Forward (Forward Transaction)",
+      "Transaksi Swap (Swap Transaction)",
+      "Transaksi Future (Future Transaction)",
+      "Transaksi Spot (Spot Transaction)"
+    ],
+    "option_explanations": [
+      "Salah. Transaksi Forward memiliki penyelesaian pada waktu mendatang lebih dari 2 hari kerja setelah tanggal transaksi.",
+      "Salah. Transaksi Swap merupakan kombinasi antara transaksi spot dan forward sekaligus.",
+      "Salah. Transaksi Future adalah kontrak berjangka terstandar yang diperdagangkan di bursa berjangka.",
+      "Benar. Transaksi Spot menggunakan harga pasar saat itu dengan penyelesaian (settlement) standar dalam 2 hari kerja (T+2)."
+    ],
+    "answer_index": 3,
+    "explanation": "Transaksi Spot adalah pertukaran mata uang menggunakan spot rate dengan penyelesaian standar dalam 2 hari kerja (T+2).",
+    "reference": "Bab 2.2 — Sepuluh Jenis Transaksi Valuta Asing"
+  },
+  {
+    "id": 9,
+    "topic": "Jenis Transaksi Valuta Asing",
+    "difficulty": "Sedang",
+    "question": "Perbedaan mendasar antara Transaksi Forward dan Transaksi Future dalam perdagangan valuta asing adalah ...",
+    "options": [
+      "Transaksi Forward hanya dapat dilakukan oleh antarbank besar tanpa melibatkan nasabah",
+      "Transaksi Forward memberikan hak tanpa kewajiban kepada pembeli dengan membayar premi",
+      "Transaksi Future diperdagangkan di bursa berjangka menggunakan kontrak standar bursa",
+      "Transaksi Future selalu diselesaikan dalam dua hari kerja menggunakan harga pasar kini"
+    ],
+    "option_explanations": [
+      "Salah. Transaksi antarbank besar disebut Interbank Transactions, sedangkan Forward dapat dilakukan nasabah untuk lindung nilai.",
+      "Salah. Hak tanpa kewajiban dengan membayar premi merupakan karakteristik Transaksi Opsi (Options), bukan Forward.",
+      "Benar. Transaksi Future serupa dengan forward, tetapi diperdagangkan di bursa berjangka (organized exchange) dengan kontrak standar yang ditetapkan bursa.",
+      "Salah. Penyelesaian 2 hari kerja (T+2) menggunakan harga pasar saat itu adalah karakteristik Transaksi Spot, bukan Future."
+    ],
+    "answer_index": 2,
+    "explanation": "Meskipun sama-sama menyepakati jual beli valas untuk masa depan, Future diperdagangkan di bursa berjangka dengan kontrak standar.",
+    "reference": "Bab 2.2 — Sepuluh Jenis Transaksi Valuta Asing"
+  },
+  {
+    "id": 10,
+    "topic": "Jenis Transaksi Valuta Asing",
+    "difficulty": "Sedang",
+    "question": "Sebuah perusahaan menukar mata uang untuk periode tertentu sekaligus menyepakati penukaran kembali mata uang tersebut di masa depan pada kurs yang telah ditetapkan. Jenis transaksi ini adalah ...",
+    "options": [
+      "Transaksi Cross Currency yang menukar dua valas asing langsung",
+      "Transaksi Outright Forward yang mengunci kurs tunggal tanpa spot",
+      "Transaksi Arbitrase yang memanfaatkan selisih harga antar pasar",
+      "Transaksi Swap yang mengombinasikan transaksi spot dan forward"
+    ],
+    "option_explanations": [
+      "Salah. Cross Currency adalah pertukaran dua mata uang asing tanpa melibatkan mata uang domestik atau USD.",
+      "Salah. Outright Forward adalah transaksi forward sederhana tanpa melibatkan komponen swap atau spot.",
+      "Salah. Arbitrase adalah pembelian dan penjualan simultan di dua pasar berbeda demi keuntungan selisih kurs.",
+      "Benar. Transaksi Swap adalah kombinasi spot dan forward untuk menukar mata uang sementara lalu menukarnya kembali di masa mendatang pada nilai yang disepakati."
+    ],
+    "answer_index": 3,
+    "explanation": "Transaksi Swap menggabungkan transaksi spot dan forward untuk pengelolaan likuiditas dan posisi devisa.",
+    "reference": "Bab 2.2 — Sepuluh Jenis Transaksi Valuta Asing"
+  },
+  {
+    "id": 11,
+    "topic": "Jenis Transaksi Valuta Asing",
+    "difficulty": "Sedang",
+    "question": "Pada Transaksi Opsi (Options Transaction), hak yang diberikan kepada pembeli opsi dengan membayar premi dibedakan menjadi dua jenis, yaitu ...",
+    "options": [
+      "Call option untuk hak menjual dan put option untuk hak membeli valas",
+      "Call option untuk hak membeli dan put option untuk hak menjual valas",
+      "Bid option untuk hak membeli dan ask option untuk hak menjual valas",
+      "Near option untuk penyelesaian spot dan far option untuk penyelesaian forward"
+    ],
+    "option_explanations": [
+      "Salah. Definisi keduanya terbalik; call option adalah hak membeli dan put option adalah hak menjual.",
+      "Benar. Call option memberikan hak (bukan kewajiban) untuk membeli valas, sedangkan put option memberikan hak untuk menjual valas pada nilai tukar tertentu.",
+      "Salah. Istilah bid dan ask merujuk pada kurs beli dan kurs jual, bukan nama jenis kontrak opsi.",
+      "Salah. Istilah near leg dan far leg berkaitan dengan transaksi swap, bukan klasifikasi hak pada opsi."
+    ],
+    "answer_index": 1,
+    "explanation": "Transaksi Opsi memberi hak tanpa kewajiban dengan membayar premi, terdiri atas call option (hak membeli) dan put option (hak menjual).",
+    "reference": "Bab 2.2 — Sepuluh Jenis Transaksi Valuta Asing"
+  },
+  {
+    "id": 12,
+    "topic": "Jenis Transaksi Valuta Asing",
+    "difficulty": "Sedang",
+    "question": "Pernyataan yang paling tepat menggambarkan karakteristik Transaksi Outright Forward adalah ...",
+    "options": [
+      "Transaksi penukaran langsung dua valas asing tanpa melibatkan mata uang domestik",
+      "Transaksi forward sederhana pada satu nilai tukar masa depan tanpa komponen swap",
+      "Transaksi derivatif valas yang diperdagangkan secara terbuka di bursa berjangka resmi",
+      "Transaksi jual beli valas simultan di dua pasar berbeda untuk mengambil selisih kurs"
+    ],
+    "option_explanations": [
+      "Salah. Penukaran dua valas asing tanpa mata uang domestik adalah Transaksi Cross Currency.",
+      "Benar. Outright Forward menetapkan satu nilai tukar tertentu untuk penyelesaian di masa mendatang tanpa melibatkan komponen swap.",
+      "Salah. Derivatif terstandar di bursa berjangka merupakan ciri Transaksi Future, bukan Outright Forward.",
+      "Salah. Jual beli simultan di dua pasar berbeda untuk meraih selisih harga adalah Transaksi Arbitrase."
+    ],
+    "answer_index": 1,
+    "explanation": "Outright Forward merupakan bentuk sederhana transaksi forward dengan kepastian kurs tunggal tanpa kombinasi transaksi spot/swap.",
+    "reference": "Bab 2.2 — Sepuluh Jenis Transaksi Valuta Asing"
+  },
+  {
+    "id": 13,
+    "topic": "Jenis Transaksi Valuta Asing",
+    "difficulty": "Mudah",
+    "question": "Seorang importir menukar Euro (EUR) secara langsung dengan Yen Jepang (JPY) tanpa melibatkan Dolar AS (USD) maupun Rupiah. Transaksi tersebut termasuk jenis ...",
+    "options": [
+      "Transaksi Arbitrase",
+      "Transaksi Outright Forward",
+      "Transaksi Interbank",
+      "Transaksi Cross Currency"
+    ],
+    "option_explanations": [
+      "Salah. Arbitrase bertujuan mencari keuntungan dari perbedaan nilai tukar antar dua pasar secara simultan.",
+      "Salah. Outright Forward merujuk pada transaksi forward murni tanpa komponen swap, bukan pasangan dua valas asing.",
+      "Salah. Interbank Transactions adalah perdagangan valas antarbank besar dalam volume besar untuk likuiditas atau manajemen risiko.",
+      "Benar. Cross Currency adalah pertukaran dua mata uang asing secara langsung (seperti EUR dengan JPY) tanpa melibatkan mata uang domestik atau USD."
+    ],
+    "answer_index": 3,
+    "explanation": "Transaksi Cross Currency mempertukarkan dua valuta asing secara langsung (misalnya EUR dengan JPY) demi efisiensi transaksi internasional.",
+    "reference": "Bab 2.2 — Sepuluh Jenis Transaksi Valuta Asing"
+  },
+  {
+    "id": 14,
+    "topic": "Jenis Transaksi Valuta Asing",
+    "difficulty": "Sedang",
+    "question": "Tujuan utama dari Transaksi Valuta Asing Antar Bank (Interbank Transactions) yang dilakukan dalam volume besar secara langsung maupun melalui broker adalah ...",
+    "options": [
+      "Pengambilan keuntungan spekulatif dari perbedaan kurs dua pasar ritel",
+      "Pemberian hak tanpa kewajiban kepada nasabah ritel dengan premi rendah",
+      "Pengelolaan likuiditas dan manajemen risiko antar bank-bank besar",
+      "Pembelian uang kertas fisik oleh nasabah perorangan untuk perjalanan"
+    ],
+    "option_explanations": [
+      "Salah. Pengambilan keuntungan dari selisih harga antar pasar merupakan karakteristik Transaksi Arbitrase.",
+      "Salah. Pemberian hak tanpa kewajiban dengan premi adalah karakteristik Transaksi Opsi.",
+      "Benar. Interbank Transactions dilakukan antarbank besar dalam volume besar untuk tujuan pengelolaan likuiditas atau manajemen risiko.",
+      "Salah. Pembelian uang kertas fisik oleh nasabah ritel adalah transaksi Bank Notes di kantor cabang."
+    ],
+    "answer_index": 2,
+    "explanation": "Transaksi Antar Bank (Interbank) berlangsung antarbank besar dalam volume besar guna menjaga likuiditas pasar dan mengelola risiko.",
+    "reference": "Bab 2.2 — Sepuluh Jenis Transaksi Valuta Asing"
+  },
+  {
+    "id": 15,
+    "topic": "Jenis Transaksi Valuta Asing",
+    "difficulty": "Mudah",
+    "question": "Fokus utama dari transaksi valuta asing untuk tujuan Hedging (Lindung Nilai) adalah ...",
+    "options": [
+      "Mempercepat penyelesaian pertukaran mata uang fisik di konter cabang pada hari yang sama",
+      "Melindungi nilai aset atau kewajiban dari risiko fluktuasi kurs, bukan mencari profit",
+      "Menukar dua mata uang asing secara langsung tanpa melibatkan mata uang basis Dolar AS",
+      "Memperoleh keuntungan cepat dari selisih harga kurs di dua pasar berbeda secara simultan"
+    ],
+    "option_explanations": [
+      "Salah. Penukaran uang kertas fisik secara langsung merupakan karakteristik transaksi Bank Notes.",
+      "Benar. Hedging bertujuan meminimalkan risiko fluktuasi nilai tukar atas aset atau kewajiban dengan fokus pada proteksi, bukan mencari profit.",
+      "Salah. Pertukaran langsung dua valas asing tanpa melibatkan USD adalah karakteristik Transaksi Cross Currency.",
+      "Salah. Mencari keuntungan dari selisih harga antar dua pasar secara simultan adalah tujuan Transaksi Arbitrase."
+    ],
+    "answer_index": 1,
+    "explanation": "Hedging valas berfokus pada proteksi nilai aset atau kewajiban terhadap fluktuasi kurs, umumnya menggunakan forward, futures, atau opsi.",
+    "reference": "Bab 2.3 — Matriks Perbandingan Tujuan dan Pembeda Utama"
+  },
+  {
+    "id": 16,
+    "topic": "Jenis Transaksi Valuta Asing",
+    "difficulty": "Sedang",
+    "question": "Pembelian dan penjualan suatu mata uang secara simultan di dua pasar berbeda untuk memanfaatkan perbedaan harga atau nilai tukar antar pasar disebut ...",
+    "options": [
+      "Transaksi Hedging (Lindung Nilai Valas)",
+      "Transaksi Opsi (Call dan Put Option)",
+      "Transaksi Arbitrase (Arbitrage Transaction)",
+      "Transaksi Swap (Kombinasi Spot dan Forward)"
+    ],
+    "option_explanations": [
+      "Salah. Hedging berfokus pada perlindungan nilai aset atau kewajiban dari risiko kurs, bukan mengejar selisih harga antar pasar.",
+      "Salah. Opsi memberikan hak tanpa kewajiban untuk membeli atau menjual valas dengan pembayaran premi.",
+      "Benar. Transaksi Arbitrase dilakukan dengan membeli dan menjual mata uang secara simultan di dua pasar berbeda demi meraih keuntungan dari selisih kurs.",
+      "Salah. Swap menggabungkan transaksi spot dan forward untuk mengelola likuiditas dan posisi devisa."
+    ],
+    "answer_index": 2,
+    "explanation": "Arbitrase memanfaatkan perbedaan nilai tukar antar pasar melalui pembelian dan penjualan mata uang secara simultan.",
+    "reference": "Bab 2.2 — Sepuluh Jenis Transaksi Valuta Asing"
+  },
+  {
+    "id": 17,
+    "topic": "Jenis Transaksi Valuta Asing",
+    "difficulty": "Sulit",
+    "question": "Pasangan jenis transaksi valuta asing dan pembeda utamanya dalam matriks perbandingan modul berikut ini yang TIDAK tepat adalah ...",
+    "options": [
+      "Opsi (Options) — kewajiban mutlak mengeksekusi kontrak pada jatuh tempo tanpa premi",
+      "Swap — penggabungan transaksi spot dan forward sekaligus untuk likuiditas dan posisi devisa",
+      "Spot — penyelesaian T+2 menggunakan kurs yang berlaku pada saat transaksi dilakukan",
+      "Futures — diperdagangkan di bursa berjangka menggunakan kontrak standar untuk hedging"
+    ],
+    "option_explanations": [
+      "Benar. Pernyataan ini tidak tepat karena Opsi justru memberikan hak tanpa kewajiban (bukan kewajiban mutlak) dan mensyaratkan pembayaran premi.",
+      "Salah. Pernyataan tentang Swap tersebut sudah tepat (kombinasi Spot + Forward sekaligus).",
+      "Salah. Pernyataan tentang Spot tersebut sudah sesuai matriks perbandingan (settlement T+2, kurs saat transaksi).",
+      "Salah. Pernyataan tentang Futures tersebut sudah sesuai matriks (diperdagangkan di bursa dengan kontrak standar)."
+    ],
+    "answer_index": 0,
+    "explanation": "Dalam matriks perbandingan, pembeda utama Opsi adalah hak tanpa kewajiban disertai premi, bukan kewajiban mutlak tanpa premi.",
+    "reference": "Bab 2.3 — Matriks Perbandingan Tujuan dan Pembeda Utama"
+  },
+  {
+    "id": 18,
+    "topic": "Bank Notes dan Telegraphic Transfer",
+    "difficulty": "Mudah",
+    "question": "Dua bentuk transaksi valuta asing yang paling umum dilayani di tingkat kantor cabang ritel dan komersial menurut modul adalah ...",
+    "options": [
+      "Transaksi Currency Futures dan Transaksi Arbitrase Lintas Bursa",
+      "Transaksi Domestic Non-Deliverable Forward dan Transaksi Swap",
+      "Transaksi Bank Notes (BN) dan Telegraphic Transfer (TT)",
+      "Transaksi Call Option Valas dan Transaksi Interbank Liquidity"
+    ],
+    "option_explanations": [
+      "Salah. Futures dan Arbitrase bukan merupakan dua transaksi valas paling umum di layanan konter cabang ritel.",
+      "Salah. DNDF dan Swap merupakan transaksi derivatif/likuiditas, bukan dua layanan paling umum di konter cabang.",
+      "Benar. Modul menyatakan dua transaksi valas yang paling umum dilayani di cabang adalah Bank Notes (BN) dan Telegraphic Transfer (TT).",
+      "Salah. Opsi dan Interbank tidak termasuk dua transaksi paling umum pada Bab 3 modul."
+    ],
+    "answer_index": 2,
+    "explanation": "Di tingkat layanan cabang, dua transaksi valas yang paling umum adalah Bank Notes (uang kertas fisik) dan Telegraphic Transfer (transfer elektronik).",
+    "reference": "Bab 3 — Transaksi Valuta Asing yang Umum Dilakukan (Bank Notes & Telegraphic Transfer)"
+  },
+  {
+    "id": 19,
+    "topic": "Bank Notes",
+    "difficulty": "Mudah",
+    "question": "Fitur pengaman anti-pemalsuan yang secara eksplisit disebutkan melekat pada lembaran Bank Notes dalam modul meliputi ...",
+    "options": [
+      "Kode konfirmasi treasury, cap lunas cabang, dan nomor faktur",
+      "Sertifikat bursa berjangka, segel pabean, dan tanda tangan teller",
+      "Kode SWIFT delapan digit, nomor rekening, dan validasi mesin",
+      "Tanda air (watermark), hologram, dan cetakan khusus"
+    ],
+    "option_explanations": [
+      "Salah. Kode konfirmasi treasury dan cap lunas adalah bagian administrasi formulir cabang, bukan fitur pengaman uang kertas.",
+      "Salah. Sertifikat bursa dan tanda tangan teller bukan merupakan fitur pengaman anti-pemalsuan pada lembaran Bank Notes.",
+      "Salah. Kode SWIFT dan nomor rekening merupakan elemen data pada transaksi Telegraphic Transfer, bukan fitur fisik Bank Notes.",
+      "Benar. Modul menyebutkan Bank Notes dilengkapi fitur pengaman anti-pemalsuan berupa tanda air (watermark), hologram, dan cetakan khusus."
+    ],
+    "answer_index": 3,
+    "explanation": "Bank Notes dilengkapi fitur pengaman anti-pemalsuan seperti tanda air (watermark), hologram, dan cetakan khusus.",
+    "reference": "Bab 3.1 — Transaksi Bank Notes (BN)"
+  },
+  {
+    "id": 20,
+    "topic": "Bank Notes",
+    "difficulty": "Sedang",
+    "question": "Manakah pernyataan yang paling tepat mengenai karakteristik operasional transaksi Bank Notes (BN)?",
+    "options": [
+      "Dibebaskan dari seluruh kewajiban dokumen underlying berapa pun nominal pembelian valas nasabah",
+      "Dilakukan sepenuhnya secara elektronik antarbank tanpa memerlukan serah-terima fisik uang kertas",
+      "Mewajibkan serah-terima fisik lembaran uang kertas dan tetap memerlukan dokumen underlying sesuai ketentuan",
+      "Hanya berlaku untuk pembayaran perdagangan ekspor-impor korporasi dengan penyelesaian tiga hari kerja"
+    ],
+    "option_explanations": [
+      "Salah. Transaksi Bank Notes tetap tunduk pada ketentuan kelengkapan dokumen underlying guna menjamin keabsahan dan legalitas.",
+      "Salah. Pengiriman dana secara elektronik antarbank tanpa uang fisik adalah karakteristik Telegraphic Transfer, bukan Bank Notes.",
+      "Benar. Transaksi Bank Notes melibatkan serah-terima fisik lembaran uang kertas asing dan tetap memerlukan dokumen underlying sesuai ketentuan.",
+      "Salah. Penyelesaian 1–3 hari kerja untuk transfer dagang lintas negara merupakan karakteristik Telegraphic Transfer."
+    ],
+    "answer_index": 2,
+    "explanation": "Bank Notes adalah transaksi jual beli uang kertas fisik secara langsung yang tetap memerlukan kelengkapan dokumen underlying sesuai ketentuan.",
+    "reference": "Bab 3.1 — Transaksi Bank Notes (BN)"
+  },
+  {
+    "id": 21,
+    "topic": "Telegraphic Transfer",
+    "difficulty": "Mudah",
+    "question": "Secara umum, estimasi kecepatan waktu penyelesaian transaksi Telegraphic Transfer (TT) menurut modul adalah ...",
+    "options": [
+      "Seketika pada detik yang sama tanpa terpengaruh zona waktu maupun bank koresponden",
+      "Tepat 30 hari kalender mengikuti siklus penutupan pembukuan akhir bulan bank pengirim",
+      "1 hingga 3 hari kerja tergantung negara tujuan, zona waktu, dan bank perantara",
+      "Minimal 7 hingga 14 hari kerja sejak dokumen permohonan diterima oleh petugas cabang"
+    ],
+    "option_explanations": [
+      "Salah. TT dipengaruhi negara tujuan, zona waktu, dan bank perantara sehingga umumnya memerlukan 1–3 hari kerja.",
+      "Salah. Tidak ada ketentuan penyelesaian TT selama 30 hari kalender.",
+      "Benar. Modul menyebutkan transaksi TT umumnya selesai dalam 1 hingga 3 hari kerja bergantung pada negara tujuan, zona waktu, dan bank koresponden.",
+      "Salah. Batas 14 hari kerja adalah batas penyerahan dokumen underlying derivatif, bukan waktu penyelesaian TT."
+    ],
+    "answer_index": 2,
+    "explanation": "Transaksi Telegraphic Transfer umumnya selesai dalam 1 hingga 3 hari kerja, bergantung pada negara tujuan, zona waktu, dan bank koresponden.",
+    "reference": "Bab 3.2 — Transaksi Telegraphic Transfer (TT)"
+  },
+  {
+    "id": 22,
+    "topic": "Telegraphic Transfer",
+    "difficulty": "Sedang",
+    "question": "Berikut ini merupakan informasi wajib mengenai penerima yang harus diberikan pengirim dalam transaksi Telegraphic Transfer (TT) internasional, KECUALI ...",
+    "options": [
+      "Nomor rekening penerima pada bank tujuan di luar negeri",
+      "Nama lengkap penerima dan alamat penerima secara jelas",
+      "Nomor seri lembaran uang kertas asing yang akan diterima",
+      "Kode bank atau kode SWIFT (BIC) dari bank tujuan penerima"
+    ],
+    "option_explanations": [
+      "Salah. Nomor rekening penerima wajib dicantumkan agar dana TT dapat dikreditkan ke rekening yang tepat.",
+      "Salah. Nama penerima dan alamat penerima termasuk data wajib yang harus diisi pengirim pada transaksi TT.",
+      "Benar. TT adalah transfer elektronik antarbank sehingga tidak memerlukan nomor seri lembaran uang kertas fisik.",
+      "Salah. Kode bank atau kode SWIFT (BIC) wajib dicantumkan untuk transfer internasional melalui TT."
+    ],
+    "answer_index": 2,
+    "explanation": "Data wajib penerima pada TT internasional meliputi nama penerima, alamat, nomor rekening, serta kode bank/SWIFT (BIC).",
+    "reference": "Bab 3.2 — Transaksi Telegraphic Transfer (TT)"
+  },
+  {
+    "id": 23,
+    "topic": "Telegraphic Transfer",
+    "difficulty": "Sedang",
+    "question": "Apa yang dimaksud dengan batas waktu transaksi (cut-off time) pada layanan Telegraphic Transfer (TT)?",
+    "options": [
+      "Batas waktu maksimal 14 hari kerja bagi nasabah untuk menyerahkan dokumen underlying",
+      "Batas waktu penukaran fisik uang kertas asing sebelum masa edar mata uang berakhir",
+      "Batas waktu pembukaan sesi perdagangan pasar valas global di pusat keuangan London",
+      "Batas waktu harian yang disesuaikan dengan jam operasional negara penerbit mata uang"
+    ],
+    "option_explanations": [
+      "Salah. Batas 14 hari kerja merupakan tenggat penyerahan dokumen underlying untuk transaksi derivatif, bukan cut-off time TT.",
+      "Salah. Penukaran fisik uang kertas asing berkaitan dengan Bank Notes, bukan cut-off time pada TT.",
+      "Salah. Pembukaan sesi London berkaitan dengan jam pasar valas global, bukan definisi cut-off time layanan TT.",
+      "Benar. Modul menjelaskan bahwa TT memiliki batas waktu (cut-off time) harian yang disesuaikan dengan jam operasional negara penerbit mata uang."
+    ],
+    "answer_index": 3,
+    "explanation": "Transaksi TT memiliki cut-off time harian yang disesuaikan dengan jam operasional negara penerbit mata uang yang ditransaksikan.",
+    "reference": "Bab 3.2 — Transaksi Telegraphic Transfer (TT)"
+  },
+  {
+    "id": 24,
+    "topic": "Pembagian Waktu Pasar Valas",
+    "difficulty": "Mudah",
+    "question": "Berdasarkan modul, jam operasional resmi pasar Rupiah Indonesia (IDR) berlangsung pada pukul ...",
+    "options": [
+      "06.00 – 14.00 WIB (23.00 – 07.00 GMT)",
+      "08.00 – 16.00 WIB (01.00 – 09.00 GMT)",
+      "15.00 – 23.00 WIB (08.00 – 16.00 GMT)",
+      "20.00 – 04.00 WIB (13.00 – 21.00 GMT)"
+    ],
+    "option_explanations": [
+      "Salah. Pukul 06.00 – 14.00 WIB (23.00 – 07.00 GMT) merupakan jadwal sesi pasar Tokyo.",
+      "Benar. Pasar Rupiah Indonesia dibuka pukul 08.00 WIB dan ditutup pukul 16.00 WIB (01.00 – 09.00 GMT).",
+      "Salah. Pukul 15.00 – 23.00 WIB (08.00 – 16.00 GMT) merupakan jadwal sesi pasar London.",
+      "Salah. Pukul 20.00 – 04.00 WIB (13.00 – 21.00 GMT) merupakan jadwal sesi pasar New York."
+    ],
+    "answer_index": 1,
+    "explanation": "Pasar Rupiah domestik beroperasi pada pukul 08.00–16.00 WIB (01.00–09.00 GMT).",
+    "reference": "Bab 4.1 — Pembagian Waktu Transaksi Valas Global (24 Jam) dan Pasar Rupiah"
+  },
+  {
+    "id": 25,
+    "topic": "Pembagian Waktu Pasar Valas",
+    "difficulty": "Sedang",
+    "question": "Periode puncak partisipan pasar valas global (Most Market Participant) dengan likuiditas dan volume tertinggi terjadi pada pukul ...",
+    "options": [
+      "14.00 – 22.00 WIB (07.00 – 15.00 GMT) saat pembukaan sesi Eropa Kontinental di Frankfurt",
+      "04.00 – 12.00 WIB (21.00 – 05.00 GMT) saat pembukaan awal sesi Asia-Pasifik di Sydney",
+      "20.00 – 23.00 WIB (13.00 – 16.00 GMT) saat irisan sesi London, Frankfurt, dan New York",
+      "08.00 – 16.00 WIB (01.00 – 09.00 GMT) saat jam operasional resmi pasar Rupiah domestik"
+    ],
+    "option_explanations": [
+      "Salah. Pukul 14.00–22.00 WIB adalah keseluruhan sesi Frankfurt, bukan jendela puncak irisan 13.00–16.00 GMT.",
+      "Salah. Pukul 04.00–12.00 WIB adalah sesi Sydney yang merupakan pembukaan awal Asia-Pasifik, bukan puncak partisipan global.",
+      "Benar. Puncak partisipan pasar terjadi pada 13.00–16.00 GMT (20.00–23.00 WIB) karena irisan (overlap) sesi London–Frankfurt–New York.",
+      "Salah. Pukul 08.00–16.00 WIB adalah jam pasar Rupiah Indonesia, bukan puncak partisipan pasar global."
+    ],
+    "answer_index": 2,
+    "explanation": "Puncak partisipan pasar valas global terjadi pukul 13.00–16.00 GMT (20.00–23.00 WIB) saat sesi London, Frankfurt, dan New York tumpang tindih.",
+    "reference": "Bab 4.1 — Pembagian Waktu Transaksi Valas Global (24 Jam) dan Pasar Rupiah"
+  },
+  {
+    "id": 26,
+    "topic": "Jenis Kurs Valuta Asing",
+    "difficulty": "Mudah",
+    "question": "Ketika seorang nasabah datang ke cabang untuk membeli valuta asing (menukar Rupiah ke USD) dari bank, jenis kurs yang digunakan adalah ...",
+    "options": [
+      "Kurs Tengah (Mid Rate) yang merupakan rata-rata Kurs Beli dan Kurs Jual",
+      "Kurs Jual (Ask Rate) yang nilainya lebih tinggi daripada Kurs Beli",
+      "Kurs Swap (Swap Points) yang merupakan selisih kurs spot dan forward",
+      "Kurs Beli (Bid Rate) yang nilainya lebih rendah daripada Kurs Jual"
+    ],
+    "option_explanations": [
+      "Salah. Kurs Tengah umumnya dipakai untuk acuan pembukuan/akuntansi atau valuasi, bukan harga jual-beli langsung di konter.",
+      "Benar. Nasabah membeli valas berarti bank menjual valas kepada nasabah sehingga digunakan Kurs Jual (Ask/Offer Rate) yang nilainya selalu lebih tinggi dari Kurs Beli.",
+      "Salah. Kurs Swap adalah selisih poin antara kurs spot dan forward pada transaksi FX Swap.",
+      "Salah. Kurs Beli digunakan saat bank membeli valas dari nasabah (nasabah menjual valas ke bank)."
+    ],
+    "answer_index": 1,
+    "explanation": "Papan kurs dibaca dari sudut pandang bank: saat nasabah membeli valas (bank menjual valas), digunakan Kurs Jual (Ask Rate).",
+    "reference": "Bab 4.2 — Enam Jenis Kurs dalam Transaksi Valuta Asing"
+  },
+  {
+    "id": 27,
+    "topic": "Jenis Kurs Valuta Asing",
+    "difficulty": "Mudah",
+    "question": "Jika nasabah menjual uang kertas asing EUR yang dimilikinya kepada bank untuk ditukarkan menjadi Rupiah, maka bank menerapkan ...",
+    "options": [
+      "Kurs Jual (Ask Rate) karena nasabah bertindak sebagai penjual valas",
+      "Kurs Beli (Bid Rate) karena bank bertindak sebagai pembeli valas",
+      "Kurs Tengah (Mid Rate) karena kedua pihak menyepakati nilai tengah",
+      "Kurs Forward (Forward Rate) karena uang diserahkan secara tunai"
+    ],
+    "option_explanations": [
+      "Salah. Kurs Jual dipakai saat bank menjual valas kepada nasabah, bukan saat bank membeli valas.",
+      "Benar. Nasabah menjual valas ke bank berarti bank membeli valas dari nasabah, sehingga diterapkan Kurs Beli (Bid Rate).",
+      "Salah. Kurs Tengah tidak digunakan sebagai harga transaksi jual-beli langsung di konter cabang.",
+      "Salah. Kurs Forward digunakan untuk penyelesaian di masa mendatang (> T+2), bukan penukaran tunai langsung."
+    ],
+    "answer_index": 1,
+    "explanation": "Kurs Beli (Bid Rate) digunakan ketika bank membeli valas dari nasabah (nasabah menjual valas ke bank).",
+    "reference": "Bab 4.2 — Enam Jenis Kurs dalam Transaksi Valuta Asing"
+  },
+  {
+    "id": 28,
+    "topic": "Jenis Kurs Valuta Asing",
+    "difficulty": "Sedang",
+    "question": "Fungsi utama Kurs Tengah (Mid Rate) yang dihitung dengan rumus (Kurs Beli + Kurs Jual) ÷ 2 dalam praktik perbankan adalah ...",
+    "options": [
+      "Sebagai kurs spesial wajib untuk transaksi korporasi di atas ekuivalen USD 25.000",
+      "Sebagai acuan pembukuan akuntansi, valuasi laporan keuangan, atau referensi pasar",
+      "Sebagai penentu besaran biaya bank koresponden pada pengiriman Telegraphic Transfer",
+      "Sebagai harga transaksi jual beli uang kertas fisik bagi nasabah ritel di konter"
+    ],
+    "option_explanations": [
+      "Salah. Transaksi di atas USD 25.000 mengacu pada Special Rate (Beli/Jual) yang dinegosiasikan, bukan Kurs Tengah.",
+      "Benar. Kurs Tengah umumnya digunakan sebagai acuan pembukuan/akuntansi, valuasi laporan keuangan, atau referensi pasar, bukan harga langsung di konter.",
+      "Salah. Biaya bank koresponden pada TT tidak ditentukan oleh rumus Kurs Tengah.",
+      "Salah. Transaksi uang kertas fisik di konter menggunakan Kurs Beli atau Kurs Jual Bank Notes, bukan Kurs Tengah."
+    ],
+    "answer_index": 1,
+    "explanation": "Kurs Tengah merupakan rata-rata Kurs Beli dan Kurs Jual yang dipakai untuk pembukuan/akuntansi, valuasi laporan keuangan, dan referensi pasar.",
+    "reference": "Bab 4.2 — Enam Jenis Kurs dalam Transaksi Valuta Asing"
+  },
+  {
+    "id": 29,
+    "topic": "Jenis Kurs Valuta Asing",
+    "difficulty": "Sedang",
+    "question": "Bagaimana cara penghitungan Kurs Forward (Forward Rate) untuk penyelesaian transaksi valuta asing di masa mendatang (> T+2)?",
+    "options": [
+      "Rata-rata aritmetika antara kurs beli dan kurs jual uang kertas asing di papan cabang",
+      "Kurs beli TT Counter dikalikan jumlah hari kerja sejak tanggal transaksi hingga jatuh tempo",
+      "Kurs spot ditambah atau dikurangi forward points dari selisih suku bunga kedua mata uang",
+      "Selisih kurs jual dan kurs beli yang berlaku pada sesi puncak London dan New York"
+    ],
+    "option_explanations": [
+      "Salah. Rata-rata Kurs Beli dan Kurs Jual adalah rumus Kurs Tengah, bukan Kurs Forward.",
+      "Salah. Kurs Forward tidak dihitung dengan mengalikan kurs beli TT Counter dengan jumlah hari kerja.",
+      "Benar. Modul menjelaskan Kurs Forward dihitung dari kurs spot ditambah/dikurangi forward points yang berasal dari selisih suku bunga kedua mata uang.",
+      "Salah. Selisih Kurs Jual dan Kurs Beli disebut spread, bukan cara menghitung Kurs Forward."
+    ],
+    "answer_index": 2,
+    "explanation": "Kurs Forward ditentukan dari kurs spot yang ditambah atau dikurangi forward points berdasarkan selisih suku bunga kedua mata uang.",
+    "reference": "Bab 4.2 — Enam Jenis Kurs dalam Transaksi Valuta Asing"
+  },
+  {
+    "id": 30,
+    "topic": "Papan Kurs Bank Mandiri",
+    "difficulty": "Mudah",
+    "question": "Pada papan Kurs Bank Mandiri, kategori harga 'Special Rate*' dengan selisih (spread) paling tipis diperuntukkan bagi transaksi bernominal besar, yaitu ...",
+    "options": [
+      "Di bawah ekuivalen USD 25.000 khusus transaksi pengiriman antarbank",
+      "Di atas ekuivalen USD 25.000 dengan konfirmasi kurs di cabang",
+      "Di bawah ekuivalen USD 10.000 khusus transaksi uang kertas fisik ritel",
+      "Di atas ekuivalen USD 100.000 tanpa perlu menghubungi pihak cabang"
+    ],
+    "option_explanations": [
+      "Salah. Special Rate* justru diperuntukkan bagi transaksi bernominal besar di atas USD 25.000 (ekivalen), bukan di bawahnya.",
+      "Benar. Special Rate* adalah kurs indikasi dengan spread paling tipis untuk transaksi di atas USD 25.000 (ekivalen) dan nasabah harus menghubungi cabang untuk deal rate.",
+      "Salah. Transaksi kecil uang kertas fisik menggunakan kurs Bank Notes, bukan Special Rate*.",
+      "Salah. Batas USD 100.000 adalah threshold dokumen underlying BI per bulan, bukan batas indikasi Special Rate* Bank Mandiri."
+    ],
+    "answer_index": 1,
+    "explanation": "Special Rate* Bank Mandiri merupakan kurs indikasi ber-spread tipis untuk transaksi di atas ekuivalen USD 25.000 dan memerlukan konfirmasi kurs pasti melalui cabang.",
+    "reference": "Bab 4.3 — Contoh Papan Kurs Bank Mandiri dan Cara Membacanya"
+  },
+  {
+    "id": 31,
+    "topic": "Papan Kurs Bank Mandiri",
+    "difficulty": "Sedang",
+    "question": "Pada contoh papan Kurs Bank Mandiri (08/01/26), tercantum Kurs TT Counter USD: Beli Rp16.575,00 dan Jual Rp16.875,00. Berapakah Kurs Tengah (Mid Rate) dan selisih (spread) TT Counter USD tersebut?",
+    "options": [
+      "Kurs Tengah Rp16.725,00 dan spread Rp30,00",
+      "Kurs Tengah Rp16.875,00 dan spread Rp300,00",
+      "Kurs Tengah Rp16.725,00 dan spread Rp300,00",
+      "Kurs Tengah Rp16.770,00 dan spread Rp30,00"
+    ],
+    "option_explanations": [
+      "Salah. Spread TT Counter USD adalah Rp300,00, bukan Rp30,00 (yang merupakan spread Special Rate USD).",
+      "Salah. Rp16.875,00 adalah Kurs Jual TT Counter USD, bukan nilai Kurs Tengah.",
+      "Benar. Kurs Tengah = (16.575 + 16.875) ÷ 2 = Rp16.725,00, dan spread = 16.875 − 16.575 = Rp300,00.",
+      "Salah. Rp16.770,00 dan spread Rp30,00 adalah perhitungan untuk Special Rate USD (16.755 dan 16.785), bukan TT Counter."
+    ],
+    "answer_index": 2,
+    "explanation": "Kurs Tengah TT Counter USD adalah (16.575 + 16.875) ÷ 2 = Rp16.725,00 dengan spread sebesar Rp300,00 (16.875 − 16.575).",
+    "reference": "Bab 4.3 — Contoh Papan Kurs Bank Mandiri dan Cara Membacanya"
+  },
+  {
+    "id": 32,
+    "topic": "Papan Kurs Bank Mandiri",
+    "difficulty": "Sulit",
+    "question": "Mengacu pada contoh papan Kurs Bank Mandiri (08/01/26), seorang nasabah ingin membeli USD 2.000 melalui Telegraphic Transfer (TT Counter: Beli Rp16.575,00; Jual Rp16.875,00). Berapakah jumlah Rupiah yang harus dibayar nasabah (sebelum biaya transfer)?",
+    "options": [
+      "Rp33.570.000,00 karena menggunakan Kurs Jual Special Rate Rp16.785,00",
+      "Rp33.450.000,00 karena menggunakan Kurs Tengah TT Counter Rp16.725,00",
+      "Rp33.750.000,00 karena menggunakan Kurs Jual TT Counter Rp16.875,00",
+      "Rp33.150.000,00 karena menggunakan Kurs Beli TT Counter Rp16.575,00"
+    ],
+    "option_explanations": [
+      "Salah. Nominal USD 2.000 berada di bawah syarat Special Rate (> USD 25.000) sehingga menggunakan kurs TT Counter.",
+      "Salah. Kurs Tengah Rp16.725,00 tidak digunakan untuk harga transaksi langsung di konter cabang.",
+      "Benar. Nasabah membeli valas berarti bank menjual valas sehingga memakai Kurs Jual TT Counter: 2.000 × Rp16.875,00 = Rp33.750.000,00.",
+      "Salah. Kurs Beli Rp16.575,00 hanya digunakan apabila nasabah menjual USD ke bank, bukan saat membeli USD."
+    ],
+    "answer_index": 2,
+    "explanation": "Karena nominal USD 2.000 di bawah USD 25.000 dan nasabah membeli valas (bank menjual), digunakan Kurs Jual TT Counter Rp16.875,00 × 2.000 = Rp33.750.000,00.",
+    "reference": "Bab 4.3 — Contoh Papan Kurs Bank Mandiri dan Cara Membacanya"
+  },
+  {
+    "id": 33,
+    "topic": "Papan Kurs Bank Mandiri",
+    "difficulty": "Sedang",
+    "question": "Pada tabel contoh papan Kurs Bank Mandiri (08/01/26), tercantum angka '0,00' pada kolom Bank Notes untuk mata uang DKK, NOK, SEK, dan THB. Makna dari angka tersebut adalah ...",
+    "options": [
+      "Keempat mata uang hanya dapat ditukarkan melalui mesin ATM valas tanpa verifikasi petugas cabang",
+      "Keempat mata uang dibebaskan dari spread jual beli saat nasabah membeli uang kertas fisik di cabang",
+      "Keempat mata uang sedang dibekukan perdagangannya untuk seluruh layanan TT Counter dan Special Rate",
+      "Keempat valas tidak tersedia dalam uang kertas fisik, namun tetap bisa non-tunai"
+    ],
+    "option_explanations": [
+      "Salah. Modul tidak menyatakan keempat mata uang tersebut ditukarkan melalui ATM valas.",
+      "Salah. Angka 0,00 bukan berarti bebas spread, melainkan ketiadaan layanan fisik Bank Notes untuk mata uang tersebut.",
+      "Salah. Keempat mata uang tersebut masih memiliki harga beli dan jual pada kolom TT Counter dan Special Rate.",
+      "Benar. Angka 0,00 pada kolom Bank Notes menunjukkan DKK, NOK, SEK, dan THB tidak tersedia secara fisik di konter, namun tetap dapat ditransaksikan non-tunai (TT Counter/Special Rate)."
+    ],
+    "answer_index": 3,
+    "explanation": "Nilai 0,00 pada kolom Bank Notes untuk DKK, NOK, SEK, dan THB menandakan tidak tersedianya uang kertas fisik di konter, namun transaksi non-tunai tetap tersedia.",
+    "reference": "Bab 4.3 — Contoh Papan Kurs Bank Mandiri dan Cara Membacanya"
+  },
+  {
+    "id": 34,
+    "topic": "Unit Kerja Terkait Valas",
+    "difficulty": "Mudah",
+    "question": "Unit kerja yang bertugas melakukan pricing nilai tukar (penetapan/penawaran kurs) sekaligus mengingatkan kelengkapan dokumen underlying dan dokumen pendukung adalah ...",
+    "options": [
+      "Regional Business Control Dept.",
+      "CTO – Treasury & COD",
+      "ECO Group: E-Channel Development Dept.",
+      "Treasury Marketing"
+    ],
+    "option_explanations": [
+      "Salah. Regional Business Control Dept. bertugas memonitor aktivitas cabang terkait FX terhadap Rupiah dan memberi advis risiko operasional.",
+      "Salah. CTO – Treasury & COD khusus memeriksa dan mengadministrasikan dokumen underlying untuk transaksi derivatif nasabah.",
+      "Salah. ECO Group mengelola transaksi FX pada kanal digital MCM/MIB, mengatur limit, dan memeriksa melalui BDS MMbV.",
+      "Benar. Treasury Marketing berperan melakukan pricing nilai tukar serta mengingatkan kelengkapan dokumen underlying dan dokumen pendukung."
+    ],
+    "answer_index": 3,
+    "explanation": "Treasury Marketing memiliki tanggung jawab utama dalam pricing nilai tukar dan mengingatkan kelengkapan dokumen underlying serta pendukung.",
+    "reference": "Bab 5.1 — Enam Unit Kerja Terkait dalam Transaksi Valuta Asing"
+  },
+  {
+    "id": 35,
+    "topic": "Unit Kerja Terkait Valas",
+    "difficulty": "Sedang",
+    "question": "Tanggung jawab khusus unit kerja CTO – Treasury & COD dalam pengelolaan transaksi valuta asing adalah ...",
+    "options": [
+      "Mengatur limit transaksi FX pada kanal korporasi MCM dan MIB melalui sistem BDS MMbV",
+      "Memberikan advis pengelolaan risiko operasional atas aktivitas transaksi FX seluruh cabang",
+      "Memeriksa akumulasi pembelian valas bulanan nasabah di konter cabang secara langsung",
+      "Memeriksa dan mengadministrasikan dokumen underlying serta pendukung khusus transaksi derivatif"
+    ],
+    "option_explanations": [
+      "Salah. Pengaturan limit MCM/MIB dan pemeriksaan BDS MMbV merupakan tanggung jawab ECO Group: E-Channel Development Dept.",
+      "Salah. Pemberian advis risiko operasional atas aktivitas cabang merupakan peran Regional Business Control Dept.",
+      "Salah. Pemeriksaan outstanding akumulasi pembelian valas bulanan nasabah merupakan peran unit Cabang.",
+      "Benar. CTO – Treasury & COD berperan memeriksa dan mengadministrasikan dokumen underlying serta pendukung khusus untuk transaksi derivatif nasabah."
+    ],
+    "answer_index": 3,
+    "explanation": "CTO – Treasury & COD bertanggung jawab memeriksa dan mengadministrasikan dokumen underlying dan pendukung khusus transaksi derivatif nasabah.",
+    "reference": "Bab 5.1 — Enam Unit Kerja Terkait dalam Transaksi Valuta Asing"
+  },
+  {
+    "id": 36,
+    "topic": "Unit Kerja Terkait Valas",
+    "difficulty": "Sedang",
+    "question": "Dalam sinergi enam unit kerja terkait transaksi valas, peran utama unit Cabang yang membedakannya dari unit lain adalah ...",
+    "options": [
+      "Memeriksa outstanding pembelian valas bulanan nasabah dan kelengkapan dokumen",
+      "Mengelola pengembangan kanal perbankan digital MCM dan MIB beserta limit transaksinya",
+      "Mengadministrasikan seluruh kontrak transaksi derivatif nasabah korporasi di kantor pusat",
+      "Melakukan pricing nilai tukar pasar global serta menerbitkan kode konfirmasi kurs spesial harian"
+    ],
+    "option_explanations": [
+      "Benar. Unit Cabang bertugas memeriksa outstanding (akumulasi) pembelian valas nasabah dalam bulan yang sama serta meminta dan mengecek kelengkapan dokumen.",
+      "Salah. Pengelolaan kanal digital MCM/MIB dan limitnya merupakan tugas ECO Group: E-Channel Development Dept.",
+      "Salah. Administrasi dokumen transaksi derivatif merupakan peran CTO – Treasury & COD.",
+      "Salah. Pricing nilai tukar merupakan tanggung jawab Treasury Marketing / Dealer Treasury, bukan unit Cabang."
+    ],
+    "answer_index": 0,
+    "explanation": "Cabang berperan memeriksa outstanding pembelian valas nasabah dalam bulan berjalan serta meminta dan mengecek kelengkapan dokumen underlying dan pendukung.",
+    "reference": "Bab 5.1 — Enam Unit Kerja Terkait dalam Transaksi Valuta Asing"
+  },
+  {
+    "id": 37,
+    "topic": "Unit Kerja Terkait Valas",
+    "difficulty": "Sedang",
+    "question": "Unit kerja yang bertugas melakukan monitoring aktivitas cabang terkait transaksi FX terhadap Rupiah dan memberikan advis pengelolaan risiko operasional adalah ...",
+    "options": [
+      "Regional Business Control Dept.",
+      "Treasury Marketing",
+      "CTO – Treasury & COD",
+      "Unit Bisnis"
+    ],
+    "option_explanations": [
+      "Benar. Regional Business Control Dept. melakukan monitoring aktivitas cabang terkait FX terhadap Rupiah serta memberikan advis risiko operasional.",
+      "Salah. Treasury Marketing bertugas melakukan pricing nilai tukar dan mengingatkan kelengkapan dokumen.",
+      "Salah. CTO – Treasury & COD bertugas memeriksa dan mengadministrasikan dokumen khusus transaksi derivatif.",
+      "Salah. Unit Bisnis bertugas meminta dokumen underlying kepada nasabah dan memeriksa kesesuaian profil nasabah."
+    ],
+    "answer_index": 0,
+    "explanation": "Regional Business Control Dept. memantau aktivitas transaksi FX cabang terhadap Rupiah dan memberikan advis pengelolaan risiko operasional.",
+    "reference": "Bab 5.1 — Enam Unit Kerja Terkait dalam Transaksi Valuta Asing"
+  },
+  {
+    "id": 38,
+    "topic": "Unit Kerja Terkait Valas",
+    "difficulty": "Sedang",
+    "question": "Peran ECO Group: E-Channel Development Dept. dalam operasional transaksi valuta asing meliputi ...",
+    "options": [
+      "Mengelola administrasi FX kanal MCM/MIB, mengatur limit transaksi, dan memeriksa via BDS MMbV",
+      "Menegosiasikan kurs spesial melalui telepon dengan nasabah perorangan di kantor cabang",
+      "Mengadministrasikan formulir fisik FFO 013 dan memverifikasi keaslian uang kertas asing",
+      "Memeriksa kesesuaian profil usaha nasabah dan meminta dokumen underlying secara tatap muka"
+    ],
+    "option_explanations": [
+      "Benar. ECO Group mengelola administrasi transaksi FX via kanal digital MCM/MIB, mengatur limit transaksi, dan memeriksa melalui BDS MMbV.",
+      "Salah. Negosiasi kurs spesial melibatkan BOM/CSO/Telko dan Dealer Treasury, bukan ECO Group.",
+      "Salah. Verifikasi fisik Bank Notes dan formulir FFO 013 di konter cabang adalah tugas petugas cabang dan Teller.",
+      "Salah. Memeriksa kesesuaian profil nasabah dan meminta dokumen adalah peran Unit Bisnis."
+    ],
+    "answer_index": 0,
+    "explanation": "ECO Group mengelola transaksi FX di kanal MCM/MIB, mengatur limit transaksi, dan melakukan pemeriksaan melalui BDS MMbV.",
+    "reference": "Bab 5.1 — Enam Unit Kerja Terkait dalam Transaksi Valuta Asing"
+  },
+  {
+    "id": 39,
+    "topic": "Alur Proses Transaksi Valas",
+    "difficulty": "Mudah",
+    "question": "Pada langkah pertama alur proses transaksi valas di cabang, apa yang dilakukan oleh BOM/CSO/Telko saat nasabah datang untuk bertransaksi valas?",
+    "options": [
+      "Menghubungi Regional Business Control Dept. untuk meminta persetujuan risiko operasional",
+      "Langsung mem-posting transaksi ke sistem teller sebelum menyepakati nilai tukar",
+      "Menyerahkan salinan formulir aplikasi tervalidasi sebagai bukti transaksi telah selesai",
+      "Memastikan kebutuhan valas nasabah dan menawarkan kurs counter pada tahap awal"
+    ],
+    "option_explanations": [
+      "Salah. Regional Business Control Dept. tidak terlibat pada langkah awal negosiasi konter cabang.",
+      "Salah. Posting ke sistem dilakukan oleh Teller pada Langkah 5 setelah formulir dilengkapi dan diverifikasi.",
+      "Salah. Penyerahan copy formulir tervalidasi kepada nasabah merupakan Langkah 6 (tahap akhir) oleh Teller.",
+      "Benar. Pada Langkah 1, BOM/CSO/Telko memastikan kebutuhan valas nasabah dan menawarkan kurs counter pada tahap awal."
+    ],
+    "answer_index": 3,
+    "explanation": "Langkah 1 alur transaksi valas cabang dimulai dari BOM/CSO/Telko memastikan kebutuhan valas nasabah dan menawarkan kurs counter.",
+    "reference": "Bab 5.2 — Alur Proses Transaksi Valas Cabang (6 Langkah)"
+  },
+  {
+    "id": 40,
+    "topic": "Alur Proses Transaksi Valas",
+    "difficulty": "Sedang",
+    "question": "Apabila nasabah meminta kurs spesial (special rate) dalam alur transaksi valas di cabang, pihak mana yang dihubungi oleh BOM/CSO/Telko untuk menyepakati harga terbaik?",
+    "options": [
+      "Teller pelaksana transaksi di konter cabang untuk menentukan diskon kurs",
+      "CTO – Treasury & COD untuk menerbitkan izin pengecualian kurs pasar",
+      "Unit Bisnis kantor pusat untuk mengubah papan kurs TT Counter harian",
+      "Dealer Treasury melalui telepon atau sistem dealing untuk deal rate"
+    ],
+    "option_explanations": [
+      "Salah. Teller bertugas mem-posting transaksi ke sistem pada Langkah 5, bukan menegosiasikan kurs spesial.",
+      "Salah. CTO – Treasury & COD mengadministrasikan dokumen derivatif, bukan menetapkan kurs spesial.",
+      "Salah. Unit Bisnis tidak berwenang mengubah papan kurs atau menetapkan special rate menggantikan Dealer Treasury.",
+      "Benar. Pada Langkah 2 dan 3, BOM/CSO/Telko menghubungi Dealer Treasury untuk memperoleh dan menyepakati rate terbaik (umumnya dengan deal code)."
+    ],
+    "answer_index": 3,
+    "explanation": "Ketika nasabah meminta special rate, BOM/CSO/Telko menghubungi Dealer Treasury untuk mendapatkan dan menyepakati harga terbaik.",
+    "reference": "Bab 5.2 — Alur Proses Transaksi Valas Cabang (6 Langkah)"
+  },
+  {
+    "id": 41,
+    "topic": "Alur Proses Transaksi Valas",
+    "difficulty": "Sedang",
+    "question": "Dalam 6 langkah alur proses transaksi valas di cabang, tindakan yang dilakukan pada Langkah 5 dan Langkah 6 secara berurutan adalah ...",
+    "options": [
+      "BOM/CSO/Telko menyerahkan formulir lengkap ke Teller untuk diposting, lalu Teller menyerahkan copy tervalidasi ke nasabah",
+      "Teller menawarkan kurs counter kepada nasabah, lalu BOM/CSO/Telko menghubungi Dealer Treasury untuk deal code",
+      "Dealer Treasury menyepakati rate dengan BOM/CSO/Telko, lalu nasabah melengkapi formulir aplikasi transaksi",
+      "Nasabah menyerahkan dokumen underlying ke Unit Bisnis, lalu Unit Bisnis mengirimnya ke Dealer Treasury"
+    ],
+    "option_explanations": [
+      "Benar. Langkah 5 adalah penyerahan formulir lengkap dari BOM/CSO/Telko ke Teller untuk diposting, dan Langkah 6 adalah penyerahan copy tervalidasi dari Teller ke nasabah.",
+      "Salah. Penawaran kurs counter dan menghubungi Dealer Treasury adalah Langkah 1 dan Langkah 2.",
+      "Salah. Kesepakatan rate dengan Dealer Treasury dan pengisian formulir oleh nasabah merupakan Langkah 3 dan Langkah 4.",
+      "Salah. Alur cabang melibatkan Nasabah, BOM/CSO/Telko, Dealer Treasury, dan Teller, bukan pengiriman dokumen ke Dealer Treasury."
+    ],
+    "answer_index": 0,
+    "explanation": "Pada Langkah 5 formulir diserahkan ke Teller untuk diposting ke sistem, dan pada Langkah 6 copy formulir tervalidasi diserahkan kepada nasabah sebagai bukti resmi.",
+    "reference": "Bab 5.2 — Alur Proses Transaksi Valas Cabang (6 Langkah)"
+  },
+  {
+    "id": 42,
+    "topic": "Threshold Transaksi Valas",
+    "difficulty": "Mudah",
+    "question": "Mengacu pada PBI Nomor 24/7/PBI/2022 yang dirujuk modul, berapakah batas threshold pembelian valas terhadap Rupiah tanpa dokumen underlying?",
+    "options": [
+      "Ekuivalen USD 100.000,00 per bulan per nasabah",
+      "Ekuivalen USD 50.000,00 per semester per nasabah",
+      "Ekuivalen USD 25.000,00 per bulan per nasabah",
+      "Ekuivalen USD 100.000,00 per transaksi per hari"
+    ],
+    "option_explanations": [
+      "Benar. Threshold transaksi pembelian valas terhadap Rupiah tanpa dokumen underlying adalah ekuivalen USD 100.000,00 per bulan per nasabah.",
+      "Salah. Tidak ada ketentuan threshold sebesar USD 50.000 per semester.",
+      "Salah. USD 25.000 adalah batas indikasi Special Rate Bank Mandiri, bukan threshold dokumen underlying BI.",
+      "Salah. Dasar perhitungan threshold adalah akumulasi per bulan per nasabah, bukan per transaksi per hari."
+    ],
+    "answer_index": 0,
+    "explanation": "Sesuai PBI Nomor 24/7/PBI/2022 pada modul, threshold pembelian valas terhadap Rupiah tanpa underlying adalah ekuivalen USD 100.000 per bulan per nasabah.",
+    "reference": "Bab 6.1 — Threshold Transaksi Valuta Asing"
+  },
+  {
+    "id": 43,
+    "topic": "Threshold Transaksi Valas",
+    "difficulty": "Sedang",
+    "question": "Kelompok jenis transaksi berikut seluruhnya tercakup dalam tabel threshold ekuivalen USD 100.000,00 per bulan per nasabah pada modul, yaitu ...",
+    "options": [
+      "FX Spot, transaksi kliring domestik Rupiah, dan setoran tabungan lokal",
+      "FX Today/Tom/Spot, FX Forward, Derivatif selain FX Forward, dan DNDF",
+      "Hanya transaksi Arbitrase lintas pasar dan perdagangan Futures di bursa",
+      "Hanya transaksi Bank Notes tunai dan pengiriman Telegraphic Transfer ritel"
+    ],
+    "option_explanations": [
+      "Salah. Kliring domestik Rupiah dan setoran tabungan lokal bukan merupakan transaksi pembelian valas terhadap Rupiah.",
+      "Benar. Tabel Bab 6.1 menetapkan threshold ekuivalen USD 100.000/bulan/nasabah untuk FX Today/Tom/Spot, FX Forward, Transaksi Derivatif selain FX Forward, dan DNDF.",
+      "Salah. Arbitrase dan Futures bursa bukan daftar empat baris pada tabel threshold modul.",
+      "Salah. Threshold tidak hanya berlaku untuk Bank Notes dan TT ritel, melainkan mencakup transaksi tunai/spot hingga derivatif dan DNDF."
+    ],
+    "answer_index": 1,
+    "explanation": "Threshold ekuivalen USD 100.000 per bulan per nasabah berlaku untuk FX Today/Tom/Spot, FX Forward, Derivatif selain FX Forward, dan DNDF.",
+    "reference": "Bab 6.1 — Threshold Transaksi Valuta Asing"
+  },
+  {
+    "id": 44,
+    "topic": "Persyaratan Dokumen Valas",
+    "difficulty": "Mudah",
+    "question": "Dokumen yang wajib diserahkan oleh nasabah perorangan maupun badan hukum apabila akumulasi pembelian valas terhadap Rupiah dalam bulan berjalan kurang dari atau hingga threshold (≤ USD 100.000) adalah ...",
+    "options": [
+      "Surat Pernyataan dari nasabah",
+      "Bill of Lading (B/L) dan Invoice final",
+      "NIB, TDP, SIUP, dan NPWP Perusahaan",
+      "Kontrak final dan laporan keuangan auditan"
+    ],
+    "option_explanations": [
+      "Benar. Untuk transaksi kurang dari atau hingga threshold (≤ USD 100.000/bulan/nasabah), baik nasabah individual maupun badan hukum cukup menyerahkan Surat Pernyataan.",
+      "Salah. Invoice final dan B/L merupakan dokumen underlying yang wajib diserahkan jika transaksi melebihi threshold.",
+      "Salah. Dokumen identitas badan hukum (NIB, TDP, SIUP, NPWP) dipersyaratkan pada matriks saat transaksi melebihi threshold.",
+      "Salah. Kontrak final termasuk dokumen underlying untuk transaksi melebihi threshold, bukan syarat utama transaksi di bawah threshold."
+    ],
+    "answer_index": 0,
+    "explanation": "Transaksi pembelian valas hingga batas threshold (≤ USD 100.000/bulan/nasabah) cukup dilengkapi dengan Surat Pernyataan.",
+    "reference": "Bab 6.2 — Persyaratan Dokumen Berdasarkan Threshold dan Tiga Pilar Kelengkapan"
+  },
+  {
+    "id": 45,
+    "topic": "Persyaratan Dokumen Valas",
+    "difficulty": "Sedang",
+    "question": "Apabila nasabah badan hukum (korporasi) melakukan pembelian valas melebihi threshold (> USD 100.000/bulan), kelengkapan dokumen yang wajib diserahkan sesuai matriks modul adalah ...",
+    "options": [
+      "Hanya Surat Pernyataan bermeterai yang ditandatangani oleh pejabat keuangan perusahaan",
+      "Hanya Proforma Invoice dan kode konfirmasi kurs spesial dari Dealer Treasury bank",
+      "Dokumen Transaksi (underlying), KTP pribadi Direktur Utama, dan formulir FFO 013 tanpa Surat Pernyataan",
+      "Dokumen Transaksi (underlying), Identitas Badan Hukum (NIB, TDP, SIUP, NPWP Perusahaan), dan Surat Pernyataan"
+    ],
+    "option_explanations": [
+      "Salah. Surat Pernyataan saja hanya cukup untuk transaksi ≤ threshold, bukan transaksi melebihi threshold.",
+      "Salah. Transaksi melebihi threshold tetap mewajibkan identitas badan hukum/NPWP Perusahaan dan Surat Pernyataan.",
+      "Salah. Surat Pernyataan tetap wajib diserahkan, dan identitas yang diminta adalah dokumen badan hukum beserta NPWP Perusahaan.",
+      "Benar. Nasabah badan hukum yang melebihi threshold wajib menyerahkan Dokumen Transaksi (underlying), Identitas Badan Hukum (NIB, TDP, SIUP, NPWP Perusahaan), dan Surat Pernyataan."
+    ],
+    "answer_index": 3,
+    "explanation": "Transaksi melebihi threshold oleh badan hukum mensyaratkan tiga pilar: dokumen underlying, identitas badan hukum (NIB, TDP, SIUP, NPWP Perusahaan), serta Surat Pernyataan.",
+    "reference": "Bab 6.2 — Persyaratan Dokumen Berdasarkan Threshold dan Tiga Pilar Kelengkapan"
+  },
+  {
+    "id": 46,
+    "topic": "Persyaratan Dokumen Valas",
+    "difficulty": "Sedang",
+    "question": "Bagi nasabah individual (perorangan) yang melakukan pembelian valas melebihi threshold (> USD 100.000/bulan), kelengkapan dokumen yang wajib dipenuhi meliputi ...",
+    "options": [
+      "Dokumen Transaksi (underlying), Identitas KTP dan NPWP, serta Surat Pernyataan",
+      "Hanya Surat Pernyataan tertulis bahwa transaksi dilakukan untuk keperluan pribadi",
+      "Dokumen Identitas Badan Hukum, NIB, TDP, SIUP, serta Surat Pernyataan",
+      "Hanya KTP asli dan kartu debit tanpa memerlukan dokumen underlying"
+    ],
+    "option_explanations": [
+      "Benar. Nasabah perorangan yang melebihi threshold wajib menyerahkan Dokumen Transaksi (underlying), Identitas KTP dan NPWP, serta Surat Pernyataan.",
+      "Salah. Surat Pernyataan saja hanya berlaku untuk transaksi kurang dari atau hingga threshold.",
+      "Salah. NIB, TDP, dan SIUP adalah kelengkapan untuk nasabah badan hukum (korporasi), bukan nasabah individual.",
+      "Salah. Transaksi melebihi threshold wajib menyertakan dokumen underlying, NPWP, dan Surat Pernyataan."
+    ],
+    "answer_index": 0,
+    "explanation": "Nasabah perorangan yang bertransaksi melebihi threshold wajib melampirkan dokumen underlying, identitas KTP dan NPWP, serta Surat Pernyataan.",
+    "reference": "Bab 6.2 — Persyaratan Dokumen Berdasarkan Threshold dan Tiga Pilar Kelengkapan"
+  },
+  {
+    "id": 47,
+    "topic": "Persyaratan Dokumen Valas",
+    "difficulty": "Sedang",
+    "question": "Dalam tiga pilar persyaratan dokumen underlying, fungsi utama dari Surat Pernyataan yang ditandatangani nasabah adalah ...",
+    "options": [
+      "Sebagai pengganti dokumen invoice final apabila mata uang transaksi mengalami mismatch",
+      "Sebagai bukti pengalihan kewajiban verifikasi dokumen sepenuhnya kepada Bank Indonesia",
+      "Sebagai formulir permohonan untuk mendapatkan kurs spesial dari Dealer Treasury",
+      "Sebagai jaminan tertulis bahwa dokumen yang diserahkan asli/sah dan sesuai transaksi"
+    ],
+    "option_explanations": [
+      "Salah. Mismatch valas tidak diperbolehkan dan tidak dapat digantikan oleh Surat Pernyataan.",
+      "Salah. Surat Pernyataan tidak mengalihkan kewajiban verifikasi bank kepada Bank Indonesia.",
+      "Salah. Permohonan kurs spesial tidak menggunakan Surat Pernyataan melainkan melalui negosiasi BOM/CSO/Telko dengan Dealer Treasury.",
+      "Benar. Surat Pernyataan berfungsi sebagai jaminan tertulis nasabah bahwa dokumen yang diserahkan asli/sah dan sesuai transaksi (termasuk pernyataan akumulasi threshold)."
+    ],
+    "answer_index": 3,
+    "explanation": "Surat Pernyataan merupakan jaminan tertulis nasabah atas keaslian dan kesesuaian dokumen serta akumulasi transaksi valas.",
+    "reference": "Bab 6.2 — Persyaratan Dokumen Berdasarkan Threshold dan Tiga Pilar Kelengkapan"
+  },
+  {
+    "id": 48,
+    "topic": "Dokumen Underlying dan Kesesuaian Valas",
+    "difficulty": "Mudah",
+    "question": "Manakah kelompok contoh dokumen yang seluruhnya termasuk kategori 'Dokumen Final' pada klasifikasi dokumen underlying?",
+    "options": [
+      "Surat Pernyataan, KTP perorangan, dan NPWP Perusahaan",
+      "Nota FFO 013, Aplikasi FFO 079, dan bukti validasi teller",
+      "Invoice final, Bill of Lading (B/L), dan Kontrak final",
+      "Proforma invoice, Quotation, dan Sales contract estimasi"
+    ],
+    "option_explanations": [
+      "Salah. Surat Pernyataan, KTP, dan NPWP adalah dokumen pendukung/identitas, bukan jenis Dokumen Final underlying.",
+      "Salah. FFO 013 dan FFO 079 adalah formulir operasional bank, bukan dokumen underlying kegiatan ekonomi.",
+      "Benar. Invoice final, Bill of Lading (B/L), dan Kontrak final memiliki nilai pasti, diterbitkan resmi, dan berisiko rendah sehingga tergolong Dokumen Final.",
+      "Salah. Proforma invoice, Quotation, dan Sales contract estimasi tergolong Dokumen Perkiraan karena nilainya masih estimasi."
+    ],
+    "answer_index": 2,
+    "explanation": "Dokumen Final adalah dokumen yang sudah pasti dan mengikat secara hukum/komersial, seperti invoice final, Bill of Lading (B/L), dan kontrak final.",
+    "reference": "Bab 6.3 — Jenis Dokumen Underlying dan Kesesuaian Valuta Asing"
+  },
+  {
+    "id": 49,
+    "topic": "Dokumen Underlying dan Kesesuaian Valas",
+    "difficulty": "Sedang",
+    "question": "Mengapa dokumen underlying kategori 'Dokumen Perkiraan' seperti Proforma Invoice atau Sales Contract estimasi memerlukan pemantauan lanjutan?",
+    "options": [
+      "Karena dokumen perkiraan hanya berlaku untuk transaksi tunai di bawah ekuivalen USD 25.000",
+      "Karena dokumen perkiraan tidak diakui sama sekali sebagai dasar verifikasi transaksi valas",
+      "Karena nilainya belum final dan masih dapat berubah sehingga perlu dipantau hingga dokumen final terbit",
+      "Karena mata uang pada dokumen perkiraan boleh berbeda dengan mata uang transaksi yang diajukan"
+    ],
+    "option_explanations": [
+      "Salah. Tidak ada pembatasan bahwa dokumen perkiraan hanya untuk transaksi tunai di bawah USD 25.000.",
+      "Salah. Dokumen perkiraan diakui sebagai salah satu jenis dokumen underlying dengan syarat dilakukan pemantauan lanjutan.",
+      "Benar. Dokumen Perkiraan memiliki nilai yang masih bersifat estimasi dan dapat berubah sehingga memerlukan pemantauan lanjutan.",
+      "Salah. Kesesuaian valas tetap wajib dipenuhi; tidak boleh terjadi mismatch valas pada dokumen apa pun."
+    ],
+    "answer_index": 2,
+    "explanation": "Dokumen Perkiraan nilainya masih berupa estimasi dan dapat berubah, sehingga memerlukan pemantauan lanjutan hingga terbit dokumen final.",
+    "reference": "Bab 6.3 — Jenis Dokumen Underlying dan Kesesuaian Valuta Asing"
+  },
+  {
+    "id": 50,
+    "topic": "Dokumen Underlying dan Kesesuaian Valas",
+    "difficulty": "Sedang",
+    "question": "Seorang nasabah mengajukan pembelian valas dalam mata uang EUR menggunakan dokumen underlying berupa invoice yang tertera dalam mata uang USD. Sesuai ketentuan kesesuaian valuta asing, tindakan petugas bank adalah ...",
+    "options": [
+      "Menyetujui transaksi asalkan nasabah menandatangani Surat Pernyataan tambahan di konter cabang",
+      "Menolak pengajuan tersebut karena mata uang transaksi harus sama dan tidak boleh mismatch valas",
+      "Menyetujui transaksi dengan mengonversi nilai invoice menggunakan Kurs Tengah papan cabang",
+      "Meneruskan transaksi ke Teller dengan syarat nominalnya di bawah ekuivalen USD 25.000"
+    ],
+    "option_explanations": [
+      "Salah. Surat Pernyataan tidak dapat melegalkan mismatch mata uang antara dokumen underlying dan transaksi.",
+      "Benar. Sesuai ketentuan kesesuaian valuta asing, mata uang transaksi harus sama dengan mata uang pada dokumen underlying (tidak boleh mismatch valas).",
+      "Salah. Konversi kurs tengah tidak diperkenankan untuk mengatasi mismatch mata uang pada dokumen underlying.",
+      "Salah. Larangan mismatch valas berlaku sesuai ketentuan BI jika transaksi menggunakan dokumen underlying tersebut."
+    ],
+    "answer_index": 1,
+    "explanation": "Mata uang transaksi valas harus sama dengan mata uang pada dokumen underlying (misal invoice USD → transaksi USD); mismatch valas tidak diperbolehkan.",
+    "reference": "Bab 6.3 — Jenis Dokumen Underlying dan Kesesuaian Valuta Asing"
+  },
+  {
+    "id": 51,
+    "topic": "Profil Nasabah dan Monitoring",
+    "difficulty": "Mudah",
+    "question": "Prinsip utama mengenai keterkaitan antara profil nasabah dan pemantauan (monitoring) transaksi valuta asing yang ditekankan modul adalah ...",
+    "options": [
+      "Pemantauan transaksi hanya dilakukan apabila nasabah meminta kurs spesial di atas USD 25.000",
+      "Profil nasabah cukup diperiksa satu kali saat pembukaan rekening tanpa pemantauan berkala",
+      "Pemantauan transaksi bertujuan menaikkan volume penjualan valas cabang pada akhir bulan",
+      "Profil nasabah menjadi dasar pemantauan transaksi guna memastikan kesesuaian, kewajaran, dan kepatuhan"
+    ],
+    "option_explanations": [
+      "Salah. Pemantauan dilakukan secara berkala untuk mendeteksi aktivitas mencurigakan, tidak hanya saat meminta kurs spesial.",
+      "Salah. Transaksi nasabah wajib dipantau secara berkala untuk menjaga keamanan operasional dan integritas data.",
+      "Salah. Pemantauan transaksi bertujuan pengendalian risiko dan deteksi aktivitas mencurigakan, bukan mengejar target penjualan.",
+      "Benar. Modul menegaskan bahwa profil nasabah menjadi dasar dalam pemantauan transaksi valas untuk memastikan kesesuaian, kewajaran, dan kepatuhan."
+    ],
+    "answer_index": 3,
+    "explanation": "Profil nasabah menjadi dasar pemantauan berkala transaksi valas guna memastikan kesesuaian, kewajaran, kepatuhan, dan deteksi aktivitas mencurigakan.",
+    "reference": "Bab 6.4 — Profil Nasabah dan Pemantauan (Monitoring) Transaksi"
+  },
+  {
+    "id": 52,
+    "topic": "Batas Waktu Penyampaian Dokumen",
+    "difficulty": "Sulit",
+    "question": "Manakah rincian batas waktu (deadline) penyampaian dokumen underlying yang tepat untuk ketiga tipe transaksi valuta asing berikut?",
+    "options": [
+      "Tunai (Today/Tom/Spot): tanggal transaksi; Derivatif (Forward/DNDF): 7 hari kerja; Jangka pendek (<14 hari kerja): 3 hari kerja",
+      "Tunai (Today/Tom/Spot): tanggal penyelesaian; Derivatif (Forward/DNDF): 14 hari kerja; Jangka pendek (<14 hari kerja): tanggal jatuh tempo",
+      "Tunai (Today/Tom/Spot): 2 hari kerja; Derivatif (Forward/DNDF): 30 hari kalender; Jangka pendek (<14 hari kerja): tanggal penyelesaian",
+      "Tunai (Today/Tom/Spot): 14 hari kerja; Derivatif (Forward/DNDF): tanggal penyelesaian; Jangka pendek (<14 hari kerja): akhir bulan berjalan"
+    ],
+    "option_explanations": [
+      "Salah. Tidak ada ketentuan 7 hari kerja untuk derivatif maupun 3 hari kerja untuk jangka pendek dalam tabel modul.",
+      "Benar. Batas waktu penyerahan dokumen underlying adalah tanggal penyelesaian (tunai), 14 hari kerja setelah tanggal transaksi (derivatif), dan tanggal jatuh tempo (derivatif jangka pendek < 14 hari kerja).",
+      "Salah. Batas waktu derivatif adalah 14 hari kerja, bukan 30 hari kalender.",
+      "Salah. Batas waktu antara transaksi tunai dan derivatif tertukar, serta jangka pendek bukan akhir bulan berjalan."
+    ],
+    "answer_index": 1,
+    "explanation": "Dokumen underlying wajib disampaikan paling lambat pada tanggal penyelesaian (tunai), 14 hari kerja setelah tanggal transaksi (derivatif), atau tanggal jatuh tempo (derivatif berjangka < 14 hari kerja).",
+    "reference": "Bab 6.5 — Batas Waktu Penyampaian Dokumen dan Tanggal Validasi"
+  },
+  {
+    "id": 53,
+    "topic": "Formulir dan Dokumen Valas",
+    "difficulty": "Mudah",
+    "question": "Formulir operasional Bank Mandiri yang digunakan untuk layanan Nota Pembelian/Penjualan Valuta Asing di konter cabang adalah ...",
+    "options": [
+      "Formulir FFO 079 (Aplikasi Setoran/Transfer/Kliring/Inkaso)",
+      "Formulir BDS MMbV (Monitoring Pembelian Valas Cabang)",
+      "Formulir FFO 013 (Nota Pembelian/Penjualan Valuta Asing)",
+      "Formulir Quotation (Dokumen Penawaran Harga Pemasok)"
+    ],
+    "option_explanations": [
+      "Salah. FFO 079 digunakan untuk Aplikasi Setoran/Transfer/Kliring/Inkaso termasuk pengiriman TT valas.",
+      "Salah. BDS MMbV adalah sistem monitoring akumulasi pembelian valas, bukan kode formulir nota jual beli.",
+      "Benar. FFO 013 adalah Nota Pembelian/Penjualan Valuta Asing yang digunakan untuk layanan jual-beli valas di konter cabang.",
+      "Salah. Quotation adalah contoh dokumen underlying perkiraan dari pemasok luar negeri, bukan formulir bank."
+    ],
+    "answer_index": 2,
+    "explanation": "Nota Pembelian/Penjualan Valuta Asing di konter cabang menggunakan kode formulir FFO 013.",
+    "reference": "Bab 7.1 — Nota Pembelian/Penjualan Valuta Asing (FFO 013)"
+  },
+  {
+    "id": 54,
+    "topic": "Formulir dan Dokumen Valas",
+    "difficulty": "Sedang",
+    "question": "Pada Nota Pembelian/Penjualan Valuta Asing (FFO 013), tiga pilihan jenis instrumen transaksi yang tercantum beserta kolom khusus apabila transaksi menggunakan harga negosiasi dari Dealer Treasury adalah ...",
+    "options": [
+      "Bank Notes, Devisa, atau Travellers Cheque; serta kolom Kode Konfirmasi (Khusus Kurs Spesial)",
+      "Bank Notes, Cek Kliring, atau Bilyet Giro; serta kolom Kode SWIFT Bank Koresponden",
+      "Telegraphic Transfer, Bank Draft, atau Inkaso; serta kolom Status Penduduk Penerima",
+      "Devisa, Surat Utang Negara, atau Saham; serta kolom Nomor Induk Berusaha (NIB)"
+    ],
+    "option_explanations": [
+      "Benar. Formulir FFO 013 mencantumkan pilihan instrumen Bank Notes, Devisa, atau Travellers Cheque serta kolom Kode Konfirmasi (Khusus Kurs Spesial) dari Dealer Treasury.",
+      "Salah. Cek Kliring, Bilyet Giro, dan Kode SWIFT bukan pilihan instrumen pada FFO 013 melainkan berkaitan dengan FFO 079.",
+      "Salah. Pilihan Transfer/Bank Draft/Inkaso dan status Penduduk/Bukan Penduduk terdapat pada formulir FFO 079, bukan FFO 013.",
+      "Salah. Surat Utang Negara dan Saham tidak termasuk pilihan instrumen pada Nota Pembelian/Penjualan Valuta Asing FFO 013."
+    ],
+    "answer_index": 0,
+    "explanation": "FFO 013 memuat pilihan instrumen Bank Notes, Devisa, atau Travellers Cheque serta kolom Kode Konfirmasi (Khusus Kurs Spesial) dari Dealer Treasury.",
+    "reference": "Bab 7.1 — Nota Pembelian/Penjualan Valuta Asing (FFO 013)"
+  },
+  {
+    "id": 55,
+    "topic": "Formulir dan Dokumen Valas",
+    "difficulty": "Mudah",
+    "question": "Formulir yang digunakan saat nasabah mengirimkan dana valuta asing lintas negara melalui Telegraphic Transfer (TT) di Bank Mandiri adalah ...",
+    "options": [
+      "Nota Pembelian/Penjualan Valuta Asing (FFO 013)",
+      "Dokumen Proforma Invoice Pemasok Luar Negeri",
+      "Surat Pernyataan Threshold Pembelian Valas",
+      "Aplikasi Setoran/Transfer/Kliring/Inkaso (FFO 079)"
+    ],
+    "option_explanations": [
+      "Salah. FFO 013 digunakan untuk Nota Pembelian/Penjualan Valuta Asing di konter cabang, bukan formulir remitansi TT.",
+      "Salah. Proforma Invoice adalah contoh dokumen underlying perkiraan, bukan formulir aplikasi transfer bank.",
+      "Salah. Surat Pernyataan adalah dokumen pelengkap kepatuhan threshold, bukan aplikasi pengiriman dana TT.",
+      "Benar. Pengiriman dana valas lintas negara melalui TT menggunakan Aplikasi Setoran/Transfer/Kliring/Inkaso dengan kode FFO 079."
+    ],
+    "answer_index": 3,
+    "explanation": "Pengiriman dana valas lintas negara melalui Telegraphic Transfer (TT) menggunakan formulir FFO 079.",
+    "reference": "Bab 7.2 — Aplikasi Setoran/Transfer/Kliring/Inkaso (FFO 079) untuk TT Valas"
+  },
+  {
+    "id": 56,
+    "topic": "Formulir dan Dokumen Valas",
+    "difficulty": "Sedang",
+    "question": "Pada formulir FFO 079 untuk transaksi Telegraphic Transfer (TT) valas, elemen penting yang wajib diverifikasi pada bagian Data Penerima, Data Pengirim, dan Biaya Koresponden meliputi ...",
+    "options": [
+      "Status Penduduk/Bukan Penduduk, SWIFT Code bank penerima, tujuan transaksi, dan pilihan penanggung biaya koresponden",
+      "Laporan laba rugi perusahaan, akta pendirian notaris, nomor izin pabean, dan jadwal sesi pasar New York",
+      "Nomor kontrak bursa berjangka, besaran premi opsi, tanggal eksekusi call option, dan kurs tengah harian",
+      "Nomor seri uang kertas asing, tanda air hologram, tahun emisi uang, dan nama pencetak mata uang asing"
+    ],
+    "option_explanations": [
+      "Benar. Formulir FFO 079 mewajibkan verifikasi status Penduduk/Bukan Penduduk pengirim & penerima, SWIFT Code, tujuan transaksi (underlying), dan penanggung biaya bank koresponden.",
+      "Salah. Laporan laba rugi dan jadwal pasar New York tidak tercantum sebagai kolom pada formulir FFO 079.",
+      "Salah. Kontrak bursa berjangka dan premi opsi berkaitan dengan transaksi derivatif, bukan aplikasi TT FFO 079.",
+      "Salah. Nomor seri, watermark, dan tahun emisi adalah aspek verifikasi fisik Bank Notes, bukan elemen formulir FFO 079."
+    ],
+    "answer_index": 0,
+    "explanation": "FFO 079 memuat verifikasi status Penduduk/Bukan Penduduk, SWIFT Code, sumber dana, penanggung biaya bank koresponden, dan tujuan transaksi.",
+    "reference": "Bab 7.2 — Aplikasi Setoran/Transfer/Kliring/Inkaso (FFO 079) untuk TT Valas"
+  },
+  {
+    "id": 57,
+    "topic": "Formulir dan Dokumen Valas",
+    "difficulty": "Sulit",
+    "question": "Seorang nasabah melampirkan dokumen Quotation dari pemasok luar negeri yang tagihannya tertera dalam mata uang MYR sebesar MYR 4.340,00 sebagai dokumen underlying. Dua hal utama yang wajib diverifikasi petugas bank atas dokumen ini adalah ...",
+    "options": [
+      "Mengklasifikasikannya sebagai Dokumen Final berisiko rendah, serta memperbolehkan nasabah membeli USD setara MYR 4.340,00 agar lebih mudah",
+      "Mengklasifikasikannya sebagai Dokumen Perkiraan yang perlu dipantau lanjut, serta memastikan transaksi dilakukan dalam MYR tanpa mismatch dan tidak melebihi nominal",
+      "Memproses pembelian valas dalam mata uang SGD asalkan nasabah melampirkan Surat Pernyataan dan menandatangani formulir FFO 013",
+      "Menolaknya secara langsung karena Quotation tidak diakui sebagai dokumen underlying, serta meminta nasabah memecah transaksi di bawah threshold"
+    ],
+    "option_explanations": [
+      "Salah. Quotation bukan Dokumen Final melainkan Dokumen Perkiraan, dan membeli USD untuk tagihan MYR melanggar larangan mismatch valas.",
+      "Benar. Quotation tergolong Dokumen Perkiraan (perlu pemantauan hingga dokumen final terbit) dan pembelian valas harus dalam MYR (tidak boleh mismatch) serta tidak melebihi nilai dokumen.",
+      "Salah. Membeli SGD atas dasar tagihan MYR merupakan mismatch valas yang dilarang ketentuan Bank Indonesia.",
+      "Salah. Quotation diakui sebagai Dokumen Perkiraan yang sah dengan pemantauan lanjutan, dan memecah transaksi justru tidak sesuai kepatuhan."
+    ],
+    "answer_index": 1,
+    "explanation": "Quotation merupakan Dokumen Perkiraan yang memerlukan pemantauan lanjutan, dan transaksi valas harus sesuai mata uang pada dokumen (MYR) tanpa mismatch serta tidak melebihi nominalnya.",
+    "reference": "Bab 7.3 — Contoh Dokumen Underlying Perkiraan (Quotation)"
+  },
+  {
+    "id": 58,
+    "topic": "Unit Kerja Terkait Valas",
+    "difficulty": "Sedang",
+    "question": "Di antara enam unit kerja terkait transaksi valuta asing, unit kerja yang memiliki tugas ganda meminta dokumen underlying dari nasabah sekaligus memeriksa kesesuaian profil nasabah adalah ...",
+    "options": [
+      "Treasury Marketing",
+      "Unit Bisnis",
+      "Regional Business Control Dept.",
+      "Cabang"
+    ],
+    "option_explanations": [
+      "Salah. Treasury Marketing fokus melakukan pricing nilai tukar dan mengingatkan kelengkapan dokumen.",
+      "Benar. Unit Bisnis bertugas meminta nasabah menyediakan dokumen underlying dan pendukung serta memeriksa kesesuaian profil nasabah terhadap transaksi yang diajukan.",
+      "Salah. Regional Business Control Dept. melakukan monitoring aktivitas cabang dan memberi advis risiko operasional.",
+      "Salah. Unit Cabang fokus memeriksa outstanding pembelian valas bulanan nasabah serta meminta dan mengecek kelengkapan dokumen."
+    ],
+    "answer_index": 1,
+    "explanation": "Unit Bisnis berperan meminta nasabah menyediakan dokumen underlying/pendukung serta memeriksa kesesuaian profil nasabah dengan transaksi yang diajukan.",
+    "reference": "Bab 5.1 — Enam Unit Kerja Terkait dalam Transaksi Valuta Asing"
+  },
+  {
+    "id": 59,
+    "topic": "Konsep Dasar Valuta Asing",
+    "difficulty": "Sedang",
+    "question": "Dalam definisi transaksi valas pada Bab 4, istilah untuk mata uang asal yang diperdagangkan terhadap mata uang lawan (quote/counter currency) adalah ...",
+    "options": [
+      "Mid currency (mata uang tengah)",
+      "Spot currency (mata uang tunai)",
+      "Base currency (mata uang asal)",
+      "Spread currency (mata uang selisih)"
+    ],
+    "option_explanations": [
+      "Salah. Mid merujuk pada kurs tengah, bukan istilah mata uang asal dalam transaksi valas.",
+      "Salah. Spot merujuk pada mekanisme penyelesaian T+2, bukan sebutan mata uang asal.",
+      "Benar. Transaksi valas adalah aktivitas membeli atau menjual mata uang asal (base currency) dan mata uang lawan (quote/counter currency) dengan kurs berlaku.",
+      "Salah. Tidak ada istilah spread currency untuk menyebut mata uang asal dalam pasangan kurs."
+    ],
+    "answer_index": 2,
+    "explanation": "Transaksi valas didefinisikan sebagai aktivitas membeli atau menjual mata uang asal (base currency) dan mata uang lawan (quote/counter currency).",
+    "reference": "Bab 4.1 — Pembagian Waktu Transaksi Valas Global (24 Jam) dan Pasar Rupiah"
+  },
+  {
+    "id": 60,
+    "topic": "Batas Waktu Penyampaian Dokumen",
+    "difficulty": "Sulit",
+    "question": "Sebuah perusahaan melakukan transaksi derivatif FX Forward terhadap Rupiah dengan jangka waktu 10 hari kerja (kurang dari 14 hari kerja) dan nominal melebihi threshold. Kapan batas akhir penyampaian dokumen underlying?",
+    "options": [
+      "Paling lambat hingga tanggal jatuh tempo (maturity date) transaksi tersebut",
+      "Paling lambat pada akhir bulan berikutnya setelah seluruh cicilan diselesaikan",
+      "Paling lambat 2 hari kerja setelah tanggal transaksi mengikuti standar FX Spot",
+      "Paling lambat 14 hari kerja setelah tanggal transaksi meskipun sudah jatuh tempo"
+    ],
+    "option_explanations": [
+      "Benar. Untuk transaksi derivatif jangka pendek berjangka waktu kurang dari 14 hari kerja, dokumen underlying wajib diserahkan paling lambat hingga tanggal jatuh tempo.",
+      "Salah. Tidak ada ketentuan penyerahan dokumen pada akhir bulan berikutnya.",
+      "Salah. Batas 2 hari kerja (T+2) adalah penyelesaian FX Spot, bukan tenggat dokumen transaksi derivatif jangka pendek.",
+      "Salah. Ketentuan 14 hari kerja hanya berlaku jika jangka waktu derivatif lebih panjang; untuk < 14 hari kerja batasnya adalah tanggal jatuh tempo."
+    ],
+    "answer_index": 0,
+    "explanation": "Untuk transaksi derivatif jangka pendek (< 14 hari kerja), dokumen underlying harus disampaikan paling lambat pada tanggal jatuh tempo (maturity date).",
+    "reference": "Bab 6.5 — Batas Waktu Penyampaian Dokumen dan Tanggal Validasi"
+  },
+  {
+    "id": 61,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Dalam KUK 2.1 unit kompetensi Memproses Valuta Asing, bagaimana tindakan petugas cabang yang sesuai prosedur apabila nasabah mengajukan permintaan negosiasi kurs valuta asing?",
+    "options": [
+      "Menyetujui langsung kurs negosiasi nasabah tanpa konfirmasi pejabat berwenang",
+      "Menolak seluruh permintaan negosiasi kurs dan mewajibkan penggunaan kurs tengah",
+      "Mengalihkan transaksi negosiasi kurs nasabah seluruhnya ke kantor pusat tanpa formulir",
+      "Menegosiasikan permintaan kurs valas nasabah kepada pejabat yang berwenang"
+    ],
+    "option_explanations": [
+      "Salah. Petugas cabang tidak berwenang menetapkan kurs spesial sepihak tanpa negosiasi ke pejabat berwenang.",
+      "Salah. Permintaan kurs spesial tidak ditolak mentah-mentah dan kurs tengah tidak dipakai untuk transaksi konter.",
+      "Salah. Negosiasi kurs tetap difasilitasi petugas cabang ke pejabat berwenang dan tetap memerlukan formulir transaksi.",
+      "Benar. KUK 2.1 menetapkan bahwa permintaan kurs valas dari nasabah harus dinegosiasikan ke pejabat yang berwenang seperti Dealer Treasury."
+    ],
+    "answer_index": 3,
+    "explanation": "KUK 2.1 mewajibkan petugas menegosiasikan permintaan kurs valuta asing dari nasabah kepada pejabat bank yang berwenang.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 62,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Seorang petugas cabang memeriksa nominal pembelian USD nasabah agar TIDAK melampaui batas ketentuan bulanan yang berlaku. Aktivitas tersebut merupakan penerapan dari ...",
+    "options": [
+      "KUK 1.1 mengenai penyiapan kurs valuta asing terkini sesuai prosedur yang berlaku",
+      "KUK 2.2 mengenai verifikasi kelengkapan formulir transaksi valuta asing cabang",
+      "KUK 2.3 mengenai pemeriksaan nilai transaksi valuta asing nasabah sesuai ketentuan",
+      "KUK 2.1 mengenai negosiasi permintaan kurs valuta asing ke pejabat yang berwenang"
+    ],
+    "option_explanations": [
+      "Salah. KUK 1.1 termasuk Elemen Kompetensi 1 yang mengatur penyiapan informasi kurs terkini sebelum bertransaksi.",
+      "Salah. KUK 2.2 berfokus pada verifikasi formulir transaksi valuta asing, bukan pemeriksaan nilai transaksi terhadap ketentuan.",
+      "Benar. KUK 2.3 secara khusus mengatur bahwa nilai transaksi valuta asing nasabah diperiksa sesuai ketentuan yang berlaku.",
+      "Salah. KUK 2.1 berfokus pada negosiasi permintaan kurs valas dari nasabah ke pejabat berwenang, bukan pemeriksaan nominal."
+    ],
+    "answer_index": 2,
+    "explanation": "Pemeriksaan nominal transaksi valuta asing nasabah terhadap ketentuan yang berlaku merupakan implementasi langsung KUK 2.3.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 63,
+    "topic": "Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Dalam Tujuan Pembelajaran Khusus modul Memproses Valuta Asing, kompetensi operasional terkait dokumen aplikasi yang harus dikuasai peserta pelatihan adalah ...",
+    "options": [
+      "Memahami prosedur pengisian aplikasi transaksi valuta asing secara tepat",
+      "Melakukan audit kepatuhan tahunan atas seluruh kantor wilayah bank di luar negeri",
+      "Merancang sistem jaringan pembayaran lintas negara baru bagi bank koresponden",
+      "Menyusun kebijakan penetapan suku bunga acuan antarbank di pasar domestik"
+    ],
+    "option_explanations": [
+      "Benar. Salah satu dari lima Tujuan Pembelajaran Khusus modul ini adalah memahami prosedur pengisian aplikasi transaksi valuta asing.",
+      "Salah. Pelaksanaan audit kepatuhan tahunan kantor luar negeri bukan bagian dari Tujuan Pembelajaran Khusus modul ini.",
+      "Salah. Perancangan sistem jaringan pembayaran lintas negara tidak termasuk dalam lima Tujuan Pembelajaran Khusus modul.",
+      "Salah. Penyusunan kebijakan suku bunga acuan bukan merupakan Tujuan Pembelajaran Khusus modul Memproses Valuta Asing."
+    ],
+    "answer_index": 0,
+    "explanation": "Lima Tujuan Pembelajaran Khusus mencakup pemahaman dasar transaksi valas, dokumen underlying, informasi kurs akurat, prosedur pengisian aplikasi, dan pelaksanaan transaksi.",
+    "reference": "Bab 1.2 — Tujuan Pembelajaran (Umum dan Khusus)"
+  },
+  {
+    "id": 64,
+    "topic": "Konsep Dasar Valuta Asing",
+    "difficulty": "Mudah",
+    "question": "Selain peran dokumen underlying, prinsip operasional mendasar kedua dalam transaksi valuta asing yang wajib dipastikan petugas bank adalah ...",
+    "options": [
+      "Menginformasikan kurs berlaku saat itu serta negosiasi ke pejabat berwenang",
+      "Membebaskan seluruh transaksi nominal besar dari verifikasi formulir cabang",
+      "Menyamakan kurs jual dan kurs beli agar nasabah memperoleh tarif tanpa selisih",
+      "Menggunakan kurs penutupan hari sebelumnya sebagai acuan tunggal sepanjang hari"
+    ],
+    "option_explanations": [
+      "Benar. Prinsip kedua menegaskan kewajiban memastikan kurs adalah kurs yang berlaku saat itu dan melibatkan negosiasi pejabat berwenang bila diperlukan.",
+      "Salah. Transaksi nominal besar justru memerlukan verifikasi ketat dan konfirmasi kurs spesial, bukan pembebasan formulir.",
+      "Salah. Papan kurs bank selalu memiliki selisih antara kurs beli dan kurs jual; keduanya tidak disamakan.",
+      "Salah. Petugas wajib menginformasikan kurs yang berlaku saat itu, bukan kurs penutupan hari sebelumnya."
+    ],
+    "answer_index": 0,
+    "explanation": "Dua prinsip operasional mendasar Bab 2.1 adalah kelengkapan dokumen underlying serta penyampaian kurs akurat saat itu termasuk negosiasi pejabat berwenang bila dibutuhkan.",
+    "reference": "Bab 2.1 — Pengertian Transaksi Valuta Asing"
+  },
+  {
+    "id": 65,
+    "topic": "Jenis Transaksi Valuta Asing",
+    "difficulty": "Mudah",
+    "question": "Transaksi perjanjian untuk membeli atau menjual sejumlah mata uang pada kurs yang disepakati hari ini dengan penyelesaian lebih dari 2 hari kerja bertujuan untuk ...",
+    "options": [
+      "Menyediakan kontrak berjangka terstandar yang wajib diperdagangkan di bursa",
+      "Melindungi pihak bertransaksi dari fluktuasi nilai tukar di masa depan",
+      "Memperoleh penyelesaian dana langsung dalam waktu paling lama dua hari kerja",
+      "Memanfaatkan selisih harga mata uang yang sama secara simultan di dua pasar"
+    ],
+    "option_explanations": [
+      "Salah. Kontrak standar yang diperdagangkan di bursa berjangka adalah karakteristik Transaksi Future, bukan Forward.",
+      "Benar. Transaksi Forward mengunci kurs saat ini untuk penyelesaian > 2 hari kerja demi melindungi dari risiko fluktuasi nilai tukar masa depan.",
+      "Salah. Penyelesaian dalam 2 hari kerja (T+2) dengan kurs pasar saat ini adalah karakteristik Transaksi Spot, bukan Forward.",
+      "Salah. Pemanfaatan selisih harga simultan di dua pasar berbeda merupakan tujuan Transaksi Arbitrase."
+    ],
+    "answer_index": 1,
+    "explanation": "Transaksi Forward diselesaikan lebih dari 2 hari kerja setelah tanggal transaksi dan bertujuan melindungi dari fluktuasi kurs di masa depan.",
+    "reference": "Bab 2.2 — Sepuluh Jenis Transaksi Valuta Asing"
+  },
+  {
+    "id": 66,
+    "topic": "Jenis Transaksi Valuta Asing",
+    "difficulty": "Sedang",
+    "question": "Perbedaan utama mengenai sifat kewajiban antara Transaksi Future dan Transaksi Opsi (Options Transaction) dalam perdagangan valas adalah ...",
+    "options": [
+      "Future mewajibkan penyelesaian kontrak, sedangkan Opsi memberi hak tanpa kewajiban",
+      "Future hanya berlaku untuk transaksi spot T+2, sedangkan Opsi berlaku untuk swap",
+      "Future bebas dari standar bursa berjangka, sedangkan Opsi wajib memakai kontrak bursa",
+      "Future memberi hak bebas eksekusi dengan premi, sedangkan Opsi mewajibkan penyerahan"
+    ],
+    "option_explanations": [
+      "Benar. Pada Future para pihak wajib memenuhi kontrak standar bursa di masa depan, sedangkan pembeli Opsi memiliki hak (bukan kewajiban) untuk mengeksekusi.",
+      "Salah. Baik Future maupun Opsi sama-sama digunakan untuk penyelesaian masa depan, bukan T+2 atau swap.",
+      "Salah. Justru Transaksi Future yang diperdagangkan di bursa berjangka dengan kontrak standar.",
+      "Salah. Karakteristik tersebut terbalik: premi dan hak tanpa kewajiban melekat pada Opsi, bukan Future."
+    ],
+    "answer_index": 0,
+    "explanation": "Para pihak dalam Future wajib memenuhi perjanjian kontrak standar bursa, sedangkan pembeli Opsi memperoleh hak tanpa kewajiban dengan membayar premi.",
+    "reference": "Bab 2.2 — Sepuluh Jenis Transaksi Valuta Asing"
+  },
+  {
+    "id": 67,
+    "topic": "Jenis Transaksi Valuta Asing",
+    "difficulty": "Sulit",
+    "question": "Seorang importir membayar premi untuk memperoleh hak membeli USD pada kurs tertentu selama tiga bulan. Saat jatuh tempo, kurs pasar lebih murah sehingga ia memilih TIDAK mengeksekusi kontraknya. Instrumen yang digunakan adalah ...",
+    "options": [
+      "Call Option pada Transaksi Opsi karena memberi hak membeli tanpa kewajiban",
+      "Put Option pada Transaksi Opsi karena memberi hak menjual valas tanpa kewajiban",
+      "Outright Forward karena mengunci satu kurs beli yang wajib dieksekusi di masa depan",
+      "Transaksi Swap karena menggabungkan pembelian spot dan penjualan forward sekaligus"
+    ],
+    "option_explanations": [
+      "Benar. Call Option memberikan hak (bukan kewajiban) kepada pembeli opsi untuk membeli valas pada kurs tertentu dengan membayar premi.",
+      "Salah. Put Option memberikan hak untuk menjual mata uang, sedangkan importir dalam skenario membutuhkan hak untuk membeli USD.",
+      "Salah. Pada Outright Forward, pembeli terikat kewajiban menyelesaikan transaksi pada kurs yang disepakati tanpa opsi membatalkan.",
+      "Salah. Transaksi Swap menggabungkan pertukaran spot dan penukaran kembali secara forward, bukan hak berpremi tanpa kewajiban."
+    ],
+    "answer_index": 0,
+    "explanation": "Call Option memberi pembeli hak tanpa kewajiban untuk membeli sejumlah valas pada kurs tertentu setelah membayar premi.",
+    "reference": "Bab 2.2 — Sepuluh Jenis Transaksi Valuta Asing"
+  },
+  {
+    "id": 68,
+    "topic": "Jenis Transaksi Valuta Asing",
+    "difficulty": "Sedang",
+    "question": "Perusahaan A ingin mengunci satu kurs pembelian JPY untuk pembayaran 3 bulan lagi TANPA transaksi spot pendamping. Berbeda dengan Swap, transaksi yang tepat bagi Perusahaan A adalah ...",
+    "options": [
+      "Transaksi Arbitrase karena membeli dan menjual JPY secara simultan di dua pasar",
+      "Outright Forward karena menetapkan satu kurs masa depan tanpa komponen swap",
+      "Transaksi Spot karena menggunakan kurs pasar saat ini untuk kebutuhan langsung",
+      "Cross Currency karena menukar JPY langsung dengan valas asing tanpa Rupiah"
+    ],
+    "option_explanations": [
+      "Salah. Arbitrase bertujuan mengambil selisih harga simultan antar pasar, bukan mengunci kurs pembayaran masa depan.",
+      "Benar. Outright Forward adalah bentuk sederhana forward pada satu nilai tukar untuk penyelesaian masa depan tanpa melibatkan komponen swap atau spot.",
+      "Salah. Transaksi Spot diselesaikan dalam 2 hari kerja (T+2), bukan untuk penguncian kurs 3 bulan mendatang.",
+      "Salah. Skenario menitikberatkan pada penguncian kurs forward tunggal tanpa kombinasi spot, yang merupakan ciri Outright Forward."
+    ],
+    "answer_index": 1,
+    "explanation": "Outright Forward memberikan kepastian satu kurs tunggal untuk penyelesaian di masa mendatang tanpa melibatkan transaksi spot atau komponen swap.",
+    "reference": "Bab 2.2 — Sepuluh Jenis Transaksi Valuta Asing"
+  },
+  {
+    "id": 69,
+    "topic": "Jenis Transaksi Valuta Asing",
+    "difficulty": "Sedang",
+    "question": "Dalam matriks perbandingan Bab 2.3, tujuan utama dari Transaksi Cross Currency dan Transaksi Antar Bank (Interbank) secara berurutan adalah ...",
+    "options": [
+      "Mengambil peluang selisih harga pasar dan melakukan proteksi fleksibel berpremi",
+      "Kepastian satu kurs tunggal masa depan dan spekulasi kontrak standar bursa",
+      "Efisiensi transaksi internasional dan menjaga likuiditas pasar antarbank",
+      "Penyelesaian cepat kebutuhan langsung dan manajemen posisi devisa spot-forward"
+    ],
+    "option_explanations": [
+      "Salah. Mengambil peluang selisih harga adalah tujuan Arbitrase, sedangkan proteksi fleksibel berpremi adalah tujuan Opsi.",
+      "Salah. Kepastian kurs tunggal adalah tujuan Outright Forward, sedangkan kontrak standar bursa adalah tujuan Futures.",
+      "Benar. Matriks Bab 2.3 mencatat Cross Currency bertujuan efisiensi transaksi internasional, sedangkan Interbank bertujuan menjaga likuiditas pasar.",
+      "Salah. Penyelesaian cepat adalah tujuan Spot, sedangkan manajemen posisi devisa spot-forward adalah tujuan Swap."
+    ],
+    "answer_index": 2,
+    "explanation": "Matriks perbandingan menempatkan Cross Currency untuk efisiensi transaksi internasional dan Interbank untuk menjaga likuiditas pasar.",
+    "reference": "Bab 2.3 — Matriks Perbandingan Tujuan dan Pembeda Utama"
+  },
+  {
+    "id": 70,
+    "topic": "Jenis Transaksi Valuta Asing",
+    "difficulty": "Sedang",
+    "question": "Perbedaan mendasar orientasi antara transaksi Hedging (Lindung Nilai) dan transaksi Arbitrase menurut matriks perbandingan modul adalah ...",
+    "options": [
+      "Hedging berfokus pada proteksi risiko kurs, sedangkan Arbitrase mengejar selisih harga",
+      "Hedging selalu diselesaikan tunai T+2, sedangkan Arbitrase wajib memakai opsi berpremi",
+      "Hedging bertujuan menukar dua valas asing, sedangkan Arbitrase mengunci kurs tunggal",
+      "Hedging hanya dilakukan antarbank besar, sedangkan Arbitrase khusus nasabah ritel"
+    ],
+    "option_explanations": [
+      "Benar. Hedging berfokus pada proteksi (bukan profit) untuk meminimalkan risiko kurs, sedangkan Arbitrase mengambil peluang selisih kurs antar pasar.",
+      "Salah. Hedging umumnya menggunakan derivatif (> T+2), sedangkan Arbitrase mengeksekusi beli-jual simultan di dua pasar berbeda.",
+      "Salah. Penukaran dua valas asing adalah Cross Currency, sedangkan penguncian kurs tunggal adalah Outright Forward.",
+      "Salah. Transaksi antarbank volume besar adalah Interbank Transactions, bukan pembagian pelaku antara Hedging dan Arbitrase."
+    ],
+    "answer_index": 0,
+    "explanation": "Hedging berfokus pada proteksi nilai aset atau kewajiban dari fluktuasi kurs (bukan profit), sedangkan Arbitrase mengejar keuntungan dari perbedaan kurs antar pasar.",
+    "reference": "Bab 2.3 — Matriks Perbandingan Tujuan dan Pembeda Utama"
+  },
+  {
+    "id": 71,
+    "topic": "Jenis Transaksi Valuta Asing",
+    "difficulty": "Mudah",
+    "question": "Instrumen derivatif yang secara eksplisit disebutkan modul umum digunakan dalam pelaksanaan transaksi valuta asing untuk tujuan Hedging (Lindung Nilai) meliputi ...",
+    "options": [
+      "Kliring lokal, inkaso warkat domestik, dan transfer elektronik antar rekening Rupiah",
+      "Arbitrase simultan, transaksi spot T+2, dan pemindahbukuan antar rekening tabungan",
+      "Bank notes fisik, cek perjalanan, dan setoran tunai antar kantor cabang domestik",
+      "Forward, futures, atau opsi (options) untuk meminimalkan risiko fluktuasi kurs"
+    ],
+    "option_explanations": [
+      "Salah. Kliring, inkaso, dan transfer Rupiah domestik merupakan layanan sistem pembayaran lokal, bukan derivatif lindung nilai valas.",
+      "Salah. Arbitrase bertujuan mencari selisih harga dan transaksi spot merupakan pertukaran langsung, bukan instrumen derivatif hedging.",
+      "Salah. Bank notes dan cek perjalanan merupakan instrumen transaksi tunai ritel, bukan instrumen derivatif lindung nilai.",
+      "Benar. Bab 2.2 menyatakan transaksi hedging umumnya menggunakan instrumen derivatif seperti forward, futures, atau opsi (options)."
+    ],
+    "answer_index": 3,
+    "explanation": "Transaksi valas untuk hedging umumnya memanfaatkan instrumen derivatif seperti forward, futures, atau opsi guna melindungi aset atau kewajiban.",
+    "reference": "Bab 2.2 — Sepuluh Jenis Transaksi Valuta Asing"
+  },
+  {
+    "id": 72,
+    "topic": "Bank Notes",
+    "difficulty": "Mudah",
+    "question": "Dalam penjelasan operasional transaksi Bank Notes (BN), lembaga yang menerbitkan uang kertas asing dalam berbagai pecahan/denominasi adalah ...",
+    "options": [
+      "Bank koresponden swasta yang menjadi perantara pengiriman dana lintas negara",
+      "Bursa berjangka resmi yang menetapkan kontrak perdagangan valas terstandar",
+      "Bank sentral suatu negara sebagai alat pembayaran sah yang diakui pemerintah",
+      "Dealer Treasury bank umum yang menetapkan kurs spesial transaksi nominal besar"
+    ],
+    "option_explanations": [
+      "Salah. Bank koresponden berperan dalam memproses Telegraphic Transfer lintas negara, bukan menerbitkan uang kertas negara.",
+      "Salah. Bursa berjangka mengelola perdagangan kontrak Currency Futures, bukan penerbit uang kertas asing fisik.",
+      "Benar. Bank Notes merupakan bentuk fisik uang kertas yang diterbitkan bank sentral suatu negara dan diakui bank serta pemerintah sebagai alat pembayaran sah.",
+      "Salah. Dealer Treasury bertugas menetapkan dan menegosiasikan kurs valas, bukan menerbitkan mata uang kertas fisik."
+    ],
+    "answer_index": 2,
+    "explanation": "Bank Notes adalah uang kertas fisik dalam berbagai pecahan yang diterbitkan bank sentral suatu negara dan diakui sebagai alat pembayaran sah.",
+    "reference": "Bab 3.1 — Transaksi Bank Notes (BN)"
+  },
+  {
+    "id": 73,
+    "topic": "Bank Notes",
+    "difficulty": "Sedang",
+    "question": "Apakah transaksi jual beli uang kertas asing fisik (Bank Notes) di kantor cabang dibebaskan sepenuhnya dari ketentuan dokumen underlying?",
+    "options": [
+      "YA, karena verifikasi keaslian tanda air dan hologram sudah menggantikan underlying",
+      "TIDAK, seluruh nominal Bank Notes sekecil apa pun wajib melampirkan Bill of Lading",
+      "TIDAK, Bank Notes tetap memerlukan dokumen underlying sesuai ketentuan legalitas",
+      "YA, karena transaksi fisik tunai tidak dicatat dalam batas akumulasi bulanan"
+    ],
+    "option_explanations": [
+      "Salah. Pemeriksaan fitur pengaman fisik uang tidak menggantikan kewajiban kelengkapan dokumen underlying sesuai ketentuan.",
+      "Salah. Kewajiban dokumen underlying mengikuti batas threshold ketentuan dan jenis dokumennya sesuai transaksi, tidak selalu Bill of Lading.",
+      "Benar. Bab 3.1 menegaskan bahwa transaksi Bank Notes juga memerlukan kelengkapan dokumen underlying sesuai ketentuan untuk menjamin keabsahan dan legalitas transaksi.",
+      "Salah. Transaksi pembelian valas terhadap Rupiah termasuk tunai tetap tunduk pada threshold dan dokumen underlying."
+    ],
+    "answer_index": 2,
+    "explanation": "Sama seperti transaksi valas lainnya, Bank Notes tetap memerlukan dokumen underlying sesuai ketentuan guna menjamin keabsahan dan legalitas transaksi.",
+    "reference": "Bab 3.1 — Transaksi Bank Notes (BN)"
+  },
+  {
+    "id": 74,
+    "topic": "Bank Notes dan Telegraphic Transfer",
+    "difficulty": "Mudah",
+    "question": "Perbedaan mendasar mekanisme penyerahan dana antara transaksi Bank Notes (BN) dan Telegraphic Transfer (TT) di perbankan adalah ...",
+    "options": [
+      "BN selesai dalam satu hingga tiga hari kerja, sedangkan TT diserahkan fisik di konter",
+      "BN hanya melayani transfer lintas negara, sedangkan TT khusus transaksi tunai lokal",
+      "BN melibatkan serah-terima fisik lembaran uang, sedangkan TT bersifat elektronik antarbank",
+      "BN memerlukan kode SWIFT bank penerima, sedangkan TT hanya memakai nomor seri uang"
+    ],
+    "option_explanations": [
+      "Salah. Penyelesaian 1–3 hari kerja merupakan karakteristik TT, sedangkan BN diserahkan secara langsung dalam bentuk fisik.",
+      "Salah. Sebaliknya, TT lazim dipakai untuk transfer elektronik lintas negara maupun domestik, sedangkan BN berupa penukaran tunai fisik.",
+      "Benar. Bank Notes mewajibkan serah-terima fisik lembaran uang kertas secara langsung, sedangkan TT mengirim dana secara elektronik dari Bank A ke Bank B.",
+      "Salah. Kode SWIFT wajib untuk transaksi TT internasional, bukan untuk transaksi uang kertas fisik Bank Notes."
+    ],
+    "answer_index": 2,
+    "explanation": "Bank Notes mensyaratkan serah-terima fisik uang kertas secara langsung, sedangkan Telegraphic Transfer memindahkan dana secara elektronik antarbank.",
+    "reference": "Bab 3.1 — Transaksi Bank Notes (BN) & Bab 3.2 — Transaksi Telegraphic Transfer (TT)"
+  },
+  {
+    "id": 75,
+    "topic": "Telegraphic Transfer",
+    "difficulty": "Sedang",
+    "question": "Kecepatan penyelesaian transaksi Telegraphic Transfer (TT) yang umumnya berkisar 1 hingga 3 hari kerja sangat bergantung pada tiga faktor berikut, yaitu ...",
+    "options": [
+      "Ketersediaan ruang brankas cabang, warna tinta cetakan khusus, dan tanda air kertas",
+      "Jumlah cabang pengirim di dalam negeri, jenis kontrak bursa, dan besaran premi opsi",
+      "Tahun emisi pecahan uang kertas, jumlah lembar fisik, dan ketersediaan mesin UV",
+      "Negara tujuan pengiriman, perbedaan zona waktu, dan bank perantara/koresponden"
+    ],
+    "option_explanations": [
+      "Salah. Tanda air dan cetakan khusus adalah fitur pengaman fisik Bank Notes, bukan penentu kecepatan penyelesaian TT.",
+      "Salah. Kontrak bursa dan premi opsi adalah unsur transaksi derivatif (Futures/Options), bukan faktor kecepatan TT.",
+      "Salah. Faktor-faktor fisik tersebut relevan untuk pemeriksaan Bank Notes, bukan pengiriman dana elektronik TT.",
+      "Benar. Bab 3.2 menyebutkan estimasi 1–3 hari kerja penyelesaian TT bergantung pada negara tujuan, zona waktu, dan bank perantara/koresponden yang terlibat."
+    ],
+    "answer_index": 3,
+    "explanation": "Lama penyelesaian TT (1–3 hari kerja) dipengaruhi oleh negara tujuan, zona waktu, serta keterlibatan bank perantara atau koresponden.",
+    "reference": "Bab 3.2 — Transaksi Telegraphic Transfer (TT)"
+  },
+  {
+    "id": 76,
+    "topic": "Telegraphic Transfer",
+    "difficulty": "Sedang",
+    "question": "Menurut modul, mengapa Telegraphic Transfer (TT) dinilai lebih aman dibanding metode konvensional seperti cek fisik, dan faktor apa yang memengaruhi besaran biayanya?",
+    "options": [
+      "Bebas dari pemeriksaan data penerima bank tujuan; biaya seluruhnya ditanggung bank sentral",
+      "Memakai sistem jaringan perbankan terverifikasi; biaya bergantung bank, koresponden, dan nominal",
+      "Diserahkan langsung secara tunai antar nasabah; biaya hanya bergantung pada zona waktu negara",
+      "Memakai cetakan hologram khusus pada warkat; biaya ditetapkan seragam tanpa melihat nominal"
+    ],
+    "option_explanations": [
+      "Salah. TT mensyaratkan data penerima lengkap dan biayanya ditanggung pihak bertransaksi sesuai kebijakan bank, bukan bank sentral.",
+      "Benar. TT memanfaatkan sistem jaringan perbankan dan verifikasi ketat, dengan biaya bervariasi menurut kebijakan bank pengirim, bank koresponden, dan nominal dana.",
+      "Salah. TT dilakukan secara elektronik antar bank (bukan tunai), dan biayanya bergantung pada kebijakan bank, koresponden, serta nominal.",
+      "Salah. Hologram adalah pengaman fisik uang kertas, dan biaya TT bervariasi sesuai kebijakan bank, koresponden, serta nominal."
+    ],
+    "answer_index": 1,
+    "explanation": "TT lebih aman dari cek fisik berkat jaringan perbankan dan verifikasi ketat, sedangkan biayanya dipengaruhi kebijakan bank pengirim, bank koresponden, dan nominal.",
+    "reference": "Bab 3.2 — Transaksi Telegraphic Transfer (TT)"
+  },
+  {
+    "id": 77,
+    "topic": "Telegraphic Transfer",
+    "difficulty": "Mudah",
+    "question": "Berikut ini merupakan contoh penggunaan layanan Telegraphic Transfer (TT) yang lazim disebutkan dalam modul, KECUALI ...",
+    "options": [
+      "Pelaksanaan transaksi bisnis korporasi serta pengiriman dana antar individu lintas negara",
+      "Pengiriman biaya pendidikan atau biaya pengobatan medis nasabah di luar negeri",
+      "Pembayaran transaksi dagang internasional seperti kegiatan impor maupun ekspor",
+      "Penukaran langsung uang kertas asing fisik untuk uang saku tunai di konter"
+    ],
+    "option_explanations": [
+      "Salah. Transaksi bisnis korporasi dan kiriman uang antar individu juga merupakan penggunaan umum layanan TT.",
+      "Salah. Pembayaran biaya pendidikan dan medis luar negeri termasuk penggunaan umum TT dalam modul.",
+      "Salah. Pembayaran dagang internasional impor/ekspor secara eksplisit disebut sebagai penggunaan lazim TT.",
+      "Benar. Penukaran uang kertas fisik secara tunai di konter merupakan penggunaan transaksi Bank Notes (BN), bukan Telegraphic Transfer (TT)."
+    ],
+    "answer_index": 3,
+    "explanation": "TT digunakan untuk pembayaran dagang internasional, bisnis korporasi, biaya pendidikan/medis luar negeri, dan kiriman antar individu, bukan penukaran tunai fisik.",
+    "reference": "Bab 3.2 — Transaksi Telegraphic Transfer (TT)"
+  },
+  {
+    "id": 78,
+    "topic": "Pembagian Waktu Pasar Valas",
+    "difficulty": "Sedang",
+    "question": "Pada tabel pembagian waktu pasar valas global (24 jam), sesi Sydney berlangsung pada jadwal dan karakteristik likuiditas berikut, yaitu ...",
+    "options": [
+      "21.00–05.00 GMT (04.00–12.00 WIB) sebagai pembuka Asia-Pasifik untuk AUD dan NZD",
+      "23.00–07.00 GMT (06.00–14.00 WIB) sebagai sesi utama Asia untuk JPY, SGD, dan CNY",
+      "08.00–16.00 GMT (15.00–23.00 WIB) sebagai pusat perdagangan valas terbesar dunia",
+      "07.00–15.00 GMT (14.00–22.00 WIB) sebagai pembuka Eropa Kontinental untuk EUR dan CHF"
+    ],
+    "option_explanations": [
+      "Benar. Sesi Sydney berjalan pukul 21.00–05.00 GMT (04.00–12.00 WIB) sebagai pembukaan awal Asia-Pasifik dengan likuiditas utama AUD dan NZD.",
+      "Salah. Jadwal 23.00–07.00 GMT (06.00–14.00 WIB) dengan likuiditas JPY, SGD, dan CNY merupakan sesi Tokyo, bukan Sydney.",
+      "Salah. Jadwal 08.00–16.00 GMT (15.00–23.00 WIB) sebagai pusat valas terbesar dunia adalah sesi London.",
+      "Salah. Jadwal 07.00–15.00 GMT (14.00–22.00 WIB) dengan likuiditas EUR dan CHF merupakan sesi Frankfurt."
+    ],
+    "answer_index": 0,
+    "explanation": "Sesi Sydney (21.00–05.00 GMT / 04.00–12.00 WIB) mengawali perdagangan Asia-Pasifik dengan likuiditas utama pada mata uang AUD dan NZD.",
+    "reference": "Bab 4.1 — Pembagian Waktu Transaksi Valas Global (24 Jam) dan Pasar Rupiah"
+  },
+  {
+    "id": 79,
+    "topic": "Pembagian Waktu Pasar Valas",
+    "difficulty": "Sedang",
+    "question": "Sesi perdagangan valuta asing utama di kawasan Asia yang berlangsung pukul 23.00–07.00 GMT (06.00–14.00 WIB) dengan likuiditas tinggi pada JPY, SGD, dan CNY adalah sesi ...",
+    "options": [
+      "Sydney sebagai pembuka awal sesi Asia-Pasifik untuk mata uang AUD dan NZD",
+      "Frankfurt sebagai pembuka sesi Eropa Kontinental untuk mata uang EUR dan CHF",
+      "New York sebagai sesi Amerika Utara yang didominasi oleh mata uang USD dan CAD",
+      "Tokyo sebagai pusat utama sesi Asia untuk perdagangan valas kawasan Asia"
+    ],
+    "option_explanations": [
+      "Salah. Sesi Sydney dibuka lebih awal pukul 21.00–05.00 GMT (04.00–12.00 WIB) dengan fokus likuiditas AUD dan NZD.",
+      "Salah. Sesi Frankfurt berlangsung pukul 07.00–15.00 GMT (14.00–22.00 WIB) dengan fokus mata uang Eropa.",
+      "Salah. Sesi New York berlangsung pukul 13.00–21.00 GMT (20.00–04.00 WIB) dengan dominasi USD dan CAD.",
+      "Benar. Sesi Tokyo berlangsung pukul 23.00–07.00 GMT (06.00–14.00 WIB) dan menjadi sesi utama Asia dengan likuiditas JPY, SGD, CNY, serta valas Asia lainnya."
+    ],
+    "answer_index": 3,
+    "explanation": "Sesi Tokyo berjalan pukul 23.00–07.00 GMT (06.00–14.00 WIB) dan menjadi pusat likuiditas utama untuk JPY, SGD, CNY, serta valas Asia.",
+    "reference": "Bab 4.1 — Pembagian Waktu Transaksi Valas Global (24 Jam) dan Pasar Rupiah"
+  },
+  {
+    "id": 80,
+    "topic": "Pembagian Waktu Pasar Valas",
+    "difficulty": "Sedang",
+    "question": "Dalam pembagian waktu pasar valas global di kawasan Eropa, pusat keuangan yang menyandang predikat pusat perdagangan valas terbesar dunia beserta jadwal sesinya adalah ...",
+    "options": [
+      "Frankfurt pada pukul 07.00–15.00 GMT (14.00–22.00 WIB) untuk EUR dan CHF saja",
+      "New York pada pukul 13.00–21.00 GMT (20.00–04.00 WIB) di kawasan Amerika Utara",
+      "London pada pukul 08.00–16.00 GMT (15.00–23.00 WIB) untuk GBP, EUR, dan USD",
+      "Tokyo pada pukul 23.00–07.00 GMT (06.00–14.00 WIB) di kawasan pasar utama Asia"
+    ],
+    "option_explanations": [
+      "Salah. Frankfurt adalah pembukaan sesi Eropa Kontinental, bukan pusat perdagangan valas terbesar dunia.",
+      "Salah. New York merupakan sesi Amerika Utara (bukan Eropa) dengan dominasi USD dan CAD.",
+      "Benar. Tabel Bab 4.1 mencatat London (08.00–16.00 GMT / 15.00–23.00 WIB) sebagai pusat perdagangan valas terbesar dunia dengan likuiditas GBP, EUR, dan USD.",
+      "Salah. Tokyo adalah pusat sesi utama Asia, bukan pusat perdagangan valas terbesar dunia di kawasan Eropa."
+    ],
+    "answer_index": 2,
+    "explanation": "Sesi London (08.00–16.00 GMT / 15.00–23.00 WIB) merupakan pusat perdagangan valas terbesar dunia dengan dominasi GBP, EUR, dan USD.",
+    "reference": "Bab 4.1 — Pembagian Waktu Transaksi Valas Global (24 Jam) dan Pasar Rupiah"
+  },
+  {
+    "id": 81,
+    "topic": "Pembagian Waktu Pasar Valas",
+    "difficulty": "Sedang",
+    "question": "Mengapa jendela waktu pukul 13.00–16.00 GMT (20.00–23.00 WIB) tercatat memiliki jumlah partisipan pasar dan likuiditas tertinggi (Most Market Participant) di pasar valas global?",
+    "options": [
+      "Terjadi irisan (overlap) aktif antara sesi London, Frankfurt, dan New York",
+      "Terjadi irisan aktif antara sesi Sydney, Tokyo, dan pasar Rupiah Indonesia",
+      "Pasar Rupiah domestik baru saja dibuka bersama seluruh bank sentral kawasan Asia",
+      "Seluruh bursa berjangka dunia mewajibkan penyelesaian spot pada malam hari WIB"
+    ],
+    "option_explanations": [
+      "Benar. Pukul 13.00–16.00 GMT (20.00–23.00 WIB) merupakan irisan aktif antara sesi London, Frankfurt, dan New York sehingga volume dan likuiditas mencapai puncak.",
+      "Salah. Irisan Sydney, Tokyo, dan Jakarta terjadi pada pagi hingga siang hari WIB, bukan pukul 20.00–23.00 WIB.",
+      "Salah. Pasar Rupiah domestik beroperasi pukul 08.00–16.00 WIB dan sudah tutup saat pukul 20.00–23.00 WIB.",
+      "Salah. Puncak partisipan disebabkan tumpang tindih jam aktif pusat keuangan utama Eropa dan Amerika, bukan aturan penyelesaian bursa."
+    ],
+    "answer_index": 0,
+    "explanation": "Puncak partisipan pasar global terjadi pada 13.00–16.00 GMT (20.00–23.00 WIB) karena irisan sesi Frankfurt, London, dan New York.",
+    "reference": "Bab 4.1 — Pembagian Waktu Transaksi Valas Global (24 Jam) dan Pasar Rupiah"
+  },
+  {
+    "id": 82,
+    "topic": "Pembagian Waktu Pasar Valas",
+    "difficulty": "Sulit",
+    "question": "Pada tabel pembagian waktu pasar valas modul, jam operasional resmi Pasar Rupiah Indonesia (08.00–16.00 WIB) dalam satuan GMT adalah ..., dan tujuh kota yang tampil di peta 24 jam modul mencakup ...",
+    "options": [
+      "00.00–08.00 GMT; New York, Zurich, Paris, Hong Kong, Jakarta, Seoul, dan Sydney",
+      "01.00–09.00 GMT; Toronto, London, Amsterdam, Singapore, Jakarta, Osaka, dan Auckland",
+      "02.00–10.00 GMT; Chicago, London, Frankfurt, Bangkok, Jakarta, Tokyo, dan Melbourne",
+      "01.00–09.00 GMT; New York, London, Frankfurt, Singapore, Jakarta, Tokyo, dan Sydney"
+    ],
+    "option_explanations": [
+      "Salah. Konversi 08.00–16.00 WIB (GMT+7) adalah 01.00–09.00 GMT, dan Zurich, Paris, Hong Kong, serta Seoul tidak termasuk tujuh kota peta modul.",
+      "Salah. Meskipun konversi GMT tepat, Toronto, Amsterdam, Osaka, dan Auckland bukan kota yang tercantum pada peta 24 jam modul.",
+      "Salah. Jam 02.00–10.00 GMT setara 09.00–17.00 WIB, dan Chicago, Bangkok, serta Melbourne bukan bagian dari tujuh kota pada peta modul.",
+      "Benar. Pasar Rupiah berjalan 01.00–09.00 GMT (08.00–16.00 WIB) dan peta 24 jam modul menampilkan New York, London, Frankfurt, Singapore, Jakarta, Tokyo, serta Sydney."
+    ],
+    "answer_index": 3,
+    "explanation": "Pasar Rupiah buka pukul 01.00–09.00 GMT (08.00–16.00 WIB), dan peta modul menampilkan tujuh kota: New York, London, Frankfurt, Singapore, Jakarta, Tokyo, dan Sydney.",
+    "reference": "Bab 4.1 — Pembagian Waktu Transaksi Valas Global (24 Jam) dan Pasar Rupiah"
+  },
+  {
+    "id": 83,
+    "topic": "Jenis Kurs Valuta Asing",
+    "difficulty": "Sedang",
+    "question": "Dalam enam jenis kurs valuta asing yang dirangkum modul, pengertian Kurs Swap (Swap Rate / Swap Points) yang tepat adalah ...",
+    "options": [
+      "Selisih harga antara kurs spot (near leg) dan kurs forward (far leg) dalam FX Swap",
+      "Nilai tukar yang berlaku saat ini di pasar untuk penyelesaian transaksi standar T+2",
+      "Nilai tukar khusus yang berlaku saat bank menjual valas fisik kepada nasabah cabang",
+      "Nilai rata-rata antara kurs beli dan kurs jual sebagai acuan pembukuan akuntansi"
+    ],
+    "option_explanations": [
+      "Benar. Kurs Swap (Swap Points) adalah selisih harga antara kurs spot (near leg) dan kurs forward (far leg) dalam satu paket transaksi FX Swap.",
+      "Salah. Nilai tukar saat ini untuk penyelesaian T+2 adalah pengertian Kurs Spot (Spot Rate), bukan Kurs Swap.",
+      "Salah. Nilai tukar saat bank menjual valas kepada nasabah adalah Kurs Jual (Ask/Offer Rate), bukan Kurs Swap.",
+      "Salah. Nilai rata-rata antara kurs beli dan kurs jual adalah pengertian Kurs Tengah (Mid Rate), bukan Kurs Swap."
+    ],
+    "answer_index": 0,
+    "explanation": "Kurs Swap (Swap Points) menunjukkan selisih harga antara kurs spot (near leg) dan kurs forward (far leg) pada paket transaksi FX Swap.",
+    "reference": "Bab 4.2 — Enam Jenis Kurs dalam Transaksi Valuta Asing"
+  },
+  {
+    "id": 84,
+    "topic": "Jenis Kurs Valuta Asing",
+    "difficulty": "Mudah",
+    "question": "Bagaimanakah hubungan besaran nilai antara Kurs Jual (Ask Rate), Kurs Beli (Bid Rate), dan Kurs Tengah (Mid Rate) pada papan kurs bank?",
+    "options": [
+      "Kurs Tengah selalu lebih tinggi dari Kurs Jual, dan Kurs Beli berada di antara keduanya",
+      "Kurs Jual selalu lebih tinggi dari Kurs Beli, dan Kurs Tengah tepat di antaranya",
+      "Kurs Jual dan Kurs Beli selalu bernilai sama persis dengan Kurs Tengah sepanjang hari",
+      "Kurs Beli selalu lebih tinggi dari Kurs Jual, dan Kurs Tengah berada di bawah keduanya"
+    ],
+    "option_explanations": [
+      "Salah. Kurs Tengah adalah (Kurs Beli + Kurs Jual) ÷ 2 sehingga mustahil lebih tinggi dari Kurs Jual.",
+      "Benar. Kurs Jual (Ask Rate) nilainya selalu lebih tinggi daripada Kurs Beli (Bid Rate), sedangkan Kurs Tengah adalah rata-rata keduanya.",
+      "Salah. Bank menerapkan selisih antara Kurs Jual dan Kurs Beli sehingga ketiganya tidak bernilai sama.",
+      "Salah. Hubungan tersebut terbalik: Kurs Jual selalu lebih tinggi daripada Kurs Beli, dan Kurs Tengah tepat berada di tengahnya."
+    ],
+    "answer_index": 1,
+    "explanation": "Pada papan kurs bank, Kurs Jual selalu lebih tinggi daripada Kurs Beli, sedangkan Kurs Tengah berada di nilai tengah rata-rata keduanya.",
+    "reference": "Bab 4.2 — Enam Jenis Kurs dalam Transaksi Valuta Asing"
+  },
+  {
+    "id": 85,
+    "topic": "Papan Kurs Bank Mandiri",
+    "difficulty": "Sedang",
+    "question": "Pada papan Kurs Bank Mandiri, mengapa angka pada kolom 'Special Rate*' disebut bersifat indikasi dan apa langkah yang harus ditempuh nasabah untuk mengeksekusinya?",
+    "options": [
+      "Menghubungi cabang agar memperoleh kurs pasti (deal rate) yang berlaku saat transaksi",
+      "Menambahkan biaya spread Rp300 per unit di atas angka Special Rate yang ditampilkan",
+      "Menunggu penutupan pasar Rupiah pukul 16.00 WIB agar memperoleh kurs tengah tetap",
+      "Mengajukan transaksi langsung di mesin ATM tanpa memerlukan konfirmasi dari cabang"
+    ],
+    "option_explanations": [
+      "Benar. Special Rate* adalah kurs indikasi untuk transaksi > USD 25.000 ekivalen; nasabah harus menghubungi cabang guna memperoleh deal rate pasti saat itu.",
+      "Salah. Spread Rp300 adalah spread TT Counter/Bank Notes USD, bukan tambahan wajib atas Special Rate.",
+      "Salah. Transaksi Special Rate tidak menunggu penutupan pasar dan tidak menggunakan kurs tengah.",
+      "Salah. Untuk memperoleh deal rate pasti atas Special Rate, nasabah harus menghubungi cabang bukan melalui ATM."
+    ],
+    "answer_index": 0,
+    "explanation": "Angka Special Rate* pada papan kurs bersifat indikasi; nasabah wajib menghubungi cabang untuk mendapatkan deal rate pasti saat eksekusi.",
+    "reference": "Bab 4.3 — Contoh Papan Kurs Bank Mandiri dan Cara Membacanya"
+  },
+  {
+    "id": 86,
+    "topic": "Papan Kurs Bank Mandiri",
+    "difficulty": "Sulit",
+    "question": "Mengacu pada tabel papan Kurs Bank Mandiri (08/01/26), seorang nasabah menjual SGD 1.000 dalam bentuk Bank Notes ke bank (Bank Notes SGD: Beli Rp12.840,00; Jual Rp13.235,00). Berapakah jumlah Rupiah yang diterima nasabah?",
+    "options": [
+      "Rp13.037.500,00 karena bank memakai Kurs Tengah Bank Notes SGD Rp13.037,50",
+      "Rp13.048.000,00 karena bank memakai Kurs Beli Special Rate SGD Rp13.048,00",
+      "Rp13.235.000,00 karena bank memakai Kurs Jual Bank Notes SGD Rp13.235,00",
+      "Rp12.840.000,00 karena bank membeli valas memakai Kurs Beli Rp12.840,00"
+    ],
+    "option_explanations": [
+      "Salah. Kurs Tengah tidak dipakai untuk penyelesaian transaksi jual beli valas langsung di konter.",
+      "Salah. Nominal SGD 1.000 jauh di bawah syarat Special Rate (> USD 25.000 ekivalen) sehingga menggunakan kurs Bank Notes.",
+      "Salah. Kurs Jual Rp13.235,00 hanya dipakai jika bank menjual SGD kepada nasabah (nasabah membeli SGD).",
+      "Benar. Nasabah menjual valas berarti bank membeli valas sehingga digunakan Kurs Beli Bank Notes SGD: 1.000 × Rp12.840,00 = Rp12.840.000,00."
+    ],
+    "answer_index": 3,
+    "explanation": "Saat nasabah menjual SGD 1.000 Bank Notes, bank menerapkan Kurs Beli Bank Notes SGD Rp12.840,00 × 1.000 = Rp12.840.000,00.",
+    "reference": "Bab 4.3 — Contoh Papan Kurs Bank Mandiri dan Cara Membacanya"
+  },
+  {
+    "id": 87,
+    "topic": "Papan Kurs Bank Mandiri",
+    "difficulty": "Sulit",
+    "question": "Mengacu pada tabel papan Kurs Bank Mandiri (08/01/26), seorang nasabah ingin membeli EUR 500 melalui Telegraphic Transfer (TT Counter EUR: Beli Rp19.270,00; Jual Rp19.791,00). Berapakah nilai Rupiah yang harus dibayar nasabah sebelum biaya transfer?",
+    "options": [
+      "Rp9.635.000,00 karena bank memakai Kurs Beli TT Counter EUR Rp19.270,00",
+      "Rp9.895.500,00 karena bank menjual EUR memakai Kurs Jual TT Rp19.791,00",
+      "Rp9.765.250,00 karena bank memakai Kurs Tengah TT Counter EUR Rp19.530,50",
+      "Rp9.799.000,00 karena bank memakai Kurs Jual Special Rate EUR Rp19.598,00"
+    ],
+    "option_explanations": [
+      "Salah. Kurs Beli Rp19.270,00 hanya diterapkan apabila nasabah menjual EUR kepada bank, bukan saat membeli EUR.",
+      "Benar. Nasabah membeli EUR berarti bank menjual EUR sehingga digunakan Kurs Jual TT Counter: 500 × Rp19.791,00 = Rp9.895.500,00.",
+      "Salah. Kurs Tengah digunakan sebagai acuan pembukuan atau valuasi, bukan harga transaksi di konter TT.",
+      "Salah. Nominal EUR 500 berada di bawah ketentuan Special Rate (> USD 25.000 ekivalen) sehingga memakai TT Counter."
+    ],
+    "answer_index": 1,
+    "explanation": "Karena nasabah membeli EUR 500 di bawah batas Special Rate, bank menggunakan Kurs Jual TT Counter Rp19.791,00 × 500 = Rp9.895.500,00.",
+    "reference": "Bab 4.3 — Contoh Papan Kurs Bank Mandiri dan Cara Membacanya"
+  },
+  {
+    "id": 88,
+    "topic": "Papan Kurs Bank Mandiri",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan sorotan USD pada papan Kurs Bank Mandiri (08/01/26) — Special Rate Beli Rp16.755/Jual Rp16.785 dan TT Counter Beli Rp16.575/Jual Rp16.875 — bagaimanakah perbandingan spread kedua kategori tersebut?",
+    "options": [
+      "Spread Special Rate Rp90 per USD, lebih tipis Rp90 dari spread TT Rp180",
+      "Spread Special Rate Rp180 per USD, sama besar dengan spread TT Counter Rp180",
+      "Spread Special Rate Rp300 per USD, lebih lebar Rp270 dari spread TT Rp30",
+      "Spread Special Rate Rp30 per USD, lebih tipis Rp270 dari spread TT Rp300"
+    ],
+    "option_explanations": [
+      "Salah. Hasil pengurangan 16.785 − 16.755 adalah Rp30 dan 16.875 − 16.575 adalah Rp300, bukan Rp90 dan Rp180.",
+      "Salah. Spread Special Rate (Rp30) dan TT Counter (Rp300) berbeda 10 kali lipat, tidak sama besar.",
+      "Salah. Perbandingan tersebut terbalik: Special Rate justru memiliki spread paling tipis (Rp30), bukan Rp300.",
+      "Benar. Spread Special Rate USD adalah Rp30 (16.785 − 16.755), jauh lebih tipis Rp270 dibanding spread TT Counter/Bank Notes sebesar Rp300 (16.875 − 16.575)."
+    ],
+    "answer_index": 3,
+    "explanation": "Spread Special Rate USD hanya Rp30 per USD (Rp16.785 − Rp16.755), jauh lebih kompetitif dibandingkan spread TT Counter/Bank Notes sebesar Rp300.",
+    "reference": "Bab 4.3 — Contoh Papan Kurs Bank Mandiri dan Cara Membacanya"
+  },
+  {
+    "id": 89,
+    "topic": "Papan Kurs Bank Mandiri",
+    "difficulty": "Sulit",
+    "question": "Pada papan Kurs Bank Mandiri (08/01/26), tercantum TT Counter GBP dengan Kurs Beli Rp22.224,00 dan Kurs Jual Rp22.796,00. Berapakah nilai Kurs Tengah (Mid Rate) dan selisih (spread) TT Counter GBP tersebut?",
+    "options": [
+      "Kurs Tengah Rp22.520,00 dan selisih (spread) sebesar Rp582,00 per GBP",
+      "Kurs Tengah Rp22.500,00 dan selisih (spread) sebesar Rp552,00 per GBP",
+      "Kurs Tengah Rp22.510,00 dan selisih (spread) sebesar Rp572,00 per GBP",
+      "Kurs Tengah Rp22.562,00 dan selisih (spread) sebesar Rp48,00 per GBP"
+    ],
+    "option_explanations": [
+      "Salah. Penjumlahan 22.224 + 22.796 = 45.020 dibagi 2 tepat Rp22.510,00 dengan selisih tepat Rp572,00.",
+      "Salah. Perhitungan (22.224 + 22.796) ÷ 2 menghasilkan Rp22.510,00 dan selisih 22.796 − 22.224 adalah Rp572,00.",
+      "Benar. Kurs Tengah = (22.224 + 22.796) ÷ 2 = 45.020 ÷ 2 = Rp22.510,00, dan spread = 22.796 − 22.224 = Rp572,00.",
+      "Salah. Angka Rp22.562,00 dan Rp48,00 berasal dari Special Rate GBP (22.538 dan 22.586), bukan dari kolom TT Counter."
+    ],
+    "answer_index": 2,
+    "explanation": "Kurs Tengah TT Counter GBP dihitung dari (Rp22.224 + Rp22.796) ÷ 2 = Rp22.510,00 dengan spread Rp22.796 − Rp22.224 = Rp572,00.",
+    "reference": "Bab 4.3 — Contoh Papan Kurs Bank Mandiri dan Cara Membacanya"
+  },
+  {
+    "id": 90,
+    "topic": "Papan Kurs Bank Mandiri",
+    "difficulty": "Sulit",
+    "question": "Sebuah perusahaan menjual hasil ekspor sebesar JPY 100.000 kepada bank dengan menggunakan indikasi Special Rate JPY (08/01/26: Beli Rp106,74; Jual Rp107,00). Berapakah nilai Rupiah yang diperoleh perusahaan?",
+    "options": [
+      "Rp10.674.000,00 karena bank membeli JPY pada Kurs Beli Rp106,74",
+      "Rp10.687.000,00 karena bank menerapkan Kurs Tengah Special Rate Rp106,87",
+      "Rp10.700.000,00 karena bank menerapkan Kurs Jual Special Rate Rp107,00",
+      "Rp10.501.000,00 karena bank menerapkan Kurs Beli TT Counter Rp105,01"
+    ],
+    "option_explanations": [
+      "Benar. Perusahaan menjual JPY berarti bank membeli JPY sehingga dipakai Kurs Beli Special Rate JPY: 100.000 × Rp106,74 = Rp10.674.000,00.",
+      "Salah. Kurs Tengah Rp106,87 bukan merupakan harga transaksi jual beli valas antara bank dan nasabah.",
+      "Salah. Kurs Jual Rp107,00 hanya berlaku apabila bank menjual JPY kepada nasabah (nasabah membeli JPY).",
+      "Salah. Soal secara eksplisit menggunakan indikasi Special Rate JPY (Rp106,74), bukan kurs TT Counter Rp105,01."
+    ],
+    "answer_index": 0,
+    "explanation": "Karena perusahaan menjual JPY (bank membeli), nilai Rupiah dihitung memakai Kurs Beli Special Rate Rp106,74 × 100.000 = Rp10.674.000,00.",
+    "reference": "Bab 4.3 — Contoh Papan Kurs Bank Mandiri dan Cara Membacanya"
+  },
+  {
+    "id": 91,
+    "topic": "Papan Kurs Bank Mandiri",
+    "difficulty": "Sedang",
+    "question": "Dari total 17 mata uang yang ditampilkan pada contoh papan Kurs Bank Mandiri (08/01/26), berapa banyak mata uang yang tersedia untuk transaksi Bank Notes fisik dan berapa yang hanya tersedia non-tunai?",
+    "options": [
+      "12 mata uang tersedia untuk Bank Notes fisik dan 5 mata uang hanya non-tunai",
+      "15 mata uang tersedia untuk Bank Notes fisik dan 2 mata uang hanya non-tunai",
+      "13 mata uang tersedia untuk Bank Notes fisik dan 4 mata uang hanya non-tunai",
+      "17 mata uang seluruhnya tersedia untuk Bank Notes fisik sekaligus TT Counter"
+    ],
+    "option_explanations": [
+      "Salah. Mata uang yang tidak tersedia secara fisik hanya empat (DKK, NOK, SEK, THB), sehingga sisanya 13 mata uang.",
+      "Salah. Terdapat empat mata uang (DKK, NOK, SEK, dan THB) yang bernilai 0,00 pada kolom Bank Notes, bukan dua.",
+      "Benar. Dari 17 mata uang pada tabel, 4 mata uang (DKK, NOK, SEK, THB) bernilai 0,00 pada kolom Bank Notes sehingga 13 mata uang tersedia fisik.",
+      "Salah. Empat mata uang (DKK, NOK, SEK, THB) tercantum 0,00 pada kolom Bank Notes sehingga tidak tersedia fisik."
+    ],
+    "answer_index": 2,
+    "explanation": "Dari 17 mata uang di papan kurs 08/01/26, 4 mata uang (DKK, NOK, SEK, THB) tidak tersedia secara fisik (0,00) sehingga 13 mata uang tersedia untuk Bank Notes.",
+    "reference": "Bab 4.3 — Contoh Papan Kurs Bank Mandiri dan Cara Membacanya"
+  },
+  {
+    "id": 92,
+    "topic": "Unit Kerja Terkait Valas",
+    "difficulty": "Sedang",
+    "question": "Dalam sinergi enam unit kerja terkait transaksi valuta asing, sistem BDS MMbV yang digunakan untuk memantau akumulasi pembelian valas bulanan nasabah merupakan singkatan dari ...",
+    "options": [
+      "Branch Document System — Modul Memo Bukti Valas khusus formulir kuotasi",
+      "Business Digital Service — Monitoring Mata Uang Bank Valas lintas negara",
+      "Banking Dealing System — Manajemen Margin Beli Valas khusus Dealer Treasury",
+      "Branch Delivery System — Monitoring Pembelian Valas pada sistem operasional"
+    ],
+    "option_explanations": [
+      "Salah. BDS MMbV bukan modul memo kuotasi melainkan sistem operasional cabang untuk memantau akumulasi pembelian valas.",
+      "Salah. Kepanjangan resmi BDS MMbV dalam modul adalah Branch Delivery System — Monitoring Pembelian Valas.",
+      "Salah. BDS MMbV bukan sistem manajemen margin Dealer Treasury, melainkan Branch Delivery System — Monitoring Pembelian Valas.",
+      "Benar. BDS MMbV adalah singkatan dari Branch Delivery System — Monitoring Pembelian Valas yang dipakai memeriksa outstanding pembelian valas nasabah."
+    ],
+    "answer_index": 3,
+    "explanation": "BDS MMbV (Branch Delivery System — Monitoring Pembelian Valas) digunakan untuk memeriksa akumulasi (outstanding) pembelian valas nasabah dalam bulan berjalan.",
+    "reference": "Bab 5.1 — Enam Unit Kerja Terkait dalam Transaksi Valuta Asing"
+  },
+  {
+    "id": 93,
+    "topic": "Unit Kerja Terkait Valas",
+    "difficulty": "Sedang",
+    "question": "Seorang nasabah korporasi mengeksekusi transaksi derivatif FX Forward yang melebihi threshold bulanan. Unit kerja mana yang memiliki peran khusus memeriksa dan mengadministrasikan dokumen underlying transaksi derivatif tersebut?",
+    "options": [
+      "Treasury Marketing sebagai unit penetap pricing kurs untuk nasabah korporasi",
+      "CTO – Treasury & COD sebagai unit pemeriksa dokumen transaksi derivatif",
+      "Regional Business Control Dept. sebagai unit pemantau aktivitas cabang harian",
+      "ECO Group: E-Channel Development Dept. sebagai pengelola kanal MCM dan MIB"
+    ],
+    "option_explanations": [
+      "Salah. Treasury Marketing melakukan pricing nilai tukar dan mengingatkan kelengkapan dokumen, bukan mengadministrasikan dokumen derivatif.",
+      "Benar. Bab 5.1 menetapkan bahwa CTO – Treasury & COD bertugas memeriksa dan mengadministrasikan dokumen underlying dan pendukung khusus transaksi derivatif nasabah.",
+      "Salah. Regional Business Control Dept. memantau aktivitas FX cabang dan memberi advis risiko operasional, bukan administrator dokumen derivatif.",
+      "Salah. ECO Group mengelola administrasi transaksi FX di kanal digital MCM/MIB serta limit transaksi, bukan khusus derivatif."
+    ],
+    "answer_index": 1,
+    "explanation": "Pemeriksaan dan pengadministrasian dokumen underlying serta dokumen pendukung khusus untuk transaksi derivatif nasabah menjadi tanggung jawab CTO – Treasury & COD.",
+    "reference": "Bab 5.1 — Enam Unit Kerja Terkait dalam Transaksi Valuta Asing"
+  },
+  {
+    "id": 94,
+    "topic": "Unit Kerja Terkait Valas",
+    "difficulty": "Mudah",
+    "question": "Dua kanal digital korporat dan bisnis yang administrasi transaksi FX serta pengaturan limit transaksinya dikelola oleh ECO Group: E-Channel Development Dept. adalah ...",
+    "options": [
+      "FFO 013 (nota jual beli valas) dan FFO 079 (aplikasi pengiriman TT cabang)",
+      "SWIFT (jaringan transfer internasional) dan RTGS (kliring bernilai besar)",
+      "BN (transaksi uang kertas fisik) dan TC (cek perjalanan valuta asing)",
+      "MCM (Mandiri Cash Management) dan MIB (Mandiri Internet Bisnis)"
+    ],
+    "option_explanations": [
+      "Salah. FFO 013 dan FFO 079 adalah kode formulir transaksi konter di cabang, bukan kanal digital korporat.",
+      "Salah. SWIFT dan RTGS adalah infrastruktur sistem pembayaran antarbank, bukan kanal digital korporat yang dikelola ECO Group pada Bab 5.1.",
+      "Salah. Bank Notes dan Travellers Cheque adalah instrumen transaksi valas, bukan nama kanal digital korporat/bisnis.",
+      "Benar. ECO Group: E-Channel Development Dept. mengelola administrasi transaksi FX dan pengaturan limit pada kanal MCM (Mandiri Cash Management) serta MIB (Mandiri Internet Bisnis)."
+    ],
+    "answer_index": 3,
+    "explanation": "ECO Group: E-Channel Development Dept. mengelola administrasi transaksi valas dan limit transaksi melalui kanal MCM dan MIB.",
+    "reference": "Bab 5.1 — Enam Unit Kerja Terkait dalam Transaksi Valuta Asing"
+  },
+  {
+    "id": 95,
+    "topic": "Alur Proses Transaksi Valas",
+    "difficulty": "Sedang",
+    "question": "Dalam alur proses 6 langkah transaksi valas di cabang, peran BOM/CSO/Telko (Branch Operations Manager / Customer Service Officer / Teller Koordinator) pada Langkah 3 dan Langkah 4 secara berurutan adalah ...",
+    "options": [
+      "Menerima formulir dari Teller, lalu menyerahkan bukti copy validasi ke nasabah",
+      "Menyepakati kurs dengan Dealer Treasury, lalu menyampaikan harga ke nasabah",
+      "Menghubungi bank koresponden luar negeri, lalu menerbitkan dokumen quotation baru",
+      "Menawarkan kurs konter awal, lalu langsung melakukan posting transaksi ke sistem"
+    ],
+    "option_explanations": [
+      "Salah. Formulir justru diserahkan BOM/CSO/Telko kepada Teller (Langkah 5) dan copy validasi diberikan Teller kepada nasabah (Langkah 6).",
+      "Benar. Pada Langkah 3 BOM/CSO/Telko menyepakati rate dengan Dealer Treasury, lalu pada Langkah 4 menyampaikannya kepada nasabah agar melengkapi formulir bila setuju.",
+      "Salah. Alur 6 langkah cabang tidak melibatkan pembuatan dokumen quotation ataupun kontak langsung ke bank koresponden pada Langkah 3–4.",
+      "Salah. Penawaran kurs konter awal adalah Langkah 1, dan posting transaksi ke sistem dilakukan oleh Teller pada Langkah 5."
+    ],
+    "answer_index": 1,
+    "explanation": "Pada Langkah 3 BOM/CSO/Telko dan Dealer Treasury menyepakati rate/deal code, kemudian pada Langkah 4 harga disampaikan kepada nasabah untuk persetujuan dan pengisian formulir.",
+    "reference": "Bab 5.2 — Alur Proses Transaksi Valas Cabang (6 Langkah)"
+  },
+  {
+    "id": 96,
+    "topic": "Alur Proses Transaksi Valas",
+    "difficulty": "Mudah",
+    "question": "Dalam alur proses 6 langkah transaksi valas di cabang, pihak yang bertugas melakukan posting transaksi ke sistem dan menyerahkan copy formulir tervalidasi kepada nasabah adalah ...",
+    "options": [
+      "Regional Business Control Dept. yang memantau risiko operasional di cabang",
+      "Dealer Treasury yang menetapkan kurs spesial melalui saluran komunikasi dealing",
+      "Unit Bisnis yang meminta dokumen underlying dari nasabah sebelum ke cabang",
+      "Teller sebagai pelaksana transaksi di konter setelah menerima formulir lengkap"
+    ],
+    "option_explanations": [
+      "Salah. Regional Business Control Dept. menjalankan fungsi monitoring dan advis risiko, bukan pelaksana posting transaksi.",
+      "Salah. Dealer Treasury hanya terlibat pada negosiasi dan kesepakatan rate (Langkah 2–3), bukan posting konter.",
+      "Salah. Unit Bisnis tidak melaksanakan posting di sistem teller maupun menyerahkan bukti validasi konter cabang.",
+      "Benar. Pada Langkah 5 dan 6, Teller menerima formulir terverifikasi dari BOM/CSO/Telko untuk di-posting ke sistem lalu menyerahkan copy formulir tervalidasi ke nasabah."
+    ],
+    "answer_index": 3,
+    "explanation": "Teller melaksanakan posting transaksi ke sistem (Langkah 5) dan menyerahkan copy formulir tervalidasi sebagai bukti resmi kepada nasabah (Langkah 6).",
+    "reference": "Bab 5.2 — Alur Proses Transaksi Valas Cabang (6 Langkah)"
+  },
+  {
+    "id": 97,
+    "topic": "Threshold Transaksi Valas",
+    "difficulty": "Mudah",
+    "question": "Apakah pengertian yang tepat dari istilah 'Threshold Transaksi Valuta Asing' sebagaimana dijelaskan dalam modul?",
+    "options": [
+      "Selisih angka antara kurs jual dan kurs beli suatu mata uang di papan kurs",
+      "Batasan nominal transaksi tertentu yang menentukan kewajiban dokumen underlying",
+      "Batas waktu harian terakhir penerimaan instruksi transfer valas lintas negara",
+      "Nominal minimum transaksi agar nasabah dapat meminta negosiasi Special Rate"
+    ],
+    "option_explanations": [
+      "Salah. Selisih antara kurs jual dan kurs beli adalah pengertian Bid–Ask Spread, bukan Threshold.",
+      "Benar. Threshold transaksi valas adalah batasan nominal tertentu yang menentukan apakah nasabah wajib menyerahkan dokumen pendukung (underlying document).",
+      "Salah. Batas waktu harian terakhir penerimaan instruksi transaksi adalah pengertian Cut-Off Time (COT), bukan Threshold.",
+      "Salah. Batas indikasi Special Rate (> USD 25.000) adalah kebijakan pricing bank, bukan definisi regulasi Threshold dokumen underlying."
+    ],
+    "answer_index": 1,
+    "explanation": "Threshold transaksi valas merupakan ambang batas nominal yang menentukan apakah nasabah wajib melampirkan dokumen underlying atas pembelian valas terhadap Rupiah.",
+    "reference": "Bab 6.1 — Threshold Transaksi Valuta Asing"
+  },
+  {
+    "id": 98,
+    "topic": "Threshold Transaksi Valas",
+    "difficulty": "Sulit",
+    "question": "Pada minggu pertama bulan berjalan, nasabah perorangan A telah membeli USD 70.000 terhadap Rupiah. Pada minggu ketiga bulan yang sama, ia kembali membeli USD 40.000. Bagaimana ketentuan dokumen yang wajib dipenuhi pada transaksi kedua tersebut?",
+    "options": [
+      "Bebas dari seluruh persyaratan dokumen karena nasabah berstatus perorangan",
+      "Cukup menyerahkan Surat Pernyataan karena transaksi kedua hanya USD 40.000",
+      "Wajib menyerahkan dokumen underlying, KTP dan NPWP, serta Surat Pernyataan",
+      "Wajib melampirkan dokumen NIB, TDP, SIUP, dan NPWP Perusahaan beserta invoice"
+    ],
+    "option_explanations": [
+      "Salah. Baik nasabah perorangan maupun badan hukum tetap tunduk pada batas threshold USD 100.000/bulan.",
+      "Salah. Threshold USD 100.000 dihitung secara akumulatif per bulan per nasabah, bukan per transaksi tunggal.",
+      "Benar. Akumulasi bulanan mencapai USD 110.000 (> USD 100.000/bulan/nasabah) sehingga nasabah perorangan wajib melampirkan dokumen underlying, KTP & NPWP, dan Surat Pernyataan.",
+      "Salah. NIB, TDP, SIUP, dan NPWP Perusahaan adalah persyaratan identitas bagi nasabah badan hukum, bukan perorangan."
+    ],
+    "answer_index": 2,
+    "explanation": "Karena threshold dihitung akumulatif per bulan per nasabah (USD 70.000 + USD 40.000 = USD 110.000 > USD 100.000), nasabah perorangan wajib menyerahkan dokumen underlying, KTP & NPWP, serta Surat Pernyataan.",
+    "reference": "Bab 6.1 — Threshold Transaksi Valuta Asing & Bab 6.2 — Persyaratan Dokumen Berdasarkan Threshold dan Tiga Pilar Kelengkapan"
+  },
+  {
+    "id": 99,
+    "topic": "Persyaratan Dokumen Valas",
+    "difficulty": "Sedang",
+    "question": "Sebuah perusahaan (badan hukum) membeli USD 50.000 pada awal bulan dan USD 45.000 pada akhir bulan yang sama terhadap Rupiah (total USD 95.000). Berdasarkan matriks kelengkapan dokumen modul, dokumen yang wajib diserahkan adalah ...",
+    "options": [
+      "Bill of Lading asli, invoice final, dan KTP pribadi milik direktur perusahaan",
+      "Surat Pernyataan karena akumulasi pembelian masih hingga batas threshold",
+      "Tidak memerlukan dokumen apa pun termasuk Surat Pernyataan karena di bawah batas",
+      "Dokumen transaksi underlying, NIB, TDP, SIUP, NPWP Perusahaan, dan Surat Pernyataan"
+    ],
+    "option_explanations": [
+      "Salah. Karena akumulasi belum melewati USD 100.000/bulan, perusahaan belum wajib menyerahkan dokumen underlying maupun KTP.",
+      "Benar. Total pembelian USD 95.000 masih ≤ USD 100.000/bulan/nasabah sehingga sesuai matriks modul cukup menyerahkan Surat Pernyataan.",
+      "Salah. Transaksi kurang dari atau hingga threshold tetap mewajibkan penyerahan Surat Pernyataan.",
+      "Salah. Paket lengkap tersebut hanya diwajibkan apabila akumulasi pembelian valas badan hukum melebihi threshold (> USD 100.000/bulan)."
+    ],
+    "answer_index": 1,
+    "explanation": "Selama akumulasi pembelian valas terhadap Rupiah ≤ USD 100.000 per bulan per nasabah, baik perorangan maupun badan hukum cukup menyerahkan Surat Pernyataan.",
+    "reference": "Bab 6.2 — Persyaratan Dokumen Berdasarkan Threshold dan Tiga Pilar Kelengkapan"
+  },
+  {
+    "id": 100,
+    "topic": "Persyaratan Dokumen Valas",
+    "difficulty": "Sedang",
+    "question": "Perbedaan persyaratan dokumen identitas antara nasabah perorangan dan nasabah badan hukum saat transaksi pembelian valas melebihi threshold (> USD 100.000/bulan) adalah ...",
+    "options": [
+      "Perorangan cukup menyerahkan Surat Pernyataan saja; badan hukum wajib menyerahkan dokumen underlying",
+      "Perorangan memakai KTP dan NPWP; badan hukum memakai Identitas Badan Hukum, NIB, TDP, SIUP, dan NPWP Perusahaan",
+      "Perorangan wajib melampirkan NIB dan SIUP; badan hukum cukup melampirkan KTP pengurus dan NPWP",
+      "Perorangan wajib memakai Quotation resmi; badan hukum hanya diperbolehkan memakai Bill of Lading"
+    ],
+    "option_explanations": [
+      "Salah. Bila melebihi threshold, baik perorangan maupun badan hukum sama-sama wajib menyerahkan dokumen underlying dan Surat Pernyataan.",
+      "Benar. Matriks Bab 6.2 membedakan identitas perorangan (KTP dan NPWP) dengan badan hukum (Identitas Badan Hukum, NIB, TDP, SIUP, dan NPWP Perusahaan).",
+      "Salah. Persyaratan tersebut terbalik: NIB, TDP, SIUP, dan NPWP Perusahaan berlaku untuk badan hukum, sedangkan KTP dan NPWP untuk perorangan.",
+      "Salah. Baik perorangan maupun badan hukum dapat menggunakan dokumen underlying sesuai kegiatan ekonominya, tidak dibedakan seperti itu."
+    ],
+    "answer_index": 1,
+    "explanation": "Saat melebihi threshold, nasabah perorangan melampirkan KTP dan NPWP, sedangkan badan hukum melampirkan Identitas Badan Hukum, NIB, TDP, SIUP, dan NPWP Perusahaan.",
+    "reference": "Bab 6.2 — Persyaratan Dokumen Berdasarkan Threshold dan Tiga Pilar Kelengkapan"
+  },
+  {
+    "id": 101,
+    "topic": "Persyaratan Dokumen Valas",
+    "difficulty": "Mudah",
+    "question": "Tiga pilar kelengkapan persyaratan dokumen underlying yang wajib dipahami petugas cabang saat memproses transaksi valas melebihi threshold adalah ...",
+    "options": [
+      "Proforma invoice, slip setoran tunai bank, serta surat kuasa bank koresponden",
+      "Dokumen Underlying Transaksi, Identitas Nasabah dan NPWP, serta Surat Pernyataan",
+      "Formulir FFO 013, bukti cetak papan kurs harian, serta kode konfirmasi Treasury",
+      "Kode SWIFT bank penerima, berita untuk penerima, serta bukti cap lunas teller"
+    ],
+    "option_explanations": [
+      "Salah. Proforma invoice hanyalah contoh dokumen perkiraan, dan slip setoran atau surat kuasa koresponden bukan tiga pilar modul.",
+      "Benar. Bab 6.2 merangkum tiga pilar kelengkapan: (1) Dokumen Underlying Transaksi, (2) Identitas Nasabah dan NPWP, dan (3) Surat Pernyataan.",
+      "Salah. Ketiganya adalah dokumen operasional cabang/pricing, bukan tiga pilar persyaratan dokumen underlying.",
+      "Salah. Elemen tersebut merupakan bagian pengisian formulir TT (FFO 079), bukan tiga pilar persyaratan dokumen underlying."
+    ],
+    "answer_index": 1,
+    "explanation": "Tiga pilar kelengkapan persyaratan dokumen underlying terdiri atas Dokumen Underlying Transaksi, Identitas Nasabah & NPWP, serta Surat Pernyataan.",
+    "reference": "Bab 6.2 — Persyaratan Dokumen Berdasarkan Threshold dan Tiga Pilar Kelengkapan"
+  },
+  {
+    "id": 102,
+    "topic": "Dokumen Underlying dan Kesesuaian Valas",
+    "difficulty": "Sedang",
+    "question": "Manakah perbandingan karakteristik utama yang tepat antara 'Dokumen Final' dan 'Dokumen Perkiraan' dalam klasifikasi dokumen underlying?",
+    "options": [
+      "Dokumen Final bernilai pasti dan berisiko rendah; Dokumen Perkiraan masih estimasi dan perlu pemantauan",
+      "Dokumen Final boleh berbeda mata uang dengan transaksi; Dokumen Perkiraan wajib sama mata uangnya",
+      "Dokumen Final hanya berlaku untuk transaksi tunai; Dokumen Perkiraan hanya berlaku untuk transaksi swap",
+      "Dokumen Final tidak memerlukan Surat Pernyataan; Dokumen Perkiraan dibebaskan dari batas waktu validasi"
+    ],
+    "option_explanations": [
+      "Benar. Dokumen Final sudah diterbitkan resmi dengan nilai pasti dan risiko rendah, sedangkan Dokumen Perkiraan nilainya masih estimasi, dapat berubah, dan perlu pemantauan lanjutan.",
+      "Salah. Aturan kesesuaian valas melarang mismatch mata uang untuk seluruh dokumen underlying, baik Final maupun Perkiraan.",
+      "Salah. Klasifikasi Final vs Perkiraan didasarkan pada kepastian nilai dan sifat ikatan dokumen, bukan pembagian tunai vs swap.",
+      "Salah. Keduanya tetap tunduk pada kewajiban Surat Pernyataan serta batas waktu penyampaian dokumen sesuai tipe transaksi."
+    ],
+    "answer_index": 0,
+    "explanation": "Dokumen Final memiliki nilai pasti, terbit resmi, dan risiko rendah, sedangkan Dokumen Perkiraan masih bersifat estimasi, dapat berubah, dan butuh pemantauan lanjutan.",
+    "reference": "Bab 6.3 — Jenis Dokumen Underlying dan Kesesuaian Valuta Asing"
+  },
+  {
+    "id": 103,
+    "topic": "Profil Nasabah dan Monitoring",
+    "difficulty": "Sedang",
+    "question": "Dalam pengelolaan risiko transaksi valuta asing, tiga tujuan utama dari dilakukannya pemantauan (monitoring) transaksi nasabah secara berkala adalah ...",
+    "options": [
+      "Menetapkan kurs spesial bagi seluruh nasabah ritel, menerbitkan NIB baru, dan mencetak ulang uang kertas",
+      "Menghapus kewajiban dokumen underlying, mempercepat konfirmasi SWIFT, dan mengurangi biaya koresponden",
+      "Mendeteksi aktivitas mencurigakan, menjaga keamanan operasional, dan mempertahankan integritas data",
+      "Menentukan besaran spread papan kurs, menghitung kurs tengah harian, dan mengatur jam pasar global"
+    ],
+    "option_explanations": [
+      "Salah. Penetapan kurs spesial, penerbitan NIB, dan pencetakan uang bukan bagian dari fungsi monitoring transaksi valas.",
+      "Salah. Monitoring transaksi bertujuan pengendalian risiko dan kepatuhan, bukan menghapus dokumen underlying atau menekan biaya SWIFT.",
+      "Benar. Bab 6.4 menjelaskan bahwa monitoring transaksi secara berkala bertujuan mendeteksi aktivitas mencurigakan, menjaga keamanan operasional, serta mempertahankan integritas data.",
+      "Salah. Penetapan kurs dan jam pasar global bukan merupakan tujuan pemantauan (monitoring) transaksi nasabah."
+    ],
+    "answer_index": 2,
+    "explanation": "Pemantauan (monitoring) transaksi valas dilakukan secara berkala untuk mendeteksi aktivitas mencurigakan, menjaga keamanan operasional, dan mempertahankan integritas data.",
+    "reference": "Bab 6.4 — Profil Nasabah dan Pemantauan (Monitoring) Transaksi"
+  },
+  {
+    "id": 104,
+    "topic": "Batas Waktu Penyampaian Dokumen",
+    "difficulty": "Sulit",
+    "question": "Nasabah X melakukan transaksi FX Spot (T+2) dan Nasabah Y melakukan transaksi derivatif DNDF berjangka waktu 30 hari kerja; keduanya melebihi threshold. Batas akhir penyampaian dokumen underlying bagi Nasabah X dan Nasabah Y secara berurutan adalah ...",
+    "options": [
+      "14 hari kerja setelah tanggal transaksi dan Tanggal Jatuh Tempo (maturity date)",
+      "Tanggal Penyelesaian (settlement date) dan 14 hari kerja setelah tanggal transaksi",
+      "Tanggal transaksi (T+0) dan 30 hari kerja tepat pada Tanggal Jatuh Tempo kontrak",
+      "Akhir bulan berjalan untuk Spot dan akhir bulan berikutnya untuk transaksi DNDF"
+    ],
+    "option_explanations": [
+      "Salah. Batas 14 hari kerja berlaku untuk derivatif (bukan Spot), sedangkan Tanggal Jatuh Tempo berlaku untuk derivatif jangka pendek (< 14 hari kerja).",
+      "Benar. Untuk transaksi tunai (Today, Tom, Spot) batasnya adalah Tanggal Penyelesaian, sedangkan untuk derivatif (Forward, DNDF) berjangka ≥ 14 hari kerja batasnya 14 hari kerja setelah tanggal transaksi.",
+      "Salah. Untuk FX Spot batasnya adalah Tanggal Penyelesaian (T+2), sedangkan derivatif 30 hari kerja tetap dibatasi maksimal 14 hari kerja setelah transaksi.",
+      "Salah. Ketentuan batas waktu validasi tidak menggunakan akhir bulan, melainkan Tanggal Penyelesaian untuk Spot dan 14 hari kerja untuk derivatif."
+    ],
+    "answer_index": 1,
+    "explanation": "Transaksi tunai (Today/Tom/Spot) dibatasi paling lambat pada Tanggal Penyelesaian, sedangkan derivatif berjangka 30 hari kerja paling lambat 14 hari kerja setelah tanggal transaksi.",
+    "reference": "Bab 6.5 — Batas Waktu Penyampaian Dokumen dan Tanggal Validasi"
+  },
+  {
+    "id": 105,
+    "topic": "Formulir dan Dokumen Valas",
+    "difficulty": "Mudah",
+    "question": "Pada Nota Pembelian/Penjualan Valuta Asing (FFO 013) rangkap 1/3 yang diisi dengan huruf cetak, peruntukan Lembar 1 dan dua pilihan sisi transaksi yang tercantum adalah ...",
+    "options": [
+      "Lembar 1 untuk Bank Koresponden; pilihan Beban Pengirim (OUR) dan Beban Penerima (BEN)",
+      "Lembar 1 untuk Nasabah; pilihan Penduduk (Resident) dan Bukan Penduduk (Non-Resident)",
+      "Lembar 1 untuk Dealer Treasury; pilihan Transaksi Spot (T+2) dan Transaksi Forward (> T+2)",
+      "Lembar 1 untuk Teller; pilihan Nasabah Jual (Customer Sell) dan Nasabah Beli (Customer Buy)"
+    ],
+    "option_explanations": [
+      "Salah. Pilihan penanggung biaya koresponden OUR/BEN/SHA tercantum pada formulir TT FFO 079, bukan FFO 013.",
+      "Salah. Status Penduduk/Bukan Penduduk serta Lembar 3 untuk nasabah terdapat pada formulir FFO 079 (TT), bukan Lembar 1 FFO 013.",
+      "Salah. Lembar 1 FFO 013 diperuntukkan bagi Teller konter cabang dengan pilihan Customer Sell atau Customer Buy.",
+      "Benar. Bab 7.1 menjelaskan Lembar 1 FFO 013 diperuntukkan bagi Teller dengan pilihan transaksi Nasabah Jual (Customer Sell) atau Nasabah Beli (Customer Buy)."
+    ],
+    "answer_index": 3,
+    "explanation": "Lembar 1 Nota Pembelian/Penjualan Valuta Asing (FFO 013) diperuntukkan bagi Teller dan memuat pilihan Nasabah Jual (Customer Sell) atau Nasabah Beli (Customer Buy).",
+    "reference": "Bab 7.1 — Nota Pembelian/Penjualan Valuta Asing (FFO 013)"
+  },
+  {
+    "id": 106,
+    "topic": "Formulir dan Dokumen Valas",
+    "difficulty": "Sedang",
+    "question": "Pada formulir FFO 013, pilihan mekanisme 'Atas Beban (Charges)' serta 'Hasil Dilimpahkan Ke (Proceeds)' beserta dua pihak penanda tangan pengesahan formulir adalah ...",
+    "options": [
+      "Cek Perjalanan atau Bank Draft; ditandatangani Branch Operations Manager dan CSO",
+      "Debet Rekening Valas saja; ditandatangani Nasabah, Pemasok Luar Negeri, dan Teller",
+      "Tunai (Cash) atau Nomor Rekening Giro/Tabungan; ditandatangani Nasabah dan Teller",
+      "Kartu Kredit atau Bilyet Deposito; ditandatangani Nasabah dan Dealer Treasury"
+    ],
+    "option_explanations": [
+      "Salah. Travellers Cheque termasuk jenis instrumen transaksi (bukan kolom Charges/Proceeds), dan pengesahan dilakukan Nasabah serta Teller.",
+      "Salah. Beban/pelimpahan mencakup Tunai maupun Giro/Tabungan, dan pemasok luar negeri tidak menandatangani formulir cabang.",
+      "Benar. Pada FFO 013, Charges dan Proceeds dapat berupa Tunai (Cash) atau Nomor Rekening Giro/Tabungan, dengan pengesahan Tanda Tangan Nasabah dan Tanda Tangan Teller.",
+      "Salah. Pilihan beban/pelimpahan pada FFO 013 adalah Tunai atau Giro/Tabungan, dan pengesahannya oleh Nasabah serta Teller."
+    ],
+    "answer_index": 2,
+    "explanation": "Formulir FFO 013 menyediakan opsi Tunai (Cash) atau Nomor Rekening Giro/Tabungan untuk Charges maupun Proceeds, serta disahkan oleh Nasabah dan Teller.",
+    "reference": "Bab 7.1 — Nota Pembelian/Penjualan Valuta Asing (FFO 013)"
+  },
+  {
+    "id": 107,
+    "topic": "Formulir dan Dokumen Valas",
+    "difficulty": "Sedang",
+    "question": "Selain pilihan 'Transfer' untuk pengiriman TT valas, jenis transaksi lain yang tercantum pada bagian header formulir FFO 079 (Lembar 3: nasabah) adalah ...",
+    "options": [
+      "Setoran ke rekening sendiri, Kliring-Inkaso, dan Bank Draft",
+      "Bank Notes, Devisa Umum, dan Travellers Cheque (Cek Perjalanan)",
+      "Transaksi Spot, Transaksi Forward, dan Transaksi Domestic Non-Deliverable Forward",
+      "Nasabah Jual (Customer Sell), Nasabah Beli (Customer Buy), dan Kurs Spesial"
+    ],
+    "option_explanations": [
+      "Benar. Bagian header FFO 079 memuat empat pilihan jenis transaksi: Setoran ke rekening sendiri, Transfer, Kliring-Inkaso, dan Bank Draft.",
+      "Salah. Bank Notes, Devisa, dan Travellers Cheque adalah tiga jenis instrumen pada Nota FFO 013, bukan pilihan header FFO 079.",
+      "Salah. Spot, Forward, dan DNDF adalah klasifikasi transaksi pasar valas pada Bab 6.1, bukan pilihan centang pada header FFO 079.",
+      "Salah. Pilihan Nasabah Jual dan Nasabah Beli tercantum pada formulir FFO 013, bukan pada header formulir FFO 079."
+    ],
+    "answer_index": 0,
+    "explanation": "Header formulir FFO 079 menyediakan empat pilihan transaksi: Setoran ke rekening sendiri, Transfer, Kliring-Inkaso, dan Bank Draft, dengan Lembar 3 untuk nasabah.",
+    "reference": "Bab 7.2 — Aplikasi Setoran/Transfer/Kliring/Inkaso (FFO 079) untuk TT Valas"
+  },
+  {
+    "id": 108,
+    "topic": "Formulir dan Dokumen Valas",
+    "difficulty": "Sedang",
+    "question": "Berikut ini merupakan elemen rincian yang terdapat pada bagian 'Kolom Diisi oleh Bank' di formulir FFO 079 untuk transaksi Telegraphic Transfer (TT) valas, KECUALI ...",
+    "options": [
+      "Rincian Jumlah Transfer, Komisi, dan Biaya Pengiriman (SWIFT/RTGS/SKN)",
+      "Rincian Biaya Koresponden, Sub Total, serta Kurs (Rate) yang diterapkan",
+      "Nomor Quotation pemasok dan tanda tangan persetujuan (Accepted by) pembeli",
+      "Total pembayaran disertai cap LUNAS serta pengesahan dan persetujuan syarat"
+    ],
+    "option_explanations": [
+      "Salah. Jumlah Transfer, Komisi, dan Biaya Pengiriman secara eksplisit termasuk dalam Kolom Diisi oleh Bank pada FFO 079.",
+      "Salah. Biaya Koresponden, Sub Total, dan Kurs (Rate) tercantum pada Kolom Diisi oleh Bank di formulir FFO 079.",
+      "Benar. Nomor Quotation dan kolom tanda tangan Accepted by merupakan elemen dokumen underlying perkiraan (Bab 7.3), bukan bagian Kolom Diisi oleh Bank pada FFO 079.",
+      "Salah. Total pembayaran dengan cap LUNAS serta kolom pengesahan memang bagian dari Kolom Diisi oleh Bank pada FFO 079."
+    ],
+    "answer_index": 2,
+    "explanation": "Kolom Diisi oleh Bank pada FFO 079 memuat Jumlah Transfer, Komisi, Biaya Pengiriman, Biaya Koresponden, Sub Total, Kurs, Total pembayaran (cap LUNAS), dan pengesahan.",
+    "reference": "Bab 7.2 — Aplikasi Setoran/Transfer/Kliring/Inkaso (FFO 079) untuk TT Valas"
+  },
+  {
+    "id": 109,
+    "topic": "Formulir dan Dokumen Valas",
+    "difficulty": "Sedang",
+    "question": "Pada bagian Biaya Transaksi di formulir FFO 079 untuk pengiriman TT valas, tiga opsi penanggung Biaya Bank Koresponden yang dapat dipilih beserta artinya adalah ...",
+    "options": [
+      "Tunai (OUR), Debet Rekening (BEN), dan Cek atau Bilyet Giro (SHA)",
+      "Bank Pengirim (OUR), Bank Sentral (BEN), dan Dealer Treasury (SHA)",
+      "Pengirim (OUR), Penerima (BEN), dan Lainnya atau ditanggung bersama (SHA)",
+      "Penerima (OUR), Pengirim (BEN), dan Pembagian rata dengan Bank Koresponden (SHA)"
+    ],
+    "option_explanations": [
+      "Salah. Tunai, Debet Rekening, dan Cek/Bilyet Giro adalah pilihan Sumber Dana pada FFO 079, bukan kode penanggung biaya koresponden.",
+      "Salah. Bank sentral dan Dealer Treasury tidak menjadi pihak penanggung biaya bank koresponden pada formulir TT.",
+      "Benar. Bab 7.2 dan Glosarium mencantumkan tiga skema penanggung Biaya Bank Koresponden pada TT: Pengirim (OUR), Penerima (BEN), dan Lainnya/Bersama (SHA).",
+      "Salah. Kode OUR dan BEN terbalik: OUR berarti ditanggung Pengirim, sedangkan BEN berarti ditanggung Penerima."
+    ],
+    "answer_index": 2,
+    "explanation": "Tiga opsi penanggung biaya bank koresponden pada formulir FFO 079 adalah OUR (Pengirim), BEN (Penerima), dan SHA (Lainnya/ditanggung bersama).",
+    "reference": "Bab 7.2 — Aplikasi Setoran/Transfer/Kliring/Inkaso (FFO 079) untuk TT Valas"
+  },
+  {
+    "id": 110,
+    "topic": "Formulir dan Dokumen Valas",
+    "difficulty": "Sulit",
+    "question": "Pada contoh dokumen underlying perkiraan berupa Quotation (Q2200003) senilai Total MYR 4.340,00 (Subtotal 3.970,00 + Delivery 370,00) berstatus NEW, aturan batas nominal transaksi yang wajib diverifikasi petugas cabang adalah ...",
+    "options": [
+      "Nominal pembelian valas harus dalam MYR dan TIDAK boleh melebihi MYR 4.340,00",
+      "Nominal pembelian valas maksimal sebesar Subtotal MYR 3.970,00 tanpa biaya kirim",
+      "Nominal pembelian valas boleh dikonversi ke USD hingga dua kali lipat subtotal",
+      "Nominal pembelian valas tidak dibatasi karena Quotation masih berstatus perkiraan"
+    ],
+    "option_explanations": [
+      "Benar. Bab 7.3 menegaskan transaksi berdasarkan Quotation tersebut harus dalam mata uang MYR (tidak boleh mismatch) dan nominalnya tidak boleh melebihi nilai dokumen underlying (MYR 4.340,00).",
+      "Salah. Nilai total tagihan pada dokumen Quotation mencakup Subtotal ditambah Delivery sebesar MYR 4.340,00.",
+      "Salah. Mata uang transaksi tidak boleh mismatch dari MYR ke USD dan nominalnya tidak boleh melampaui nilai total pada dokumen.",
+      "Salah. Meski tergolong Dokumen Perkiraan yang perlu pemantauan lanjutan, transaksi tetap tidak boleh melebihi nilai pada dokumen underlying."
+    ],
+    "answer_index": 0,
+    "explanation": "Petugas wajib memastikan transaksi dilakukan dalam mata uang yang sama dengan Quotation (MYR) dan nominalnya tidak melebihi nilai total MYR 4.340,00.",
+    "reference": "Bab 7.3 — Contoh Dokumen Underlying Perkiraan (Quotation)"
+  }
+]

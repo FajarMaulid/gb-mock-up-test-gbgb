@@ -1,0 +1,2312 @@
+[
+  {
+    "id": 1,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Mudah",
+    "question": "Kode unit kompetensi SKKNI untuk modul Memproses Transaksi Keuangan Tunai dan Non Tunai adalah...",
+    "options": [
+      "K.64GEB00.001.1",
+      "K.64GEB00.002.1",
+      "K.64GEB00.003.2",
+      "K.64GEB00.002.2"
+    ],
+    "option_explanations": [
+      "Salah. Kode K.64GEB00.001.1 bukan kode unit kompetensi untuk modul transaksi keuangan tunai dan non-tunai.",
+      "Salah. Digit versi terakhir pada kode unit kompetensi modul ini adalah angka 2, bukan angka 1.",
+      "Salah. Kode K.64GEB00.003.2 tidak sesuai dengan kode unit kompetensi transaksi tunai dan non-tunai.",
+      "Benar. Kode unit kompetensi resmi untuk Memproses Transaksi Keuangan Tunai dan Non Tunai adalah K.64GEB00.002.2."
+    ],
+    "answer_index": 3,
+    "explanation": "Modul Memproses Transaksi Keuangan Tunai dan Non Tunai memiliki kode unit kompetensi K.64GEB00.002.2.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 2,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Mudah",
+    "question": "Tiga pokok bahasan utama (Main Points) yang tercakup dalam modul K.64GEB00.002.2 adalah...",
+    "options": [
+      "Unit Kompetensi, Tujuan Pembelajaran, dan Ruang Lingkup Materi",
+      "Ruang Lingkup Materi, Analisis Pasar Modal, dan Retensi Arsip",
+      "Unit Kompetensi, Kebijakan Suku Bunga, dan Audit Laporan Tahunan",
+      "Tujuan Pembelajaran, Klasifikasi Rekening, dan Pengelolaan Kredit"
+    ],
+    "option_explanations": [
+      "Benar. Tiga pokok bahasan modul ini terdiri atas Unit Kompetensi, Tujuan Pembelajaran, dan Ruang Lingkup Materi.",
+      "Salah. Analisis pasar modal dan retensi arsip bukan merupakan tiga pokok bahasan utama pada modul ini.",
+      "Salah. Kebijakan suku bunga dan audit laporan tahunan bukan termasuk pokok bahasan modul transaksi ini.",
+      "Salah. Klasifikasi rekening dan pengelolaan kredit tidak menjadi pokok bahasan modul K.64GEB00.002.2."
+    ],
+    "answer_index": 0,
+    "explanation": "Pokok bahasan utama modul ini meliputi Unit Kompetensi, Tujuan Pembelajaran, dan Ruang Lingkup Materi.",
+    "reference": "Bab 1.1 — Pokok Bahasan Modul (Main Points)"
+  },
+  {
+    "id": 3,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Mudah",
+    "question": "Elemen Kompetensi inti dalam modul Memproses Transaksi Keuangan Tunai dan Non Tunai berfokus pada...",
+    "options": [
+      "Mengaudit laporan keuangan tahunan cabang dengan 2 KUK",
+      "Menetapkan limit harian transaksi nasabah dengan 5 KUK",
+      "Menyiapkan transaksi keuangan tunai dan non-tunai dengan 3 KUK",
+      "Menutup rekening transaksi tunai dan non-tunai dengan 4 KUK"
+    ],
+    "option_explanations": [
+      "Salah. Audit laporan keuangan tahunan cabang bukan merupakan elemen kompetensi dalam unit K.64GEB00.002.2.",
+      "Salah. Penetapan limit harian kebijakan bank bukan merupakan elemen kompetensi inti pada modul ini.",
+      "Benar. Modul ini berfokus pada 1 elemen kompetensi (Menyiapkan transaksi keuangan tunai dan non-tunai) dengan 3 KUK.",
+      "Salah. Modul ini tidak membahas penutupan rekening maupun elemen kompetensi yang terdiri dari 4 KUK."
+    ],
+    "answer_index": 2,
+    "explanation": "Unit K.64GEB00.002.2 dalam modul ini berfokus pada 1 elemen kompetensi inti (Menyiapkan transaksi keuangan tunai dan non-tunai) dengan 3 KUK.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 4,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Sedang",
+    "question": "Urutan yang tepat dari tiga Kriteria Unjuk Kerja (KUK 1.1, 1.2, dan 1.3) pada elemen Menyiapkan transaksi keuangan tunai dan non-tunai adalah...",
+    "options": [
+      "Membuka aplikasi transaksi, menyiapkan warkat, menerima saldo fisik tunai",
+      "Menerima saldo fisik tunai, menyiapkan warkat, membuka aplikasi transaksi",
+      "Membuka aplikasi transaksi, menerima saldo fisik tunai, menyiapkan warkat",
+      "Menyiapkan warkat transaksi, membuka aplikasi, menerima saldo fisik tunai"
+    ],
+    "option_explanations": [
+      "Salah. Posisi KUK 1.2 dan KUK 1.3 terbalik; penerimaan saldo fisik mendahului penyiapan warkat dalam daftar KUK.",
+      "Salah. Penerimaan saldo fisik uang tunai dari pejabat berwenang merupakan KUK 1.2, bukan KUK 1.1.",
+      "Benar. KUK 1.1 membuka aplikasi transaksi, KUK 1.2 menerima saldo fisik uang tunai, dan KUK 1.3 menyiapkan warkat.",
+      "Salah. Penyiapan warkat adalah KUK 1.3, bukan langkah pertama sebelum membuka aplikasi transaksi."
+    ],
+    "answer_index": 2,
+    "explanation": "Tiga KUK berurutan adalah: 1.1 aplikasi transaksi dibuka, 1.2 saldo fisik uang tunai diterima dari pejabat berwenang, dan 1.3 warkat transaksi disiapkan.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 5,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Mudah",
+    "question": "Tujuan Pembelajaran utama yang diharapkan dicapai peserta setelah menyelesaikan modul K.64GEB00.002.2 adalah...",
+    "options": [
+      "Mampu menyusun strategi pemasaran produk kartu kredit bagi nasabah baru",
+      "Memahami prosedur pencetakan uang kertas baru dan distribusi ke daerah",
+      "Mampu merancang arsitektur jaringan server aplikasi perbankan digital",
+      "Memahami definisi, jenis, serta tata cara memproses transaksi tunai dan non-tunai"
+    ],
+    "option_explanations": [
+      "Salah. Penyusunan strategi pemasaran kartu kredit bukan merupakan tujuan pembelajaran modul operasional transaksi ini.",
+      "Salah. Pencetakan uang kertas baru bukan kewenangan maupun tujuan pembelajaran peserta pelatihan perbankan umum.",
+      "Salah. Perancangan arsitektur jaringan server adalah ranah teknologi informasi, bukan tujuan pembelajaran modul ini.",
+      "Benar. Tujuan pembelajaran modul ini adalah memahami definisi, jenis, dan tata cara memproses transaksi tunai dan non-tunai."
+    ],
+    "answer_index": 3,
+    "explanation": "Peserta diharapkan memahami definisi, jenis-jenis, serta tata cara memproses transaksi keuangan tunai dan non-tunai sesuai ketentuan berlaku.",
+    "reference": "Bab 1.3 — Tujuan Pembelajaran"
+  },
+  {
+    "id": 6,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Mudah",
+    "question": "Secara umum, transaksi keuangan tunai dan non-tunai merupakan dua metode utama dalam sistem pembayaran yang digunakan untuk...",
+    "options": [
+      "Pertukaran barang atau jasa serta transfer dana",
+      "Penerbitan surat izin usaha serta pengesahan akta",
+      "Pembuatan laporan tahunan serta rapat pemegang saham",
+      "Penilaian aset tetap perusahaan serta audit pajak"
+    ],
+    "option_explanations": [
+      "Benar. Kedua metode pembayaran tersebut digunakan untuk melakukan pertukaran barang atau jasa serta transfer dana.",
+      "Salah. Penerbitan surat izin usaha dan pengesahan akta bukan fungsi metode transaksi dalam sistem pembayaran.",
+      "Salah. Pembuatan laporan tahunan dan rapat pemegang saham bukan tujuan umum transaksi tunai dan non-tunai.",
+      "Salah. Penilaian aset tetap dan audit pajak merupakan kegiatan akuntansi dan perpajakan, bukan definisi metode pembayaran."
+    ],
+    "answer_index": 0,
+    "explanation": "Transaksi tunai dan non-tunai adalah dua metode utama dalam sistem pembayaran untuk pertukaran barang atau jasa serta transfer dana.",
+    "reference": "Bab 2.1 — Pengertian Umum"
+  },
+  {
+    "id": 7,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Mudah",
+    "question": "Ciri mendasar yang membedakan transaksi keuangan tunai dengan transaksi non-tunai adalah...",
+    "options": [
+      "Hanya dapat digunakan untuk transaksi antarnegara bernominal besar",
+      "Melibatkan pertukaran uang fisik secara langsung berupa kertas atau koin",
+      "Wajib menggunakan terminal elektronik atau aplikasi perbankan digital",
+      "Selalu memerlukan proses kliring antarbank sebelum transaksi selesai"
+    ],
+    "option_explanations": [
+      "Salah. Transaksi tunai justru terbatas untuk volume besar dan tidak praktis dibawa dalam jumlah banyak.",
+      "Benar. Transaksi keuangan tunai melibatkan pertukaran uang fisik secara langsung (uang kertas atau uang logam/koin).",
+      "Salah. Penggunaan terminal elektronik atau aplikasi digital merupakan ciri khas transaksi keuangan non-tunai.",
+      "Salah. Transaksi tunai selesai seketika tanpa memerlukan proses kliring atau verifikasi digital."
+    ],
+    "answer_index": 1,
+    "explanation": "Transaksi keuangan tunai melibatkan pertukaran uang fisik (kertas atau koin) secara langsung antar-pihak.",
+    "reference": "Bab 2.2 — Transaksi Keuangan Tunai: Definisi, Jenis, Karakteristik, dan Proses"
+  },
+  {
+    "id": 8,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Mudah",
+    "question": "Dalam praktik perbankan, tiga kategori pokok transaksi keuangan tunai terdiri atas...",
+    "options": [
+      "Setoran uang tunai, pembayaran QR Code, dan pencairan bilyet giro",
+      "Transfer antarbank, pembayaran kartu kredit, dan dompet digital",
+      "Penarikan uang tunai, kliring warkat cek, dan top-up dompet digital",
+      "Setoran uang tunai, penarikan uang tunai, dan pembayaran tunai"
+    ],
+    "option_explanations": [
+      "Salah. Pembayaran QR Code dan bilyet giro merupakan instrumen transaksi non-tunai, bukan transaksi tunai.",
+      "Salah. Transfer antarbank, kartu kredit, dan dompet digital seluruhnya termasuk kategori transaksi non-tunai.",
+      "Salah. Kliring cek dan top-up dompet digital termasuk kategori transaksi keuangan non-tunai.",
+      "Benar. Tiga kategori pokok transaksi tunai perbankan adalah setoran uang tunai, penarikan uang tunai, dan pembayaran tunai."
+    ],
+    "answer_index": 3,
+    "explanation": "Tiga jenis transaksi tunai dalam praktik perbankan meliputi setoran uang tunai, penarikan uang tunai, dan pembayaran tunai.",
+    "reference": "Bab 2.2 — Transaksi Keuangan Tunai: Definisi, Jenis, Karakteristik, dan Proses"
+  },
+  {
+    "id": 9,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Sedang",
+    "question": "Manakah yang BUKAN merupakan salah satu dari empat karakteristik utama transaksi keuangan tunai?",
+    "options": [
+      "Langsung dan segera selesai seketika",
+      "Tidak memerlukan teknologi atau pihak ketiga",
+      "Rentan terhadap kehilangan atau pencurian",
+      "Tercatat secara digital secara otomatis"
+    ],
+    "option_explanations": [
+      "Salah. Langsung dan segera selesai (instant settlement) merupakan karakteristik pertama transaksi tunai.",
+      "Salah. Tidak memerlukan teknologi atau pihak ketiga merupakan karakteristik kedua transaksi tunai.",
+      "Salah. Rentan terhadap kehilangan atau pencurian merupakan karakteristik ketiga transaksi tunai karena berbentuk fisik.",
+      "Benar. Tercatat secara digital adalah karakteristik transaksi non-tunai, bukan karakteristik transaksi tunai."
+    ],
+    "answer_index": 3,
+    "explanation": "Empat karakteristik transaksi tunai adalah langsung selesai, tanpa teknologi/pihak ketiga, rentan hilang/dicuri, dan keterbatasan volume.",
+    "reference": "Bab 2.2 — Transaksi Keuangan Tunai: Definisi, Jenis, Karakteristik, dan Proses"
+  },
+  {
+    "id": 10,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Sedang",
+    "question": "Mengapa transaksi tunai memiliki karakteristik keterbatasan dalam volume?",
+    "options": [
+      "Karena pihak penerima dilarang memberikan uang kembalian saat bertransaksi",
+      "Karena mesin penghitung uang tidak mampu mengenali pecahan rupiah kecil",
+      "Karena setiap pembayaran tunai wajib melewati verifikasi otorisasi digital",
+      "Karena membawa uang fisik bernilai besar tidak praktis dan berisiko tinggi"
+    ],
+    "option_explanations": [
+      "Salah. Memberikan uang kembalian justru merupakan bagian normal pada tahap kedua proses transaksi tunai.",
+      "Salah. Keterbatasan volume bukan disebabkan ketidakmampuan mesin penghitung uang mengenali pecahan kecil.",
+      "Salah. Transaksi tunai tidak memerlukan verifikasi digital maupun pihak ketiga untuk menyelesaikannya.",
+      "Benar. Untuk transaksi bernilai besar, membawa uang tunai dalam jumlah banyak tidak praktis dan berisiko tinggi."
+    ],
+    "answer_index": 3,
+    "explanation": "Transaksi tunai terbatas dalam volume karena membawa uang fisik dalam jumlah besar tidak praktis dan memiliki risiko keamanan tinggi.",
+    "reference": "Bab 2.2 — Transaksi Keuangan Tunai: Definisi, Jenis, Karakteristik, dan Proses"
+  },
+  {
+    "id": 11,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Mudah",
+    "question": "Urutan tiga tahap yang benar dalam proses transaksi keuangan tunai adalah...",
+    "options": [
+      "Konfirmasi jumlah, proses kliring bank, lalu penyerahan uang fisik",
+      "Inisiasi aplikasi, otorisasi pihak ketiga, lalu pengiriman struk digital",
+      "Penyerahan uang, konfirmasi dan kembalian, lalu penyelesaian langsung",
+      "Verifikasi biometrik, penyerahan uang, lalu pemindahan dana antarbank"
+    ],
+    "option_explanations": [
+      "Salah. Transaksi tunai tidak melalui proses kliring bank dan diawali penyerahan uang, bukan konfirmasi dulu.",
+      "Salah. Inisiasi aplikasi, otorisasi pihak ketiga, dan struk digital merupakan tahapan proses transaksi non-tunai.",
+      "Benar. Proses transaksi tunai terdiri atas penyerahan uang, konfirmasi jumlah & kembalian, lalu penyelesaian langsung.",
+      "Salah. Verifikasi biometrik dan pemindahan dana antarbank adalah mekanisme transaksi non-tunai."
+    ],
+    "answer_index": 2,
+    "explanation": "Proses transaksi tunai berlangsung dalam tiga tahap: penyerahan uang tunai, konfirmasi & uang kembalian, serta penyelesaian langsung tanpa kliring.",
+    "reference": "Bab 2.2 — Transaksi Keuangan Tunai: Definisi, Jenis, Karakteristik, dan Proses"
+  },
+  {
+    "id": 12,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Mudah",
+    "question": "Berikut ini merupakan lima contoh utama transaksi keuangan non-tunai, KECUALI...",
+    "options": [
+      "Pembelian barang langsung memakai uang koin",
+      "Pembayaran lewat e-wallet, QR Code, atau cek",
+      "Pembayaran memakai kartu debit atau kredit",
+      "Transfer bank lewat ATM atau mobile banking"
+    ],
+    "option_explanations": [
+      "Benar. Pembelian langsung menggunakan uang koin melibatkan uang fisik sehingga termasuk transaksi tunai, bukan non-tunai.",
+      "Salah. Dompet digital (e-wallet), QR Code (QRIS), dan cek/giro semuanya termasuk contoh utama transaksi non-tunai.",
+      "Salah. Pembayaran dengan kartu debit atau kartu kredit adalah contoh kedua transaksi non-tunai.",
+      "Salah. Transfer bank melalui ATM, internet banking, atau mobile banking adalah contoh pertama transaksi non-tunai."
+    ],
+    "answer_index": 0,
+    "explanation": "Lima contoh utama transaksi non-tunai adalah transfer bank, kartu debit/kredit, dompet digital (e-wallet), QR Code (QRIS), dan cek/giro.",
+    "reference": "Bab 2.3 — Transaksi Keuangan Non-Tunai: Definisi, Contoh, Karakteristik, dan Proses"
+  },
+  {
+    "id": 13,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Sedang",
+    "question": "Manakah kombinasi yang tepat dari empat karakteristik utama transaksi keuangan non-tunai?",
+    "options": [
+      "Lebih aman dan efisien, memakai uang logam, bebas biaya jaringan, tanpa otorisasi akun",
+      "Tanpa pihak ketiga, selesai seketika, rentan dicuri fisik, terbatas dalam volume besar",
+      "Memerlukan pihak ketiga, tidak tercatat sistem, bebas risiko siber, tanpa jaringan internet",
+      "Memerlukan pihak ketiga, lebih aman dan efisien, tercatat digital, bergantung teknologi"
+    ],
+    "option_explanations": [
+      "Salah. Transaksi non-tunai tidak memakai uang logam dan justru memerlukan proses otorisasi serta jaringan teknologi.",
+      "Salah. Keempat ciri pada pilihan ini merupakan karakteristik transaksi keuangan tunai, bukan non-tunai.",
+      "Salah. Transaksi non-tunai justru tercatat digital, bergantung pada jaringan internet, dan tetap punya risiko siber.",
+      "Benar. Keempat poin tersebut merupakan empat karakteristik resmi transaksi keuangan non-tunai."
+    ],
+    "answer_index": 3,
+    "explanation": "Transaksi non-tunai memerlukan pihak ketiga, lebih aman dan efisien, tercatat secara digital, serta bergantung pada infrastruktur teknologi.",
+    "reference": "Bab 2.3 — Transaksi Keuangan Non-Tunai: Definisi, Contoh, Karakteristik, dan Proses"
+  },
+  {
+    "id": 14,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Sedang",
+    "question": "Salah satu manfaat utama dari karakteristik 'tercatat secara digital' pada transaksi non-tunai adalah...",
+    "options": [
+      "Menghilangkan sepenuhnya kebutuhan akan jaringan internet dan perangkat",
+      "Memudahkan pelacakan jejak transaksi, pembukuan, dan pencatatan keuangan",
+      "Memungkinkan transaksi dilakukan tanpa keterlibatan bank atau fintech",
+      "Menjamin pengguna terbebas sepenuhnya dari segala bentuk risiko siber"
+    ],
+    "option_explanations": [
+      "Salah. Transaksi non-tunai tetap bergantung pada infrastruktur teknologi, perangkat elektronik, dan jaringan internet.",
+      "Benar. Pencatatan digital memudahkan pelacakan jejak transaksi, pembukuan, dan pencatatan keuangan secara rapi.",
+      "Salah. Transaksi non-tunai tetap memerlukan pihak ketiga seperti bank, lembaga pembayaran, atau penyedia fintech.",
+      "Salah. Meskipun lebih aman karena otentikasi digital, transaksi non-tunai tetap memiliki risiko kejahatan siber."
+    ],
+    "answer_index": 1,
+    "explanation": "Karena tercatat secara digital, transaksi non-tunai memudahkan pelacakan jejak transaksi, pembukuan, dan pencatatan keuangan.",
+    "reference": "Bab 2.3 — Transaksi Keuangan Non-Tunai: Definisi, Contoh, Karakteristik, dan Proses"
+  },
+  {
+    "id": 15,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Sedang",
+    "question": "Bagaimanakah alur kronologis empat langkah pelaksanaan pembayaran secara non-tunai sejak awal hingga selesai?",
+    "options": [
+      "Inisiasi, pemindahan dana, konfirmasi, lalu otorisasi dan verifikasi",
+      "Pemindahan dana, inisiasi, otorisasi dan verifikasi, lalu konfirmasi",
+      "Otorisasi dan verifikasi, inisiasi, konfirmasi, lalu pemindahan dana",
+      "Inisiasi, otorisasi dan verifikasi, pemindahan dana, lalu konfirmasi"
+    ],
+    "option_explanations": [
+      "Salah. Otorisasi dan verifikasi wajib dilakukan sebelum pemindahan dana, bukan setelah konfirmasi dikirimkan.",
+      "Salah. Pemindahan dana tidak dapat berlangsung sebelum transaksi diinisiasi dan berhasil melalui tahap otorisasi.",
+      "Salah. Transaksi harus diinisiasi oleh pengguna lebih dahulu sebelum dikirim ke penyedia layanan untuk diotorisasi.",
+      "Benar. Proses non-tunai diawali inisiasi, dilanjutkan otorisasi & verifikasi, pemindahan dana, dan diakhiri konfirmasi."
+    ],
+    "answer_index": 3,
+    "explanation": "Empat tahap proses transaksi non-tunai berurutan: inisiasi, otorisasi & verifikasi, pemindahan dana, dan konfirmasi kepada kedua pihak.",
+    "reference": "Bab 2.3 — Transaksi Keuangan Non-Tunai: Definisi, Contoh, Karakteristik, dan Proses"
+  },
+  {
+    "id": 16,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Sedang",
+    "question": "Pada tahap kedua proses transaksi non-tunai (Otorisasi & Verifikasi), ke manakah informasi transaksi dikirimkan?",
+    "options": [
+      "Ke penyedia layanan pembayaran seperti bank atau penyedia e-wallet",
+      "Ke petugas pengawalan keamanan untuk penyimpanan di dalam brankas",
+      "Ke kasir toko fisik untuk dilakukan penghitungan uang kembalian",
+      "Ke penerima dana secara langsung tanpa melalui sistem pembayaran"
+    ],
+    "option_explanations": [
+      "Benar. Informasi transaksi dikirim ke penyedia layanan pembayaran (bank atau penyedia e-wallet) untuk otorisasi dan verifikasi.",
+      "Salah. Layanan pengawalan dan brankas berkaitan dengan pengelolaan uang fisik pada transaksi tunai.",
+      "Salah. Penghitungan uang kembalian di kasir adalah bagian dari proses transaksi tunai, bukan otorisasi non-tunai.",
+      "Salah. Transaksi non-tunai wajib melalui penyedia layanan pembayaran sebagai pihak ketiga sebelum dana dipindahkan."
+    ],
+    "answer_index": 0,
+    "explanation": "Pada tahap otorisasi dan verifikasi, informasi transaksi dikirim ke penyedia layanan pembayaran (bank atau penyedia e-wallet).",
+    "reference": "Bab 2.3 — Transaksi Keuangan Non-Tunai: Definisi, Contoh, Karakteristik, dan Proses"
+  },
+  {
+    "id": 17,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Sedang",
+    "question": "Ditinjau dari aspek Keamanan dalam perbandingan transaksi tunai dan non-tunai, pernyataan yang paling tepat adalah...",
+    "options": [
+      "Transaksi non-tunai lebih aman karena otentikasi digital, namun tetap ada risiko siber",
+      "Transaksi non-tunai aman secara mutlak karena mustahil terkena ancaman kejahatan siber",
+      "Transaksi tunai dan non-tunai sama-sama tidak membutuhkan otentikasi ataupun pengamanan",
+      "Transaksi tunai selalu lebih aman daripada non-tunai untuk nominal besar dan jarak jauh"
+    ],
+    "option_explanations": [
+      "Benar. Transaksi non-tunai lebih aman berkat otentikasi dan pelacakan digital, meski tetap memiliki risiko kejahatan siber.",
+      "Salah. Modul secara tegas mengingatkan bahwa transaksi non-tunai tetap memiliki risiko kejahatan siber.",
+      "Salah. Baik transaksi tunai (brankas/pengawalan) maupun non-tunai (OTP/PIN/antivirus) sama-sama menuntut pengamanan.",
+      "Salah. Untuk transaksi bernilai besar dan jarak jauh, transaksi non-tunai justru lebih aman dan efisien dibanding tunai."
+    ],
+    "answer_index": 0,
+    "explanation": "Transaksi non-tunai lebih aman karena melibatkan otentikasi dan pelacakan digital, meskipun tetap memiliki risiko kejahatan siber.",
+    "reference": "Bab 2.4 — Perbandingan Transaksi Tunai dan Non-Tunai"
+  },
+  {
+    "id": 18,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Mudah",
+    "question": "Dalam perbandingan transaksi tunai dan non-tunai, tiga aspek utama yang dibandingkan adalah...",
+    "options": [
+      "Suku bunga, Jangka waktu, dan Biaya penutupan",
+      "Usia nasabah, Jenis pekerjaan, dan Saldo minimum",
+      "Kecepatan, Keamanan, dan Kenyamanan",
+      "Pecahan uang, Lokasi cabang, dan Warna kartu"
+    ],
+    "option_explanations": [
+      "Salah. Suku bunga, jangka waktu, dan biaya penutupan bukan aspek perbandingan metode transaksi tunai dan non-tunai.",
+      "Salah. Usia nasabah, jenis pekerjaan, dan saldo minimum bukan aspek perbandingan dalam Bab 2.4.",
+      "Benar. Perbandingan utama antara transaksi tunai dan non-tunai mencakup aspek Kecepatan, Keamanan, dan Kenyamanan.",
+      "Salah. Pecahan uang, lokasi cabang, dan warna kartu bukan tiga aspek perbandingan utama pada Bab 2.4."
+    ],
+    "answer_index": 2,
+    "explanation": "Perbandingan transaksi tunai dan non-tunai menyoroti tiga aspek utama: Kecepatan, Keamanan, dan Kenyamanan.",
+    "reference": "Bab 2.4 — Perbandingan Transaksi Tunai dan Non-Tunai"
+  },
+  {
+    "id": 19,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Sulit",
+    "question": "Menurut Prinsip Keseimbangan dalam perbandingan transaksi tunai dan non-tunai, bagaimana seharusnya posisi kedua metode pembayaran tersebut dalam ekonomi modern?",
+    "options": [
+      "Transaksi non-tunai hanya cocok untuk perusahaan besar dan tidak relevan bagi individu",
+      "Transaksi tunai harus dihapuskan seluruhnya karena sudah digantikan oleh transaksi digital",
+      "Transaksi tunai lebih unggul pada aspek kecepatan jarak jauh dibanding seluruh kanal digital",
+      "Keduanya sama-sama penting; pemilihannya bergantung pada kebutuhan dan preferensi pengguna"
+    ],
+    "option_explanations": [
+      "Salah. Transaksi non-tunai seperti e-wallet, QR Code, dan kartu sangat relevan juga bagi kebutuhan individu sehari-hari.",
+      "Salah. Modul menegaskan kedua metode tetap sama-sama penting, bukan menghapus transaksi tunai sepenuhnya.",
+      "Salah. Pada aspek kecepatan untuk transaksi jarak jauh dan bernilai besar, transaksi non-tunai justru lebih cepat dan efisien.",
+      "Benar. Baik transaksi tunai maupun non-tunai sama-sama penting, dan pemilihannya bergantung pada kebutuhan serta preferensi pengguna."
+    ],
+    "answer_index": 3,
+    "explanation": "Sesuai prinsip keseimbangan, transaksi tunai dan non-tunai sama-sama penting dalam ekonomi modern; pemilihannya menyesuaikan kebutuhan dan preferensi pengguna.",
+    "reference": "Bab 2.4 — Perbandingan Transaksi Tunai dan Non-Tunai"
+  },
+  {
+    "id": 20,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Sedang",
+    "question": "Urutan lima langkah operasional yang tepat dalam menyiapkan transaksi keuangan tunai adalah...",
+    "options": [
+      "Verifikasi identitas, persiapan uang tunai, sistem teller, cek dokumen, keamanan",
+      "Cek dokumen, persiapan uang tunai, verifikasi identitas, keamanan, sistem teller",
+      "Sistem teller, verifikasi identitas, cek dokumen, persiapan uang tunai, keamanan",
+      "Persiapan uang tunai, keamanan brankas, verifikasi identitas, cek dokumen, sistem teller"
+    ],
+    "option_explanations": [
+      "Benar. Lima langkah persiapan tunai berurutan: verifikasi identitas, persiapan uang tunai, sistem kasir/teller, cek dokumen, keamanan.",
+      "Salah. Pengecekan kelengkapan dokumen dan penyerahan struk dilakukan pada tahap ke-4 setelah input ke sistem teller.",
+      "Salah. Data transaksi dimasukkan ke sistem teller pada tahap ke-3 setelah identitas terverifikasi dan uang disiapkan.",
+      "Salah. Verifikasi identitas harus dilakukan pertama kali sebelum menyiapkan atau menghitung uang tunai nasabah."
+    ],
+    "answer_index": 0,
+    "explanation": "Lima langkah menyiapkan transaksi tunai: verifikasi identitas, persiapan uang tunai, menggunakan sistem kasir/teller, mengecek kelengkapan dokumen, dan keamanan.",
+    "reference": "Bab 3.1 — Menyiapkan Transaksi Keuangan Tunai (Lima Langkah)"
+  },
+  {
+    "id": 21,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Sedang",
+    "question": "Pada tahap Persiapan Uang Tunai untuk transaksi SETORAN di loket teller, prosedur yang benar dilakukan petugas adalah...",
+    "options": [
+      "Mencatat nominal sesuai pengakuan lisan nasabah lalu menghitung di akhir hari",
+      "Menyerahkan slip transaksi terlebih dahulu baru menerima uang tunai keesokan hari",
+      "Memastikan nasabah sudah menghitung lalu menghitung ulang di hadapan nasabah",
+      "Langsung memasukkan uang ke brankas tanpa menghitung ulang di hadapan nasabah"
+    ],
+    "option_explanations": [
+      "Salah. Pencatatan tidak boleh hanya berdasarkan pengakuan lisan tanpa penghitungan ulang secara langsung di depan nasabah.",
+      "Salah. Struk atau tanda terima resmi baru diserahkan pada tahap ke-4 setelah uang dihitung dan dicatat di sistem teller.",
+      "Benar. Untuk setoran, pastikan nasabah menghitung lebih dulu, lalu teller menghitung ulang di hadapan nasabah sebelum dicatat.",
+      "Salah. Uang setoran wajib dihitung ulang di hadapan nasabah sebelum dicatat dan disimpan agar tidak terjadi selisih."
+    ],
+    "answer_index": 2,
+    "explanation": "Pada setoran tunai, petugas memastikan nasabah menghitung uangnya dulu, lalu menghitung ulang di hadapan nasabah sebelum dicatat.",
+    "reference": "Bab 3.1 — Menyiapkan Transaksi Keuangan Tunai (Lima Langkah)"
+  },
+  {
+    "id": 22,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Mudah",
+    "question": "Untuk transaksi PENARIKAN uang tunai, dua hal yang wajib dipastikan petugas saat menyiapkan uang tunai adalah...",
+    "options": [
+      "Uang hanya diberikan dalam pecahan koin dan tanpa penghitungan ulang",
+      "Uang dibungkus plastik bening dan disimpan dulu hingga sore hari",
+      "Uang dalam kondisi baik dan sesuai pecahan yang diminta nasabah",
+      "Uang diambil tanpa verifikasi KTP maupun nomor rekening nasabah"
+    ],
+    "option_explanations": [
+      "Salah. Pecahan uang disesuaikan dengan permintaan nasabah dan wajib dihitung teliti sesuai jumlah yang ditarik.",
+      "Salah. Uang penarikan diserahkan langsung kepada nasabah setelah verifikasi dan pencatatan, bukan ditahan hingga sore.",
+      "Benar. Saat penarikan, petugas menghitung uang sesuai permintaan dan memastikan kondisinya baik serta sesuai pecahan diminta.",
+      "Salah. Verifikasi identitas (KTP, kartu ATM, atau nomor rekening) merupakan tahap pertama sebelum menyiapkan uang."
+    ],
+    "answer_index": 2,
+    "explanation": "Pada penarikan tunai, petugas menghitung dan menyiapkan uang sesuai jumlah diminta, dalam kondisi baik, serta sesuai pecahan yang diminta nasabah.",
+    "reference": "Bab 3.1 — Menyiapkan Transaksi Keuangan Tunai (Lima Langkah)"
+  },
+  {
+    "id": 23,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Sedang",
+    "question": "Mengapa data transaksi tunai (nominal, nomor rekening, dan nama nasabah) wajib dimasukkan ke dalam sistem kasir atau teller pada tahap ke-3?",
+    "options": [
+      "Agar uang tunai fisik tidak perlu lagi disimpan di dalam brankas terkunci",
+      "Agar teller dapat melewati tahap verifikasi identitas nasabah berulang",
+      "Agar nasabah tidak perlu menerima struk atau tanda terima resmi transaksi",
+      "Agar rincian transaksi tercatat dan tersimpan untuk kebutuhan referensi dan audit"
+    ],
+    "option_explanations": [
+      "Salah. Pencatatan di sistem tidak menggantikan kewajiban menyimpan uang tunai secara aman di brankas terkunci.",
+      "Salah. Verifikasi identitas tetap wajib dilakukan pada tahap pertama sebelum data transaksi dimasukkan ke sistem.",
+      "Salah. Nasabah tetap wajib menerima struk atau tanda terima resmi pada tahap ke-4 setelah pengecekan dokumen.",
+      "Benar. Sistem kasir/teller mencatat dan menyimpan rincian transaksi untuk kebutuhan referensi dan audit di kemudian hari."
+    ],
+    "answer_index": 3,
+    "explanation": "Pemasukan data ke sistem kasir atau teller memastikan seluruh rincian transaksi tercatat dan tersimpan untuk kebutuhan referensi dan audit.",
+    "reference": "Bab 3.1 — Menyiapkan Transaksi Keuangan Tunai (Lima Langkah)"
+  },
+  {
+    "id": 24,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Mudah",
+    "question": "Pada tahap Keamanan (langkah ke-5 menyiapkan transaksi tunai), tindakan khusus yang perlu dipertimbangkan untuk transaksi tunai bernilai besar adalah...",
+    "options": [
+      "Penundaan pencatatan transaksi hingga bulan berikutnya",
+      "Penggunaan layanan pengawalan atau pengamanan khusus",
+      "Pengiriman kode OTP ke nomor telepon seluruh kasir cabang",
+      "Pemasangan aplikasi antivirus pada lemari penyimpanan berkas"
+    ],
+    "option_explanations": [
+      "Salah. Pencatatan transaksi wajib dilakukan segera pada sistem teller, tidak boleh ditunda hingga bulan berikutnya.",
+      "Benar. Untuk transaksi tunai bernilai besar, tahap keamanan menganjurkan penggunaan layanan pengawalan atau pengamanan khusus.",
+      "Salah. Pengiriman kode OTP merupakan metode otentikasi pada transaksi non-tunai, bukan pengamanan fisik uang tunai.",
+      "Salah. Antivirus adalah pengamanan perangkat digital pada transaksi non-tunai, bukan untuk uang tunai fisik."
+    ],
+    "answer_index": 1,
+    "explanation": "Pada transaksi tunai bernilai besar, perlu dipertimbangkan layanan pengawalan/pengamanan khusus, dan uang wajib segera disimpan di brankas terkunci.",
+    "reference": "Bab 3.1 — Menyiapkan Transaksi Keuangan Tunai (Lima Langkah)"
+  },
+  {
+    "id": 25,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Sedang",
+    "question": "Pada langkah ke-1 menyiapkan transaksi non-tunai (Verifikasi Akun atau Identitas), hal yang wajib diperiksa khusus untuk transaksi kartu debit atau kredit adalah...",
+    "options": [
+      "Memastikan kartu dalam kondisi valid dan belum kedaluwarsa",
+      "Memastikan kode PIN kartu dicatat pada lembar slip kertas",
+      "Memastikan nasabah membawa uang tunai cadangan di dompet",
+      "Memastikan nasabah menyerahkan salinan buku tabungan fisik"
+    ],
+    "option_explanations": [
+      "Benar. Untuk transaksi kartu debit/kredit, petugas memastikan kartu tersebut valid dan belum melewati masa kedaluwarsa.",
+      "Salah. PIN bersifat rahasia dan dimasukkan langsung oleh nasabah saat otorisasi, tidak boleh dicatat pada kertas.",
+      "Salah. Transaksi kartu debit/kredit adalah transaksi non-tunai sehingga tidak mensyaratkan uang tunai cadangan.",
+      "Salah. Transaksi kartu debit/kredit tidak mensyaratkan penyerahan salinan buku tabungan fisik."
+    ],
+    "answer_index": 0,
+    "explanation": "Selain verifikasi akun via OTP/PIN/biometrik, transaksi kartu debit/kredit mewajibkan pemeriksaan bahwa kartu valid dan belum kedaluwarsa.",
+    "reference": "Bab 3.2 — Menyiapkan Transaksi Keuangan Non-Tunai (Lima Langkah)"
+  },
+  {
+    "id": 26,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Sedang",
+    "question": "Pada tahap Otorisasi dan Konfirmasi (langkah ke-3) transaksi non-tunai menggunakan kartu pembayaran, dua cara otorisasi yang dapat dilakukan nasabah adalah...",
+    "options": [
+      "Menunjukkan Kartu Keluarga atau mengisi formulir buku kas",
+      "Memasukkan PIN kartu atau menandatangani bukti transaksi",
+      "Menghitung uang pecahan atau menyerahkan slip kas masuk",
+      "Mengaktifkan antivirus atau memindai lokasi cabang terdekat"
+    ],
+    "option_explanations": [
+      "Salah. Kartu Keluarga dan formulir buku kas bukan metode otorisasi nasabah saat melakukan pembayaran menggunakan kartu.",
+      "Benar. Pada transaksi kartu debit atau kredit, nasabah melakukan otorisasi dengan memasukkan PIN atau menandatangani bukti transaksi.",
+      "Salah. Menghitung uang pecahan dan slip kas masuk merupakan prosedur transaksi tunai, bukan otorisasi kartu pembayaran.",
+      "Salah. Antivirus adalah pengamanan perangkat dan lokasi cabang adalah fitur tambahan aplikasi, bukan cara otorisasi kartu."
+    ],
+    "answer_index": 1,
+    "explanation": "Pada tahap ke-3 penyiapan transaksi non-tunai untuk pembayaran kartu, nasabah melakukan otorisasi dengan memasukkan PIN atau menandatangani bukti transaksi.",
+    "reference": "Bab 3.2 — Menyiapkan Transaksi Keuangan Non-Tunai (Lima Langkah)"
+  },
+  {
+    "id": 27,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Sedang",
+    "question": "Pada langkah ke-2 menyiapkan transaksi non-tunai menggunakan e-wallet atau kartu, hal teknis yang harus dipastikan kesiapannya adalah...",
+    "options": [
+      "Pecahan uang kertas kembalian telah disusun rapi di laci kasir",
+      "Brankas penyimpanan uang tunai dalam kondisi terbuka untuk setoran",
+      "Terminal pembayaran seperti mesin EDC atau QR siap dan terhubung sistem",
+      "Formulir bukti kas keluar telah ditandatangani oleh bendahara cabang"
+    ],
+    "option_explanations": [
+      "Salah. Penyusunan pecahan uang kertas kembalian hanya berlaku untuk transaksi tunai, bukan transaksi non-tunai.",
+      "Salah. Brankas penyimpanan uang fisik tidak relevan untuk kesiapan pemrosesan transaksi e-wallet atau kartu.",
+      "Benar. Untuk e-wallet atau kartu, terminal pembayaran (mesin EDC atau QR) harus siap dan terhubung dengan sistem pembayaran.",
+      "Salah. Bukti kas keluar (BKK) merupakan warkat pengeluaran uang tunai, bukan untuk transaksi e-wallet atau kartu."
+    ],
+    "answer_index": 2,
+    "explanation": "Untuk transaksi e-wallet atau kartu, pastikan terminal pembayaran (mesin EDC/QR) siap dan terhubung dengan sistem pembayaran yang diinginkan.",
+    "reference": "Bab 3.2 — Menyiapkan Transaksi Keuangan Non-Tunai (Lima Langkah)"
+  },
+  {
+    "id": 28,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Mudah",
+    "question": "Contoh bentuk bukti transaksi digital yang perlu disimpan pada langkah ke-5 menyiapkan transaksi non-tunai untuk keperluan audit dan pengecekan adalah...",
+    "options": [
+      "Kartu identitas nasabah, kunci brankas, atau buku tamu cabang",
+      "E-mail konfirmasi, SMS notifikasi, atau tangkapan layar (screenshot)",
+      "Daftar pecahan uang, kartu antrean kertas, atau brosur produk",
+      "Uang logam kembalian, amplop uang kertas, atau pita pengikat kas"
+    ],
+    "option_explanations": [
+      "Salah. Kartu identitas, kunci brankas, dan buku tamu bukan merupakan bukti transaksi non-tunai untuk keperluan audit.",
+      "Benar. Bukti transaksi digital meliputi e-mail konfirmasi, SMS, atau screenshot, selain bukti fisik berupa struk cetak.",
+      "Salah. Daftar pecahan uang, kartu antrean, dan brosur produk tidak berfungsi sebagai bukti sah transaksi non-tunai.",
+      "Salah. Uang logam, amplop, dan pita pengikat kas adalah perlengkapan fisik uang tunai, bukan bukti transaksi non-tunai."
+    ],
+    "answer_index": 1,
+    "explanation": "Bukti transaksi non-tunai yang disimpan meliputi bentuk digital (e-mail konfirmasi, SMS, screenshot) maupun fisik (struk cetak) untuk audit dan pengecekan.",
+    "reference": "Bab 3.2 — Menyiapkan Transaksi Keuangan Non-Tunai (Lima Langkah)"
+  },
+  {
+    "id": 29,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Sedang",
+    "question": "Tiga aspek pengendalian tambahan yang wajib diperhatikan dalam setiap transaksi tunai maupun non-tunai adalah...",
+    "options": [
+      "Suku bunga tabungan, biaya penutupan rekening, dan jenis paspor",
+      "Pencetakan buku tabungan, aktivasi kartu debit, dan lokasi ATM",
+      "Pemusnahan dokumen, klasifikasi nasabah, dan pembukaan giro",
+      "Limit transaksi, keamanan tambahan perangkat, dan rekonsiliasi"
+    ],
+    "option_explanations": [
+      "Salah. Suku bunga, biaya penutupan, dan paspor tidak termasuk tiga aspek pengendalian tambahan transaksi pada Bab 3.3.",
+      "Salah. Pencetakan buku tabungan, aktivasi kartu, dan lokasi ATM bukan tiga aspek pengendalian tambahan pada Bab 3.3.",
+      "Salah. Pemusnahan dokumen, klasifikasi nasabah, dan pembukaan giro bukan bagian dari aspek pengendalian transaksi ini.",
+      "Benar. Tiga aspek tambahan yang wajib diperhatikan adalah Limit Transaksi, Keamanan Tambahan (antivirus/enkripsi), dan Rekonsiliasi."
+    ],
+    "answer_index": 3,
+    "explanation": "Tiga aspek tambahan yang wajib diperhatikan adalah Limit Transaksi, Keamanan Tambahan (bebas malware, antivirus, enkripsi), dan Rekonsiliasi.",
+    "reference": "Bab 3.3 — Aspek Tambahan yang Perlu Diperhatikan"
+  },
+  {
+    "id": 30,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Sulit",
+    "question": "Setelah seluruh transaksi harian selesai diproses, petugas mencocokkan seluruh transaksi yang tercatat pada sistem dengan uang tunai fisik dan saldo rekening. Kegiatan pengendalian ini disebut...",
+    "options": [
+      "Rekonsiliasi transaksi",
+      "Enkripsi data perangkat",
+      "Inisiasi pembayaran",
+      "Verifikasi kartu kedaluwarsa"
+    ],
+    "option_explanations": [
+      "Benar. Rekonsiliasi dilakukan setelah transaksi selesai untuk memastikan catatan sistem sesuai dengan uang fisik dan saldo rekening.",
+      "Salah. Enkripsi data perangkat adalah langkah keamanan siber melindungi perangkat dari malware dan ancaman siber.",
+      "Salah. Inisiasi pembayaran adalah tahap awal saat pengguna memulai transaksi non-tunai, bukan pencocokan akhir.",
+      "Salah. Verifikasi kartu kedaluwarsa dilakukan pada tahap awal sebelum transaksi kartu debit/kredit diproses."
+    ],
+    "answer_index": 0,
+    "explanation": "Rekonsiliasi memastikan setiap transaksi yang tercatat pada sistem benar-benar sesuai dengan uang tunai fisik maupun saldo rekening.",
+    "reference": "Bab 3.3 — Aspek Tambahan yang Perlu Diperhatikan"
+  },
+  {
+    "id": 31,
+    "topic": "Fitur Aplikasi Transaksi (KUK 1.1)",
+    "difficulty": "Mudah",
+    "question": "Berapakah jumlah modul dan fitur utama yang terdapat pada aplikasi transaksi keuangan dalam pembahasan KUK 1.1?",
+    "options": [
+      "5 modul dan fitur utama",
+      "4 modul dan fitur utama",
+      "7 modul dan fitur utama",
+      "8 modul dan fitur utama"
+    ],
+    "option_explanations": [
+      "Salah. Lima adalah jumlah langkah menyiapkan transaksi tunai/non-tunai, bukan jumlah modul utama aplikasi.",
+      "Salah. Empat adalah jumlah langkah menyiapkan warkat transaksi, bukan jumlah modul utama aplikasi transaksi.",
+      "Benar. Aplikasi transaksi memiliki 7 modul utama: Login, Beranda, Transaksi Tunai, Non-Tunai, Histori, Pengaturan, dan Tambahan.",
+      "Salah. Delapan adalah jumlah tahapan penerimaan saldo fisik uang tunai pada Bab 5, bukan jumlah modul aplikasi."
+    ],
+    "answer_index": 2,
+    "explanation": "Aplikasi transaksi keuangan terdiri atas 7 modul utama mulai dari Login & Verifikasi Keamanan hingga Fitur Tambahan.",
+    "reference": "Bab 4.2 — Tujuh Modul dan Fitur Utama Aplikasi Transaksi"
+  },
+  {
+    "id": 32,
+    "topic": "Fitur Aplikasi Transaksi (KUK 1.1)",
+    "difficulty": "Mudah",
+    "question": "Tiga fitur kunci pada modul pertama aplikasi transaksi (Login & Verifikasi Keamanan) adalah...",
+    "options": [
+      "Filter transaksi, ubah data akun, serta blokir kartu debit",
+      "Tarik tunai cardless, setor tunai ATM, serta nomor antrean",
+      "Saldo rekening, menu transaksi tunai, serta notifikasi",
+      "Username dan password, OTP atau 2FA, serta biometrik"
+    ],
+    "option_explanations": [
+      "Salah. Filter transaksi ada di Histori Transaksi, sedangkan ubah data dan blokir kartu ada di Pengaturan & Keamanan.",
+      "Salah. Tarik tunai tanpa kartu, setor tunai, dan nomor antrean merupakan fitur kunci pada modul ke-3 (Transaksi Tunai).",
+      "Salah. Saldo rekening, menu transaksi, dan notifikasi merupakan fitur kunci pada modul ke-2, yaitu Beranda (Dashboard).",
+      "Benar. Modul Login & Verifikasi Keamanan memiliki fitur username & password, OTP/2FA, dan biometrik (sidik jari/wajah)."
+    ],
+    "answer_index": 3,
+    "explanation": "Modul Login & Verifikasi Keamanan mengamankan akses pengguna melalui username & password, OTP/2FA, dan biometrik.",
+    "reference": "Bab 4.2 — Tujuh Modul dan Fitur Utama Aplikasi Transaksi"
+  },
+  {
+    "id": 33,
+    "topic": "Fitur Aplikasi Transaksi (KUK 1.1)",
+    "difficulty": "Sedang",
+    "question": "Fungsi utama modul Beranda (Dashboard Utama) pada aplikasi transaksi keuangan adalah menampilkan ringkasan akun berupa...",
+    "options": [
+      "Saldo tunai dan rekening, menu transaksi, serta notifikasi keamanan",
+      "Riwayat transaksi lama, detail status transfer, serta filter tanggal",
+      "Lokasi ATM terdekat, simulasi deposito, serta layanan chat nasabah",
+      "Pengaturan limit transaksi, ubah password, serta blokir kartu kredit"
+    ],
+    "option_explanations": [
+      "Benar. Beranda (Dashboard Utama) menampilkan saldo tunai & rekening, menu transaksi tunai & non-tunai, serta notifikasi keamanan.",
+      "Salah. Riwayat transaksi, detail status, dan filter transaksi merupakan fitur kunci pada modul ke-5 (Histori Transaksi).",
+      "Salah. Lokasi ATM, simulasi deposito, dan layanan pelanggan (chat) merupakan fitur pada modul ke-7 (Fitur Tambahan).",
+      "Salah. Mengatur limit, mengubah password, dan memblokir kartu merupakan fitur pada modul ke-6 (Pengaturan & Keamanan)."
+    ],
+    "answer_index": 0,
+    "explanation": "Beranda (Dashboard Utama) menyajikan ringkasan akun berupa saldo tunai & rekening, menu transaksi tunai & non-tunai, serta notifikasi keamanan.",
+    "reference": "Bab 4.2 — Tujuh Modul dan Fitur Utama Aplikasi Transaksi"
+  },
+  {
+    "id": 34,
+    "topic": "Fitur Aplikasi Transaksi (KUK 1.1)",
+    "difficulty": "Sedang",
+    "question": "Seorang nasabah ingin menarik uang di ATM tanpa membawa kartu debit fisik serta mengambil nomor antrean teller cabang lewat aplikasi. Fitur tersebut tersedia pada modul...",
+    "options": [
+      "Fitur Tambahan (modul ke-7)",
+      "Transaksi Tunai (modul ke-3)",
+      "Histori Transaksi (modul ke-5)",
+      "Transaksi Non-Tunai (modul ke-4)"
+    ],
+    "option_explanations": [
+      "Salah. Modul Fitur Tambahan berisi lokasi ATM/cabang, simulasi investasi & deposito, serta layanan pelanggan.",
+      "Benar. Modul Transaksi Tunai menyediakan tarik tunai tanpa kartu (cardless), setor tunai via ATM/teller, dan nomor antrean teller.",
+      "Salah. Modul Histori Transaksi hanya digunakan untuk memantau riwayat, detail tanggal/nominal/status, dan filter transaksi.",
+      "Salah. Modul Transaksi Non-Tunai berisi transfer bank, pembayaran tagihan, top-up e-wallet, QR Code, dan pengelolaan kartu."
+    ],
+    "answer_index": 1,
+    "explanation": "Modul Transaksi Tunai memfasilitasi tarik tunai tanpa kartu (cardless), setor tunai via ATM/teller, serta nomor antrean dan janji temu teller.",
+    "reference": "Bab 4.2 — Tujuh Modul dan Fitur Utama Aplikasi Transaksi"
+  },
+  {
+    "id": 35,
+    "topic": "Fitur Aplikasi Transaksi (KUK 1.1)",
+    "difficulty": "Sedang",
+    "question": "Manakah fitur yang BUKAN termasuk dalam lima fitur kunci modul Transaksi Non-Tunai (modul ke-4) pada aplikasi transaksi?",
+    "options": [
+      "Nomor antrean dan janji temu teller",
+      "Pembayaran tagihan dan pengelolaan kartu",
+      "Top-up e-wallet dan QR Code payment",
+      "Transfer antarbank dan luar negeri"
+    ],
+    "option_explanations": [
+      "Benar. Nomor antrean dan janji temu teller adalah fitur pada modul Transaksi Tunai (modul ke-3), bukan Transaksi Non-Tunai.",
+      "Salah. Pembayaran tagihan dan pengelolaan kartu debit/kredit termasuk fitur kunci pada modul Transaksi Non-Tunai.",
+      "Salah. Top-up e-wallet dan QR Code payment termasuk fitur kunci ke-3 dan ke-4 pada modul Transaksi Non-Tunai.",
+      "Salah. Transfer bank (antarbank & luar negeri) merupakan fitur kunci pertama pada modul Transaksi Non-Tunai."
+    ],
+    "answer_index": 0,
+    "explanation": "Lima fitur modul Transaksi Non-Tunai: transfer bank (antarbank/luar negeri), pembayaran tagihan, top-up e-wallet, QR Code payment, dan pengelolaan kartu.",
+    "reference": "Bab 4.2 — Tujuh Modul dan Fitur Utama Aplikasi Transaksi"
+  },
+  {
+    "id": 36,
+    "topic": "Fitur Aplikasi Transaksi (KUK 1.1)",
+    "difficulty": "Mudah",
+    "question": "Untuk memantau riwayat transaksi tunai dan non-tunai lengkap dengan detail tanggal, nominal, status, serta filter transaksi, pengguna mengakses modul...",
+    "options": [
+      "Beranda Utama (modul ke-2)",
+      "Histori Transaksi (modul ke-5)",
+      "Login & Verifikasi (modul ke-1)",
+      "Pengaturan & Keamanan (modul ke-6)"
+    ],
+    "option_explanations": [
+      "Salah. Beranda Utama hanya menampilkan ringkasan saldo, menu utama transaksi, serta notifikasi keamanan.",
+      "Benar. Modul Histori Transaksi (modul ke-5) menyediakan riwayat tunai & non-tunai, detail tanggal/nominal/status, dan filter.",
+      "Salah. Login & Verifikasi hanya menangani akses masuk pengguna melalui username/password, OTP/2FA, dan biometrik.",
+      "Salah. Pengaturan & Keamanan berfungsi mengubah data/password, mengatur limit transaksi, dan memblokir kartu."
+    ],
+    "answer_index": 1,
+    "explanation": "Modul Histori Transaksi berfungsi memantau aktivitas transaksi melalui riwayat tunai/non-tunai, detail tanggal/nominal/status, dan filter transaksi.",
+    "reference": "Bab 4.2 — Tujuh Modul dan Fitur Utama Aplikasi Transaksi"
+  },
+  {
+    "id": 37,
+    "topic": "Fitur Aplikasi Transaksi (KUK 1.1)",
+    "difficulty": "Sedang",
+    "question": "Apabila kartu debit nasabah hilang dan nasabah ingin segera memblokir kartu sekaligus menurunkan batas limit transaksi harian lewat aplikasi, modul yang tepat adalah...",
+    "options": [
+      "Histori Transaksi (modul ke-5)",
+      "Fitur Tambahan (modul ke-7)",
+      "Transaksi Tunai (modul ke-3)",
+      "Pengaturan & Keamanan (modul ke-6)"
+    ],
+    "option_explanations": [
+      "Salah. Modul Histori Transaksi hanya untuk melihat riwayat dan menyaring daftar transaksi yang sudah terjadi.",
+      "Salah. Modul Fitur Tambahan hanya berisi lokasi ATM/cabang, simulasi investasi/deposito, dan layanan pelanggan.",
+      "Salah. Modul Transaksi Tunai hanya menangani tarik tunai cardless, setor tunai, dan antrean/janji temu teller.",
+      "Benar. Modul Pengaturan & Keamanan (modul ke-6) memuat fitur ubah data & password, atur limit transaksi, dan blokir kartu."
+    ],
+    "answer_index": 3,
+    "explanation": "Modul Pengaturan & Keamanan mengelola akun dan proteksi melalui ubah data/password, atur limit transaksi, serta blokir kartu debit/kredit.",
+    "reference": "Bab 4.2 — Tujuh Modul dan Fitur Utama Aplikasi Transaksi"
+  },
+  {
+    "id": 38,
+    "topic": "Fitur Aplikasi Transaksi (KUK 1.1)",
+    "difficulty": "Mudah",
+    "question": "Tiga fitur kunci yang termasuk dalam modul ke-7 (Fitur Tambahan) untuk mendukung kenyamanan pengguna aplikasi transaksi adalah...",
+    "options": [
+      "Autentikasi dua faktor, pemindaian sidik jari, pengenalan wajah nasabah",
+      "Transfer luar negeri, pembayaran tagihan rutin, pengelolaan kartu kredit",
+      "Lokasi ATM/cabang terdekat, simulasi investasi/deposito, layanan pelanggan",
+      "Ubah password akun, pengaturan limit transaksi harian, blokir kartu debit"
+    ],
+    "option_explanations": [
+      "Salah. Autentikasi dua faktor, sidik jari, dan pengenalan wajah merupakan fitur kunci pada modul Login & Verifikasi.",
+      "Salah. Transfer luar negeri, pembayaran tagihan, dan pengelolaan kartu merupakan fitur modul Transaksi Non-Tunai.",
+      "Benar. Modul Fitur Tambahan memuat lokasi ATM & cabang terdekat, cek/simulasi investasi & deposito, dan layanan pelanggan.",
+      "Salah. Ubah password, atur limit, dan blokir kartu merupakan fitur kunci pada modul Pengaturan & Keamanan."
+    ],
+    "answer_index": 2,
+    "explanation": "Modul Fitur Tambahan mendukung kenyamanan pengguna melalui informasi lokasi ATM/cabang, simulasi investasi/deposito, dan layanan pelanggan.",
+    "reference": "Bab 4.2 — Tujuh Modul dan Fitur Utama Aplikasi Transaksi"
+  },
+  {
+    "id": 39,
+    "topic": "Fitur Aplikasi Transaksi (KUK 1.1)",
+    "difficulty": "Sedang",
+    "question": "Layanan pelanggan pada modul Fitur Tambahan di aplikasi transaksi keuangan umumnya dapat diakses melalui tiga saluran komunikasi, yaitu...",
+    "options": [
+      "Cek, bilyet giro, dan kliring",
+      "Chat, telepon, dan e-mail",
+      "Nota tunai, tanda terima, dan slip",
+      "ATM setor, mesin EDC, dan QRIS"
+    ],
+    "option_explanations": [
+      "Salah. Cek, bilyet giro, dan kliring adalah instrumen dan mekanisme transaksi non-tunai, bukan kanal layanan pelanggan.",
+      "Benar. Fitur layanan pelanggan pada modul Fitur Tambahan menyediakan akses melalui chat, telepon, dan e-mail.",
+      "Salah. Nota tunai, tanda terima, dan slip merupakan warkat transaksi keuangan, bukan saluran layanan pelanggan.",
+      "Salah. ATM setor, mesin EDC, dan QRIS adalah kanal dan perangkat pembayaran, bukan saluran bantuan layanan pelanggan."
+    ],
+    "answer_index": 1,
+    "explanation": "Layanan pelanggan pada modul Fitur Tambahan menyediakan bantuan melalui saluran chat, telepon, dan e-mail.",
+    "reference": "Bab 4.2 — Tujuh Modul dan Fitur Utama Aplikasi Transaksi"
+  },
+  {
+    "id": 40,
+    "topic": "Fitur Aplikasi Transaksi (KUK 1.1)",
+    "difficulty": "Sulit",
+    "question": "Apa keunggulan utama rancangan aplikasi transaksi keuangan modern bagi pengguna dalam mengelola transaksi tunai maupun non-tunai?",
+    "options": [
+      "Tingkat keamanan tinggi serta akses fleksibel kapan saja dan di mana saja",
+      "Mengizinkan transaksi tanpa autentikasi agar proses berjalan lebih singkat",
+      "Bebas dari kebutuhan koneksi internet maupun perangkat elektronik apa pun",
+      "Menghilangkan kewajiban rekonsiliasi saldo pada seluruh pembukuan bank"
+    ],
+    "option_explanations": [
+      "Benar. Aplikasi modern memudahkan pengelolaan seluruh aspek keuangan dengan tingkat keamanan tinggi dan akses fleksibel 24/7.",
+      "Salah. Aplikasi justru menerapkan autentikasi berlapis (password, OTP/2FA, biometrik) untuk menjaga keamanan akun.",
+      "Salah. Aplikasi transaksi non-tunai justru bergantung pada infrastruktur teknologi, perangkat elektronik, dan koneksi internet.",
+      "Salah. Rekonsiliasi tetap menjadi aspek pengendalian penting setelah transaksi selesai untuk memastikan kesesuaian saldo."
+    ],
+    "answer_index": 0,
+    "explanation": "Aplikasi transaksi modern dirancang untuk memudahkan pengelolaan transaksi tunai dan non-tunai dengan keamanan tinggi serta akses fleksibel kapan saja dan di mana saja.",
+    "reference": "Bab 4.2 — Tujuh Modul dan Fitur Utama Aplikasi Transaksi"
+  },
+  {
+    "id": 41,
+    "topic": "Penerimaan Saldo Fisik Tunai (KUK 1.2)",
+    "difficulty": "Mudah",
+    "question": "Pengertian penerimaan saldo fisik uang tunai pada KUK 1.2 adalah proses penyerahan uang tunai secara resmi dari pejabat berwenang dengan tujuan memastikan pengelolaan keuangan berlangsung...",
+    "options": [
+      "Cepat, tanpa dokumen, dan tanpa laporan",
+      "Aman, transparan, dan sesuai prosedur",
+      "Sementara, tanpa tanda terima, dan opsional",
+      "Tertutup, tanpa penghitungan, dan informal"
+    ],
+    "option_explanations": [
+      "Salah. Penerimaan saldo fisik wajib dilengkapi dokumen (tanda terima/slip kas masuk) dan laporan harian.",
+      "Benar. Penyerahan resmi dari pejabat berwenang bertujuan memastikan pengelolaan keuangan berlangsung aman, transparan, dan sesuai prosedur.",
+      "Salah. Tanda terima bertanda tangan kedua pihak merupakan dokumentasi resmi yang wajib dibuat, bukan opsional.",
+      "Salah. Proses ini harus transparan dan wajib melalui penghitungan langsung di hadapan pejabat yang menyerahkan."
+    ],
+    "answer_index": 1,
+    "explanation": "Penerimaan saldo fisik uang tunai dari pejabat berwenang (bendahara, kasir, atau pejabat keuangan) bertujuan menjamin pengelolaan yang aman, transparan, dan sesuai prosedur.",
+    "reference": "Bab 5.1 — Pengertian dan Tujuan Penerimaan Saldo Fisik"
+  },
+  {
+    "id": 42,
+    "topic": "Penerimaan Saldo Fisik Tunai (KUK 1.2)",
+    "difficulty": "Mudah",
+    "question": "Berapakah jumlah tahapan terstruktur dalam prosedur penerimaan saldo fisik uang tunai dari pejabat berwenang?",
+    "options": [
+      "5 tahapan terstruktur",
+      "6 tahapan terstruktur",
+      "8 tahapan terstruktur",
+      "4 tahapan terstruktur"
+    ],
+    "option_explanations": [
+      "Salah. Lima adalah jumlah langkah menyiapkan transaksi tunai/non-tunai pada Bab 3, bukan tahapan penerimaan saldo fisik.",
+      "Salah. Prosedur penerimaan saldo fisik dalam Bab 5 mencakup delapan tahapan terstruktur, bukan enam tahapan.",
+      "Benar. Prosedur penerimaan saldo fisik uang tunai terdiri atas 8 tahapan mulai dari pemberitahuan hingga audit berkala.",
+      "Salah. Empat adalah jumlah langkah penyiapan warkat transaksi pada Bab 6, bukan tahapan penerimaan saldo fisik."
+    ],
+    "answer_index": 2,
+    "explanation": "Prosedur penerimaan saldo fisik uang tunai dilaksanakan melalui delapan tahapan terstruktur.",
+    "reference": "Bab 5.2 — Delapan Tahapan Penerimaan Saldo Fisik Uang Tunai"
+  },
+  {
+    "id": 43,
+    "topic": "Penerimaan Saldo Fisik Tunai (KUK 1.2)",
+    "difficulty": "Sedang",
+    "question": "Pada Tahap 1 (Pemberitahuan dan Persiapan) penerimaan saldo fisik uang tunai, tiga informasi pokok yang termuat dalam pemberitahuan resmi pejabat berwenang adalah...",
+    "options": [
+      "Jenis kartu debit, warna formulir kas, dan alamat email cabang",
+      "Nama auditor eksternal, jadwal libur bank, dan merek brankas",
+      "Jumlah uang tunai, tanggal penyerahan, dan tujuan penggunaan",
+      "Nomor rekening nasabah, kode OTP harian, dan limit transaksi"
+    ],
+    "option_explanations": [
+      "Salah. Jenis kartu debit dan warna formulir tidak termasuk informasi pokok pada Tahap 1 penerimaan saldo fisik.",
+      "Salah. Nama auditor eksternal dan merek brankas bukan informasi yang dimuat dalam pemberitahuan penyerahan saldo fisik.",
+      "Benar. Instruksi atau pemberitahuan resmi pejabat berwenang memuat jumlah uang tunai, tanggal penyerahan, dan tujuan penggunaan.",
+      "Salah. Nomor rekening nasabah, OTP, dan limit transaksi merupakan data transaksi non-tunai, bukan isi pemberitahuan saldo fisik."
+    ],
+    "answer_index": 2,
+    "explanation": "Tahap 1 mensyaratkan pemberitahuan/instruksi resmi berisi jumlah uang tunai, tanggal penyerahan, dan tujuan penggunaan serta persiapan bukti penerimaan.",
+    "reference": "Bab 5.2 — Delapan Tahapan Penerimaan Saldo Fisik Uang Tunai"
+  },
+  {
+    "id": 44,
+    "topic": "Penerimaan Saldo Fisik Tunai (KUK 1.2)",
+    "difficulty": "Sedang",
+    "question": "Bagaimana cara memastikan keabsahan otoritas pejabat yang menyerahkan uang tunai pada Tahap 2 (Verifikasi Identitas Pejabat yang Berwenang)?",
+    "options": [
+      "Memeriksa dokumen jabatan resmi atau identitas dan konfirmasi atasan bila perlu",
+      "Langsung menerima uang dan baru memeriksa identitas pejabat saat audit tahunan",
+      "Meminta kode PIN aplikasi mobile banking pribadi milik pejabat yang menyerahkan",
+      "Mempercayai ucapan lisan pembawa uang tanpa memeriksa kartu identitas apa pun"
+    ],
+    "option_explanations": [
+      "Benar. Verifikasi otoritas dilakukan lewat dokumen jabatan resmi/identitas pejabat dan konfirmasi atasan/pihak terkait bila perlu.",
+      "Salah. Verifikasi identitas pejabat wajib dilakukan pada Tahap 2 sebelum uang dihitung dan diterima, bukan menunggu audit.",
+      "Salah. PIN mobile banking bersifat rahasia pribadi dan sama sekali tidak dipakai untuk memverifikasi otoritas penyerahan kas.",
+      "Salah. Menerima uang tanpa memeriksa identitas dan kewenangan sah melanggar prinsip kehati-hatian dan kontrol kas."
+    ],
+    "answer_index": 0,
+    "explanation": "Tahap 2 memastikan pejabat penyerah memiliki kewenangan sah melalui dokumen jabatan/identitas resmi serta konfirmasi atasan atau pihak terkait bila diperlukan.",
+    "reference": "Bab 5.2 — Delapan Tahapan Penerimaan Saldo Fisik Uang Tunai"
+  },
+  {
+    "id": 45,
+    "topic": "Penerimaan Saldo Fisik Tunai (KUK 1.2)",
+    "difficulty": "Sulit",
+    "question": "Pada Tahap 3 (Pemeriksaan Jumlah Uang Tunai), mengapa penghitungan uang wajib dilakukan langsung di hadapan pejabat yang menyerahkan?",
+    "options": [
+      "Untuk menggantikan seluruh tahapan rekonsiliasi dan audit di akhir hari",
+      "Untuk mencegah kesalahan hitung atau ketidakcocokan jumlah dan pecahan uang",
+      "Agar uang tunai tersebut tidak perlu dicatat lagi di dalam buku kas cabang",
+      "Agar pejabat penyerah tidak perlu lagi menandatangani tanda terima resmi"
+    ],
+    "option_explanations": [
+      "Salah. Laporan harian, rekonsiliasi (Tahap 7), dan audit berkala (Tahap 8) tetap wajib dijalankan.",
+      "Benar. Menghitung uang langsung di hadapan pejabat penyerah (termasuk memeriksa pecahan) mencegah kesalahan dan ketidakcocokan.",
+      "Salah. Pencatatan dalam sistem atau buku kas tetap wajib dilakukan segera pada Tahap 4 setelah uang dihitung.",
+      "Salah. Penandatanganan tanda terima oleh kedua belah pihak tetap wajib dilakukan pada Tahap 5."
+    ],
+    "answer_index": 1,
+    "explanation": "Uang tunai wajib dihitung langsung di hadapan pejabat penyerah beserta verifikasi pecahannya guna mencegah kesalahan atau ketidakcocokan.",
+    "reference": "Bab 5.2 — Delapan Tahapan Penerimaan Saldo Fisik Uang Tunai"
+  },
+  {
+    "id": 46,
+    "topic": "Penerimaan Saldo Fisik Tunai (KUK 1.2)",
+    "difficulty": "Sedang",
+    "question": "Pada Tahap 4 (Pencatatan dalam Sistem atau Buku Kas), dua jenis dokumentasi bukti penerimaan yang disimpan secara fisik atau digital adalah...",
+    "options": [
+      "Bukti transaksi e-wallet serta tangkapan layar aplikasi QR Code",
+      "Formulir penutupan rekening serta surat referensi bank lainnya",
+      "Kartu ATM milik nasabah serta struk pembayaran tagihan listrik",
+      "Tanda Terima yang ditandatangani kedua pihak serta Slip Kas Masuk"
+    ],
+    "option_explanations": [
+      "Salah. Bukti e-wallet dan tangkapan layar QR Code adalah warkat transaksi non-tunai, bukan penerimaan saldo fisik.",
+      "Salah. Formulir penutupan rekening dan surat referensi bank tidak berkaitan dengan penerimaan saldo fisik kas.",
+      "Salah. Kartu ATM dan struk tagihan listrik bukan dokumen bukti penerimaan saldo fisik kas dari pejabat berwenang.",
+      "Benar. Tahap 4 menyimpan dokumentasi berupa Tanda Terima (ditandatangani kedua pihak) dan Slip Kas Masuk sesuai kebijakan."
+    ],
+    "answer_index": 3,
+    "explanation": "Tahap 4 mencatat jumlah diterima ke sistem/buku kas serta mendokumentasikan Tanda Terima (bertanda tangan kedua pihak) dan Slip Kas Masuk.",
+    "reference": "Bab 5.2 — Delapan Tahapan Penerimaan Saldo Fisik Uang Tunai"
+  },
+  {
+    "id": 47,
+    "topic": "Penerimaan Saldo Fisik Tunai (KUK 1.2)",
+    "difficulty": "Sedang",
+    "question": "Pada Tahap 5 (Konfirmasi dan Penandatanganan Dokumen), bagaimana pembagian salinan tanda terima atau bukti kas masuk yang telah ditandatangani kedua pihak?",
+    "options": [
+      "Seluruh salinan dimusnahkan seketika setelah uang tunai masuk ke dalam brankas",
+      "Satu salinan diserahkan kepada pejabat penyerah dan salinan lain diarsipkan penerima",
+      "Seluruh salinan hanya disimpan oleh pejabat penyerah tanpa arsip bagi penerima",
+      "Salinan cukup difoto di ponsel pribadi tanpa perlu diarsipkan secara resmi"
+    ],
+    "option_explanations": [
+      "Salah. Dokumen tanda terima tidak boleh dimusnahkan karena diperlukan untuk rekonsiliasi harian dan audit berkala.",
+      "Benar. Satu salinan bertanda tangan diserahkan kepada pejabat penyerah, dan salinan lainnya disimpan sebagai arsip resmi penerima.",
+      "Salah. Pihak penerima wajib menyimpan salinan bertanda tangan sebagai arsip resmi pertanggungjawaban penerimaan kas.",
+      "Salah. Dokumentasi penerimaan kas harus diarsipkan secara resmi, bukan sekadar difoto di ponsel pribadi."
+    ],
+    "answer_index": 1,
+    "explanation": "Setelah ditandatangani pejabat penyerah dan penerima, satu salinan diserahkan ke pejabat penyerah dan salinan lain disimpan sebagai arsip resmi penerima.",
+    "reference": "Bab 5.2 — Delapan Tahapan Penerimaan Saldo Fisik Uang Tunai"
+  },
+  {
+    "id": 48,
+    "topic": "Penerimaan Saldo Fisik Tunai (KUK 1.2)",
+    "difficulty": "Sedang",
+    "question": "Pada Tahap 6 (Keamanan dalam Penyimpanan Uang Tunai), apabila kebijakan mewajibkan uang tersebut langsung disetorkan ke bank, apa yang harus dilakukan petugas?",
+    "options": [
+      "Menyerahkan uang kembali kepada nasabah tanpa melampirkan bukti penyetoran resmi",
+      "Menggunakan sebagian uang terlebih dahulu untuk pembelian alat tulis kantor cabang",
+      "Melakukan penyetoran secepatnya dan melampirkan bukti setoran pada laporan keuangan",
+      "Menyimpan uang di meja kerja selama beberapa hari sambil menunggu jadwal luang"
+    ],
+    "option_explanations": [
+      "Salah. Bukti setoran wajib dilampirkan pada laporan keuangan sebagai jejak pertanggungjawaban yang sah.",
+      "Salah. Saldo fisik yang diterima memiliki tujuan penggunaan resmi dan tidak boleh dipakai sembarangan di luar prosedur.",
+      "Benar. Bila kebijakan mewajibkan setor ke bank, lakukan secepatnya dan lampirkan bukti setoran pada laporan keuangan.",
+      "Salah. Uang tunai tidak boleh dibiarkan di meja kerja; harus segera disimpan di brankas terkunci atau disetor ke bank."
+    ],
+    "answer_index": 2,
+    "explanation": "Uang segera disimpan di brankas terkunci, dan jika kebijakan mewajibkan penyetoran ke bank, lakukan secepatnya dengan melampirkan bukti setoran pada laporan keuangan.",
+    "reference": "Bab 5.2 — Delapan Tahapan Penerimaan Saldo Fisik Uang Tunai"
+  },
+  {
+    "id": 49,
+    "topic": "Penerimaan Saldo Fisik Tunai (KUK 1.2)",
+    "difficulty": "Sulit",
+    "question": "Target utama dari Tahap 7 (Laporan dan Rekonsiliasi) saat mencocokkan catatan penerimaan fisik dengan sistem atau buku besar adalah memastikan...",
+    "options": [
+      "Laporan harian cukup dibuat satu kali saja pada akhir tahun buku",
+      "Jumlah uang fisik selalu lebih besar daripada catatan di buku besar",
+      "Selisih kecil di bawah satu juta rupiah dapat diabaikan tanpa laporan",
+      "Tidak ada selisih (zero discrepancy) antara fisik dan catatan sistem"
+    ],
+    "option_explanations": [
+      "Salah. Laporan kas dan rekonsiliasi pada Tahap 7 dilakukan sebagai laporan harian, bukan menunggu akhir tahun.",
+      "Salah. Baik kelebihan maupun kekurangan kas merupakan selisih yang tidak diperbolehkan dalam prinsip zero discrepancy.",
+      "Salah. Sekecil apa pun selisih tidak boleh diabaikan karena rekonsiliasi menuntut kecocokan penuh (zero discrepancy).",
+      "Benar. Rekonsiliasi pada Tahap 7 mencocokkan catatan penerimaan fisik dengan sistem/buku besar agar zero discrepancy."
+    ],
+    "answer_index": 3,
+    "explanation": "Tahap 7 menyusun laporan harian/kas dan merekonsiliasi catatan penerimaan fisik dengan sistem/buku besar guna memastikan tidak ada selisih (zero discrepancy).",
+    "reference": "Bab 5.2 — Delapan Tahapan Penerimaan Saldo Fisik Uang Tunai"
+  },
+  {
+    "id": 50,
+    "topic": "Penerimaan Saldo Fisik Tunai (KUK 1.2)",
+    "difficulty": "Mudah",
+    "question": "Pada Tahap 8 (Audit dan Pengecekan Berkala), arsip pendukung apa saja yang harus tersimpan rapi agar memudahkan pemeriksaan auditor?",
+    "options": [
+      "Peta lokasi ATM, simulasi deposito, dan riwayat chat",
+      "Kartu ATM kadaluarsa, brosur cabang, dan buku tamu",
+      "Tanda terima, slip kas masuk, dan bukti setoran",
+      "Daftar nomor antrean, kode OTP lama, dan struk belanja"
+    ],
+    "option_explanations": [
+      "Salah. Lokasi ATM, simulasi deposito, dan riwayat chat adalah fitur aplikasi, bukan arsip audit penerimaan kas.",
+      "Salah. Kartu ATM kedaluwarsa, brosur cabang, dan buku tamu bukan arsip pendukung penerimaan saldo fisik uang tunai.",
+      "Benar. Seluruh arsip pendukung penerimaan saldo fisik (tanda terima, slip kas masuk, dan bukti setoran) wajib tersimpan rapi.",
+      "Salah. Nomor antrean dan kode OTP lama bukan dokumen arsip pendukung untuk audit penerimaan saldo fisik kas."
+    ],
+    "answer_index": 2,
+    "explanation": "Tahap 8 memastikan pengecekan berkala oleh auditor berjalan lancar dengan menyimpan rapi tanda terima, slip kas masuk, dan bukti setoran.",
+    "reference": "Bab 5.2 — Delapan Tahapan Penerimaan Saldo Fisik Uang Tunai"
+  },
+  {
+    "id": 51,
+    "topic": "Penyiapan Warkat Transaksi (KUK 1.3)",
+    "difficulty": "Mudah",
+    "question": "Secara umum, warkat transaksi keuangan tunai dan non-tunai adalah dokumen pendukung yang berfungsi untuk...",
+    "options": [
+      "Menghapus riwayat transaksi lama dari sistem pembukuan bank",
+      "Mengatur tampilan beranda pada aplikasi mobile banking nasabah",
+      "Menggantikan peran pejabat berwenang dalam membuka brankas",
+      "Mencatat, memverifikasi, dan mengotorisasi transaksi keuangan"
+    ],
+    "option_explanations": [
+      "Salah. Warkat justru menjadi bukti tertulis resmi yang diarsipkan untuk administrasi, audit, dan pelaporan, bukan dihapus.",
+      "Salah. Pengaturan tampilan beranda aplikasi merupakan fitur antarmuka digital, bukan fungsi warkat transaksi.",
+      "Salah. Warkat adalah dokumen pendukung transaksi dan tidak menggantikan kewenangan pejabat dalam pengelolaan brankas.",
+      "Benar. Warkat transaksi digunakan untuk mencatat, memverifikasi, dan mengotorisasi transaksi sebagai bukti tertulis resmi."
+    ],
+    "answer_index": 3,
+    "explanation": "Warkat transaksi adalah dokumen pendukung untuk mencatat, memverifikasi, dan mengotorisasi transaksi keuangan sebagai bukti tertulis resmi.",
+    "reference": "Bab 6.1 — Pengertian Umum Warkat Transaksi"
+  },
+  {
+    "id": 52,
+    "topic": "Penyiapan Warkat Transaksi (KUK 1.3)",
+    "difficulty": "Sedang",
+    "question": "Berikut ini merupakan empat fungsi utama warkat transaksi keuangan tunai, KECUALI...",
+    "options": [
+      "Menentukan batas limit harian transfer antarbank",
+      "Menunjukkan tanggal dan pihak-pihak yang terlibat",
+      "Menjadi bukti sah serta mendukung pengendalian internal",
+      "Mencatat jumlah uang yang diterima atau dikeluarkan"
+    ],
+    "option_explanations": [
+      "Benar. Menentukan batas limit harian transfer antarbank bukan merupakan fungsi warkat transaksi keuangan tunai.",
+      "Salah. Menunjukkan tanggal dan pihak-pihak yang terlibat adalah fungsi kedua warkat transaksi tunai.",
+      "Salah. Menjadi bukti sah dan mendukung pengendalian internal serta audit adalah fungsi ketiga dan keempat warkat tunai.",
+      "Salah. Mencatat jumlah uang diterima atau dikeluarkan adalah fungsi pertama warkat transaksi tunai."
+    ],
+    "answer_index": 0,
+    "explanation": "Empat fungsi warkat tunai: mencatat jumlah uang, menunjukkan tanggal & pihak terlibat, menjadi bukti sah, dan mendukung pengendalian internal & audit.",
+    "reference": "Bab 6.2 — Warkat Transaksi Keuangan Tunai: Fungsi, Jenis, dan Langkah Penyiapan"
+  },
+  {
+    "id": 53,
+    "topic": "Penyiapan Warkat Transaksi (KUK 1.3)",
+    "difficulty": "Mudah",
+    "question": "Perbedaan penggunaan antara Bukti Kas Masuk (BKM) dan Bukti Kas Keluar (BKK) adalah...",
+    "options": [
+      "BKM hanya dipakai transaksi digital; BKK hanya dipakai transaksi cek dan giro",
+      "BKM mencatat uang tunai masuk ke kas; BKK mencatat uang tunai keluar dari kas",
+      "BKM tidak memerlukan otorisasi pejabat; BKK tidak memerlukan pencatatan tanggal",
+      "BKM digunakan untuk pembayaran gaji; BKK digunakan untuk setoran pelanggan"
+    ],
+    "option_explanations": [
+      "Salah. Baik BKM maupun BKK keduanya merupakan jenis warkat transaksi keuangan tunai, bukan transaksi digital.",
+      "Benar. BKM mencatat penerimaan uang tunai ke kas (setoran pelanggan), sedangkan BKK mencatat pengeluaran kas (gaji/pembelian).",
+      "Salah. Baik BKM maupun BKK wajib melalui pencatatan awal lengkap (tanggal, nominal, pihak) dan otorisasi pejabat.",
+      "Salah. Contohnya terbalik; pembayaran gaji menggunakan BKK, sedangkan setoran pelanggan menggunakan BKM."
+    ],
+    "answer_index": 1,
+    "explanation": "Bukti Kas Masuk (BKM) mencatat penerimaan uang tunai ke kas, sedangkan Bukti Kas Keluar (BKK) mencatat pengeluaran uang tunai dari kas.",
+    "reference": "Bab 6.2 — Warkat Transaksi Keuangan Tunai: Fungsi, Jenis, dan Langkah Penyiapan"
+  },
+  {
+    "id": 54,
+    "topic": "Penyiapan Warkat Transaksi (KUK 1.3)",
+    "difficulty": "Sedang",
+    "question": "Untuk transaksi tunai sederhana secara langsung seperti pembelian alat tulis kantor (ATK) atau pembayaran kecil lainnya, jenis warkat tunai yang digunakan adalah...",
+    "options": [
+      "Slip Transfer Bank",
+      "Nota Tunai",
+      "Bukti Kas Masuk (BKM)",
+      "Bilyet Giro (BG)"
+    ],
+    "option_explanations": [
+      "Salah. Slip Transfer Bank adalah warkat transaksi non-tunai untuk pemindahan dana antarrekening melalui bank.",
+      "Benar. Nota Tunai adalah bukti transaksi tunai sederhana yang digunakan untuk transaksi langsung seperti pembelian ATK.",
+      "Salah. Bukti Kas Masuk (BKM) digunakan untuk mencatat penerimaan uang tunai yang masuk ke kas, bukan pembelian ATK.",
+      "Salah. Bilyet Giro adalah warkat transaksi non-tunai untuk pemindahbukuan antarrekening, umumnya bernilai besar."
+    ],
+    "answer_index": 1,
+    "explanation": "Nota Tunai berfungsi sebagai bukti transaksi tunai sederhana untuk transaksi langsung seperti pembelian ATK dan pembayaran kecil.",
+    "reference": "Bab 6.2 — Warkat Transaksi Keuangan Tunai: Fungsi, Jenis, dan Langkah Penyiapan"
+  },
+  {
+    "id": 55,
+    "topic": "Penyiapan Warkat Transaksi (KUK 1.3)",
+    "difficulty": "Mudah",
+    "question": "Warkat tunai yang berfungsi khusus sebagai konfirmasi bahwa uang telah diterima saat penyerahan uang kepada pihak tertentu adalah...",
+    "options": [
+      "Bukti Kas Keluar (BKK)",
+      "Tanda Terima",
+      "Nota Tunai",
+      "Slip Transfer Bank"
+    ],
+    "option_explanations": [
+      "Salah. Bukti Kas Keluar (BKK) digunakan untuk mencatat pengeluaran uang tunai dari kas seperti pembayaran gaji.",
+      "Benar. Tanda Terima berfungsi sebagai bukti konfirmasi bahwa uang telah diterima pada penyerahan uang ke pihak tertentu.",
+      "Salah. Nota Tunai digunakan sebagai bukti transaksi tunai sederhana seperti pembelian barang atau pembayaran kecil.",
+      "Salah. Slip Transfer Bank termasuk warkat transaksi non-tunai untuk pemindahan dana antarrekening bank."
+    ],
+    "answer_index": 1,
+    "explanation": "Tanda Terima merupakan warkat tunai yang berfungsi sebagai bukti konfirmasi penerimaan uang kepada pihak tertentu.",
+    "reference": "Bab 6.2 — Warkat Transaksi Keuangan Tunai: Fungsi, Jenis, dan Langkah Penyiapan"
+  },
+  {
+    "id": 56,
+    "topic": "Penyiapan Warkat Transaksi (KUK 1.3)",
+    "difficulty": "Sedang",
+    "question": "Urutan empat langkah yang tepat dalam menyiapkan warkat transaksi keuangan tunai adalah...",
+    "options": [
+      "Distribusi warkat, verifikasi jumlah uang, pencatatan awal, otorisasi pejabat",
+      "Otorisasi pejabat, pencatatan awal, distribusi warkat, verifikasi jumlah uang",
+      "Pencatatan awal, verifikasi jumlah uang, otorisasi pejabat, distribusi warkat",
+      "Verifikasi jumlah uang, distribusi warkat, otorisasi pejabat, pencatatan awal"
+    ],
+    "option_explanations": [
+      "Salah. Distribusi warkat adalah tahap terakhir ke-4 (simpan arsip dan serahkan salinan ke pihak terkait).",
+      "Salah. Otorisasi pejabat dilakukan pada tahap ke-3 setelah warkat dicatat dan jumlah uangnya diverifikasi cocok.",
+      "Benar. Empat langkah penyiapan warkat tunai berurutan: pencatatan awal, verifikasi jumlah uang, otorisasi, dan distribusi.",
+      "Salah. Pencatatan awal pada formulir BKM/BKK harus dilakukan pertama kali sebelum verifikasi, otorisasi, dan distribusi."
+    ],
+    "answer_index": 2,
+    "explanation": "Menyiapkan warkat tunai mengikuti 4 langkah: pencatatan awal, verifikasi jumlah uang agar tanpa selisih, otorisasi pejabat berwenang, dan distribusi warkat.",
+    "reference": "Bab 6.2 — Warkat Transaksi Keuangan Tunai: Fungsi, Jenis, dan Langkah Penyiapan"
+  },
+  {
+    "id": 57,
+    "topic": "Penyiapan Warkat Transaksi (KUK 1.3)",
+    "difficulty": "Sedang",
+    "question": "Mengapa Cek dimasukkan ke dalam kelompok lima jenis warkat transaksi keuangan NON-TUNAI dalam modul ini?",
+    "options": [
+      "Karena merupakan perintah tertulis kepada bank yang pencairannya melalui bank",
+      "Karena hanya dapat dibayar menggunakan pemindaian QR Code di mesin EDC",
+      "Karena tidak memerlukan penulisan nominal uang maupun identitas penerima",
+      "Karena tidak termasuk dalam sistem administrasi dan pengawasan perbankan"
+    ],
+    "option_explanations": [
+      "Benar. Cek adalah instrumen tertulis berisi perintah kepada bank dan termasuk kategori non-tunai karena pencairannya melalui bank.",
+      "Salah. Cek adalah warkat tertulis perbankan, bukan instrumen pembayaran berbasis pemindaian QR Code di mesin EDC.",
+      "Salah. Cek wajib mencantumkan perintah pembayaran sejumlah uang tertentu kepada penerima yang jelas.",
+      "Salah. Cek justru diproses dan dicairkan melalui mekanisme serta sistem administrasi perbankan resmi."
+    ],
+    "answer_index": 0,
+    "explanation": "Cek merupakan instrumen tertulis berisi perintah kepada bank untuk membayar sejumlah uang tertentu dan masuk kategori non-tunai karena pencairannya melalui bank.",
+    "reference": "Bab 6.3 — Warkat Transaksi Keuangan Non-Tunai: Jenis dan Langkah Penyiapan"
+  },
+  {
+    "id": 58,
+    "topic": "Penyiapan Warkat Transaksi (KUK 1.3)",
+    "difficulty": "Mudah",
+    "question": "Manakah yang BUKAN merupakan salah satu dari lima jenis warkat transaksi keuangan non-tunai?",
+    "options": [
+      "Bukti E-Wallet, QR Code, dan Tagihan",
+      "Slip Transfer Bank",
+      "Bukti Kas Masuk (BKM)",
+      "Cek dan Bilyet Giro"
+    ],
+    "option_explanations": [
+      "Salah. Bukti Transaksi E-Wallet/QR Code dan Bukti Pembayaran Tagihan adalah jenis keempat dan kelima warkat non-tunai.",
+      "Salah. Slip Transfer Bank adalah jenis ketiga warkat non-tunai sebagai bukti pemindahan dana antarrekening.",
+      "Benar. Bukti Kas Masuk (BKM) adalah jenis warkat transaksi keuangan tunai, bukan warkat transaksi non-tunai.",
+      "Salah. Cek dan Giro (Bilyet Giro) adalah jenis pertama dan kedua dari lima jenis warkat transaksi non-tunai."
+    ],
+    "answer_index": 2,
+    "explanation": "Lima jenis warkat non-tunai adalah Cek, Giro (Bilyet Giro), Slip Transfer Bank, Bukti Transaksi E-Wallet/QR Code, dan Bukti Pembayaran Tagihan.",
+    "reference": "Bab 6.3 — Warkat Transaksi Keuangan Non-Tunai: Jenis dan Langkah Penyiapan"
+  },
+  {
+    "id": 59,
+    "topic": "Penyiapan Warkat Transaksi (KUK 1.3)",
+    "difficulty": "Sedang",
+    "question": "Perbedaan utama pada tahap ke-3 (Otorisasi) antara penyiapan warkat tunai dan penyiapan warkat non-tunai adalah...",
+    "options": [
+      "Warkat tunai ditandatangani pejabat; warkat non-tunai memakai PIN, OTP, atau tanda tangan digital",
+      "Warkat tunai memakai kode OTP harian; warkat non-tunai tidak memerlukan otorisasi apa pun",
+      "Warkat tunai dan warkat non-tunai sama-sama dilarang menggunakan tanda tangan pejabat",
+      "Warkat tunai diotorisasi lewat mesin EDC; warkat non-tunai diotorisasi lewat penghitungan koin"
+    ],
+    "option_explanations": [
+      "Benar. Warkat tunai diperiksa dan ditandatangani pejabat berwenang, sedangkan warkat non-tunai diotorisasi lewat PIN, OTP, atau tanda tangan digital.",
+      "Salah. Warkat non-tunai tetap wajib melalui otorisasi elektronik, sedangkan warkat tunai diotorisasi dengan tanda tangan pejabat.",
+      "Salah. Tanda tangan pejabat berwenang justru menjadi syarat sah otorisasi pada penyiapan warkat tunai.",
+      "Salah. Mesin EDC digunakan untuk transaksi kartu/QR non-tunai, bukan untuk mengotorisasi warkat tunai."
+    ],
+    "answer_index": 0,
+    "explanation": "Otorisasi warkat tunai dilakukan melalui tanda tangan pejabat berwenang, sedangkan otorisasi warkat non-tunai dilakukan secara elektronik via PIN, OTP, atau tanda tangan digital.",
+    "reference": "Bab 6.3 — Warkat Transaksi Keuangan Non-Tunai: Jenis dan Langkah Penyiapan"
+  },
+  {
+    "id": 60,
+    "topic": "Penyiapan Warkat Transaksi (KUK 1.3)",
+    "difficulty": "Sulit",
+    "question": "Pada tahap ke-4 penyiapan warkat transaksi non-tunai (Penyimpanan Dokumen Elektronik), dalam bentuk apa bukti transaksi disimpan dan untuk tujuan apa?",
+    "options": [
+      "Hanya dalam bentuk ingatan petugas karena seluruh data otomatis terhapus harian",
+      "Dalam bentuk digital atau cetak sebagai arsip untuk audit dan pelaporan keuangan",
+      "Hanya dalam bentuk uang fisik cadangan sebagai jaminan bila terjadi gagal transfer",
+      "Dalam bentuk kertas tanpa pencatatan tanggal agar menghemat ruang penyimpanan"
+    ],
+    "option_explanations": [
+      "Salah. Bukti transaksi wajib disimpan secara terdokumentasi (digital/cetak), tidak boleh hanya mengandalkan ingatan.",
+      "Benar. Bukti transaksi non-tunai disimpan dalam bentuk digital atau cetak sebagai arsip untuk keperluan audit dan pelaporan keuangan.",
+      "Salah. Penyimpanan dokumen elektronik berupa arsip bukti transaksi digital atau cetak, bukan uang fisik cadangan.",
+      "Salah. Tanggal transaksi, nomor rekening, dan jumlah dana merupakan data wajib yang harus tercatat akurat pada warkat."
+    ],
+    "answer_index": 1,
+    "explanation": "Tahap ke-4 penyiapan warkat non-tunai menyimpan bukti transaksi dalam bentuk digital atau cetak sebagai arsip untuk audit dan pelaporan keuangan.",
+    "reference": "Bab 6.3 — Warkat Transaksi Keuangan Non-Tunai: Jenis dan Langkah Penyiapan"
+  },
+  {
+    "id": 61,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Sedang",
+    "question": "Pokok bahasan Ruang Lingkup Materi pada modul K.64GEB00.002.2 mencakup empat kajian operasional, yaitu...",
+    "options": [
+      "Pembukaan rekening, penetapan bunga, penutupan rekening, dan retensi arsip",
+      "Penyiapan transaksi, fitur aplikasi, penerimaan saldo fisik, dan penyiapan warkat",
+      "Pencetakan uang kertas, distribusi koin, pengawalan kas, dan audit tahunan",
+      "Strategi pemasaran, penilaian kredit, pembukaan giro, dan pengelolaan investasi"
+    ],
+    "option_explanations": [
+      "Salah. Pembukaan rekening, penetapan bunga, penutupan rekening, dan retensi arsip bukan ruang lingkup modul transaksi ini.",
+      "Benar. Bab 1.1 merinci Ruang Lingkup Materi atas prosedur penyiapan transaksi, fitur aplikasi transaksi, penerimaan saldo fisik tunai, dan penyiapan warkat.",
+      "Salah. Pencetakan uang kertas dan distribusi koin merupakan tugas bank sentral, bukan ruang lingkup materi modul ini.",
+      "Salah. Strategi pemasaran, penilaian kredit, dan pengelolaan investasi berada di luar kajian unit K.64GEB00.002.2."
+    ],
+    "answer_index": 1,
+    "explanation": "Ruang Lingkup Materi mencakup prosedur penyiapan transaksi tunai/non-tunai, fitur aplikasi transaksi, penerimaan saldo fisik uang tunai, dan penyiapan warkat.",
+    "reference": "Bab 1.1 — Pokok Bahasan Modul (Main Points)"
+  },
+  {
+    "id": 62,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Sedang",
+    "question": "Sebelum melayani nasabah di pagi hari, seorang teller menghitung serah-terima uang tunai dari pejabat berwenang lalu menyiapkan formulir BKM dan slip transfer. Dua KUK yang sedang dilaksanakan adalah...",
+    "options": [
+      "KUK 1.1 dan KUK 1.2",
+      "KUK 1.1 dan KUK 1.3",
+      "KUK 1.2 dan KUK 1.3",
+      "KUK 2.1 dan KUK 2.2"
+    ],
+    "option_explanations": [
+      "Salah. KUK 1.1 berkaitan dengan membuka aplikasi transaksi sesuai ketentuan, bukan menyiapkan warkat BKM dan slip transfer.",
+      "Salah. KUK 1.1 berkaitan dengan membuka aplikasi transaksi, sedangkan serah-terima saldo fisik tunai adalah KUK 1.2.",
+      "Benar. Menerima saldo fisik uang tunai dari pejabat berwenang adalah KUK 1.2, dan menyiapkan warkat transaksi adalah KUK 1.3.",
+      "Salah. Modul K.64GEB00.002.2 ini hanya mencakup satu elemen kompetensi dengan tiga KUK (1.1, 1.2, dan 1.3)."
+    ],
+    "answer_index": 2,
+    "explanation": "Penerimaan saldo fisik uang tunai dari pejabat berwenang merupakan KUK 1.2, sementara penyiapan warkat transaksi merupakan KUK 1.3.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 63,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Sedang",
+    "question": "Penguasaan KUK 1.1 (Aplikasi transaksi dibuka sesuai ketentuan) mensyaratkan pemahaman utuh atas tiga aspek aplikasi agar transaksi berlangsung cepat, tertib, dan aman, yaitu...",
+    "options": [
+      "Struktur menu, fungsi keamanan, dan kendali akses",
+      "Nomor antrean cabang, brosur produk, dan buku tamu",
+      "Pecahan uang kertas, kunci brankas, dan pengawalan kas",
+      "Nota tunai, tanda terima fisik, dan bukti kas keluar"
+    ],
+    "option_explanations": [
+      "Benar. Bab 4.1 menyatakan KUK 1.1 mensyaratkan pemahaman utuh atas struktur menu, fungsi keamanan, dan kendali akses pada aplikasi transaksi.",
+      "Salah. Nomor antrean, brosur produk, dan buku tamu bukan tiga aspek kunci penguasaan aplikasi transaksi pada KUK 1.1.",
+      "Salah. Pecahan uang, kunci brankas, dan pengawalan kas berkaitan dengan pengelolaan uang fisik tunai, bukan aplikasi transaksi.",
+      "Salah. Nota tunai, tanda terima, dan bukti kas keluar merupakan jenis warkat tunai yang dibahas dalam KUK 1.3."
+    ],
+    "answer_index": 0,
+    "explanation": "KUK 1.1 mensyaratkan pemahaman utuh terhadap struktur menu, fungsi keamanan, dan kendali akses pada aplikasi transaksi.",
+    "reference": "Bab 4.1 — Pengantar KUK 1.1 dan Gambaran Umum Aplikasi Transaksi"
+  },
+  {
+    "id": 64,
+    "topic": "Unit Kompetensi & KUK",
+    "difficulty": "Mudah",
+    "question": "Dalam unit kompetensi K.64GEB00.002.2, KUK yang secara langsung mengatur kesiapan warkat transaksi keuangan tunai dan non-tunai sesuai ketentuan adalah...",
+    "options": [
+      "KUK 1.4",
+      "KUK 1.1",
+      "KUK 1.2",
+      "KUK 1.3"
+    ],
+    "option_explanations": [
+      "Salah. Elemen kompetensi pada modul ini hanya terdiri atas tiga KUK (1.1 hingga 1.3), tidak terdapat KUK 1.4.",
+      "Salah. KUK 1.1 mengatur pembukaan aplikasi transaksi keuangan sesuai ketentuan yang berlaku.",
+      "Salah. KUK 1.2 mengatur penerimaan saldo fisik uang tunai dari pejabat yang berwenang sesuai ketentuan.",
+      "Benar. KUK 1.3 berbunyi: warkat transaksi keuangan tunai dan non tunai disiapkan sesuai ketentuan."
+    ],
+    "answer_index": 3,
+    "explanation": "Penyiapan warkat transaksi keuangan tunai dan non-tunai sesuai ketentuan merupakan bunyi dari KUK 1.3.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 65,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Mudah",
+    "question": "Manakah kelompok contoh aktivitas sehari-hari yang seluruhnya termasuk transaksi keuangan tunai menurut Bab 2.2?",
+    "options": [
+      "Belanja langsung di toko pakai uang fisik, tarik tunai ATM, bayar jasa tunai",
+      "Pemindaian kode QRIS di gerai, pembayaran tagihan online, kliring bilyet giro",
+      "Transfer antarbank via ATM, top-up dompet digital, bayar pakai kartu debit",
+      "Pembayaran pakai kartu kredit, transfer mobile banking, pembayaran lewat cek"
+    ],
+    "option_explanations": [
+      "Benar. Bab 2.2 mencontohkan transaksi tunai sehari-hari meliputi pembelian langsung di toko, penarikan tunai dari ATM, dan pembayaran jasa dengan uang fisik.",
+      "Salah. QRIS, pembayaran tagihan online, dan bilyet giro seluruhnya termasuk kategori transaksi keuangan non-tunai.",
+      "Salah. Transfer antarbank, dompet digital, dan kartu debit seluruhnya merupakan contoh transaksi keuangan non-tunai.",
+      "Salah. Kartu kredit, transfer mobile banking, dan pembayaran memakai cek seluruhnya adalah transaksi keuangan non-tunai."
+    ],
+    "answer_index": 0,
+    "explanation": "Tiga contoh umum transaksi tunai sehari-hari adalah pembelian langsung di toko, penarikan uang tunai dari ATM, dan pembayaran jasa secara tunai.",
+    "reference": "Bab 2.2 — Transaksi Keuangan Tunai: Definisi, Jenis, Karakteristik, dan Proses"
+  },
+  {
+    "id": 66,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Sedang",
+    "question": "Dalam praktik perbankan, penyetoran uang tunai ke rekening bank dapat dilakukan nasabah melalui dua saluran utama, yaitu...",
+    "options": [
+      "Warkat bilyet giro atau formulir pembayaran tagihan",
+      "Aplikasi dompet digital atau pemindaian kode QRIS",
+      "Loket teller atau mesin ATM Setor Tunai (CRM/CDM)",
+      "Mesin EDC di merchant atau portal internet banking"
+    ],
+    "option_explanations": [
+      "Salah. Bilyet giro dan pembayaran tagihan termasuk instrumen transaksi non-tunai, bukan media setoran uang tunai.",
+      "Salah. Dompet digital dan QRIS adalah instrumen transaksi non-tunai yang tidak menerima penyetoran uang fisik.",
+      "Benar. Tabel Bab 2.2 menjelaskan Setoran Uang Tunai dilakukan melalui teller atau mesin ATM Setor Tunai (Cash Recycling Machine / CDM).",
+      "Salah. Mesin EDC di merchant dan internet banking merupakan kanal transaksi non-tunai, bukan saluran setor uang tunai."
+    ],
+    "answer_index": 2,
+    "explanation": "Setoran uang tunai ke rekening bank dilakukan melalui petugas teller atau mesin ATM Setor Tunai (Cash Recycling Machine / CDM).",
+    "reference": "Bab 2.2 — Transaksi Keuangan Tunai: Definisi, Jenis, Karakteristik, dan Proses"
+  },
+  {
+    "id": 67,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Sedang",
+    "question": "Apa yang terjadi pada tahap ketiga (Penyelesaian) dalam proses transaksi keuangan tunai?",
+    "options": [
+      "Dana ditahan sementara sambil menunggu jadwal siklus kliring bank",
+      "Transaksi langsung tuntas tanpa kliring atau verifikasi digital",
+      "Sistem mengirim struk digital dan SMS notifikasi ke kedua pihak",
+      "Data dikirim ke penyedia pembayaran untuk otorisasi elektronik"
+    ],
+    "option_explanations": [
+      "Salah. Transaksi tunai bersifat langsung selesai seketika dan tidak menunggu proses kliring antarbank.",
+      "Benar. Tahap penyelesaian transaksi tunai berlangsung langsung dan segera selesai tanpa memerlukan proses kliring atau verifikasi digital.",
+      "Salah. Pengiriman notifikasi aplikasi, SMS/e-mail, atau struk digital merupakan tahap keempat transaksi non-tunai.",
+      "Salah. Pengiriman data ke penyedia layanan untuk otorisasi merupakan tahap kedua pada proses transaksi non-tunai."
+    ],
+    "answer_index": 1,
+    "explanation": "Pada tahap ketiga transaksi tunai, transaksi langsung selesai seketika tanpa memerlukan proses kliring atau verifikasi digital.",
+    "reference": "Bab 2.2 — Transaksi Keuangan Tunai: Definisi, Jenis, Karakteristik, dan Proses"
+  },
+  {
+    "id": 68,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Mudah",
+    "question": "Istilah 'instant settlement' pada karakteristik pertama transaksi keuangan tunai mengandung arti bahwa...",
+    "options": [
+      "Pemindahan dana harus melalui jaringan internet dan perangkat ponsel",
+      "Setiap transaksi wajib direkonsiliasi terlebih dahulu oleh auditor bank",
+      "Begitu uang fisik diserahkan dan diterima, transaksi langsung selesai",
+      "Penyelesaian pembayaran memerlukan persetujuan tertulis dari pihak ketiga"
+    ],
+    "option_explanations": [
+      "Salah. Ketergantungan pada jaringan internet dan perangkat elektronik merupakan karakteristik transaksi non-tunai.",
+      "Salah. Rekonsiliasi dan audit dilakukan setelah transaksi selesai untuk pencocokan kas, bukan syarat selesainya serah terima tunai.",
+      "Benar. Karakteristik pertama transaksi tunai menyatakan transaksi langsung dan segera selesai (instant settlement) begitu uang fisik berpindah tangan.",
+      "Salah. Transaksi tunai justru tidak memerlukan keterlibatan teknologi maupun pihak ketiga untuk menyelesaikannya."
+    ],
+    "answer_index": 2,
+    "explanation": "Instant settlement berarti transaksi tunai langsung tuntas seketika saat uang fisik diserahkan dan diterima.",
+    "reference": "Bab 2.2 — Transaksi Keuangan Tunai: Definisi, Jenis, Karakteristik, dan Proses"
+  },
+  {
+    "id": 69,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Mudah",
+    "question": "Kepanjangan resmi dari QRIS yang dicontohkan sebagai pembayaran berbasis QR Code pada transaksi non-tunai adalah...",
+    "options": [
+      "Quick Response Code Indonesian Standard",
+      "Quick Register Code Internal System",
+      "Quality Response Card Indonesian Service",
+      "Quick Remittance Code Integrated Standard"
+    ],
+    "option_explanations": [
+      "Benar. Bab 2.3 menyebutkan QRIS sebagai singkatan dari Quick Response Code Indonesian Standard untuk pembayaran QR Code.",
+      "Salah. QRIS bukan singkatan dari Quick Register Code Internal System, melainkan standar nasional kode respons cepat Indonesia.",
+      "Salah. QRIS merupakan standar kode QR (Quick Response Code), bukan kartu (Card) ataupun layanan internal.",
+      "Salah. QRIS bukan singkatan dari Quick Remittance Code Integrated Standard, melainkan Quick Response Code Indonesian Standard."
+    ],
+    "answer_index": 0,
+    "explanation": "QRIS adalah singkatan dari Quick Response Code Indonesian Standard yang menjadi contoh transaksi non-tunai berbasis QR Code.",
+    "reference": "Bab 2.3 — Transaksi Keuangan Non-Tunai: Definisi, Contoh, Karakteristik, dan Proses"
+  },
+  {
+    "id": 70,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Sedang",
+    "question": "Dalam karakteristik transaksi keuangan non-tunai, siapakah yang berperan sebagai 'pihak ketiga' perantara penyelesaian dana?",
+    "options": [
+      "Auditor internal cabang, kasir toko fisik, atau bendahara kantor",
+      "Petugas pengawalan kas, penyedia brankas, atau kurir pengiriman uang",
+      "Bank, lembaga pembayaran, atau penyedia teknologi finansial (fintech)",
+      "Pembeli barang langsung, penerima jasa tunai, atau pemilik mesin cetak"
+    ],
+    "option_explanations": [
+      "Salah. Auditor internal, kasir toko, dan bendahara bukan pihak ketiga penyedia infrastruktur penyelesaian pembayaran non-tunai.",
+      "Salah. Pengawalan kas dan penyedia brankas berkaitan dengan keamanan fisik uang tunai, bukan perantara penyelesaian non-tunai.",
+      "Benar. Bab 2.3 menjelaskan transaksi non-tunai memerlukan pihak ketiga berupa bank, lembaga pembayaran, atau penyedia fintech sebagai perantara penyelesaian dana.",
+      "Salah. Pembeli barang dan penerima jasa merupakan pihak utama transaksi, bukan pihak ketiga perantara sistem pembayaran."
+    ],
+    "answer_index": 2,
+    "explanation": "Transaksi non-tunai melibatkan pihak ketiga seperti bank, lembaga pembayaran, atau penyedia fintech untuk menyelesaikan pemindahan dana.",
+    "reference": "Bab 2.3 — Transaksi Keuangan Non-Tunai: Definisi, Contoh, Karakteristik, dan Proses"
+  },
+  {
+    "id": 71,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Sedang",
+    "question": "Karakteristik keempat transaksi non-tunai yaitu 'bergantung pada infrastruktur teknologi' berarti kelancaran transaksi sangat membutuhkan...",
+    "options": [
+      "Kestabilan jaringan internet, perangkat elektronik, dan sistem perbankan",
+      "Kehadiran fisik kedua pihak di satu tempat, tanda terima, dan nota tunai",
+      "Ketersediaan uang logam kembalian, amplop uang, dan ruang penyimpanan",
+      "Pemeriksaan pecahan uang kertas, pengawalan khusus, dan buku kas manual"
+    ],
+    "option_explanations": [
+      "Benar. Bab 2.3 merinci ketergantungan teknologi transaksi non-tunai mencakup kestabilan jaringan internet, perangkat elektronik, dan sistem perbankan.",
+      "Salah. Kehadiran fisik di tempat yang sama serta nota tunai merupakan ciri transaksi tunai, bukan non-tunai jarak jauh.",
+      "Salah. Uang logam kembalian dan ruang penyimpanan merupakan kebutuhan operasional pada transaksi keuangan tunai.",
+      "Salah. Pemeriksaan pecahan kertas dan pengawalan khusus merupakan langkah operasional pada transaksi tunai bernilai besar."
+    ],
+    "answer_index": 0,
+    "explanation": "Transaksi non-tunai bergantung pada infrastruktur teknologi berupa kestabilan jaringan internet, perangkat elektronik, dan sistem perbankan.",
+    "reference": "Bab 2.3 — Transaksi Keuangan Non-Tunai: Definisi, Contoh, Karakteristik, dan Proses"
+  },
+  {
+    "id": 72,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Mudah",
+    "question": "Pada tahap keempat proses transaksi non-tunai (Konfirmasi), melalui tiga media apa konfirmasi transaksi umumnya dikirimkan kepada kedua belah pihak?",
+    "options": [
+      "Buku kas manual, nota tunai kertas, atau tanda terima fisik",
+      "Uang kembalian fisik, kartu antrean, atau formulir jabatan",
+      "Surat pengawalan kas, berita acara audit, atau laporan brankas",
+      "Notifikasi aplikasi, SMS atau e-mail, atau struk digital"
+    ],
+    "option_explanations": [
+      "Salah. Buku kas manual dan nota tunai kertas adalah dokumen administrasi transaksi tunai, bukan media konfirmasi tahap 4 non-tunai.",
+      "Salah. Uang kembalian fisik dan kartu antrean tidak berfungsi sebagai konfirmasi elektronik pada transaksi non-tunai.",
+      "Salah. Surat pengawalan dan berita acara audit bukan merupakan media konfirmasi instan transaksi non-tunai kepada kedua pihak.",
+      "Benar. Bab 2.3 menyebutkan konfirmasi transaksi non-tunai dikirim ke kedua belah pihak melalui notifikasi aplikasi, SMS/e-mail, atau struk digital."
+    ],
+    "answer_index": 3,
+    "explanation": "Konfirmasi transaksi non-tunai dikirimkan kepada kedua pihak umumnya lewat notifikasi aplikasi, SMS/e-mail, atau struk digital.",
+    "reference": "Bab 2.3 — Transaksi Keuangan Non-Tunai: Definisi, Contoh, Karakteristik, dan Proses"
+  },
+  {
+    "id": 73,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Sedang",
+    "question": "Pada tabel perbandingan transaksi tunai dan non-tunai, keunggulan transaksi non-tunai dari aspek Kenyamanan diwujudkan melalui...",
+    "options": [
+      "Kemampuan bertransaksi langsung tanpa bantuan teknologi maupun pihak ketiga",
+      "Ketiadaan risiko kejahatan siber maupun gangguan jaringan pada seluruh perangkat",
+      "Fleksibilitas lebih tinggi lewat berbagai platform kapan saja dan di mana saja",
+      "Kepastian bahwa seluruh pembayaran tidak memerlukan proses otorisasi akun"
+    ],
+    "option_explanations": [
+      "Salah. Bertransaksi langsung tanpa teknologi atau pihak ketiga merupakan karakteristik transaksi tunai, bukan non-tunai.",
+      "Salah. Modul menegaskan transaksi non-tunai tetap memiliki risiko kejahatan siber dan bergantung pada infrastruktur teknologi.",
+      "Benar. Tabel Bab 2.4 menyatakan dari aspek Kenyamanan, transaksi non-tunai menawarkan fleksibilitas lebih tinggi melalui berbagai platform kapan saja dan di mana saja.",
+      "Salah. Transaksi non-tunai justru wajib melalui tahap otorisasi dan verifikasi oleh penyedia layanan pembayaran."
+    ],
+    "answer_index": 2,
+    "explanation": "Aspek Kenyamanan menunjukkan transaksi non-tunai unggul dalam fleksibilitas akses lintas platform kapan saja dan di mana saja.",
+    "reference": "Bab 2.4 — Perbandingan Transaksi Tunai dan Non-Tunai"
+  },
+  {
+    "id": 74,
+    "topic": "Konsep Dasar Transaksi",
+    "difficulty": "Sulit",
+    "question": "Sebuah usaha dagang harus membayar tagihan pemasok bernilai sangat besar di luar kota pada hari yang sama. Berdasarkan perbandingan metode pembayaran pada Bab 2, mengapa transaksi non-tunai jauh lebih tepat dipilih?",
+    "options": [
+      "Karena lebih cepat, efisien untuk nilai besar jarak jauh, dan tercatat digital",
+      "Karena uang fisik tidak mungkin mengalami kehilangan selama perjalanan jauh",
+      "Karena tidak bergantung pada jaringan internet dan tidak memerlukan otorisasi",
+      "Karena tidak memerlukan pihak ketiga dan bebas sepenuhnya dari risiko siber"
+    ],
+    "option_explanations": [
+      "Benar. Bab 2.2–2.4 menegaskan non-tunai jauh lebih cepat, aman, efisien untuk nominal besar dan jarak jauh, serta tercatat digital untuk pembukuan.",
+      "Salah. Sebaliknya, membawa uang tunai dalam jumlah besar justru tidak praktis dan sangat rentan kehilangan atau pencurian.",
+      "Salah. Transaksi non-tunai bergantung pada jaringan internet dan perangkat, serta mewajibkan proses otorisasi dan verifikasi.",
+      "Salah. Transaksi non-tunai justru memerlukan pihak ketiga (bank/fintech) dan tetap memiliki risiko kejahatan siber."
+    ],
+    "answer_index": 0,
+    "explanation": "Untuk transaksi bernilai besar dan jarak jauh, metode non-tunai unggul dalam kecepatan, keamanan, efisiensi, dan pencatatan digital.",
+    "reference": "Bab 2.4 — Perbandingan Transaksi Tunai dan Non-Tunai"
+  },
+  {
+    "id": 75,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Mudah",
+    "question": "Pada tahap pertama menyiapkan transaksi tunai (Verifikasi Identitas), khususnya untuk nominal besar, tiga hal yang dapat diminta petugas kepada nasabah adalah...",
+    "options": [
+      "Kode OTP aplikasi, password email, atau sidik jari pejabat",
+      "Struk pembayaran listrik, brosur produk, atau alamat merchant",
+      "KTP, kartu anggota/ATM bank, atau nomor rekening nasabah",
+      "Nota tunai lama, bukti kas keluar, atau kunci brankas cabang"
+    ],
+    "option_explanations": [
+      "Salah. OTP dan biometrik merupakan metode verifikasi akun digital pada transaksi non-tunai, sedangkan password bersifat rahasia.",
+      "Salah. Struk listrik, brosur produk, dan alamat merchant tidak digunakan untuk memverifikasi identitas nasabah di loket teller.",
+      "Benar. Tabel Bab 3.1 merinci verifikasi identitas transaksi tunai dilakukan dengan meminta KTP, kartu anggota/ATM bank, atau nomor rekening nasabah.",
+      "Salah. Nota tunai, bukti kas keluar, dan kunci brankas bukan instrumen verifikasi identitas calon penyetor atau penarik tunai."
+    ],
+    "answer_index": 2,
+    "explanation": "Verifikasi identitas pada transaksi tunai dilakukan dengan meminta KTP, kartu anggota/ATM bank, atau nomor rekening nasabah.",
+    "reference": "Bab 3.1 — Menyiapkan Transaksi Keuangan Tunai (Lima Langkah)"
+  },
+  {
+    "id": 76,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Sedang",
+    "question": "Pada tahap keempat menyiapkan transaksi tunai (Mengecek Kelengkapan Dokumen), dokumen pendukung apa yang dipastikan lengkap sebelum menyerahkan tanda terima resmi kepada nasabah?",
+    "options": [
+      "Tangkapan layar QRIS, SMS notifikasi, atau e-mail konfirmasi",
+      "Kunci lemari kas, daftar perangkat antivirus, atau riwayat chat",
+      "Laporan audit tahunan, surat jabatan, atau daftar limit kartu",
+      "Struk penarikan, bukti setoran, atau slip transaksi"
+    ],
+    "option_explanations": [
+      "Salah. Tangkapan layar QRIS, SMS, dan e-mail konfirmasi merupakan bentuk bukti digital pada transaksi non-tunai di Bab 3.2.",
+      "Salah. Kunci kas, antivirus, dan riwayat chat tidak termasuk dokumen kelengkapan transaksi tunai nasabah.",
+      "Salah. Laporan audit tahunan dan surat jabatan bukan dokumen transaksi harian yang diserahkan kepada nasabah di loket.",
+      "Benar. Tabel Bab 3.1 menyebutkan petugas memastikan struk penarikan, bukti setoran, atau slip transaksi lengkap dan benar lalu menyerahkan tanda terima resmi."
+    ],
+    "answer_index": 3,
+    "explanation": "Tahap ke-4 persiapan transaksi tunai memastikan kelengkapan struk penarikan, bukti setoran, atau slip transaksi sebelum diserahkan ke nasabah.",
+    "reference": "Bab 3.1 — Menyiapkan Transaksi Keuangan Tunai (Lima Langkah)"
+  },
+  {
+    "id": 77,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Mudah",
+    "question": "Tindakan pengamanan fisik yang wajib segera dilakukan petugas pada langkah ke-5 setelah transaksi keuangan tunai selesai diproses adalah...",
+    "options": [
+      "Membiarkan uang di atas meja loket sampai jam tutup cabang",
+      "Menyimpan uang tunai di brankas atau tempat aman terkunci",
+      "Mengirim tangkapan layar jumlah uang ke ponsel pribadi kasir",
+      "Mengaktifkan enkripsi data pada perangkat komputer teller"
+    ],
+    "option_explanations": [
+      "Salah. Membiarkan uang di meja loket menimbulkan kerentanan tinggi terhadap kehilangan atau pencurian fisik.",
+      "Benar. Tabel Bab 3.1 langkah ke-5 memerintahkan agar setelah transaksi selesai, uang tunai segera disimpan di brankas atau tempat penyimpanan aman terkunci.",
+      "Salah. Mengirim tangkapan layar ke ponsel pribadi tidak mengamankan uang tunai fisik yang diterima dari transaksi.",
+      "Salah. Enkripsi data perangkat adalah keamanan tambahan untuk transaksi non-tunai pada Bab 3.3, bukan pengamanan fisik uang tunai."
+    ],
+    "answer_index": 1,
+    "explanation": "Setelah transaksi tunai selesai, petugas wajib segera menyimpan uang tunai di brankas atau tempat penyimpanan aman terkunci.",
+    "reference": "Bab 3.1 — Menyiapkan Transaksi Keuangan Tunai (Lima Langkah)"
+  },
+  {
+    "id": 78,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Mudah",
+    "question": "Pada tahap pertama menyiapkan transaksi non-tunai, tiga metode verifikasi akun atau identitas digital nasabah yang tercantum dalam modul adalah...",
+    "options": [
+      "Bukti kas masuk, nota tunai, atau lembar surat kuasa",
+      "Otentikasi dua faktor (OTP), PIN, atau biometrik",
+      "Hitung ulang pecahan, kunci brankas, atau pengawalan kas",
+      "Tanda tangan basah, stempel kantor, atau nomor antrean"
+    ],
+    "option_explanations": [
+      "Salah. Bukti kas masuk dan nota tunai adalah warkat transaksi tunai, bukan mekanisme verifikasi akun transaksi non-tunai.",
+      "Benar. Tabel Bab 3.2 langkah ke-1 menyebutkan verifikasi akun digital dilakukan lewat OTP (otentikasi dua faktor), PIN, atau biometrik (sidik jari/wajah).",
+      "Salah. Hitung pecahan, kunci brankas, dan pengawalan kas adalah langkah operasional khusus transaksi uang tunai fisik.",
+      "Salah. Tanda tangan basah, stempel kantor, dan nomor antrean bukan metode verifikasi akun digital pada langkah ke-1 non-tunai."
+    ],
+    "answer_index": 1,
+    "explanation": "Verifikasi akun digital transaksi non-tunai menggunakan otentikasi dua faktor (OTP), PIN, atau biometrik (sidik jari/pengenalan wajah).",
+    "reference": "Bab 3.2 — Menyiapkan Transaksi Keuangan Non-Tunai (Lima Langkah)"
+  },
+  {
+    "id": 79,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Sedang",
+    "question": "Saat menyiapkan transfer bank atau pembayaran online pada langkah ke-2 transaksi non-tunai (Memasukkan Detail Transaksi), tiga elemen data yang diisikan meliputi...",
+    "options": [
+      "Jumlah pecahan uang kertas, nama pengawal kas, serta kode brankas",
+      "Tanggal kedaluwarsa KTP, alamat cabang asal, serta nama auditor",
+      "Jenis antivirus perangkat, nomor antrean loket, serta jadwal kliring",
+      "Nomor rekening tujuan, jumlah dana, serta deskripsi transaksi"
+    ],
+    "option_explanations": [
+      "Salah. Pecahan uang, pengawal kas, dan kode brankas hanya relevan untuk penanganan uang tunai fisik.",
+      "Salah. Tanggal kedaluwarsa KTP, alamat cabang, dan nama auditor bukan rincian input transfer bank pada langkah ke-2.",
+      "Salah. Antivirus perangkat dan nomor antrean loket bukan elemen detail transaksi pada transfer bank atau pembayaran online.",
+      "Benar. Tabel Bab 3.2 langkah ke-2 menyebutkan untuk transfer bank atau pembayaran online, dimasukkan nomor rekening tujuan, jumlah dana, dan deskripsi transaksi bila perlu."
+    ],
+    "answer_index": 3,
+    "explanation": "Detail yang dimasukkan pada transfer bank atau pembayaran online mencakup nomor rekening tujuan, jumlah dana, dan deskripsi transaksi.",
+    "reference": "Bab 3.2 — Menyiapkan Transaksi Keuangan Non-Tunai (Lima Langkah)"
+  },
+  {
+    "id": 80,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Sedang",
+    "question": "Bagaimana mekanisme langkah ke-4 menyiapkan transaksi non-tunai (Pencatatan Transaksi) berlangsung setelah otorisasi berhasil?",
+    "options": [
+      "Sistem menghapus rincian nominal setelah dana berpindah ke rekening tujuan",
+      "Petugas menunda pencatatan hingga proses audit berkala akhir bulan selesai",
+      "Sistem otomatis mencatat di buku besar digital dan menerbitkan struk bukti",
+      "Nasabah mencatat sendiri di buku kas manual tanpa menerima bukti transaksi"
+    ],
+    "option_explanations": [
+      "Salah. Sistem justru menyimpan seluruh rincian transaksi secara akurat untuk kebutuhan bukti, rekonsiliasi, dan audit.",
+      "Salah. Pencatatan berlangsung otomatis seketika saat transaksi berhasil, bukan ditunda sampai audit akhir bulan.",
+      "Benar. Tabel Bab 3.2 langkah ke-4 menyatakan sistem otomatis mencatat transaksi dalam buku besar/catatan digital dan mengeluarkan struk digital atau fisik.",
+      "Salah. Pencatatan transaksi non-tunai dilakukan otomatis oleh sistem dan menghasilkan struk digital atau fisik sebagai bukti nasabah."
+    ],
+    "answer_index": 2,
+    "explanation": "Pada langkah ke-4, sistem secara otomatis mencatat transaksi non-tunai dalam buku besar/catatan digital dan menerbitkan struk digital atau fisik.",
+    "reference": "Bab 3.2 — Menyiapkan Transaksi Keuangan Non-Tunai (Lima Langkah)"
+  },
+  {
+    "id": 81,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Sedang",
+    "question": "Terkait aspek pengendalian tambahan 'Limit Transaksi' pada Bab 3.3, pernyataan manakah yang paling tepat?",
+    "options": [
+      "Setiap metode tunai maupun non-tunai memiliki limit harian yang wajib diperiksa",
+      "Transaksi tunai di loket teller bebas dari seluruh kebijakan batasan limit",
+      "Batasan limit transaksi hanya berlaku bagi transaksi dompet digital saja",
+      "Limit transaksi baru diperiksa setelah seluruh dana selesai dipindahbukukan"
+    ],
+    "option_explanations": [
+      "Benar. Tabel Bab 3.3 menegaskan setiap metode transaksi (tunai maupun non-tunai) memiliki batasan, sehingga limit harian sesuai kebijakan bank wajib diperiksa sebelum memproses.",
+      "Salah. Transaksi tunai juga memiliki ketentuan batasan (limit) sesuai kebijakan bank yang harus diperiksa sebelum diproses.",
+      "Salah. Limit transaksi berlaku luas untuk seluruh metode pembayaran tunai maupun non-tunai, bukan hanya dompet digital.",
+      "Salah. Pemeriksaan limit harian dilakukan sebelum memproses transaksi, bukan setelah transaksi selesai dieksekusi."
+    ],
+    "answer_index": 0,
+    "explanation": "Limit transaksi berlaku pada setiap metode tunai maupun non-tunai dan wajib diperiksa sebelum transaksi diproses.",
+    "reference": "Bab 3.3 — Aspek Tambahan yang Perlu Diperhatikan"
+  },
+  {
+    "id": 82,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Mudah",
+    "question": "Khusus pada transaksi non-tunai, dua langkah teknis dalam aspek 'Keamanan Tambahan' agar smartphone dan komputer bebas dari malware dan ancaman siber adalah...",
+    "options": [
+      "Menggunakan layanan pengawalan serta brankas terkunci",
+      "Mencetak nota tunai serta tanda terima rangkap dua",
+      "Menghitung ulang pecahan serta menandatangani slip kas",
+      "Mengaktifkan antivirus serta enkripsi data perangkat"
+    ],
+    "option_explanations": [
+      "Salah. Pengawalan khusus dan brankas terkunci merupakan langkah keamanan fisik untuk transaksi tunai bernilai besar.",
+      "Salah. Nota tunai dan tanda terima rangkap dua merupakan dokumentasi warkat fisik untuk transaksi keuangan tunai.",
+      "Salah. Penghitungan ulang pecahan dan penandatanganan slip kas merupakan bagian prosedur penanganan uang tunai.",
+      "Benar. Tabel Bab 3.3 menjelaskan aspek Keamanan Tambahan pada transaksi non-tunai dilakukan dengan mengaktifkan antivirus dan enkripsi data agar bebas malware."
+    ],
+    "answer_index": 3,
+    "explanation": "Keamanan tambahan transaksi non-tunai menjaga perangkat bebas malware dan ancaman siber melalui aktivasi antivirus serta enkripsi data.",
+    "reference": "Bab 3.3 — Aspek Tambahan yang Perlu Diperhatikan"
+  },
+  {
+    "id": 83,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Mudah",
+    "question": "Menurut Prinsip Kunci pada Bab 3.3, dua sikap kerja utama yang dituntut dalam menyiapkan transaksi tunai maupun non-tunai demi keamanan dana dan ketepatan pencatatan adalah...",
+    "options": [
+      "Kejelian dan disiplin dalam mematuhi prosedur",
+      "Kemandirian menyimpan bukti transaksi tanpa rekonsiliasi",
+      "Kecepatan tinggi tanpa memeriksa kelengkapan dokumen",
+      "Fleksibilitas melewati tahap verifikasi demi antrean singkat"
+    ],
+    "option_explanations": [
+      "Benar. Prinsip Kunci Bab 3.3 menegaskan bahwa menyiapkan transaksi tunai maupun non-tunai menuntut kejelian dan disiplin dalam mematuhi prosedur.",
+      "Salah. Rekonsiliasi adalah pengendalian wajib setelah transaksi selesai agar catatan sistem cocok dengan kas dan saldo.",
+      "Salah. Mengabaikan kelengkapan dokumen demi kecepatan justru memicu kesalahan pencatatan dan celah risiko operasional.",
+      "Salah. Tahap verifikasi identitas dan akun bersifat wajib serta tidak boleh dilewati meski antrean sedang ramai."
+    ],
+    "answer_index": 0,
+    "explanation": "Prinsip Kunci Bab 3.3 menekankan kejelian dan disiplin mematuhi prosedur untuk menjamin keamanan dana serta ketepatan pencatatan.",
+    "reference": "Bab 3.3 — Aspek Tambahan yang Perlu Diperhatikan"
+  },
+  {
+    "id": 84,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Sulit",
+    "question": "Seorang nasabah hendak mentransfer dana melalui aplikasi, namun sistem menolak karena nominalnya melebihi batas harian yang diatur pada akunnya. Aspek pengendalian apakah yang bekerja dan di modul mana nasabah dapat menyesuaikannya?",
+    "options": [
+      "Aspek Verifikasi Kartu; dapat diatur melalui modul Transaksi Tunai",
+      "Aspek Rekonsiliasi; dapat diatur melalui modul Histori Transaksi",
+      "Aspek Limit Transaksi; dapat diatur melalui modul Pengaturan & Keamanan",
+      "Aspek Keamanan Tambahan; dapat diatur melalui modul Fitur Tambahan"
+    ],
+    "option_explanations": [
+      "Salah. Verifikasi kartu memeriksa masa berlaku kartu, sedangkan Transaksi Tunai hanya melayani cardless, setor tunai, dan antrean teller.",
+      "Salah. Rekonsiliasi adalah pencocokan saldo pascatransaksi, dan Histori Transaksi hanya menampilkan riwayat serta filter transaksi.",
+      "Benar. Penolakan karena batas harian mencerminkan pengendalian Limit Transaksi (Bab 3.3), yang pengaturannya berada pada modul ke-6 Pengaturan & Keamanan (Bab 4.2).",
+      "Salah. Keamanan Tambahan terkait antivirus/enkripsi perangkat, sedangkan Fitur Tambahan berisi lokasi ATM, simulasi, dan layanan pelanggan."
+    ],
+    "answer_index": 2,
+    "explanation": "Batas harian merupakan penerapan pengendalian Limit Transaksi, yang pengaturannya tersedia pada modul Pengaturan & Keamanan.",
+    "reference": "Bab 3.3 — Aspek Tambahan yang Perlu Diperhatikan"
+  },
+  {
+    "id": 85,
+    "topic": "Fitur Aplikasi Transaksi (KUK 1.1)",
+    "difficulty": "Sedang",
+    "question": "Perbedaan fungsi utama antara modul ke-1 (Login & Verifikasi Keamanan) dan modul ke-6 (Pengaturan & Keamanan) pada aplikasi transaksi adalah...",
+    "options": [
+      "Modul ke-1 menerbitkan nomor antrean teller; modul ke-6 melakukan transfer antarbank",
+      "Modul ke-1 menampilkan ringkasan saldo akun; modul ke-6 memantau riwayat transaksi",
+      "Modul ke-1 mengamankan akses masuk pengguna; modul ke-6 mengelola akun dan proteksi",
+      "Modul ke-1 memproses pembayaran tagihan rutin; modul ke-6 mencari lokasi cabang bank"
+    ],
+    "option_explanations": [
+      "Salah. Nomor antrean teller ada di Transaksi Tunai (modul 3), dan transfer antarbank ada di Transaksi Non-Tunai (modul 4).",
+      "Salah. Menampilkan ringkasan saldo adalah fungsi Beranda (modul 2), dan memantau riwayat adalah fungsi Histori Transaksi (modul 5).",
+      "Benar. Tabel Bab 4.2 menetapkan fungsi Login & Verifikasi untuk mengamankan akses pengguna, sedangkan Pengaturan & Keamanan untuk mengelola akun & proteksi.",
+      "Salah. Pembayaran tagihan ada di Transaksi Non-Tunai (modul 4), dan pencarian lokasi cabang ada di Fitur Tambahan (modul 7)."
+    ],
+    "answer_index": 2,
+    "explanation": "Login & Verifikasi mengamankan akses pengguna saat masuk, sementara Pengaturan & Keamanan mengelola data akun, limit, dan pemblokiran kartu.",
+    "reference": "Bab 4.2 — Tujuh Modul dan Fitur Utama Aplikasi Transaksi"
+  },
+  {
+    "id": 86,
+    "topic": "Fitur Aplikasi Transaksi (KUK 1.1)",
+    "difficulty": "Mudah",
+    "question": "Fitur 'Cardless Withdrawal' pada modul Transaksi Tunai (modul ke-3) memungkinkan nasabah untuk...",
+    "options": [
+      "Menarik uang tunai di ATM tanpa kartu fisik memakai kode transaksi/OTP",
+      "Memblokir kartu kredit secara permanen tanpa verifikasi identitas",
+      "Mengubah nomor rekening tujuan secara otomatis saat transfer luar negeri",
+      "Menyetorkan cek dan bilyet giro tanpa perlu menuliskan nominal dana"
+    ],
+    "option_explanations": [
+      "Benar. Glosarium dan Bab 4.2 menjelaskan Cardless Withdrawal memungkinkan nasabah menarik uang tunai di ATM tanpa membawa kartu debit fisik, cukup memakai kode transaksi/OTP.",
+      "Salah. Pemblokiran kartu debit/kredit merupakan fitur pada modul Pengaturan & Keamanan, bukan Cardless Withdrawal.",
+      "Salah. Transfer luar negeri merupakan fitur pada modul Transaksi Non-Tunai, bukan penarikan tunai tanpa kartu.",
+      "Salah. Cek dan bilyet giro adalah warkat non-tunai yang wajib mencantumkan nominal serta diproses melalui perbankan."
+    ],
+    "answer_index": 0,
+    "explanation": "Cardless Withdrawal adalah fitur tarik tunai di mesin ATM tanpa membawa kartu debit fisik dengan menggunakan kode transaksi atau OTP.",
+    "reference": "Bab 8 — Glosarium Istilah Teknis"
+  },
+  {
+    "id": 87,
+    "topic": "Fitur Aplikasi Transaksi (KUK 1.1)",
+    "difficulty": "Mudah",
+    "question": "Pada modul ke-4 (Transaksi Non-Tunai), fitur kunci pertama berupa 'Transfer Bank' mencakup layanan pengiriman dana...",
+    "options": [
+      "Tarik tunai tanpa kartu maupun janji temu teller",
+      "Transfer antar-laci kasir maupun setor uang logam",
+      "Simulasi deposito berjangka maupun layanan telepon",
+      "Transfer antarbank maupun transfer ke luar negeri"
+    ],
+    "option_explanations": [
+      "Salah. Tarik tunai tanpa kartu dan janji temu teller merupakan fitur kunci pada modul ke-3 (Transaksi Tunai).",
+      "Salah. Serah-terima uang tunai antar-kasir atau setor uang logam bukan bagian dari fitur transfer digital pada modul ke-4.",
+      "Salah. Simulasi deposito dan layanan telepon merupakan fitur kunci pada modul ke-7 (Fitur Tambahan).",
+      "Benar. Tabel Bab 4.2 merinci fitur kunci pertama modul Transaksi Non-Tunai sebagai transfer bank (antarbank dan luar negeri)."
+    ],
+    "answer_index": 3,
+    "explanation": "Fitur transfer bank pada modul Transaksi Non-Tunai mencakup layanan transfer antarbank serta transfer ke luar negeri.",
+    "reference": "Bab 4.2 — Tujuh Modul dan Fitur Utama Aplikasi Transaksi"
+  },
+  {
+    "id": 88,
+    "topic": "Fitur Aplikasi Transaksi (KUK 1.1)",
+    "difficulty": "Sulit",
+    "question": "Dalam tabel tujuh modul aplikasi transaksi, pengelolaan terkait kartu debit/kredit tersebar pada dua modul berbeda. Manakah pemetaan yang tepat?",
+    "options": [
+      "Pengelolaan kartu di Transaksi Tunai; blokir kartu di Fitur Tambahan",
+      "Pengelolaan kartu di Transaksi Non-Tunai; blokir kartu di Pengaturan & Keamanan",
+      "Pengelolaan kartu di Fitur Tambahan; blokir kartu di Login & Verifikasi",
+      "Pengelolaan kartu di Beranda Utama; blokir kartu di Histori Transaksi"
+    ],
+    "option_explanations": [
+      "Salah. Transaksi Tunai berisi cardless, setor tunai, dan antrean teller, bukan pengelolaan umum kartu debit/kredit.",
+      "Benar. Tabel Bab 4.2 menempatkan 'Pengelolaan kartu debit/kredit' pada modul 4 (Transaksi Non-Tunai) dan 'Blokir kartu debit/kredit' pada modul 6 (Pengaturan & Keamanan).",
+      "Salah. Fitur Tambahan berisi lokasi ATM, simulasi, dan bantuan, sedangkan Login & Verifikasi berisi password, OTP, dan biometrik.",
+      "Salah. Beranda Utama hanya menampilkan ringkasan saldo/notifikasi, dan Histori Transaksi hanya menampilkan riwayat dan filter."
+    ],
+    "answer_index": 1,
+    "explanation": "Pengelolaan kartu debit/kredit berada pada modul Transaksi Non-Tunai (modul 4), sedangkan blokir kartu berada pada modul Pengaturan & Keamanan (modul 6).",
+    "reference": "Bab 4.2 — Tujuh Modul dan Fitur Utama Aplikasi Transaksi"
+  },
+  {
+    "id": 89,
+    "topic": "Fitur Aplikasi Transaksi (KUK 1.1)",
+    "difficulty": "Mudah",
+    "question": "Tiga rincian informasi transaksi yang ditampilkan pada fitur kunci kedua modul Histori Transaksi (modul ke-5) adalah...",
+    "options": [
+      "Tanggal, nominal, dan status transaksi",
+      "Pecahan uang, nomor brankas, dan tanda tangan",
+      "Lokasi ATM, simulasi bunga, dan e-mail",
+      "Username, password, dan kode OTP"
+    ],
+    "option_explanations": [
+      "Benar. Tabel Bab 4.2 menyebutkan fitur kunci kedua pada Histori Transaksi adalah detail tanggal, nominal, dan status transaksi.",
+      "Salah. Pecahan uang dan nomor brankas berkaitan dengan pengelolaan fisik kas tunai, bukan detail modul Histori Transaksi.",
+      "Salah. Lokasi ATM, simulasi bunga/deposito, dan e-mail layanan pelanggan adalah fitur pada modul ke-7 (Fitur Tambahan).",
+      "Salah. Username, password, dan kode OTP merupakan fitur kunci pada modul ke-1 (Login & Verifikasi Keamanan)."
+    ],
+    "answer_index": 0,
+    "explanation": "Modul Histori Transaksi menyajikan detail setiap transaksi mencakup tanggal, nominal, dan status transaksi disertai fitur filter.",
+    "reference": "Bab 4.2 — Tujuh Modul dan Fitur Utama Aplikasi Transaksi"
+  },
+  {
+    "id": 90,
+    "topic": "Fitur Aplikasi Transaksi (KUK 1.1)",
+    "difficulty": "Mudah",
+    "question": "Apabila nasabah ingin memperbarui data akun sekaligus mengganti password demi menjaga proteksi akun, menu tersebut tersedia pada modul...",
+    "options": [
+      "Login & Verifikasi Keamanan (modul ke-1)",
+      "Histori Transaksi (modul ke-5)",
+      "Pengaturan & Keamanan (modul ke-6)",
+      "Beranda / Dashboard Utama (modul ke-2)"
+    ],
+    "option_explanations": [
+      "Salah. Modul ke-1 (Login & Verifikasi) digunakan untuk masuk ke aplikasi lewat username/password, OTP/2FA, dan biometrik.",
+      "Salah. Modul ke-5 (Histori Transaksi) hanya menampilkan riwayat, detail tanggal/nominal/status, dan filter transaksi.",
+      "Benar. Tabel Bab 4.2 menempatkan fitur ubah data akun & password sebagai fitur kunci pertama pada modul ke-6 (Pengaturan & Keamanan).",
+      "Salah. Modul ke-2 (Beranda Utama) hanya menampilkan ringkasan saldo, menu utama transaksi, dan notifikasi keamanan."
+    ],
+    "answer_index": 2,
+    "explanation": "Fitur ubah data akun dan password merupakan fitur pertama dalam modul ke-6, yakni Pengaturan & Keamanan.",
+    "reference": "Bab 4.2 — Tujuh Modul dan Fitur Utama Aplikasi Transaksi"
+  },
+  {
+    "id": 91,
+    "topic": "Fitur Aplikasi Transaksi (KUK 1.1)",
+    "difficulty": "Sedang",
+    "question": "Seorang nasabah ingin melakukan simulasi deposito berjangka dan mencari lokasi kantor cabang terdekat sebelum berkunjung. Kedua fasilitas tersebut dapat diakses melalui modul...",
+    "options": [
+      "Transaksi Tunai (modul ke-3)",
+      "Fitur Tambahan (modul ke-7)",
+      "Transaksi Non-Tunai (modul ke-4)",
+      "Beranda Utama (modul ke-2)"
+    ],
+    "option_explanations": [
+      "Salah. Modul Transaksi Tunai hanya menyediakan tarik tunai tanpa kartu, setor tunai via ATM/teller, dan nomor antrean teller.",
+      "Benar. Tabel Bab 4.2 merinci modul ke-7 (Fitur Tambahan) memuat lokasi ATM & cabang terdekat, cek/simulasi investasi & deposito, dan layanan pelanggan.",
+      "Salah. Modul Transaksi Non-Tunai berfokus pada transfer bank, pembayaran tagihan, top-up e-wallet, QR Code, dan pengelolaan kartu.",
+      "Salah. Modul Beranda Utama hanya menampilkan ringkasan saldo, menu utama transaksi, serta notifikasi dan informasi keamanan."
+    ],
+    "answer_index": 1,
+    "explanation": "Lokasi ATM/cabang terdekat dan cek/simulasi investasi & deposito merupakan bagian dari modul ke-7 (Fitur Tambahan).",
+    "reference": "Bab 4.2 — Tujuh Modul dan Fitur Utama Aplikasi Transaksi"
+  },
+  {
+    "id": 92,
+    "topic": "Fitur Aplikasi Transaksi (KUK 1.1)",
+    "difficulty": "Sedang",
+    "question": "Selain menampilkan saldo tunai/rekening dan menu transaksi, informasi ketiga yang disajikan pada modul Beranda (Dashboard Utama) adalah...",
+    "options": [
+      "Notifikasi dan informasi keamanan",
+      "Filter transaksi berdasarkan status",
+      "Layanan pelanggan via chat dan telepon",
+      "Nomor antrean dan janji temu teller"
+    ],
+    "option_explanations": [
+      "Benar. Tabel Bab 4.2 merinci tiga fitur kunci Beranda (Dashboard Utama): saldo tunai & rekening, menu transaksi tunai & non-tunai, serta notifikasi & informasi keamanan.",
+      "Salah. Filter transaksi merupakan fitur kunci ketiga pada modul Histori Transaksi (modul ke-5).",
+      "Salah. Layanan pelanggan via chat, telepon, dan e-mail merupakan fitur kunci ketiga pada modul Fitur Tambahan (modul ke-7).",
+      "Salah. Nomor antrean dan janji temu teller merupakan fitur kunci ketiga pada modul Transaksi Tunai (modul ke-3)."
+    ],
+    "answer_index": 0,
+    "explanation": "Beranda Utama menyajikan saldo tunai & rekening, menu transaksi tunai & non-tunai, serta notifikasi dan informasi keamanan.",
+    "reference": "Bab 4.2 — Tujuh Modul dan Fitur Utama Aplikasi Transaksi"
+  },
+  {
+    "id": 93,
+    "topic": "Penerimaan Saldo Fisik Tunai (KUK 1.2)",
+    "difficulty": "Mudah",
+    "question": "Dalam pengertian penerimaan saldo fisik uang tunai pada Bab 5.1, tiga contoh jabatan yang disebut sebagai 'pejabat yang berwenang' menyerahkan uang tunai adalah...",
+    "options": [
+      "Nasabah baru, auditor eksternal, atau pengemudi",
+      "Petugas kebersihan, resepsionis, atau kurir surat",
+      "Pengembang aplikasi, penyedia fintech, atau merchant",
+      "Bendahara, kasir, atau pejabat keuangan"
+    ],
+    "option_explanations": [
+      "Salah. Nasabah baru, auditor eksternal, dan pengemudi bukan pejabat internal berwenang penyerah saldo fisik kas.",
+      "Salah. Petugas kebersihan, resepsionis, dan kurir surat tidak memiliki kewenangan resmi menyerahkan saldo kas.",
+      "Salah. Pengembang aplikasi, penyedia fintech, dan merchant berkaitan dengan ekosistem pembayaran digital non-tunai.",
+      "Benar. Bab 5.1 secara eksplisit mencontohkan pejabat yang berwenang dalam penyerahan saldo fisik uang tunai sebagai bendahara, kasir, atau pejabat keuangan."
+    ],
+    "answer_index": 3,
+    "explanation": "Pejabat berwenang dalam penyerahan saldo fisik uang tunai dicontohkan sebagai bendahara, kasir, atau pejabat keuangan.",
+    "reference": "Bab 5.1 — Pengertian dan Tujuan Penerimaan Saldo Fisik"
+  },
+  {
+    "id": 94,
+    "topic": "Penerimaan Saldo Fisik Tunai (KUK 1.2)",
+    "difficulty": "Sedang",
+    "question": "Pada Tahap 1 penerimaan saldo fisik uang tunai (Pemberitahuan dan Persiapan), dokumen pendukung apa yang disiapkan sebelum penyerahan berlangsung?",
+    "options": [
+      "Laporan audit tahunan, kartu kredit nasabah, atau nota belanja",
+      "Bukti penerimaan uang (BKM), surat tanda terima, atau formulir lain",
+      "Slip transfer bank, bukti pembayaran tagihan, atau kode QRIS",
+      "Struk transaksi e-wallet, daftar antivirus, atau password aplikasi"
+    ],
+    "option_explanations": [
+      "Salah. Laporan audit tahunan dan kartu kredit nasabah bukan dokumen persiapan penerimaan saldo fisik dari pejabat berwenang.",
+      "Benar. Tabel Bab 5.2 Tahap 1 memerintahkan persiapan dokumen pendukung berupa bukti penerimaan uang (bukti kas masuk), surat tanda terima, atau formulir sesuai kebijakan.",
+      "Salah. Slip transfer, bukti pembayaran tagihan, dan kode QRIS merupakan warkat transaksi non-tunai, bukan penerimaan kas fisik.",
+      "Salah. Struk e-wallet, antivirus, dan password aplikasi berkaitan dengan transaksi non-tunai, bukan dokumen penerimaan saldo fisik."
+    ],
+    "answer_index": 1,
+    "explanation": "Tahap 1 menyiapkan dokumen pendukung berupa bukti penerimaan uang (bukti kas masuk), surat tanda terima, atau formulir sesuai kebijakan institusi.",
+    "reference": "Bab 5.2 — Delapan Tahapan Penerimaan Saldo Fisik Uang Tunai"
+  },
+  {
+    "id": 95,
+    "topic": "Penerimaan Saldo Fisik Tunai (KUK 1.2)",
+    "difficulty": "Mudah",
+    "question": "Dalam Tahap 1 penerimaan saldo fisik uang tunai, bagaimanakah bentuk penyampaian pemberitahuan atau instruksi resmi dari pejabat berwenang?",
+    "options": [
+      "Hanya boleh disampaikan setelah uang selesai digunakan",
+      "Dapat disampaikan secara lisan maupun tertulis",
+      "Hanya sah apabila dikirim lewat media sosial pribadi",
+      "Tidak diperlukan selama uang sudah berada dalam amplop"
+    ],
+    "option_explanations": [
+      "Salah. Pemberitahuan resmi dilakukan pada Tahap 1 sebelum serah-terima berlangsung, bukan setelah uang digunakan.",
+      "Benar. Tabel Bab 5.2 Tahap 1 menyebutkan pemberitahuan atau instruksi resmi dari pejabat berwenang dapat berupa lisan maupun tertulis.",
+      "Salah. Media sosial pribadi bukan saluran pemberitahuan atau instruksi resmi yang diatur dalam prosedur penerimaan kas.",
+      "Salah. Pemberitahuan resmi berisi jumlah, tanggal, dan tujuan penggunaan merupakan syarat wajib pada Tahap 1."
+    ],
+    "answer_index": 1,
+    "explanation": "Pemberitahuan atau instruksi resmi dari pejabat berwenang pada Tahap 1 dapat disampaikan secara lisan maupun tertulis.",
+    "reference": "Bab 5.2 — Delapan Tahapan Penerimaan Saldo Fisik Uang Tunai"
+  },
+  {
+    "id": 96,
+    "topic": "Penerimaan Saldo Fisik Tunai (KUK 1.2)",
+    "difficulty": "Sedang",
+    "question": "Selain menghitung total jumlah uang di hadapan pejabat penyerah pada Tahap 3 (Pemeriksaan Jumlah Uang Tunai), pemeriksaan kedua yang wajib dilakukan petugas adalah...",
+    "options": [
+      "Pengiriman tangkapan layar ke seluruh nasabah melalui e-mail",
+      "Penghapusan catatan saldo hari sebelumnya pada sistem kasir",
+      "Penerbitan kartu debit baru bagi pejabat yang menyerahkan uang",
+      "Verifikasi rincian pecahan uang (Rp100.000, Rp50.000, dan seterusnya)"
+    ],
+    "option_explanations": [
+      "Salah. Pengiriman tangkapan layar e-mail adalah dokumentasi transaksi non-tunai, bukan verifikasi fisik uang tunai.",
+      "Salah. Catatan saldo hari sebelumnya tidak boleh dihapus karena diperlukan untuk rekonsiliasi dan jejak audit.",
+      "Salah. Penerbitan kartu debit tidak ada kaitannya dengan prosedur penerimaan saldo fisik uang tunai di cabang.",
+      "Benar. Tabel Bab 5.2 Tahap 3 mencakup dua aktivitas: menghitung total uang di hadapan pejabat penyerah serta memverifikasi rincian pecahan uang."
+    ],
+    "answer_index": 3,
+    "explanation": "Tahap 3 mewajibkan penghitungan total uang di hadapan pejabat penyerah sekaligus verifikasi rincian pecahan uang.",
+    "reference": "Bab 5.2 — Delapan Tahapan Penerimaan Saldo Fisik Uang Tunai"
+  },
+  {
+    "id": 97,
+    "topic": "Penerimaan Saldo Fisik Tunai (KUK 1.2)",
+    "difficulty": "Sedang",
+    "question": "Mengapa jumlah uang tunai yang diterima wajib segera di-input ke sistem keuangan atau buku kas pada Tahap 4?",
+    "options": [
+      "Agar pejabat penyerah dibebaskan dari kewajiban tanda tangan",
+      "Agar laporan harian dan rekonsiliasi tidak perlu dibuat lagi",
+      "Agar uang fisik tidak perlu lagi disimpan di dalam brankas",
+      "Untuk menjaga akurasi laporan dan memudahkan proses audit"
+    ],
+    "option_explanations": [
+      "Salah. Pejabat penyerah dan pihak penerima tetap wajib menandatangani tanda terima atau bukti kas masuk pada Tahap 5.",
+      "Salah. Laporan harian dan rekonsiliasi tetap wajib dilakukan pada Tahap 7 untuk memastikan zero discrepancy.",
+      "Salah. Penyimpanan uang di brankas terkunci tetap wajib dilaksanakan segera pada Tahap 6 setelah penandatanganan.",
+      "Benar. Tabel Bab 5.2 Tahap 4 menyatakan input segera ke sistem keuangan atau buku kas bertujuan menjaga akurasi laporan dan memudahkan audit."
+    ],
+    "answer_index": 3,
+    "explanation": "Pencatatan segera ke sistem atau buku kas pada Tahap 4 menjaga akurasi laporan keuangan serta mempermudah proses audit.",
+    "reference": "Bab 5.2 — Delapan Tahapan Penerimaan Saldo Fisik Uang Tunai"
+  },
+  {
+    "id": 98,
+    "topic": "Penerimaan Saldo Fisik Tunai (KUK 1.2)",
+    "difficulty": "Mudah",
+    "question": "Siapakah dua pihak yang wajib membubuhkan tanda tangan pada tanda terima atau bukti kas masuk pada Tahap 5 penerimaan saldo fisik uang tunai?",
+    "options": [
+      "Auditor eksternal dan petugas layanan pelanggan",
+      "Nasabah penyetor terakhir dan manajer pemasaran",
+      "Pejabat yang menyerahkan dan pihak penerima uang",
+      "Pihak penerima uang dan pengembang sistem bank"
+    ],
+    "option_explanations": [
+      "Salah. Auditor memeriksa kepatuhan secara berkala pada Tahap 8, bukan menandatangani tanda terima serah-terima harian.",
+      "Salah. Nasabah maupun manajer pemasaran bukan pihak dalam serah-terima saldo fisik kas internal antarpetugas.",
+      "Benar. Tabel Bab 5.2 Tahap 5 menetapkan tanda terima atau bukti kas masuk ditandatangani oleh pejabat yang menyerahkan dan pihak penerima.",
+      "Salah. Pengembang sistem bank tidak terlibat dalam penandatanganan bukti fisik penerimaan kas operasional."
+    ],
+    "answer_index": 2,
+    "explanation": "Dokumen tanda terima atau bukti kas masuk pada Tahap 5 wajib ditandatangani oleh pejabat yang menyerahkan dan pihak penerima.",
+    "reference": "Bab 5.2 — Delapan Tahapan Penerimaan Saldo Fisik Uang Tunai"
+  },
+  {
+    "id": 99,
+    "topic": "Penerimaan Saldo Fisik Tunai (KUK 1.2)",
+    "difficulty": "Mudah",
+    "question": "Tujuan utama menyimpan uang tunai di brankas atau tempat penyimpanan khusus terkunci pada Tahap 6 penerimaan saldo fisik adalah...",
+    "options": [
+      "Menunda penyusunan laporan harian hingga akhir bulan",
+      "Mengganti fungsi tanda terima yang telah ditandatangani",
+      "Menghindari kewajiban pengecekan pecahan oleh kasir",
+      "Mencegah risiko kehilangan atau pencurian uang tunai"
+    ],
+    "option_explanations": [
+      "Salah. Laporan harian dan rekonsiliasi tetap wajib disusun tepat waktu pada Tahap 7 setiap harinya.",
+      "Salah. Tanda terima bertanda tangan kedua pihak tetap wajib dibuat dan diarsipkan sebagai bukti serah-terima yang sah.",
+      "Salah. Pengecekan jumlah dan pecahan uang sudah wajib diselesaikan pada Tahap 3 sebelum uang disimpan di brankas.",
+      "Benar. Tabel Bab 5.2 Tahap 6 menjelaskan uang segera disimpan di brankas atau tempat khusus terkunci guna mencegah kehilangan atau pencurian."
+    ],
+    "answer_index": 3,
+    "explanation": "Penyimpanan segera di brankas atau tempat terkunci pada Tahap 6 bertujuan mencegah kehilangan atau pencurian uang tunai.",
+    "reference": "Bab 5.2 — Delapan Tahapan Penerimaan Saldo Fisik Uang Tunai"
+  },
+  {
+    "id": 100,
+    "topic": "Penerimaan Saldo Fisik Tunai (KUK 1.2)",
+    "difficulty": "Sedang",
+    "question": "Pada Tahap 8 penerimaan saldo fisik uang tunai (Audit dan Pengecekan Berkala), dua hal utama yang diverifikasi oleh auditor atau pihak berwenang adalah...",
+    "options": [
+      "Desain kartu debit nasabah dan lokasi cabang baru",
+      "Ketepatan pencatatan dan kepatuhan terhadap prosedur",
+      "Kecepatan akses internet dan versi aplikasi mobile",
+      "Tarif biaya administrasi dan suku bunga deposito"
+    ],
+    "option_explanations": [
+      "Salah. Desain kartu debit dan lokasi cabang bukan objek verifikasi pada pengecekan berkala penerimaan saldo fisik tunai.",
+      "Benar. Tabel Bab 5.2 Tahap 8 menyebutkan auditor atau pihak berwenang melakukan pengecekan berkala untuk memverifikasi ketepatan pencatatan dan kepatuhan prosedur.",
+      "Salah. Kecepatan internet dan versi aplikasi berkaitan dengan transaksi non-tunai, bukan fokus audit saldo fisik kas.",
+      "Salah. Biaya administrasi dan suku bunga deposito merupakan ketentuan produk simpanan, bukan sasaran audit penerimaan kas."
+    ],
+    "answer_index": 1,
+    "explanation": "Pengecekan berkala oleh auditor pada Tahap 8 memverifikasi ketepatan pencatatan kas serta kepatuhan pelaksanaan prosedur.",
+    "reference": "Bab 5.2 — Delapan Tahapan Penerimaan Saldo Fisik Uang Tunai"
+  },
+  {
+    "id": 101,
+    "topic": "Penerimaan Saldo Fisik Tunai (KUK 1.2)",
+    "difficulty": "Sulit",
+    "question": "Setelah menerima uang tunai dari pejabat berwenang, seorang petugas langsung menyimpannya di brankas tanpa menghitungnya di hadapan pejabat penyerah maupun mencatatnya di sistem terlebih dahulu. Tahapan nomor berapakah yang dilanggar?",
+    "options": [
+      "Tahap 6 (penyimpanan brankas), Tahap 7 (laporan), dan Tahap 8 (audit berkala)",
+      "Tahap 1 (pemberitahuan), Tahap 7 (rekonsiliasi), dan Tahap 8 (audit berkala)",
+      "Tahap 2 (verifikasi jabatan), Tahap 6 (setor bank), dan Tahap 8 (arsip rapi)",
+      "Tahap 3 (pemeriksaan jumlah), Tahap 4 (pencatatan), dan Tahap 5 (penandatanganan)"
+    ],
+    "option_explanations": [
+      "Salah. Petugas justru langsung melompat ke Tahap 6 tanpa menjalankan Tahap 3, 4, dan 5 terlebih dahulu.",
+      "Salah. Tahap 7 dan 8 dilakukan setelah penyimpanan di brankas, sedangkan pelanggaran langsung terjadi pada Tahap 3, 4, dan 5.",
+      "Salah. Pelanggaran utama dalam skenario adalah melewati penghitungan bersama (3), pencatatan (4), dan tanda tangan dokumen (5).",
+      "Benar. Menyimpan langsung ke brankas (Tahap 6) melompati Tahap 3 (hitung di hadapan penyerah), Tahap 4 (pencatatan sistem/buku kas), dan Tahap 5 (konfirmasi & tanda tangan)."
+    ],
+    "answer_index": 3,
+    "explanation": "Sebelum uang disimpan di brankas (Tahap 6), petugas wajib memeriksa jumlah di hadapan penyerah (3), mencatat di sistem (4), dan menandatangani dokumen (5).",
+    "reference": "Bab 5.2 — Delapan Tahapan Penerimaan Saldo Fisik Uang Tunai"
+  },
+  {
+    "id": 102,
+    "topic": "Penyiapan Warkat Transaksi (KUK 1.3)",
+    "difficulty": "Mudah",
+    "question": "Sebagai bukti tertulis resmi, warkat transaksi keuangan tunai dan non-tunai mendukung tiga proses utama organisasi, yaitu...",
+    "options": [
+      "Perancangan aplikasi, enkripsi server, dan jaringan",
+      "Administrasi keuangan, audit, dan pelaporan",
+      "Pemasaran produk, rekrutmen pegawai, dan promosi",
+      "Pengawalan brankas, pemilihan pecahan, dan antrean"
+    ],
+    "option_explanations": [
+      "Salah. Perancangan aplikasi, enkripsi server, dan jaringan merupakan ranah TI, bukan fungsi utama warkat transaksi.",
+      "Benar. Bab 6.1 menegaskan warkat berfungsi sebagai bukti tertulis resmi dalam proses administrasi keuangan, audit, dan pelaporan.",
+      "Salah. Pemasaran produk, rekrutmen, dan promosi bukan tiga proses keuangan yang didukung oleh warkat transaksi.",
+      "Salah. Pengawalan brankas, pemilihan pecahan, dan antrean merupakan aktivitas operasional fisik, bukan tujuan dokumentasi warkat."
+    ],
+    "answer_index": 1,
+    "explanation": "Warkat transaksi menjadi bukti tertulis resmi yang menopang administrasi keuangan, audit, dan pelaporan.",
+    "reference": "Bab 6.1 — Pengertian Umum Warkat Transaksi"
+  },
+  {
+    "id": 103,
+    "topic": "Penyiapan Warkat Transaksi (KUK 1.3)",
+    "difficulty": "Sedang",
+    "question": "Sebuah unit kerja mengeluarkan uang tunai dari kas untuk membayar gaji pegawai dan membeli perlengkapan operasional perusahaan. Jenis warkat tunai yang tepat disiapkan adalah...",
+    "options": [
+      "Bukti Pembayaran Tagihan",
+      "Bukti Kas Keluar (BKK)",
+      "Slip Transfer Antarbank",
+      "Bukti Kas Masuk (BKM)"
+    ],
+    "option_explanations": [
+      "Salah. Bukti Pembayaran Tagihan adalah warkat non-tunai dari transaksi melalui internet banking, mobile banking, atau ATM.",
+      "Benar. Tabel Bab 6.2 mencontohkan Bukti Kas Keluar (BKK) digunakan untuk mencatat pengeluaran uang tunai dari kas seperti pembayaran gaji dan pembelian barang.",
+      "Salah. Slip Transfer Bank adalah warkat transaksi non-tunai untuk pemindahan dana antarrekening, bukan pengeluaran kas tunai.",
+      "Salah. Bukti Kas Masuk (BKM) digunakan untuk mencatat penerimaan uang tunai ke dalam kas seperti setoran pelanggan."
+    ],
+    "answer_index": 1,
+    "explanation": "Bukti Kas Keluar (BKK) digunakan untuk mencatat pengeluaran uang tunai dari kas, antara lain pembayaran gaji dan pembelian barang.",
+    "reference": "Bab 6.2 — Warkat Transaksi Keuangan Tunai: Fungsi, Jenis, dan Langkah Penyiapan"
+  },
+  {
+    "id": 104,
+    "topic": "Penyiapan Warkat Transaksi (KUK 1.3)",
+    "difficulty": "Sedang",
+    "question": "Pada tahap ke-1 penyiapan warkat transaksi tunai (Pencatatan Awal), empat informasi wajib yang diisikan pada formulir BKM atau BKK adalah...",
+    "options": [
+      "Nomor rekening tujuan, alamat e-mail, PIN, dan status jaringan",
+      "Kode OTP, nomor kartu debit, nama bank, dan limit harian",
+      "Nama auditor, nomor brankas, jenis antivirus, dan lokasi cabang",
+      "Tanggal, jumlah uang, pihak terkait, dan keterangan transaksi"
+    ],
+    "option_explanations": [
+      "Salah. Nomor rekening tujuan, PIN, dan status jaringan merupakan bagian transaksi non-tunai, bukan formulir BKM/BKK.",
+      "Salah. Kode OTP, nomor kartu debit, dan limit harian merupakan elemen pada transaksi non-tunai elektronik.",
+      "Salah. Nama auditor, nomor brankas, dan jenis antivirus tidak termasuk empat data wajib pencatatan awal warkat tunai.",
+      "Benar. Tabel Bab 6.2 tahap ke-1 menyatakan pencatatan awal warkat tunai mengisi tanggal, jumlah uang, pihak terkait, dan keterangan transaksi."
+    ],
+    "answer_index": 3,
+    "explanation": "Pencatatan awal warkat tunai (BKM/BKK) wajib memuat tanggal, jumlah uang, pihak terkait, dan keterangan transaksi.",
+    "reference": "Bab 6.2 — Warkat Transaksi Keuangan Tunai: Fungsi, Jenis, dan Langkah Penyiapan"
+  },
+  {
+    "id": 105,
+    "topic": "Penyiapan Warkat Transaksi (KUK 1.3)",
+    "difficulty": "Mudah",
+    "question": "Dua kegiatan yang dilaksanakan pada tahap ke-4 penyiapan warkat transaksi tunai (Distribusi Warkat) adalah...",
+    "options": [
+      "Mencatat keterangan transaksi awal dan memeriksa ketersediaan uang logam",
+      "Menghitung uang fisik di loket dan meminta tanda tangan pejabat berwenang",
+      "Memasukkan kode OTP elektronik dan memblokir kartu yang sudah kedaluwarsa",
+      "Menyimpan salinan untuk arsip/audit dan menyerahkan salinan ke pihak terkait"
+    ],
+    "option_explanations": [
+      "Salah. Pencatatan keterangan transaksi awal merupakan bagian dari tahap ke-1, bukan tahap ke-4 distribusi warkat.",
+      "Salah. Verifikasi jumlah fisik (tahap 2) dan otorisasi tanda tangan pejabat (tahap 3) dilakukan sebelum distribusi warkat.",
+      "Salah. Kode OTP elektronik adalah otorisasi warkat non-tunai, sedangkan blokir kartu ada pada pengaturan aplikasi.",
+      "Benar. Tabel Bab 6.2 tahap ke-4 (Distribusi Warkat) memerintahkan penyimpanan salinan untuk arsip & audit serta penyerahan salinan kepada pihak terkait."
+    ],
+    "answer_index": 3,
+    "explanation": "Distribusi warkat tunai mencakup penyimpanan salinan sebagai arsip/audit dan penyerahan salinan kepada pihak terkait.",
+    "reference": "Bab 6.2 — Warkat Transaksi Keuangan Tunai: Fungsi, Jenis, dan Langkah Penyiapan"
+  },
+  {
+    "id": 106,
+    "topic": "Penyiapan Warkat Transaksi (KUK 1.3)",
+    "difficulty": "Mudah",
+    "question": "Dalam daftar lima jenis warkat transaksi non-tunai, melalui tiga kanal manakah 'Bukti Pembayaran Tagihan' dihasilkan?",
+    "options": [
+      "Internet banking, mobile banking, atau ATM",
+      "Bukti kas masuk, nota tunai, atau kuitansi",
+      "Kartu antrean, surat jabatan, atau telepon",
+      "Loket brankas, buku kas manual, atau kurir"
+    ],
+    "option_explanations": [
+      "Benar. Tabel Bab 6.3 menjelaskan Bukti Pembayaran Tagihan adalah bukti transaksi pembayaran tagihan melalui internet banking, mobile banking, atau ATM.",
+      "Salah. Bukti kas masuk dan nota tunai merupakan jenis warkat transaksi tunai, bukan kanal pembayaran tagihan non-tunai.",
+      "Salah. Kartu antrean, surat jabatan, dan telepon bukan tiga kanal transaksi penerbit Bukti Pembayaran Tagihan.",
+      "Salah. Brankas, buku kas manual, dan kurir tidak menghasilkan bukti pembayaran tagihan elektronik non-tunai."
+    ],
+    "answer_index": 0,
+    "explanation": "Bukti Pembayaran Tagihan merupakan bukti transaksi non-tunai yang dilakukan melalui internet banking, mobile banking, atau ATM.",
+    "reference": "Bab 6.3 — Warkat Transaksi Keuangan Non-Tunai: Jenis dan Langkah Penyiapan"
+  },
+  {
+    "id": 107,
+    "topic": "Penyiapan Warkat Transaksi (KUK 1.3)",
+    "difficulty": "Sedang",
+    "question": "Jenis warkat non-tunai yang berbentuk dokumen perintah pembayaran antarrekening melalui sistem perbankan tanpa uang tunai fisik dan umumnya dipakai untuk transaksi bernilai besar adalah...",
+    "options": [
+      "Tanda Terima Tunai",
+      "Giro (Bilyet Giro)",
+      "Bukti Kas Keluar (BKK)",
+      "Nota Tunai Sederhana"
+    ],
+    "option_explanations": [
+      "Salah. Tanda Terima merupakan warkat transaksi tunai untuk konfirmasi penerimaan uang fisik oleh pihak tertentu.",
+      "Benar. Tabel Bab 6.3 mendefinisikan Giro (Bilyet Giro) sebagai dokumen perintah pembayaran antarrekening tanpa uang fisik, umumnya untuk transaksi bernilai besar.",
+      "Salah. Bukti Kas Keluar (BKK) merupakan warkat pencatatan pengeluaran uang tunai fisik dari kas.",
+      "Salah. Nota Tunai merupakan warkat transaksi tunai sederhana untuk pembayaran langsung bernilai kecil seperti pembelian ATK."
+    ],
+    "answer_index": 1,
+    "explanation": "Giro (Bilyet Giro) adalah warkat perintah pembayaran antarrekening melalui sistem perbankan tanpa uang fisik, lazim untuk nominal besar.",
+    "reference": "Bab 6.3 — Warkat Transaksi Keuangan Non-Tunai: Jenis dan Langkah Penyiapan"
+  },
+  {
+    "id": 108,
+    "topic": "Penyiapan Warkat Transaksi (KUK 1.3)",
+    "difficulty": "Sulit",
+    "question": "Saat memproses slip transfer bank pada penyiapan warkat non-tunai, seorang petugas telah mengisi nomor rekening pengirim, rekening penerima, nominal, tanggal, dan keterangan. Dua tahapan berikutnya sebelum penyimpanan dokumen elektronik adalah...",
+    "options": [
+      "Verifikasi informasi lalu otorisasi elektronik (PIN, OTP, tanda tangan digital)",
+      "Otorisasi tanda tangan basah lalu pengiriman uang kembalian ke nasabah",
+      "Distribusi salinan kertas lalu penghitungan ulang pecahan uang di brankas",
+      "Pengecekan antivirus lalu pengajuan permohonan antrean teller cabang"
+    ],
+    "option_explanations": [
+      "Benar. Sesuai tabel Bab 6.3 B, setelah Pencatatan Awal (tahap 1), dilakukan Verifikasi Informasi (tahap 2) lalu Otorisasi Elektronik (tahap 3) sebelum Penyimpanan Dokumen Elektronik (tahap 4).",
+      "Salah. Warkat non-tunai menggunakan otorisasi elektronik (PIN/OTP/tanda tangan digital) dan tidak ada uang kembalian fisik.",
+      "Salah. Distribusi salinan kertas dan penghitungan pecahan uang merupakan langkah untuk warkat transaksi tunai, bukan non-tunai.",
+      "Salah. Pengecekan antivirus adalah keamanan perangkat dan antrean teller ada di fitur aplikasi, bukan tahapan warkat non-tunai."
+    ],
+    "answer_index": 0,
+    "explanation": "Empat tahap penyiapan warkat non-tunai adalah Pencatatan Awal, Verifikasi Informasi, Otorisasi Elektronik, dan Penyimpanan Dokumen Elektronik.",
+    "reference": "Bab 6.3 — Warkat Transaksi Keuangan Non-Tunai: Jenis dan Langkah Penyiapan"
+  },
+  {
+    "id": 109,
+    "topic": "Penyiapan Warkat Transaksi (KUK 1.3)",
+    "difficulty": "Sedang",
+    "question": "Mengapa tahap ke-2 penyiapan warkat non-tunai (Verifikasi Informasi) wajib memeriksa keakuratan nomor rekening, nama pihak, dan jumlah dana sebelum otorisasi dilakukan?",
+    "options": [
+      "Guna menentukan pecahan uang kertas yang akan diserahkan kasir",
+      "Guna mencegah terjadinya kesalahan atau kegagalan transaksi",
+      "Guna menggantikan kewajiban penyimpanan arsip untuk pelaporan",
+      "Guna meniadakan penggunaan kode PIN atau OTP pada aplikasi"
+    ],
+    "option_explanations": [
+      "Salah. Penentuan pecahan uang kertas hanya berlaku bagi penarikan uang tunai fisik, bukan verifikasi warkat non-tunai.",
+      "Benar. Tabel Bab 6.3 B menjelaskan Verifikasi Informasi memastikan seluruh data akurat (nomor rekening, nama pihak, jumlah dana) guna mencegah kesalahan atau kegagalan transaksi.",
+      "Salah. Penyimpanan dokumen elektronik (digital atau cetak) tetap wajib dilakukan pada tahap ke-4 untuk audit dan pelaporan.",
+      "Salah. Otorisasi elektronik melalui PIN, OTP, atau tanda tangan digital tetap wajib dilakukan pada tahap ke-3."
+    ],
+    "answer_index": 1,
+    "explanation": "Verifikasi informasi (nomor rekening, nama pihak, jumlah dana) pada warkat non-tunai mencegah kesalahan maupun kegagalan transaksi.",
+    "reference": "Bab 6.3 — Warkat Transaksi Keuangan Non-Tunai: Jenis dan Langkah Penyiapan"
+  },
+  {
+    "id": 110,
+    "topic": "Prosedur Menyiapkan Transaksi",
+    "difficulty": "Sedang",
+    "question": "Dalam terminologi keamanan transaksi non-tunai pada modul ini, perbedaan tepat antara 'Enkripsi Data' dan 'Malware' adalah...",
+    "options": [
+      "Enkripsi adalah proses kliring antarbank; malware adalah sistem dompet digital ponsel",
+      "Enkripsi adalah mesin pembaca kartu EDC; malware adalah kode sandi sekali pakai OTP",
+      "Enkripsi mengacak data ke sandi rahasia; malware adalah perangkat lunak berbahaya pencuri data",
+      "Enkripsi menghapus bukti transaksi digital; malware melakukan rekonsiliasi saldo harian"
+    ],
+    "option_explanations": [
+      "Salah. Kliring adalah pertukaran data/warkat antarbank dan dompet digital adalah e-wallet, bukan enkripsi atau malware.",
+      "Salah. Mesin pembaca kartu adalah EDC (Electronic Data Capture), sedangkan kode sandi sekali pakai adalah OTP.",
+      "Benar. Glosarium mendefinisikan Enkripsi Data sebagai pengacakan data ke sandi rahasia agar aman, sedangkan Malware adalah perangkat lunak berbahaya (virus/trojan/spyware) pencuri data.",
+      "Salah. Enkripsi melindungi kerahasiaan data (bukan menghapusnya), sedangkan rekonsiliasi adalah pencocokan saldo sistem dan fisik."
+    ],
+    "answer_index": 2,
+    "explanation": "Enkripsi Data mengamankan data dengan mengacaknya ke sandi rahasia, sementara Malware adalah perangkat lunak berbahaya yang mencuri data transaksi atau kredensial.",
+    "reference": "Bab 8 — Glosarium Istilah Teknis"
+  }
+]

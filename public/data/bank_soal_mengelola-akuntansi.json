@@ -1,0 +1,2312 @@
+[
+  {
+    "id": 1,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Kode unit kompetensi SKKNI untuk modul Mengelola Akuntansi dalam pelatihan General Banking adalah ....",
+    "options": [
+      "K.64GEB00.014.1",
+      "K.64GEB00.016.1",
+      "K.64GEB00.015.1",
+      "K.64GEB00.017.1"
+    ],
+    "option_explanations": [
+      "Salah. Kode K.64GEB00.014.1 bukan kode resmi untuk unit kompetensi Mengelola Akuntansi.",
+      "Benar. Kode unit kompetensi SKKNI untuk modul Mengelola Akuntansi adalah K.64GEB00.016.1.",
+      "Salah. Kode K.64GEB00.015.1 tidak merujuk pada unit kompetensi Mengelola Akuntansi.",
+      "Salah. Kode K.64GEB00.017.1 bukan kode unit kompetensi untuk modul Mengelola Akuntansi."
+    ],
+    "answer_index": 1,
+    "explanation": "Unit kompetensi Mengelola Akuntansi memiliki kode resmi K.64GEB00.016.1 yang terdiri atas 4 elemen kompetensi dan 10 Kriteria Unjuk Kerja (KUK).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 2,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Unit kompetensi Mengelola Akuntansi terdiri atas berapa elemen kompetensi dan Kriteria Unjuk Kerja (KUK)?",
+    "options": [
+      "4 elemen kompetensi dan 8 KUK",
+      "5 elemen kompetensi dan 10 KUK",
+      "3 elemen kompetensi dan 12 KUK",
+      "4 elemen kompetensi dan 10 KUK"
+    ],
+    "option_explanations": [
+      "Salah. Total Kriteria Unjuk Kerja pada unit kompetensi ini berjumlah 10 KUK, bukan 8 KUK.",
+      "Salah. Unit kompetensi ini hanya memiliki 4 elemen kompetensi, bukan 5 elemen kompetensi.",
+      "Salah. Jumlah elemen kompetensi adalah 4 dan jumlah KUK adalah 10, bukan 3 elemen dan 12 KUK.",
+      "Benar. Unit kompetensi Mengelola Akuntansi mencakup 4 elemen kompetensi dengan total 10 Kriteria Unjuk Kerja (KUK)."
+    ],
+    "answer_index": 3,
+    "explanation": "Keempat elemen kompetensi Mengelola Akuntansi (pembukuan, administrasi dokumen, penyusunan laporan, dan distribusi laporan) dijabarkan ke dalam 10 KUK.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 3,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Sedang",
+    "question": "Aktivitas meneliti keabsahan dan kebenaran pengisian warkat serta memvalidasinya termasuk dalam elemen kompetensi ....",
+    "options": [
+      "Mengadministrasikan dokumen transaksi keuangan",
+      "Mendistribusikan laporan hasil pembukuan",
+      "Melaksanakan pembukuan sesuai prosedur",
+      "Menyusun laporan hasil pembukuan berkala"
+    ],
+    "option_explanations": [
+      "Salah. Elemen mengadministrasikan dokumen berfokus pada pengarsipan, retensi, dan pencatatan keluar-masuk dokumen.",
+      "Salah. Elemen mendistribusikan laporan berfokus pada identifikasi penerima dan penyampaian laporan.",
+      "Benar. Meneliti keabsahan warkat (KUK 1.1) dan memvalidasi warkat (KUK 1.2) termasuk elemen Melaksanakan pembukuan.",
+      "Salah. Elemen menyusun laporan berfokus pada penyusunan dan penelitian laporan hasil pembukuan."
+    ],
+    "answer_index": 2,
+    "explanation": "Elemen kompetensi pertama, Melaksanakan pembukuan, meliputi penelitian keabsahan warkat (1.1), validasi warkat (1.2), dan pemeriksaan kesesuaian pencatatan (1.3).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 4,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Sedang",
+    "question": "Manakah di bawah ini yang merupakan Kriteria Unjuk Kerja (KUK) pada elemen Mengadministrasikan dokumen transaksi keuangan?",
+    "options": [
+      "Meneliti kewajaran laporan hasil pembukuan sesuai prosedur",
+      "Memeriksa kesesuaian warkat dengan aplikasi akuntansi",
+      "Melakukan retensi dan administrasi keluar-masuk dokumen",
+      "Mengidentifikasi pihak berkepentingan penerima laporan"
+    ],
+    "option_explanations": [
+      "Salah. Meneliti laporan hasil pembukuan merupakan KUK 3.2 pada elemen Menyusun laporan hasil pembukuan.",
+      "Salah. Memeriksa kesesuaian warkat dengan aplikasi sistem akuntansi merupakan KUK 1.3 pada elemen Melaksanakan pembukuan.",
+      "Benar. Retensi dokumen (KUK 2.2) dan administrasi keluar-masuk dokumen (KUK 2.3) termasuk elemen administrasi dokumen.",
+      "Salah. Mengidentifikasi pihak penerima laporan merupakan KUK 4.1 pada elemen Mendistribusikan laporan hasil pembukuan."
+    ],
+    "answer_index": 2,
+    "explanation": "Elemen kedua mencakup administrasi seluruh dokumen transaksi (2.1), retensi dokumen (2.2), serta administrasi keluar dan masuk dokumen (2.3).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 5,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan elemen kompetensi Mendistribusikan laporan hasil pembukuan, dua langkah KUK yang wajib dijalankan secara berurutan adalah ....",
+    "options": [
+      "Mengarsipkan dokumen transaksi lalu menjalankan retensi arsip",
+      "Menyusun laporan keuangan lalu meneliti kebenaran angkanya",
+      "Mengidentifikasi pihak berkepentingan lalu menyampaikan laporan",
+      "Memvalidasi keabsahan warkat lalu memeriksa pencatatan sistem"
+    ],
+    "option_explanations": [
+      "Salah. Pengarsipan dan retensi dokumen merupakan KUK 2.1 dan 2.2 pada elemen Mengadministrasikan dokumen transaksi.",
+      "Salah. Menyusun dan meneliti laporan adalah KUK 3.1 dan 3.2 pada elemen Menyusun laporan hasil pembukuan.",
+      "Benar. KUK 4.1 adalah mengidentifikasi pihak berkepentingan dan KUK 4.2 adalah menyampaikan laporan sesuai hasil identifikasi.",
+      "Salah. Validasi warkat dan pemeriksaan pencatatan merupakan KUK 1.2 dan 1.3 pada elemen Melaksanakan pembukuan."
+    ],
+    "answer_index": 2,
+    "explanation": "Distribusi laporan hasil pembukuan mensyaratkan pemetaan pihak-pihak yang berkepentingan terlebih dahulu sebelum laporan disampaikan.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 6,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Berikut ini yang BUKAN termasuk empat Tujuan Pembelajaran Khusus pada modul Mengelola Akuntansi adalah ....",
+    "options": [
+      "Melaksanakan pembukuan transaksi keuangan bank",
+      "Melakukan audit eksternal laporan keuangan bank",
+      "Mendistribusikan laporan hasil pembukuan bank",
+      "Mengadministrasikan dokumen transaksi keuangan"
+    ],
+    "option_explanations": [
+      "Salah. Melaksanakan pembukuan merupakan Tujuan Pembelajaran Khusus yang pertama dalam modul ini.",
+      "Benar. Audit eksternal bukan bagian dari empat Tujuan Pembelajaran Khusus modul Mengelola Akuntansi.",
+      "Salah. Mendistribusikan laporan hasil pembukuan merupakan Tujuan Pembelajaran Khusus yang keempat.",
+      "Salah. Mengadministrasikan dokumen transaksi keuangan merupakan Tujuan Pembelajaran Khusus yang kedua."
+    ],
+    "answer_index": 1,
+    "explanation": "Empat Tujuan Pembelajaran Khusus modul ini meliputi melaksanakan pembukuan, mengadministrasikan dokumen, menyusun laporan, dan mendistribusikan laporan.",
+    "reference": "Bab 1.2 — Tujuan Pembelajaran (Umum dan Khusus)"
+  },
+  {
+    "id": 7,
+    "topic": "Bab 2: Alur End-to-End & Prinsip Pembukuan",
+    "difficulty": "Mudah",
+    "question": "Urutan yang tepat pada alur end-to-end pencatatan transaksi perbankan hingga pemanfaatan informasi adalah ....",
+    "options": [
+      "Transaksi Finansial → Sistem Akuntansi → Laporan Keuangan → General Ledger → Pemangku Kepentingan",
+      "Transaksi Finansial → Sistem Akuntansi → General Ledger → Laporan Keuangan → Pemangku Kepentingan",
+      "Transaksi Finansial → General Ledger → Sistem Akuntansi → Laporan Keuangan → Pemangku Kepentingan",
+      "Sistem Akuntansi → Transaksi Finansial → General Ledger → Pemangku Kepentingan → Laporan Keuangan"
+    ],
+    "option_explanations": [
+      "Salah. General Ledger merupakan tahap agregasi sebelum Laporan Keuangan dihasilkan, bukan sesudahnya.",
+      "Benar. Alur end-to-end berjalan dari Transaksi Finansial, Sistem Akuntansi, General Ledger, Laporan Keuangan, hingga Pemangku Kepentingan.",
+      "Salah. Transaksi diproses melalui Sistem Akuntansi terlebih dahulu sebelum dipetakan ke nomor General Ledger.",
+      "Salah. Alur dimulai dari terjadinya Transaksi Finansial dan diakhiri oleh penggunaan Laporan Keuangan oleh pemangku kepentingan."
+    ],
+    "answer_index": 1,
+    "explanation": "Setiap transaksi finansial diproses dalam sistem akuntansi, dipetakan ke General Ledger (GL), diagregasi menjadi Laporan Keuangan, lalu dimanfaatkan pemangku kepentingan.",
+    "reference": "Bab 2.1 — Proses End-to-End Pencatatan Transaksi ke Laporan Keuangan"
+  },
+  {
+    "id": 8,
+    "topic": "Bab 2: Alur End-to-End & Prinsip Pembukuan",
+    "difficulty": "Mudah",
+    "question": "Dalam struktur nomor General Ledger (GL) pada alur pencatatan transaksi bank, kode akun berkepala angka 1 (1xxxxxxx) mewakili kelompok ....",
+    "options": [
+      "Kelompok Liabilitas atau Kewajiban",
+      "Kelompok Pendapatan atau Revenue",
+      "Kelompok Aset atau Aktiva bank",
+      "Kelompok Ekuitas atau Modal bank"
+    ],
+    "option_explanations": [
+      "Salah. Kelompok Liabilitas atau Kewajiban menggunakan kode GL dengan awalan angka 2 (2xxxxxxx).",
+      "Salah. Kelompok Pendapatan atau Revenue menggunakan kode GL dengan awalan angka 4 (4xxxxxxx).",
+      "Benar. Nomor GL dengan awalan 1 (1xxxxxxx) digunakan untuk menampung kelompok akun Aset atau Aktiva.",
+      "Salah. Kelompok Ekuitas atau Modal menggunakan kode GL dengan awalan angka 3 (3xxxxxxx)."
+    ],
+    "answer_index": 2,
+    "explanation": "Pengelompokan nomor GL bank secara berurutan adalah 1xxxxxxx (Aset), 2xxxxxxx (Liabilitas), 3xxxxxxx (Ekuitas), 4xxxxxxx (Pendapatan), dan 5xxxxxxx (Beban).",
+    "reference": "Bab 2.1 — Proses End-to-End Pencatatan Transaksi ke Laporan Keuangan"
+  },
+  {
+    "id": 9,
+    "topic": "Bab 2: Alur End-to-End & Prinsip Pembukuan",
+    "difficulty": "Mudah",
+    "question": "Dalam pemetaan General Ledger (GL) perbankan, kelompok akun yang menggunakan nomor berkepala 4 (4xxxxxxx) dan 5 (5xxxxxxx) secara berturut-turut adalah ....",
+    "options": [
+      "Ekuitas (Modal) dan Pendapatan (Revenue)",
+      "Beban (Expense) dan Pendapatan (Revenue)",
+      "Liabilitas (Kewajiban) dan Ekuitas (Modal)",
+      "Pendapatan (Revenue) dan Beban (Expense)"
+    ],
+    "option_explanations": [
+      "Salah. Ekuitas berkepala 3 (3xxxxxxx), sedangkan kode 5xxxxxxx adalah Beban, bukan Pendapatan.",
+      "Salah. Urutannya terbalik karena 4xxxxxxx adalah Pendapatan dan 5xxxxxxx adalah Beban.",
+      "Salah. Liabilitas dan Ekuitas masing-masing menggunakan kode GL berkepala 2 (2xxxxxxx) dan 3 (3xxxxxxx).",
+      "Benar. Kode GL 4xxxxxxx merepresentasikan kelompok Pendapatan (Revenue) dan 5xxxxxxx merepresentasikan kelompok Beban (Expense)."
+    ],
+    "answer_index": 3,
+    "explanation": "Dalam struktur GL perbankan, kepala 4 menampung pos Pendapatan dan kepala 5 menampung pos Beban yang tercermin pada Laporan Laba Rugi.",
+    "reference": "Bab 2.1 — Proses End-to-End Pencatatan Transaksi ke Laporan Keuangan"
+  },
+  {
+    "id": 10,
+    "topic": "Bab 2: Alur End-to-End & Prinsip Pembukuan",
+    "difficulty": "Sedang",
+    "question": "Jika suatu transaksi menghasilkan jurnal pada nomor GL 2xxxxxxx dan 3xxxxxxx, kedua kelompok akun tersebut masing-masing tergolong ....",
+    "options": [
+      "Aset (Aktiva) dan Liabilitas (Kewajiban)",
+      "Liabilitas (Kewajiban) dan Ekuitas (Modal)",
+      "Liabilitas (Kewajiban) dan Beban (Expense)",
+      "Ekuitas (Modal) dan Pendapatan (Revenue)"
+    ],
+    "option_explanations": [
+      "Salah. Aset menggunakan kepala 1 (1xxxxxxx), sedangkan 2xxxxxxx adalah Liabilitas dan 3xxxxxxx adalah Ekuitas.",
+      "Benar. Nomor GL 2xxxxxxx mewakili kelompok Liabilitas (Kewajiban) dan nomor GL 3xxxxxxx mewakili kelompok Ekuitas (Modal).",
+      "Salah. Beban menggunakan kode GL berkepala 5 (5xxxxxxx), bukan berkepala 3 (3xxxxxxx).",
+      "Salah. Ekuitas menggunakan kepala 3 (3xxxxxxx) dan Pendapatan menggunakan kepala 4 (4xxxxxxx)."
+    ],
+    "answer_index": 1,
+    "explanation": "Kepala nomor GL 2xxxxxxx adalah Liabilitas dan 3xxxxxxx adalah Ekuitas, yang bersama Aset (1xxxxxxx) membentuk pos Neraca.",
+    "reference": "Bab 2.1 — Proses End-to-End Pencatatan Transaksi ke Laporan Keuangan"
+  },
+  {
+    "id": 11,
+    "topic": "Bab 2: Alur End-to-End & Prinsip Pembukuan",
+    "difficulty": "Sedang",
+    "question": "Pada tahap akhir alur end-to-end pencatatan transaksi, pasangan pemangku kepentingan dan tujuan penggunaan Laporan Keuangan yang tepat adalah ....",
+    "options": [
+      "Regulator untuk kepatuhan, Investor untuk strategi bisnis, Manajemen untuk analisis investasi",
+      "Regulator untuk analisis investasi, Investor untuk strategi bisnis, Manajemen untuk kepatuhan",
+      "Regulator untuk strategi bisnis, Investor untuk kepatuhan, Manajemen untuk analisis investasi",
+      "Regulator untuk kepatuhan, Investor untuk analisis investasi, Manajemen untuk strategi bisnis"
+    ],
+    "option_explanations": [
+      "Salah. Peran Investor dan Manajemen tertukar antara analisis investasi dan penentuan strategi bisnis.",
+      "Salah. Investor memanfaatkan laporan untuk analisis investasi, bukan menyusun strategi bisnis operasional bank.",
+      "Salah. Regulator tidak menggunakan laporan untuk menyusun strategi bisnis bank, melainkan untuk pengawasan kepatuhan.",
+      "Benar. Regulator memanfaatkan laporan untuk kepatuhan (compliance), Investor untuk menganalisis investasi, dan Manajemen untuk menentukan strategi bisnis."
+    ],
+    "answer_index": 3,
+    "explanation": "Tiga pemangku kepentingan utama memanfaatkan Laporan Keuangan sesuai fungsinya: Regulator (compliance), Investor (analisis investasi), dan Manajemen (strategi bisnis).",
+    "reference": "Bab 2.1 — Proses End-to-End Pencatatan Transaksi ke Laporan Keuangan"
+  },
+  {
+    "id": 12,
+    "topic": "Bab 2: Alur End-to-End & Prinsip Pembukuan",
+    "difficulty": "Sedang",
+    "question": "Prinsip utama dalam proses end-to-end pencatatan transaksi ke laporan keuangan bank adalah bahwa setiap transaksi operasional akan ....",
+    "options": [
+      "Dipetakan (di-mapping) ke nomor General Ledger yang telah ditentukan",
+      "Langsung dicetak menjadi laporan publikasi tanpa melalui buku besar",
+      "Dicatat secara manual pada buku kas cabang di akhir periode tahunan",
+      "Dikumpulkan dalam satu akun tunggal agar mudah diaudit oleh investor"
+    ],
+    "option_explanations": [
+      "Benar. Setiap transaksi pada sistem operasional bank di-mapping ke nomor GL yang ditentukan dan agregasinya tercermin pada Laporan Keuangan.",
+      "Salah. Transaksi harus melalui proses pemetaan dan agregasi di General Ledger sebelum tersaji dalam laporan keuangan.",
+      "Salah. Pembukuan bank dilakukan tepat waktu menggunakan sistem akuntansi komputerisasi, bukan manual di akhir tahun.",
+      "Salah. Transaksi harus diklasifikasikan secara rinci ke dalam lima pos utama (1xxxxxxx hingga 5xxxxxxx), bukan satu akun tunggal."
+    ],
+    "answer_index": 0,
+    "explanation": "Pemetaan (mapping) transaksi dari sistem operasional ke nomor GL tertentu menjamin hasil agregasi tercermin akurat dalam Laporan Keuangan.",
+    "reference": "Bab 2.1 — Proses End-to-End Pencatatan Transaksi ke Laporan Keuangan"
+  },
+  {
+    "id": 13,
+    "topic": "Bab 2: Alur End-to-End & Prinsip Pembukuan",
+    "difficulty": "Sedang",
+    "question": "Tiga hal krusial yang wajib diperhatikan petugas bank dalam tahap pembukuan transaksi keuangan meliputi ....",
+    "options": [
+      "Kelengkapan dan ketepatan waktu, ketepatan klasifikasi akun, serta pemanfaatan sistem komputerisasi",
+      "Penyimpanan fisik warkat di gudang, pemusnahan berkala, serta distribusi laporan ke media massa",
+      "Penyusunan strategi korporasi, paparan publik investor, serta penilaian kinerja saham perseroan",
+      "Penetapan suku bunga kredit, perhitungan rasio likuiditas, serta negosiasi harga dengan vendor"
+    ],
+    "option_explanations": [
+      "Benar. Tiga prinsip pembukuan adalah mencatat rinci & tepat waktu, mengklasifikasi ke 5 pos utama, dan memanfaatkan sistem komputerisasi.",
+      "Salah. Penyimpanan dan pemusnahan warkat masuk tahap administrasi dokumen, sedangkan distribusi masuk tahap pelaporan.",
+      "Salah. Strategi korporasi dan paparan publik merupakan pemanfaatan laporan keuangan, bukan prinsip tahap pembukuan.",
+      "Salah. Penetapan bunga dan negosiasi vendor merupakan aktivitas bisnis/pengadaan, bukan tiga prinsip pencatatan pembukuan."
+    ],
+    "answer_index": 0,
+    "explanation": "Prinsip pembukuan transaksi menekankan kelengkapan & ketepatan waktu, ketepatan klasifikasi ke 5 unsur akun, serta pemanfaatan sistem akuntansi komputerisasi.",
+    "reference": "Bab 2.2 — Prinsip Pencatatan Transaksi Keuangan (Pembukuan)"
+  },
+  {
+    "id": 14,
+    "topic": "Bab 2: Alur End-to-End & Prinsip Pembukuan",
+    "difficulty": "Mudah",
+    "question": "Tujuan utama pemanfaatan sistem akuntansi komputerisasi pada tahap pembukuan transaksi keuangan bank adalah untuk menjamin ....",
+    "options": [
+      "Penghapusan kewajiban pemeriksaan keabsahan warkat transaksi nasabah",
+      "Kebebasan cabang menentukan format laporan keuangan secara terpisah",
+      "Ketepatan perhitungan, konsistensi pembukuan, dan efisiensi operasional",
+      "Pengurangan jumlah komponen laporan keuangan wajib bagi regulator"
+    ],
+    "option_explanations": [
+      "Salah. Pemeriksaan dan validasi keabsahan warkat tetap wajib dilakukan sesuai prosedur meskipun menggunakan sistem komputerisasi.",
+      "Salah. Sistem komputerisasi justru menyeragamkan pembukuan, bukan membebaskan cabang membuat format laporan terpisah.",
+      "Benar. Sistem akuntansi komputerisasi digunakan untuk menjamin ketepatan perhitungan, konsistensi pembukuan, dan efisiensi operasional.",
+      "Salah. Sistem komputerisasi tidak mengurangi komponen laporan keuangan yang diwajibkan standar akuntansi dan regulator."
+    ],
+    "answer_index": 2,
+    "explanation": "Penggunaan sistem akuntansi komputerisasi bertujuan memastikan perhitungan akurat, pembukuan konsisten, dan proses operasional efisien.",
+    "reference": "Bab 2.2 — Prinsip Pencatatan Transaksi Keuangan (Pembukuan)"
+  },
+  {
+    "id": 15,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Mudah",
+    "question": "Dalam lima unsur utama laporan keuangan, segala sesuatu yang memiliki nilai ekonomi dan dikuasai entitas disebut ....",
+    "options": [
+      "Liabilitas (Liability)",
+      "Aset (Asset)",
+      "Ekuitas (Equity)",
+      "Pendapatan (Revenue)"
+    ],
+    "option_explanations": [
+      "Salah. Liabilitas adalah kewajiban yang harus dibayarkan kepada pihak lain, seperti tabungan, giro, pajak, dan hutang.",
+      "Benar. Aset didefinisikan sebagai segala sesuatu yang memiliki nilai ekonomi dan dikuasai oleh entitas, seperti kas, piutang, gedung, dan KYD.",
+      "Salah. Ekuitas adalah hak pemilik atas aset entitas setelah dikurangi seluruh kewajiban.",
+      "Salah. Pendapatan adalah sejumlah uang yang diterima atau menjadi hak dari penjualan barang dan jasa."
+    ],
+    "answer_index": 1,
+    "explanation": "Aset merupakan unsur posisi keuangan berupa sumber daya bernilai ekonomi yang dikuasai bank, contohnya kas, piutang, gedung, dan Kredit Yang Diberikan (KYD).",
+    "reference": "Bab 3.1 — Lima Unsur Utama Laporan Keuangan"
+  },
+  {
+    "id": 16,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Mudah",
+    "question": "Dari perspektif akuntansi perbankan, rekening tabungan dan giro nasabah diklasifikasikan ke dalam unsur laporan keuangan berupa ....",
+    "options": [
+      "Pendapatan pada Laporan Laba Rugi",
+      "Ekuitas pada Laporan Posisi Keuangan",
+      "Liabilitas pada Laporan Neraca",
+      "Aset pada Laporan Posisi Keuangan"
+    ],
+    "option_explanations": [
+      "Salah. Simpanan nasabah bukan merupakan pendapatan dari penjualan barang atau jasa bank.",
+      "Salah. Ekuitas adalah hak pemilik/pemegang saham (modal disetor, saham), bukan simpanan nasabah.",
+      "Benar. Tabungan dan giro merupakan kewajiban yang harus dibayarkan bank kepada nasabah sehingga dicatat sebagai Liabilitas di Neraca.",
+      "Salah. Bagi nasabah simpanan adalah aset, tetapi bagi bank simpanan nasabah merupakan Liabilitas, bukan Aset."
+    ],
+    "answer_index": 2,
+    "explanation": "Tabungan, giro, pajak, dan hutang merupakan contoh unsur Liabilitas bank karena merupakan kewajiban yang harus dibayarkan kepada pihak lain.",
+    "reference": "Bab 3.1 — Lima Unsur Utama Laporan Keuangan"
+  },
+  {
+    "id": 17,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Mudah",
+    "question": "Kredit Yang Diberikan (KYD) oleh bank kepada nasabah debitur termasuk dalam unsur laporan keuangan kategori ....",
+    "options": [
+      "Liabilitas pada Laporan Posisi Keuangan",
+      "Beban pada Laporan Laba Rugi",
+      "Ekuitas pada Laporan Posisi Keuangan",
+      "Aset pada Laporan Posisi Keuangan"
+    ],
+    "option_explanations": [
+      "Salah. Liabilitas adalah kewajiban bank kepada pihak lain seperti tabungan dan giro, bukan kredit yang disalurkan.",
+      "Salah. Penyaluran kredit bukan biaya operasional (beban), melainkan penyediaan dana yang tercatat sebagai Aset.",
+      "Salah. Ekuitas mencakup modal disetor dan saham milik pemegang saham, bukan penyaluran kredit.",
+      "Benar. KYD memiliki nilai ekonomi sebagai hak tagih bank kepada debitur sehingga masuk kelompok Aset pada Laporan Posisi Keuangan."
+    ],
+    "answer_index": 3,
+    "explanation": "Dalam pembukuan bank, Kas, piutang, gedung, dan Kredit Yang Diberikan (KYD) merupakan contoh unsur Aset pada Laporan Posisi Keuangan.",
+    "reference": "Bab 3.1 — Lima Unsur Utama Laporan Keuangan"
+  },
+  {
+    "id": 18,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sedang",
+    "question": "Manakah kelompok contoh akun yang seluruhnya merupakan unsur Pendapatan dan Beban pada Laporan Laba Rugi bank?",
+    "options": [
+      "KYD, kas, piutang, gedung, serta saham yang diterbitkan bank",
+      "Pendapatan bunga, provkom, beban bunga, BUA, dan promosi",
+      "Pendapatan bunga, giro, tabungan, beban bunga, dan modal disetor",
+      "Provkom, pajak terutang, hutang usaha, BUA, dan gedung kantor"
+    ],
+    "option_explanations": [
+      "Salah. KYD, kas, piutang, dan gedung adalah Aset, sedangkan saham adalah Ekuitas di Neraca.",
+      "Benar. Pendapatan bunga dan provkom adalah unsur Pendapatan; beban bunga, BUA, dan promosi adalah unsur Beban di Laporan Laba Rugi.",
+      "Salah. Giro dan tabungan adalah Liabilitas, sedangkan modal disetor adalah Ekuitas yang masuk Laporan Posisi Keuangan.",
+      "Salah. Pajak terutang dan hutang adalah Liabilitas, sedangkan gedung adalah Aset yang masuk Laporan Posisi Keuangan."
+    ],
+    "answer_index": 1,
+    "explanation": "Unsur kinerja pada Laporan Laba Rugi terdiri atas Pendapatan (pendapatan bunga, provkom) dan Beban (beban bunga, BUA, promosi).",
+    "reference": "Bab 3.1 — Lima Unsur Utama Laporan Keuangan"
+  },
+  {
+    "id": 19,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Mudah",
+    "question": "Hak pemilik atas aset perusahaan setelah dikurangi seluruh kewajiban disebut ....",
+    "options": [
+      "Ekuitas (Equity)",
+      "Aset (Asset)",
+      "Liabilitas (Liability)",
+      "Beban (Expense)"
+    ],
+    "option_explanations": [
+      "Benar. Ekuitas didefinisikan sebagai hak pemilik atas aset setelah dikurangi seluruh kewajiban, misalnya modal disetor dan saham.",
+      "Salah. Aset adalah segala sesuatu yang memiliki nilai ekonomi yang dikuasai entitas, bukan sisa hak setelah dikurangi kewajiban.",
+      "Salah. Liabilitas adalah kewajiban yang harus dibayarkan kepada pihak lain.",
+      "Salah. Beban adalah biaya yang dikeluarkan untuk memperoleh barang dan jasa."
+    ],
+    "answer_index": 0,
+    "explanation": "Ekuitas (seperti modal disetor dan saham) mencerminkan hak residual pemilik atas aset bank setelah dikurangi seluruh liabilitas.",
+    "reference": "Bab 3.1 — Lima Unsur Utama Laporan Keuangan"
+  },
+  {
+    "id": 20,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Mudah",
+    "question": "Rumus Persamaan Dasar Akuntansi yang diperluas (Expanded Accounting Equation) secara tepat dituliskan sebagai ....",
+    "options": [
+      "Asset = Liability + Equity − (Revenue − Expense − Dividend)",
+      "Asset + Liability = Equity + (Revenue − Expense + Dividend)",
+      "Asset = Liability − Equity + (Revenue + Expense − Dividend)",
+      "Asset = Liability + Equity + (Revenue − Expense − Dividend)"
+    ],
+    "option_explanations": [
+      "Salah. Pendapatan bersih (Revenue − Expense − Dividend) menambah ekuitas di sisi kanan, bukan menguranginya.",
+      "Salah. Liability berada di sisi kanan persamaan bersama Equity, bukan dijumlahkan dengan Asset di sisi kiri.",
+      "Salah. Tanda pada Equity seharusnya ditambah dan Expense seharusnya mengurangi, bukan sebaliknya.",
+      "Benar. Persamaan dasar diperluas adalah Asset = Liability + Equity + (Revenue − Expense − Dividend)."
+    ],
+    "answer_index": 3,
+    "explanation": "Dari persamaan dasar Asset = Liability + Equity, perluasannya memasukkan pengaruh kinerja dan pembagian laba: Asset = Liability + Equity + (Revenue − Expense − Dividend).",
+    "reference": "Bab 3.2 — Persamaan Dasar Akuntansi dan Aturan Saldo Normal"
+  },
+  {
+    "id": 21,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan aturan Saldo Normal akuntansi, tiga kelompok akun yang bertambah apabila dicatat di sisi Debit adalah ....",
+    "options": [
+      "Liabilitas, Dividen, dan Beban (Expense)",
+      "Aset, Ekuitas, dan Pendapatan (Revenue)",
+      "Aset, Dividen, dan Beban",
+      "Liabilitas, Ekuitas, dan Pendapatan"
+    ],
+    "option_explanations": [
+      "Salah. Liabilitas bertambah di sisi Kredit, bukan di sisi Debit.",
+      "Salah. Ekuitas dan Pendapatan bertambah di sisi Kredit, hanya Aset yang bertambah di sisi Debit.",
+      "Benar. Kaidah saldo normal menetapkan bahwa Aset, Dividen, dan Beban (Expense) bersaldo normal Debit sehingga bertambah di sisi Debit.",
+      "Salah. Liabilitas, Ekuitas, dan Pendapatan bersaldo normal Kredit sehingga bertambah di sisi Kredit."
+    ],
+    "answer_index": 2,
+    "explanation": "Sesuai kaidah saldo normal dalam persamaan akuntansi diperluas, Aset, Dividen, dan Expense bertambah di sisi Debit serta berkurang di sisi Kredit.",
+    "reference": "Bab 3.2 — Persamaan Dasar Akuntansi dan Aturan Saldo Normal"
+  },
+  {
+    "id": 22,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sedang",
+    "question": "Kelompok akun yang memiliki saldo normal Kredit dan akan berkurang apabila dicatat di sisi Debit adalah ....",
+    "options": [
+      "Liabilitas, Ekuitas, dan Pendapatan",
+      "Aset, Beban, dan Dividen",
+      "Pendapatan, Beban, dan Ekuitas",
+      "Aset, Liabilitas, dan Ekuitas"
+    ],
+    "option_explanations": [
+      "Benar. Liabilitas, Ekuitas, dan Pendapatan bersaldo normal Kredit; bertambah di sisi Kredit dan berkurang di sisi Debit.",
+      "Salah. Aset, Beban, dan Dividen bersaldo normal Debit; ketiganya justru bertambah jika dicatat di sisi Debit.",
+      "Salah. Beban bersaldo normal Debit sehingga bertambah di sisi Debit, bukan berkurang.",
+      "Salah. Aset bersaldo normal Debit sehingga tidak termasuk kelompok bersaldo normal Kredit."
+    ],
+    "answer_index": 0,
+    "explanation": "Liabilitas (Liability), Ekuitas (Equity), dan Pendapatan (Revenue) memiliki saldo normal Kredit sehingga pencatatan di sisi Debit akan mengurangi saldonya.",
+    "reference": "Bab 3.2 — Persamaan Dasar Akuntansi dan Aturan Saldo Normal"
+  },
+  {
+    "id": 23,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sedang",
+    "question": "Apabila saldo rekening Kas Utama bank berkurang akibat pembayaran tunai, pencatatan akun Kas Utama dilakukan di sisi ....",
+    "options": [
+      "Kredit, karena Kas merupakan Aset bersaldo normal Debit",
+      "Kredit, karena Kas merupakan Liabilitas bersaldo normal Kredit",
+      "Debit, karena Kas merupakan Aset bersaldo normal Debit",
+      "Debit, karena Kas merupakan Ekuitas bersaldo normal Kredit"
+    ],
+    "option_explanations": [
+      "Benar. Kas adalah unsur Aset yang bersaldo normal Debit, sehingga pengurangan saldo kas dicatat di sisi Kredit.",
+      "Salah. Kas adalah unsur Aset yang dikuasai bank, bukan unsur Liabilitas.",
+      "Salah. Pencatatan Aset di sisi Debit menunjukkan penambahan saldo, bukan pengurangan saldo.",
+      "Salah. Kas bukan unsur Ekuitas dan pengurangan aset dicatat di sisi Kredit."
+    ],
+    "answer_index": 0,
+    "explanation": "Karena Aset bersaldo normal Debit, setiap pengurangan Aset seperti pengeluaran tunai dari Kas Utama harus dicatat pada sisi Kredit.",
+    "reference": "Bab 3.2 — Persamaan Dasar Akuntansi dan Aturan Saldo Normal"
+  },
+  {
+    "id": 24,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sulit",
+    "question": "Ketika nasabah melakukan tarik tunai dari rekening giro menggunakan warkat Cek sebesar Rp200.000.000 disertai biaya layanan Rp25.000, jurnal yang terbentuk pada pembukuan bank adalah ....",
+    "options": [
+      "Dr. Giro Rp200.025.000; Cr. Kas Utama Rp200.000.000; Cr. Pendapatan Rp25.000",
+      "Dr. Giro Rp200.000.000; Dr. Beban Rp25.000; Cr. Kas Utama Rp200.025.000",
+      "Dr. Kas Utama Rp200.025.000; Cr. Giro Rp200.000.000; Cr. Pendapatan Rp25.000",
+      "Dr. Kas Utama Rp200.000.000; Dr. Pendapatan Rp25.000; Cr. Giro Rp200.025.000"
+    ],
+    "option_explanations": [
+      "Benar. Liabilitas Giro berkurang di Debit (pokok + biaya), Aset Kas berkurang di Kredit (uang tunai keluar), dan Pendapatan fee bertambah di Kredit.",
+      "Salah. Biaya layanan cek yang dikenakan kepada nasabah merupakan Pendapatan bagi bank, bukan Beban.",
+      "Salah. Pembayaran tunai mengurangi Kas Utama (Kredit), bukan menambah Kas Utama di sisi Debit.",
+      "Salah. Posisi Debit dan Kredit terbalik; penarikan tunai justru mengurangi Kas (Kredit) dan mengurangi Giro (Debit)."
+    ],
+    "answer_index": 0,
+    "explanation": "Pada tarik tunai rekening giro dengan biaya layanan, bank mendebit Giro (pokok + biaya), mengkredit Kas Utama (nilai tunai dibayarkan), dan mengkredit Pendapatan (biaya layanan).",
+    "reference": "Bab 3.3 — Konsep Jurnal Transaksi Perbankan"
+  },
+  {
+    "id": 25,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sulit",
+    "question": "Mengapa pada transaksi penarikan dana dari rekening giro nasabah, akun Giro dicatat di sisi Debit pada pembukuan bank?",
+    "options": [
+      "Giro adalah Pendapatan bank yang berkurang saat cek dicairkan",
+      "Giro adalah Liabilitas bank yang berkurang saat dana ditarik nasabah",
+      "Giro adalah Beban bank yang bertambah saat uang tunai diserahkan",
+      "Giro adalah Aset bank yang bertambah saat nasabah menarik dana"
+    ],
+    "option_explanations": [
+      "Salah. Giro merupakan pos Liabilitas pada Neraca, bukan pos Pendapatan pada Laporan Laba Rugi.",
+      "Benar. Giro merupakan Liabilitas (bersaldo normal Kredit); ketika nasabah menarik dana, kewajiban bank berkurang sehingga dicatat di Debit.",
+      "Salah. Penarikan dana giro mengurangi kewajiban bank, bukan menimbulkan beban operasional.",
+      "Salah. Giro bukan Aset bank melainkan Liabilitas bank kepada nasabah penyimpan."
+    ],
+    "answer_index": 1,
+    "explanation": "Simpanan giro dicatat sebagai Liabilitas bank (saldo normal Kredit), sehingga setiap penarikan dana oleh nasabah mengurangi liabilitas tersebut di sisi Debit.",
+    "reference": "Bab 3.2 & Bab 3.3 — Aturan Saldo Normal dan Jurnal Transaksi Perbankan"
+  },
+  {
+    "id": 26,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sedang",
+    "question": "Dalam alur proses pencairan warkat Cek di bank, tindakan yang wajib dilakukan bank sebelum menarik dana dari rekening pembayar adalah ....",
+    "options": [
+      "Membuat laporan keuangan publikasi triwulanan terlebih dahulu",
+      "Meminta persetujuan dari Kementerian BUMN sebelum pencairan dilakukan",
+      "Memverifikasi cek serta meneliti keabsahan warkat",
+      "Langsung membayarkan uang tunai lalu memverifikasi cek di akhir bulan"
+    ],
+    "option_explanations": [
+      "Salah. Penyusunan laporan publikasi triwulanan tidak terkait dengan prasyarat pencairan cek harian.",
+      "Salah. Pencairan warkat cek nasabah adalah transaksi operasional bank yang tidak memerlukan persetujuan Kementerian BUMN.",
+      "Benar. Bank wajib memverifikasi cek serta memastikan keabsahan dan kebenaran pengisian warkat sesuai prosedur sebelum menarik dana.",
+      "Salah. Pembayaran tunai tidak boleh dilakukan sebelum keabsahan dan kebenaran pengisian warkat cek diverifikasi."
+    ],
+    "answer_index": 2,
+    "explanation": "Alur pencairan cek mensyaratkan verifikasi keabsahan dan kebenaran pengisian warkat terlebih dahulu sebelum bank menarik dana dari rekening pembayar.",
+    "reference": "Bab 3.3 — Konsep Jurnal Transaksi Perbankan"
+  },
+  {
+    "id": 27,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sulit",
+    "question": "Bank membeli perlengkapan kantor seharga Rp15.000.000 dari vendor dengan potongan pajak sebesar Rp1.000.000 sehingga pembayaran tunai neto Rp14.000.000. Jurnal yang tepat adalah ....",
+    "options": [
+      "Dr. Beban Perlengkapan Rp14.000.000; Dr. Pajak Rp1.000.000; Cr. Kas Utama Rp15.000.000",
+      "Dr. Beban Perlengkapan Rp15.000.000; Cr. Kas Utama Rp15.000.000; Cr. Pendapatan Rp1.000.000",
+      "Dr. Kas Utama Rp14.000.000; Dr. Pajak Rp1.000.000; Cr. Beban Perlengkapan Rp15.000.000",
+      "Dr. Beban Perlengkapan Rp15.000.000; Cr. Kas Utama Rp14.000.000; Cr. Pajak Rp1.000.000"
+    ],
+    "option_explanations": [
+      "Salah. Pajak yang dipotong bank merupakan kewajiban (Utang Pajak) yang bertambah di sisi Kredit, bukan di sisi Debit.",
+      "Salah. Total Debit (Rp15 juta) dan Kredit (Rp16 juta) tidak seimbang, serta potongan pajak bukan merupakan Pendapatan.",
+      "Salah. Beban Perlengkapan bertambah di sisi Debit dan pembayaran ke vendor mengurangi Kas Utama di sisi Kredit.",
+      "Benar. Beban Perlengkapan diakui bruto di Debit Rp15 juta, Kas Utama berkurang neto di Kredit Rp14 juta, dan Utang Pajak bertambah di Kredit Rp1 juta."
+    ],
+    "answer_index": 3,
+    "explanation": "Pembelian perlengkapan dengan pemotongan pajak dijurnal Dr. Beban Perlengkapan (nilai penuh), Cr. Kas Utama (nilai neto), dan Cr. Pajak/Utang Pajak (porsi pajak).",
+    "reference": "Bab 3.3 — Konsep Jurnal Transaksi Perbankan"
+  },
+  {
+    "id": 28,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sedang",
+    "question": "Dalam prosedur pembayaran pembelian perlengkapan kantor kepada vendor, dokumen pendukung yang dilampirkan Unit Kerja Pemohon bersama Nota Permohonan Pembayaran adalah ....",
+    "options": [
+      "Neraca publikasi, laporan SCV, dan kartu identitas",
+      "Laporan Arus Kas, laporan LBUT, dan laporan LLD",
+      "Warkat cek, slip setoran tunai, dan buku tabungan",
+      "Invoice, faktur pajak, dan Surat Perjanjian Kerjasama"
+    ],
+    "option_explanations": [
+      "Salah. Neraca publikasi dan laporan SCV bukan dokumen tagihan yang dilampirkan dalam permohonan pembayaran vendor.",
+      "Salah. Laporan Arus Kas, LBUT, dan LLD adalah laporan keuangan/regulator, bukan dokumen pendukung tagihan vendor.",
+      "Salah. Warkat cek, slip setoran, dan buku tabungan merupakan dokumen transaksi simpanan nasabah, bukan pembayaran vendor.",
+      "Benar. Unit Kerja Pemohon melampirkan invoice, faktur pajak, dan Surat Perjanjian Kerjasama bersama Nota Permohonan Pembayaran."
+    ],
+    "answer_index": 3,
+    "explanation": "Prosedur pembayaran vendor diawali pengiriman Nota Permohonan Pembayaran yang dilengkapi invoice, faktur pajak, dan Surat Perjanjian Kerjasama kepada Unit Pembayaran.",
+    "reference": "Bab 3.3 — Konsep Jurnal Transaksi Perbankan"
+  },
+  {
+    "id": 29,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sedang",
+    "question": "Dalam alur proses pembayaran kepada vendor di Unit Pembayaran, pembagian peran yang tepat antara Pelaksana dan Supervisor adalah ....",
+    "options": [
+      "Pelaksana mengecek dokumen dan melakukan posting; Supervisor mengecek kesesuaian dan memberi approval",
+      "Pelaksana memberi approval transaksi; Supervisor mengecek kelengkapan dokumen dan melakukan posting",
+      "Pelaksana langsung membayar vendor; Supervisor melengkapi invoice dan faktur pajak sesudahnya",
+      "Pelaksana dan Supervisor sama-sama melakukan posting tanpa perlu tahap persetujuan transaksi"
+    ],
+    "option_explanations": [
+      "Benar. Pelaksana mengecek kelengkapan dokumen dan melakukan posting, sedangkan Supervisor mengecek kesesuaian dan memberikan approval.",
+      "Salah. Peran tertukar; persetujuan (approval) merupakan kewenangan Supervisor, bukan Pelaksana.",
+      "Salah. Pembayaran baru dapat dilakukan setelah dokumen lengkap dicek, di-posting Pelaksana, dan disetujui Supervisor.",
+      "Salah. Tahap persetujuan (approval) oleh Supervisor wajib dilakukan sebelum bank membayar kepada vendor."
+    ],
+    "answer_index": 0,
+    "explanation": "Alur pembayaran vendor memisahkan tugas Pelaksana (cek dokumen & posting) dan Supervisor (cek kesesuaian & approval) sebelum dana dibayarkan.",
+    "reference": "Bab 3.3 — Konsep Jurnal Transaksi Perbankan"
+  },
+  {
+    "id": 30,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sulit",
+    "question": "Pada jurnal pembelian perlengkapan kantor dengan pemotongan pajak, mengapa akun Pajak (Utang Pajak) dicatat di sisi Kredit?",
+    "options": [
+      "Karena merupakan Liabilitas bank yang bertambah akibat pajak dipotong",
+      "Karena merupakan Beban bank yang bertambah saat transaksi terjadi",
+      "Karena merupakan Pendapatan bank yang diperoleh dari transaksi vendor",
+      "Karena merupakan Aset bank yang berkurang saat pajak dibayarkan"
+    ],
+    "option_explanations": [
+      "Benar. Pajak yang dipotong/dipungut bank adalah Liabilitas (Utang Pajak) yang bertambah, sehingga dicatat di sisi Kredit.",
+      "Salah. Beban bertambah di sisi Debit, sedangkan potongan pajak vendor adalah kewajiban di sisi Kredit.",
+      "Salah. Pajak yang dipotong bukan penghasilan bank, melainkan kewajiban penyetoran kepada negara.",
+      "Salah. Utang Pajak bukan unsur Aset, melainkan unsur Liabilitas yang wajib disetorkan bank."
+    ],
+    "answer_index": 0,
+    "explanation": "Pajak yang dipotong bank pada pembayaran vendor menimbulkan kewajiban penyetoran pajak (Liabilitas) yang bertambah di sisi Kredit.",
+    "reference": "Bab 3.3 — Konsep Jurnal Transaksi Perbankan"
+  },
+  {
+    "id": 31,
+    "topic": "Bab 4: Administrasi Dokumen Transaksi & Rekonsiliasi",
+    "difficulty": "Mudah",
+    "question": "Tiga hal utama yang wajib diperhatikan dalam pengelolaan dan pengarsipan dokumen transaksi keuangan adalah ....",
+    "options": [
+      "Penyimpanan rapi dan aman, penghapusan bukti lama, serta distribusi ke investor",
+      "Klasifikasi pengarsipan, penetapan modal minimum, serta pembandingan saham",
+      "Pencatatan berbasis kas, klasifikasi pengarsipan, serta publikasi di situs web",
+      "Penyimpanan rapi dan aman, klasifikasi pengarsipan, serta kemudahan akses"
+    ],
+    "option_explanations": [
+      "Salah. Penghapusan bukti transaksi tanpa retensi dan distribusi warkat ke investor tidak sesuai prinsip pengelolaan arsip.",
+      "Salah. Penetapan modal minimum dan pembandingan saham bukan bagian dari pengelolaan arsip dokumen transaksi.",
+      "Salah. Akuntansi bank menggunakan dasar akrual dan dokumen transaksi internal tidak dipublikasikan di situs web.",
+      "Benar. Pengelolaan dokumen transaksi berfokus pada penyimpanan rapi & aman, klasifikasi pengarsipan sistematis, dan kemudahan akses (retrievability)."
+    ],
+    "answer_index": 3,
+    "explanation": "Pengelolaan dokumen transaksi meliputi penyimpanan yang rapi dan aman, klasifikasi menurut jenis atau periode, serta kemudahan akses saat dibutuhkan.",
+    "reference": "Bab 4.1 — Pengelolaan dan Pengarsipan Dokumen Transaksi"
+  },
+  {
+    "id": 32,
+    "topic": "Bab 4: Administrasi Dokumen Transaksi & Rekonsiliasi",
+    "difficulty": "Mudah",
+    "question": "Agar tertata sistematis, dokumen transaksi keuangan diarsipkan berdasarkan ....",
+    "options": [
+      "Warna kertas warkat yang digunakan cabang",
+      "Jenis transaksi atau periode waktu tertentu",
+      "Abjad nama belakang nasabah pemegang giro",
+      "Besaran nominal transaksi terbesar saja"
+    ],
+    "option_explanations": [
+      "Salah. Klasifikasi arsip didasarkan pada substansi jenis transaksi atau periode waktu, bukan warna kertas.",
+      "Benar. Dokumen transaksi diarsipkan secara sistematis berdasarkan jenis transaksi atau periode waktu (harian, bulanan, tahunan).",
+      "Salah. Pengarsipan akuntansi tidak dikelompokkan berdasarkan abjad nama belakang nasabah.",
+      "Salah. Pengarsipan mencakup seluruh bukti transaksi tanpa membatasi pada nominal terbesar saja."
+    ],
+    "answer_index": 1,
+    "explanation": "Klasifikasi pengarsipan dilakukan secara sistematis berdasarkan jenis transaksi atau periode waktu (harian, bulanan, maupun tahunan).",
+    "reference": "Bab 4.1 — Pengelolaan dan Pengarsipan Dokumen Transaksi"
+  },
+  {
+    "id": 33,
+    "topic": "Bab 4: Administrasi Dokumen Transaksi & Rekonsiliasi",
+    "difficulty": "Sedang",
+    "question": "Prinsip kemudahan akses (retrievability) dalam pengarsipan dokumen transaksi keuangan terutama sangat dibutuhkan untuk kepentingan ....",
+    "options": [
+      "Promosi produk simpanan, iklan cabang, dan paparan saham",
+      "Penggantian sistem komputerisasi menjadi pembukuan manual",
+      "Audit, pelaporan regulator, dan penyelesaian sengketa nasabah",
+      "Penentuan jadwal libur operasional dan rekrutmen pegawai baru"
+    ],
+    "option_explanations": [
+      "Salah. Arsip bukti transaksi tidak digunakan sebagai bahan promosi produk atau iklan cabang.",
+      "Salah. Kemudahan akses justru mendukung efisiensi sistem akuntansi, bukan mengembalikannya ke sistem manual.",
+      "Benar. Kemudahan akses dokumen sangat krusial saat dibutuhkan untuk keperluan audit, pelaporan regulator, maupun penyelesaian sengketa/pengaduan.",
+      "Salah. Jadwal operasional dan rekrutmen pegawai merupakan urusan SDM, bukan tujuan retrievability dokumen akuntansi."
+    ],
+    "answer_index": 2,
+    "explanation": "Dokumen transaksi harus mudah ditemukan dan diakses dengan cepat untuk kebutuhan audit internal/eksternal, pelaporan regulator, dan penyelesaian pengaduan/sengketa.",
+    "reference": "Bab 4.1 — Pengelolaan dan Pengarsipan Dokumen Transaksi"
+  },
+  {
+    "id": 34,
+    "topic": "Bab 4: Administrasi Dokumen Transaksi & Rekonsiliasi",
+    "difficulty": "Mudah",
+    "question": "Tujuan utama pelaksanaan rekonsiliasi dan verifikasi transaksi dalam akuntansi perbankan adalah untuk ....",
+    "options": [
+      "Mempercepat penghapusan akun liabilitas dari neraca bank",
+      "Mengurangi jumlah warkat transaksi yang harus disimpan cabang",
+      "Memastikan angka pembukuan selalu akurat dan bebas dari selisih",
+      "Meningkatkan jumlah pendapatan bunga kredit pada akhir tahun"
+    ],
+    "option_explanations": [
+      "Salah. Akun liabilitas tidak boleh dihapus tanpa penyelesaian kewajiban yang sah.",
+      "Salah. Rekonsiliasi tidak mengurangi kewajiban penyimpanan warkat bukti transaksi.",
+      "Benar. Rekonsiliasi dan verifikasi bertujuan menjamin angka pembukuan selalu akurat serta bebas dari selisih.",
+      "Salah. Rekonsiliasi berfungsi memastikan keakuratan pembukuan, bukan menaikkan pendapatan bunga kredit."
+    ],
+    "answer_index": 2,
+    "explanation": "Rekonsiliasi dan verifikasi dijalankan agar catatan pembukuan bank selalu akurat, sesuai warkat sumber, dan terbebas dari selisih pencatatan.",
+    "reference": "Bab 4.2 — Rekonsiliasi dan Verifikasi Transaksi"
+  },
+  {
+    "id": 35,
+    "topic": "Bab 4: Administrasi Dokumen Transaksi & Rekonsiliasi",
+    "difficulty": "Sedang",
+    "question": "Tiga tahapan inti rekonsiliasi dan verifikasi transaksi yang wajib dijalankan petugas akuntansi adalah ....",
+    "options": [
+      "Verifikasi transaksi, pembandingan pihak ketiga, dan perbaikan selisih",
+      "Pengelompokan kode GL, penyusunan laporan arus kas, serta penyampaian laporan kepada Kementerian BUMN",
+      "Pembuatan warkat cek, pengiriman nota pembayaran vendor, serta penerbitan laporan publikasi bulanan",
+      "Penyimpanan dokumen di arsip, pemusnahan berkas lama, serta penentuan strategi bisnis manajemen"
+    ],
+    "option_explanations": [
+      "Benar. Tiga tahapan inti rekonsiliasi adalah verifikasi transaksi tercatat, pembandingan dengan laporan pihak ketiga, dan perbaikan selisih.",
+      "Salah. Penyusunan laporan arus kas dan pelaporan KBUMN termasuk tahap penyusunan dan distribusi laporan.",
+      "Salah. Pembuatan cek dan pembayaran vendor merupakan transaksi operasional, bukan tiga tahapan inti rekonsiliasi.",
+      "Salah. Pemusnahan berkas dan penentuan strategi bisnis bukan bagian dari tahapan rekonsiliasi."
+    ],
+    "answer_index": 0,
+    "explanation": "Rekonsiliasi terdiri dari verifikasi catatan terhadap warkat, pembandingan saldo internal dengan laporan pihak ketiga, serta investigasi dan koreksi selisih.",
+    "reference": "Bab 4.2 — Rekonsiliasi dan Verifikasi Transaksi"
+  },
+  {
+    "id": 36,
+    "topic": "Bab 4: Administrasi Dokumen Transaksi & Rekonsiliasi",
+    "difficulty": "Sedang",
+    "question": "Pada tahap pembandingan dengan laporan pihak ketiga dalam rekonsiliasi, catatan pembukuan internal bank dicocokkan dengan ....",
+    "options": [
+      "Grafik perbandingan harga saham bank terhadap indeks pasar modal",
+      "Rencana kerja anggaran promosi pemasaran yang disusun divisi bisnis",
+      "Daftar kehadiran harian petugas teller dan supervisor unit pembayaran",
+      "Laporan rekening dari pihak eksternal seperti bank lain atau bank sentral"
+    ],
+    "option_explanations": [
+      "Salah. Grafik harga saham adalah informasi pasar bagi investor, bukan dasar rekonsiliasi saldo pembukuan.",
+      "Salah. Anggaran promosi bukan laporan rekening pihak ketiga yang menjadi pembanding rekonsiliasi saldo pembukuan.",
+      "Salah. Daftar kehadiran pegawai adalah catatan administratif SDM, bukan objek rekonsiliasi akuntansi.",
+      "Benar. Saldo pembukuan internal dibandingkan dengan laporan rekening pihak eksternal seperti rekening koran bank lain/koresponden atau bank sentral."
+    ],
+    "answer_index": 3,
+    "explanation": "Tahap kedua rekonsiliasi mencocokkan saldo pada catatan pembukuan internal bank dengan laporan rekening dari pihak eksternal seperti bank lain/koresponden atau bank sentral.",
+    "reference": "Bab 4.2 — Rekonsiliasi dan Verifikasi Transaksi"
+  },
+  {
+    "id": 37,
+    "topic": "Bab 4: Administrasi Dokumen Transaksi & Rekonsiliasi",
+    "difficulty": "Sedang",
+    "question": "Apabila dalam proses rekonsiliasi ditemukan ketidaksesuaian saldo antara catatan internal bank dan laporan pihak ketiga, tindakan yang harus segera dilakukan adalah ....",
+    "options": [
+      "Menelusuri penyebab selisih lalu membuat jurnal penyesuaian atau koreksi",
+      "Mengabaikan selisih tersebut apabila nilainya dianggap belum terlalu besar",
+      "Menunda pencatatan selisih hingga akhir periode laporan keuangan tahunan",
+      "Menghapus transaksi yang berselisih dari arsip dokumen transaksi cabang"
+    ],
+    "option_explanations": [
+      "Benar. Tahap ketiga rekonsiliasi mewajibkan penelusuran penyebab ketidaksesuaian dan segera melakukan jurnal penyesuaian atau koreksi.",
+      "Salah. Setiap selisih rekonsiliasi wajib ditelusuri dan diperbaiki, tidak boleh diabaikan.",
+      "Salah. Koreksi selisih harus segera dilakukan sesuai prosedur, bukan ditunda sampai akhir tahun.",
+      "Salah. Menghapus bukti transaksi melanggar prinsip pengelolaan dokumen dan integritas pembukuan."
+    ],
+    "answer_index": 0,
+    "explanation": "Identifikasi penyebab ketidaksesuaian harus segera ditindaklanjuti dengan jurnal penyesuaian atau koreksi sesuai prosedur yang berlaku.",
+    "reference": "Bab 4.2 — Rekonsiliasi dan Verifikasi Transaksi"
+  },
+  {
+    "id": 38,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Mudah",
+    "question": "Satu set Laporan Keuangan lengkap terdiri atas lima komponen utama, yaitu ....",
+    "options": [
+      "Laporan Posisi Keuangan, Laba Rugi, LBUT, LLD, dan Laporan Publikasi Bulanan",
+      "Neraca, Laba Rugi, Laporan Kualitas Aset, KPMM, dan Laporan SCV",
+      "Laporan Posisi Keuangan, Laba Rugi, Perubahan Ekuitas, Arus Kas, dan CaLK",
+      "Laporan Posisi Keuangan, Arus Kas, CaLK, Laporan KBUMN, dan Rasio Keuangan"
+    ],
+    "option_explanations": [
+      "Salah. LBUT, LLD, dan Publikasi Bulanan adalah jenis laporan regulator/publikasi, bukan 5 komponen utama set laporan keuangan.",
+      "Salah. Kualitas Aset, KPMM, dan SCV adalah laporan pengawasan/penjaminan khusus, bukan 5 komponen utama laporan keuangan.",
+      "Benar. Lima komponen utama Laporan Keuangan adalah Laporan Posisi Keuangan, Laba Rugi, Perubahan Ekuitas, Arus Kas, dan CaLK.",
+      "Salah. Laporan KBUMN dan Rasio Keuangan bukan bagian dari 5 komponen inti laporan keuangan."
+    ],
+    "answer_index": 2,
+    "explanation": "Lima komponen utama satu set laporan keuangan adalah Laporan Posisi Keuangan (Neraca), Laporan Laba Rugi, Laporan Perubahan Ekuitas, Laporan Arus Kas, dan CaLK.",
+    "reference": "Bab 5.1 — Definisi dan Lima Jenis Laporan Keuangan Utama"
+  },
+  {
+    "id": 39,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Mudah",
+    "question": "Komponen Laporan Keuangan yang menggambarkan potret kekayaan, sumber pendanaan, dan solvabilitas bank pada satu tanggal tertentu adalah ....",
+    "options": [
+      "Laporan Laba Rugi komprehensif",
+      "Laporan Perubahan Ekuitas bank",
+      "Laporan Posisi Keuangan (Neraca)",
+      "Laporan Arus Kas operasional"
+    ],
+    "option_explanations": [
+      "Salah. Laporan Laba Rugi mengukur kinerja profitabilitas (pendapatan dan beban) selama suatu periode, bukan posisi satu tanggal.",
+      "Salah. Laporan Perubahan Ekuitas menjelaskan pergerakan modal dan laba ditahan selama periode berjalan.",
+      "Benar. Laporan Posisi Keuangan (Neraca) menyajikan Aset, Kewajiban, dan Ekuitas pada satu tanggal tertentu (point in time).",
+      "Salah. Laporan Arus Kas menunjukkan aliran masuk dan keluar kas aktual selama suatu periode."
+    ],
+    "answer_index": 2,
+    "explanation": "Laporan Posisi Keuangan (Neraca) memuat Aset, Kewajiban, dan Ekuitas untuk memotret kondisi keuangan bank pada tanggal tertentu.",
+    "reference": "Bab 5.1 — Definisi dan Lima Jenis Laporan Keuangan Utama"
+  },
+  {
+    "id": 40,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Mudah",
+    "question": "Laporan Arus Kas mengelompokkan sumber penerimaan dan penggunaan kas aktual bank ke dalam tiga aktivitas utama, yaitu ....",
+    "options": [
+      "Arus Kas Bunga, Arus Kas Provisi, dan Arus Kas Promosi",
+      "Arus Kas Aset, Arus Kas Liabilitas, dan Arus Kas Ekuitas",
+      "Arus Kas Harian, Arus Kas Bulanan, dan Arus Kas Tahunan",
+      "Arus Kas Operasi, Arus Kas Investasi, dan Arus Kas Pendanaan"
+    ],
+    "option_explanations": [
+      "Salah. Bunga, provisi, dan promosi adalah rincian pendapatan/beban, bukan tiga kelompok utama Laporan Arus Kas.",
+      "Salah. Aset, Liabilitas, dan Ekuitas adalah komponen Laporan Posisi Keuangan, bukan klasifikasi Laporan Arus Kas.",
+      "Salah. Harian, bulanan, dan tahunan adalah periode pelaporan, bukan klasifikasi aktivitas arus kas.",
+      "Benar. Laporan Arus Kas memisahkan aliran kas menjadi aktivitas Operasi, Investasi, dan Pendanaan."
+    ],
+    "answer_index": 3,
+    "explanation": "Komponen Laporan Arus Kas terdiri atas Arus Kas Operasi, Arus Kas Investasi, dan Arus Kas Pendanaan guna menilai kualitas likuiditas bank.",
+    "reference": "Bab 5.1 — Definisi dan Lima Jenis Laporan Keuangan Utama"
+  },
+  {
+    "id": 41,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Sedang",
+    "question": "Komponen Laporan Keuangan yang memuat ringkasan kebijakan akuntansi, deskripsi naratif, serta penjabaran rincian pos-pos akun adalah ....",
+    "options": [
+      "Laporan Perubahan Ekuitas (LPE)",
+      "Laporan Laba Rugi (Income Statement)",
+      "Laporan Posisi Keuangan (Neraca)",
+      "Catatan atas Laporan Keuangan (CaLK)"
+    ],
+    "option_explanations": [
+      "Salah. Laporan Perubahan Ekuitas hanya menjelaskan pergerakan ekuitas dan laba ditahan.",
+      "Salah. Laporan Laba Rugi menyajikan angka Pendapatan dan Beban untuk mengukur laba/rugi bersih.",
+      "Salah. Laporan Posisi Keuangan menyajikan ringkasan angka Aset, Kewajiban, dan Ekuitas tanpa uraian kebijakan naratif panjang.",
+      "Benar. CaLK berisi kebijakan laporan keuangan (kebijakan akuntansi), deskripsi naratif, dan penjabaran rincian angka pada empat laporan utama."
+    ],
+    "answer_index": 3,
+    "explanation": "Catatan atas Laporan Keuangan (CaLK) melengkapi empat laporan utama dengan kebijakan akuntansi, deskripsi naratif, dan penjabaran akun.",
+    "reference": "Bab 5.1 — Definisi dan Lima Jenis Laporan Keuangan Utama"
+  },
+  {
+    "id": 42,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Sedang",
+    "question": "Komponen utama yang tersaji dalam Laporan Perubahan Ekuitas sesuai modul adalah ....",
+    "options": [
+      "Penambahan atau pengurangan ekuitas serta Laba Ditahan",
+      "Rincian aset produktif, aset nonproduktif, serta CKPN",
+      "Kebijakan akuntansi penting serta deskripsi naratif akun",
+      "Arus kas dari aktivitas operasi, investasi, dan pendanaan"
+    ],
+    "option_explanations": [
+      "Benar. Laporan Perubahan Ekuitas memuat +/− Ekuitas dan Laba Ditahan untuk menjelaskan pergerakan modal selama periode berjalan.",
+      "Salah. Aset produktif, nonproduktif, dan CKPN merupakan cakupan Laporan Kualitas Aset Produktif.",
+      "Salah. Kebijakan akuntansi dan deskripsi naratif merupakan komponen Catatan atas Laporan Keuangan (CaLK).",
+      "Salah. Arus kas operasi, investasi, dan pendanaan merupakan komponen Laporan Arus Kas."
+    ],
+    "answer_index": 0,
+    "explanation": "Laporan Perubahan Ekuitas menyajikan komponen +/− Ekuitas serta Laba Ditahan untuk menjelaskan perubahan modal bank selama periode berjalan.",
+    "reference": "Bab 5.1 — Definisi dan Lima Jenis Laporan Keuangan Utama"
+  },
+  {
+    "id": 43,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Sedang",
+    "question": "Tiga prinsip fundamental yang wajib dipenuhi dalam menyusun laporan hasil pembukuan (laporan keuangan) adalah ....",
+    "options": [
+      "Pemisahan laporan cabang, pembulatan angka bebas, serta peniadaan informasi komparatif",
+      "Penggunaan estimasi subjektif, penghapusan catatan naratif, serta pelaporan tahunan saja",
+      "Kepatuhan pada dasar kas, penyederhanaan pos neraca, serta kerahasiaan mutlak",
+      "Kepatuhan pada SAK/IFRS, kejelasan dan kelengkapan penyajian, serta penyajian wajar"
+    ],
+    "option_explanations": [
+      "Salah. Laporan keuangan bank justru dikonsolidasikan, konsisten dengan standar, dan dilengkapi informasi komparatif.",
+      "Salah. Laporan keuangan harus andal (bebas bias), lengkap dengan CaLK, dan disusun dalam berbagai periode.",
+      "Salah. Laporan keuangan disusun berdasarkan dasar akrual (bukan dasar kas) dan wajib transparan sesuai ketentuan.",
+      "Benar. Tiga prinsip penyusunan laporan keuangan adalah patuh pada standar (SAK/IFRS), penyajian jelas & lengkap, serta penyajian wajar."
+    ],
+    "answer_index": 3,
+    "explanation": "Penyusunan laporan keuangan wajib memenuhi kepatuhan terhadap SAK/IFRS, kejelasan dan kelengkapan penyajian, serta penyajian wajar (fair presentation).",
+    "reference": "Bab 5.2 — Prinsip Penyusunan Laporan Hasil Pembukuan"
+  },
+  {
+    "id": 44,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Sedang",
+    "question": "Sesuai modul, tujuan utama informasi dalam Laporan Keuangan adalah membantu pengguna dalam memprediksi arus kas masa depan, khususnya terkait ....",
+    "options": [
+      "Waktu (timing) dan kepastian (certainty) diperolehnya kas dan setara kas",
+      "Perubahan tarif pajak penghasilan yang akan ditetapkan pemerintah",
+      "Besaran dividen maksimum yang wajib dibagikan kepada setiap pegawai",
+      "Jumlah warkat cek yang akan dicairkan nasabah pada hari kerja berikutnya"
+    ],
+    "option_explanations": [
+      "Benar. Laporan keuangan bertujuan membantu pengguna memprediksi arus kas masa depan terkait waktu (timing) dan kepastian (certainty) kas/setara kas.",
+      "Salah. Perubahan tarif pajak adalah kebijakan fiskal pemerintah, bukan objek prediksi tujuan laporan keuangan.",
+      "Salah. Dividen dibagikan kepada pemegang saham berdasarkan keputusan RUPS, bukan tujuan utama prediksi arus kas bagi pegawai.",
+      "Salah. Jumlah pencairan cek harian merupakan proyeksi kas operasional harian, bukan rumusan tujuan umum laporan keuangan."
+    ],
+    "answer_index": 0,
+    "explanation": "Informasi laporan keuangan dirancang untuk membantu pengguna memprediksi arus kas masa depan dari sisi waktu (timing) dan kepastian (certainty) perolehannya.",
+    "reference": "Bab 5.3 — Tujuan, Dasar Akrual, dan Karakteristik Kualitatif Laporan Keuangan"
+  },
+  {
+    "id": 45,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Mudah",
+    "question": "Menurut Dasar Akrual (Accrual Basis) dalam penyusunan laporan keuangan, pengaruh suatu transaksi atau peristiwa lain diakui ....",
+    "options": [
+      "Pada saat kejadian, bukan saat kas diterima atau dibayarkan",
+      "Hanya apabila transaksi tersebut menimbulkan pendapatan bunga bagi bank",
+      "Pada akhir tahun buku setelah laporan keuangan diaudit oleh Akuntan Publik",
+      "Hanya pada saat uang kas fisik benar-benar diterima atau dibayarkan oleh teller"
+    ],
+    "option_explanations": [
+      "Benar. Dasar Akrual mengakui pengaruh transaksi pada saat kejadiannya serta mencatat dan melaporkannya pada periode bersangkutan.",
+      "Salah. Dasar akrual berlaku bagi seluruh transaksi dan peristiwa keuangan (aset, liabilitas, pendapatan, maupun beban).",
+      "Salah. Transaksi diakui pada periode terjadinya kejadian, bukan ditunda sampai selesai diaudit akhir tahun.",
+      "Salah. Pengakuan saat kas fisik diterima atau dibayarkan merupakan ciri dasar kas (cash basis), bukan dasar akrual."
+    ],
+    "answer_index": 0,
+    "explanation": "Pada Dasar Akrual, transaksi diakui saat kejadiannya (bukan saat aliran kas terjadi) dan dilaporkan pada periode akuntansi yang bersangkutan.",
+    "reference": "Bab 5.3 — Tujuan, Dasar Akrual, dan Karakteristik Kualitatif Laporan Keuangan"
+  },
+  {
+    "id": 46,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Mudah",
+    "question": "Empat karakteristik kualitatif laporan keuangan yang diuraikan dalam modul Mengelola Akuntansi adalah ....",
+    "options": [
+      "Keandalan, Berbasis Kas, Terbuka, dan Dapat Dibandingkan",
+      "Dapat Dipahami, Relevan, Keandalan, dan Dapat Dibandingkan",
+      "Dapat Dipahami, Rahasia, Keandalan, dan Cepat Disajikan",
+      "Relevan, Sederhana, Menguntungkan, dan Dapat Diaudit"
+    ],
+    "option_explanations": [
+      "Salah. Berbasis Kas dan Terbuka tidak termasuk empat karakteristik kualitatif laporan keuangan.",
+      "Benar. Empat karakteristik kualitatif dalam modul adalah Understandable (Dapat Dipahami), Relevant (Relevan), Reliability (Keandalan), dan Comparable (Dapat Dibandingkan).",
+      "Salah. Rahasia dan Cepat Disajikan bukan bagian dari empat karakteristik kualitatif dalam modul.",
+      "Salah. Sederhana, Menguntungkan, dan Dapat Diaudit bukan rumusan empat karakteristik kualitatif laporan keuangan."
+    ],
+    "answer_index": 1,
+    "explanation": "Modul menetapkan empat karakteristik kualitatif laporan keuangan: Dapat Dipahami (Understandable), Relevan (Relevant), Keandalan (Reliability), dan Dapat Dibandingkan (Comparable).",
+    "reference": "Bab 5.3 — Tujuan, Dasar Akrual, dan Karakteristik Kualitatif Laporan Keuangan"
+  },
+  {
+    "id": 47,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Sedang",
+    "question": "Karakteristik kualitatif laporan keuangan yang menyatakan bahwa informasi bebas dari pengertian menyesatkan, bebas kesalahan material, dan jujur menyajikan kondisi sebenarnya disebut ....",
+    "options": [
+      "Dapat Dibandingkan (Comparable)",
+      "Relevan (Relevant)",
+      "Dapat Dipahami (Understandable)",
+      "Keandalan (Reliability)"
+    ],
+    "option_explanations": [
+      "Salah. Dapat Dibandingkan berarti laporan dapat dibandingkan antar-periode maupun antar-bank.",
+      "Salah. Relevan berarti informasi mampu memengaruhi keputusan ekonomi melalui nilai konfirmatif dan nilai prediktif.",
+      "Salah. Dapat Dipahami berarti informasi disajikan jelas, terstruktur, dan ringkas agar mudah dimengerti pengguna.",
+      "Benar. Keandalan (Reliability) berarti informasi bebas dari pengertian menyesatkan dan kesalahan material, jujur, netral, lengkap, serta dapat diverifikasi."
+    ],
+    "answer_index": 3,
+    "explanation": "Keandalan (Reliability) menjamin bahwa laporan keuangan jujur menyajikan kondisi ekonomi sebenarnya dan bebas dari kesalahan material.",
+    "reference": "Bab 5.3 — Tujuan, Dasar Akrual, dan Karakteristik Kualitatif Laporan Keuangan"
+  },
+  {
+    "id": 48,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Sedang",
+    "question": "Kemampuan pengguna laporan keuangan untuk melihat tren kinerja bank antar-periode serta mengevaluasi posisi keuangan bank terhadap bank lain mencerminkan karakteristik kualitatif ....",
+    "options": [
+      "Dapat Dipahami (Understandable)",
+      "Dapat Dibandingkan (Comparable)",
+      "Keandalan (Reliability)",
+      "Relevan (Relevant)"
+    ],
+    "option_explanations": [
+      "Salah. Dapat Dipahami berfokus pada kejelasan dan keterstrukturan penyajian informasi.",
+      "Benar. Dapat Dibandingkan (Comparable) memungkinkan pengguna membandingkan laporan antar-periode dan membandingkannya dengan bank lain.",
+      "Salah. Keandalan berfokus pada kejujuran penyajian dan bebasnya informasi dari kesalahan material.",
+      "Salah. Relevan berfokus pada kemampuan informasi memengaruhi keputusan ekonomi melalui nilai prediktif dan konfirmatif."
+    ],
+    "answer_index": 1,
+    "explanation": "Karakteristik Dapat Dibandingkan (Comparable) memampukan pengguna menganalisis tren antar-waktu maupun membandingkan kinerja antar-entitas bank.",
+    "reference": "Bab 5.3 — Tujuan, Dasar Akrual, dan Karakteristik Kualitatif Laporan Keuangan"
+  },
+  {
+    "id": 49,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Mudah",
+    "question": "Tiga hal yang wajib diperhatikan bank dalam tahap penyampaian laporan dan kepatuhan regulasi adalah ....",
+    "options": [
+      "Verifikasi warkat cek, pembandingan saldo kas fisik, dan penyimpanan dokumen di ruang arsip",
+      "Distribusi berkala ke regulator, kepatuhan pengawas, dan komunikasi eksternal",
+      "Klasifikasi nomor GL, penetapan saldo normal akun, dan penyusunan jurnal penyesuaian harian",
+      "Pemilihan vendor kantor, persetujuan nota pembayaran, dan pemotongan pajak penghasilan"
+    ],
+    "option_explanations": [
+      "Salah. Verifikasi warkat, pembandingan saldo, dan penyimpanan dokumen termasuk tahap pembukuan, rekonsiliasi, dan administrasi arsip.",
+      "Benar. Tahap penyampaian laporan menekankan distribusi berkala ke regulator, kepatuhan format/jadwal pengawas, serta komunikasi transparan ke pihak eksternal.",
+      "Salah. Klasifikasi GL, saldo normal, dan jurnal penyesuaian merupakan aktivitas pada tahap pembukuan.",
+      "Salah. Pembayaran vendor dan pemotongan pajak merupakan transaksi operasional, bukan kepatuhan distribusi laporan."
+    ],
+    "answer_index": 1,
+    "explanation": "Kepatuhan penyampaian laporan mencakup distribusi periodik tepat waktu ke regulator, pemenuhan format/metadata pengawas, dan komunikasi transparan ke eksternal.",
+    "reference": "Bab 6.1 — Pemangku Kepentingan Utama dan Kepatuhan Penyampaian Laporan"
+  },
+  {
+    "id": 50,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Mudah",
+    "question": "Laporan yang disusun dan disampaikan Bank Pelapor kepada Bank Indonesia secara terintegrasi dalam format dan definisi seragam sesuai metadata regulator disebut ....",
+    "options": [
+      "Laporan Kualitas Aset Produktif Bank",
+      "Laporan Keuangan Internal Manajemen (LKI)",
+      "Laporan Lalu Lintas Devisa Bulanan (LLD)",
+      "Laporan Bank Umum Terintegrasi (LBUT)"
+    ],
+    "option_explanations": [
+      "Salah. Laporan Kualitas Aset Produktif khusus merinci kualitas aset produktif, nonproduktif, CKPN, dan PPKA.",
+      "Salah. LKI merupakan laporan keuangan bulanan untuk kepentingan manajemen internal bank.",
+      "Salah. LLD khusus melaporkan kegiatan lalu lintas devisa secara bulanan kepada Bank Indonesia.",
+      "Benar. LBUT adalah informasi yang disampaikan Bank Pelapor kepada BI secara terintegrasi dalam format dan definisi seragam sesuai metadata."
+    ],
+    "answer_index": 3,
+    "explanation": "LBUT menyajikan informasi perbankan secara terintegrasi kepada Bank Indonesia menggunakan format, definisi, dan metadata yang seragam.",
+    "reference": "Bab 6.2 — Sembilan Jenis Laporan Keuangan dan Laporan Lainnya Bank"
+  },
+  {
+    "id": 51,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Mudah",
+    "question": "Laporan yang disampaikan Bank Pelapor secara bulanan kepada Bank Indonesia terkait kegiatan lalu lintas devisa adalah ....",
+    "options": [
+      "Laporan Lalu Lintas Devisa (LLD)",
+      "Laporan Single Customer View (SCV)",
+      "Laporan Keuangan Long Form",
+      "Laporan Bank Umum Terintegrasi (LBUT)"
+    ],
+    "option_explanations": [
+      "Benar. LLD disusun dan disampaikan Bank Pelapor secara bulanan kepada Bank Indonesia terkait kegiatan lalu lintas devisa.",
+      "Salah. SCV merupakan laporan yang disampaikan kepada Lembaga Penjamin Simpanan (LPS), bukan ke BI.",
+      "Salah. Laporan Keuangan Long Form adalah laporan keuangan lengkap triwulanan yang terdiri dari 6 komponen.",
+      "Salah. LBUT adalah laporan terintegrasi lintas modul data, bukan laporan khusus kegiatan lalu lintas devisa bulanan."
+    ],
+    "answer_index": 0,
+    "explanation": "Laporan Lalu Lintas Devisa (LLD) wajib disampaikan secara bulanan kepada Bank Indonesia untuk melaporkan aktivitas lalu lintas devisa.",
+    "reference": "Bab 6.2 — Sembilan Jenis Laporan Keuangan dan Laporan Lainnya Bank"
+  },
+  {
+    "id": 52,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Sedang",
+    "question": "Dua contoh laporan utama yang wajib disampaikan bank kepada Lembaga Penjamin Simpanan (LPS) sesuai modul adalah ....",
+    "options": [
+      "Laporan Transaksi Spot dan Derivatif serta Laporan Komitmen dan Kontinjensi",
+      "Laporan Keuangan Internal (LKI) dan Laporan periodik kepada Kementerian BUMN",
+      "Laporan Lalu Lintas Devisa (LLD) dan Laporan Publikasi Bulanan di situs web bank",
+      "Laporan SCV dan Laporan Keuangan Tahunan auditan"
+    ],
+    "option_explanations": [
+      "Salah. Transaksi Spot & Derivatif serta Komitmen & Kontinjensi adalah komponen Laporan Keuangan Publikasi Triwulanan.",
+      "Salah. LKI ditujukan untuk manajemen internal bank, dan laporan KBUMN ditujukan ke Kementerian BUMN.",
+      "Salah. LLD ditujukan kepada Bank Indonesia, sedangkan Publikasi Bulanan diumumkan ke publik melalui situs web Bank.",
+      "Benar. Laporan kepada LPS meliputi Laporan Single Customer View (SCV) serta Laporan Keuangan Tahunan yang telah diaudit oleh Akuntan Publik."
+    ],
+    "answer_index": 3,
+    "explanation": "Laporan kepada LPS (bulanan dan tahunan) antara lain mencakup Laporan Single Customer View (SCV) dan Laporan Keuangan Tahunan auditan.",
+    "reference": "Bab 6.2 — Sembilan Jenis Laporan Keuangan dan Laporan Lainnya Bank"
+  },
+  {
+    "id": 53,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Sedang",
+    "question": "Laporan Keuangan Internal (LKI) yang disusun secara bulanan untuk Manajemen Internal Bank terdiri atas dua laporan utama, yaitu ....",
+    "options": [
+      "Laporan Perubahan Ekuitas serta Catatan atas Laporan Keuangan (CaLK)",
+      "Laporan Perhitungan KPMM serta Laporan Kualitas Aset Produktif Individual",
+      "Laporan Posisi Keuangan serta Laba Rugi & PKL",
+      "Laporan Arus Kas Konsolidasi serta Laporan Transaksi Spot dan Derivatif"
+    ],
+    "option_explanations": [
+      "Salah. Perubahan Ekuitas dan CaLK merupakan komponen Laporan Keuangan Long Form triwulanan, bukan komposisi ringkas LKI.",
+      "Salah. Perhitungan KPMM dan Kualitas Aset Produktif bukan dua komponen definisi LKI dalam modul.",
+      "Benar. LKI bulanan terdiri atas Laporan Posisi Keuangan dan Laporan Laba Rugi & Penghasilan Komprehensif Lain (Individual dan Konsolidasian).",
+      "Salah. Arus Kas Konsolidasi serta Spot dan Derivatif adalah bagian dari Laporan Keuangan Publikasi Triwulanan."
+    ],
+    "answer_index": 2,
+    "explanation": "LKI disusun bulanan berdasarkan SAK dan ketentuan regulator dalam bentuk Individual dan Konsolidasian, meliputi Laporan Posisi Keuangan dan Laba Rugi & PKL.",
+    "reference": "Bab 6.2 — Sembilan Jenis Laporan Keuangan dan Laporan Lainnya Bank"
+  },
+  {
+    "id": 54,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Sedang",
+    "question": "Laporan Keuangan Long Form disampaikan bank secara triwulanan kepada regulator dan terdiri atas 6 komponen wajib. Komponen ke-6 yang melengkapi lima laporan keuangan utama adalah ....",
+    "options": [
+      "Laporan Transaksi Spot dan Derivatif secara individual",
+      "Laporan Perhitungan KPMM secara individu dan konsolidasi",
+      "Informasi Komparatif mengenai periode terdekat sebelumnya",
+      "Laporan Kualitas Aset Produktif beserta CKPN dan PPKA"
+    ],
+    "option_explanations": [
+      "Salah. Laporan Transaksi Spot dan Derivatif merupakan salah satu dari 9 komponen Laporan Keuangan Publikasi Triwulanan.",
+      "Salah. Laporan Perhitungan KPMM termasuk dalam 9 komponen Laporan Keuangan Publikasi Triwulanan.",
+      "Benar. Selain 5 komponen laporan keuangan utama, Laporan Keuangan Long Form wajib memuat Informasi Komparatif periode terdekat sebelumnya.",
+      "Salah. Laporan Kualitas Aset Produktif beserta CKPN dan PPKA merupakan komponen publikasi triwulanan dan laporan kualitas aset."
+    ],
+    "answer_index": 2,
+    "explanation": "Enam komponen Laporan Keuangan Long Form meliputi Neraca, Laba Rugi & PKL, Perubahan Ekuitas, Arus Kas, CaLK, dan Informasi Komparatif periode terdekat sebelumnya.",
+    "reference": "Bab 6.2 — Sembilan Jenis Laporan Keuangan dan Laporan Lainnya Bank"
+  },
+  {
+    "id": 55,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Sulit",
+    "question": "Dalam 9 komponen Laporan Keuangan Publikasi Triwulanan bank, manakah komponen yang disajikan secara Individual DAN Konsolidasian?",
+    "options": [
+      "Laporan Rasio Keuangan, Transaksi Spot & Derivatif, serta CKPN & PPKA",
+      "Neraca, Laba Rugi & PKL, Komitmen & Kontinjensi, dan KPMM",
+      "Laporan Transaksi Spot & Derivatif, Kualitas Aset Produktif, serta KPMM",
+      "Laporan Kualitas Aset Produktif, Rasio Keuangan, serta Arus Kas"
+    ],
+    "option_explanations": [
+      "Salah. Rasio Keuangan, Spot & Derivatif, serta CKPN & PPKA disajikan secara Individual saja pada Publikasi Triwulanan.",
+      "Benar. Posisi Keuangan, Laba Rugi & PKL, Komitmen & Kontinjensi, dan Perhitungan KPMM disajikan secara Individual dan Konsolidasian.",
+      "Salah. Spot & Derivatif serta Kualitas Aset Produktif disajikan secara Individual saja.",
+      "Salah. Kualitas Aset dan Rasio Keuangan disajikan Individual, sedangkan Arus Kas disajikan Konsolidasi."
+    ],
+    "answer_index": 1,
+    "explanation": "Dari 9 komponen Publikasi Triwulanan, 4 komponen disajikan Individual & Konsolidasian (Neraca, Laba Rugi & PKL, Komitmen & Kontinjensi, KPMM), 4 Individual, dan 1 Konsolidasi (Arus Kas).",
+    "reference": "Bab 6.2 — Sembilan Jenis Laporan Keuangan dan Laporan Lainnya Bank"
+  },
+  {
+    "id": 56,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Sulit",
+    "question": "Pada sembilan komponen Laporan Keuangan Publikasi Triwulanan, komponen yang disajikan secara Konsolidasi saja adalah ....",
+    "options": [
+      "Laporan Arus Kas",
+      "Laporan Transaksi Spot dan Derivatif",
+      "Laporan CKPN dan PPKA",
+      "Laporan Rasio Keuangan"
+    ],
+    "option_explanations": [
+      "Benar. Sesuai rincian 9 komponen Laporan Keuangan Publikasi Triwulanan pada modul, Laporan Arus Kas disajikan secara Konsolidasi.",
+      "Salah. Laporan Transaksi Spot dan Derivatif disajikan secara Individual pada Publikasi Triwulanan.",
+      "Salah. Laporan CKPN dan PPKA disajikan secara Individual pada Publikasi Triwulanan.",
+      "Salah. Laporan Rasio Keuangan disajikan secara Individual pada Publikasi Triwulanan."
+    ],
+    "answer_index": 0,
+    "explanation": "Dalam 9 komponen Laporan Keuangan Publikasi Triwulanan, Laporan Arus Kas merupakan satu-satunya komponen yang ditetapkan disajikan secara Konsolidasi.",
+    "reference": "Bab 6.2 — Sembilan Jenis Laporan Keuangan dan Laporan Lainnya Bank"
+  },
+  {
+    "id": 57,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Sedang",
+    "question": "Media utama penyampaian Laporan Keuangan Publikasi Bulanan dan Laporan Keuangan Publikasi Triwulanan kepada publik adalah melalui ....",
+    "options": [
+      "Papan pengumuman di ruang arsip internal cabang",
+      "Situs web resmi Bank sesuai ketentuan regulator",
+      "Surat elektronik pribadi kepada masing-masing pegawai",
+      "Nota permohonan pembayaran kepada vendor perbankan"
+    ],
+    "option_explanations": [
+      "Salah. Papan pengumuman ruang arsip internal tidak dapat diakses masyarakat luas sebagai sarana publikasi wajib.",
+      "Benar. Laporan Keuangan Publikasi Bulanan dan Triwulanan wajib dipublikasikan secara terbuka melalui situs web resmi Bank.",
+      "Salah. Surat elektronik pribadi kepada pegawai bukan media publikasi laporan keuangan kepada publik.",
+      "Salah. Nota permohonan pembayaran adalah dokumen transaksi vendor, bukan media publikasi laporan keuangan."
+    ],
+    "answer_index": 1,
+    "explanation": "Laporan Keuangan Publikasi Bulanan dan Triwulanan dipublikasikan secara terbuka kepada publik melalui situs web Bank sesuai ketentuan regulator.",
+    "reference": "Bab 6.2 — Sembilan Jenis Laporan Keuangan dan Laporan Lainnya Bank"
+  },
+  {
+    "id": 58,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Sedang",
+    "question": "Cakupan utama dalam Laporan Kualitas Aset Produktif yang disampaikan bank kepada regulator meliputi ....",
+    "options": [
+      "Rincian modal disetor pemegang saham dan pembagian dividen tahunan bank BUMN",
+      "Aset produktif & nonproduktif beserta CKPN dan PPKA",
+      "Hanya aset kas fisik dan gedung kantor cabang secara individual tanpa CKPN dan PPKA",
+      "Hanya pendapatan bunga dan beban promosi secara konsolidasian selama satu tahun buku"
+    ],
+    "option_explanations": [
+      "Salah. Modal disetor dan pembagian dividen merupakan cakupan Laporan Perubahan Ekuitas.",
+      "Benar. Laporan Kualitas Aset Produktif mencakup aset produktif dan nonproduktif beserta CKPN dan PPKA secara individual dan konsolidasian.",
+      "Salah. Laporan ini wajib mencakup aset produktif dan nonproduktif lengkap dengan CKPN dan PPKA, bukan hanya kas dan gedung.",
+      "Salah. Pendapatan bunga dan beban promosi adalah pos Laporan Laba Rugi, bukan cakupan Laporan Kualitas Aset."
+    ],
+    "answer_index": 1,
+    "explanation": "Laporan Kualitas Aset Produktif menyajikan aset produktif dan aset nonproduktif beserta CKPN dan PPKA secara individual maupun konsolidasian.",
+    "reference": "Bab 6.2 — Sembilan Jenis Laporan Keuangan dan Laporan Lainnya Bank"
+  },
+  {
+    "id": 59,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Mudah",
+    "question": "Khusus bagi bank berstatus BUMN, laporan periodik yang disusun berdasarkan format dan ketentuan Peraturan KBUMN disampaikan kepada ....",
+    "options": [
+      "Lembaga Penjamin Simpanan (LPS)",
+      "Kementerian BUMN (KBUMN)",
+      "Kantor Akuntan Publik (KAP)",
+      "Bank Koresponden Luar Negeri"
+    ],
+    "option_explanations": [
+      "Salah. LPS menerima laporan SCV dan laporan keuangan tahunan auditan, bukan laporan khusus berdasarkan Peraturan KBUMN.",
+      "Benar. Bank berstatus BUMN wajib menyampaikan laporan periodik sesuai Peraturan KBUMN kepada Kementerian BUMN.",
+      "Salah. KAP adalah auditor independen laporan keuangan tahunan, bukan otoritas penerima laporan Peraturan KBUMN.",
+      "Salah. Bank koresponden merupakan pihak ketiga dalam rekonsiliasi rekening, bukan penerima laporan Peraturan KBUMN."
+    ],
+    "answer_index": 1,
+    "explanation": "Laporan kepada Kementerian BUMN (KBUMN) disusun berdasarkan format dan jadwal periodik sesuai pengaturan pada Peraturan KBUMN khusus bagi bank BUMN.",
+    "reference": "Bab 6.2 — Sembilan Jenis Laporan Keuangan dan Laporan Lainnya Bank"
+  },
+  {
+    "id": 60,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Mudah",
+    "question": "Lima frekuensi periode pelaporan keuangan wajib yang harus disusun oleh bank secara berurutan dari terpendek hingga terpanjang adalah ....",
+    "options": [
+      "Harian, Bulanan, Semesteran, Triwulanan, dan Lima Tahunan",
+      "Harian, Mingguan, Dua Bulanan, Semesteran, dan Tahunan",
+      "Harian, Mingguan, Bulanan, Triwulanan, dan Tahunan",
+      "Mingguan, Dua Mingguan, Bulanan, Triwulanan, dan Tahunan"
+    ],
+    "option_explanations": [
+      "Salah. Modul tidak mencantumkan periode Semesteran maupun Lima Tahunan dalam lima frekuensi wajib tersebut.",
+      "Salah. Periode Dua Bulanan dan Semesteran bukan bagian dari lima frekuensi wajib dalam modul.",
+      "Benar. Lima periode pelaporan keuangan wajib bank sesuai modul adalah Harian, Mingguan, Bulanan, Triwulanan, dan Tahunan.",
+      "Salah. Periode Dua Mingguan tidak termasuk dalam lima periode pelaporan keuangan wajib bank."
+    ],
+    "answer_index": 2,
+    "explanation": "Bank wajib menyusun laporan keuangan dalam lima frekuensi periode: Harian, Mingguan, Bulanan, Triwulanan, dan Tahunan.",
+    "reference": "Bab 6.3 — Periode Pelaporan Keuangan Wajib Bank"
+  },
+  {
+    "id": 61,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Sedang",
+    "question": "Pada elemen Melaksanakan pembukuan, Kriteria Unjuk Kerja (KUK) 1.3 mewajibkan pelaksana untuk ....",
+    "options": [
+      "Mengarsipkan seluruh bukti transaksi keuangan menurut periode harian, bulanan, dan tahunan",
+      "Meneliti kewajaran laporan hasil pembukuan sebelum didistribusikan kepada manajemen puncak",
+      "Mengidentifikasi seluruh pihak eksternal yang berwenang menerima laporan keuangan konsolidasian",
+      "Memeriksa kesesuaian warkat tervalidasi dengan pencatatan pada aplikasi sistem akuntansi bank"
+    ],
+    "option_explanations": [
+      "Salah. Pengarsipan dokumen transaksi termasuk cakupan elemen kompetensi kedua tentang mengadministrasikan dokumen transaksi keuangan.",
+      "Salah. Penelitian laporan hasil pembukuan merupakan cakupan KUK 3.2 pada elemen Menyusun laporan hasil pembukuan.",
+      "Salah. Identifikasi pihak berkepentingan penerima laporan merupakan cakupan KUK 4.1 pada elemen Mendistribusikan laporan hasil pembukuan.",
+      "Benar. KUK 1.3 berbunyi memeriksa seluruh warkat yang telah divalidasi kesesuaiannya dengan pencatatan pada aplikasi sistem akuntansi bank."
+    ],
+    "answer_index": 3,
+    "explanation": "KUK 1.3 memastikan bahwa seluruh warkat yang telah melalui tahap penelitian dan validasi benar-benar tercatat sesuai pada aplikasi sistem akuntansi bank.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 62,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Dua Kriteria Unjuk Kerja (KUK 3.1 dan 3.2) pada elemen Menyusun laporan hasil pembukuan adalah ....",
+    "options": [
+      "Mencatat transaksi ke buku besar dan membandingkannya dengan laporan pihak ketiga",
+      "Mengidentifikasi pemangku kepentingan dan mendistribusikan laporan secara berkala",
+      "Memvalidasi keabsahan warkat transaksi dan mengarsipkan dokumen keluar-masuk",
+      "Menyusun laporan hasil pembukuan sesuai peraturan dan menelitinya sesuai prosedur"
+    ],
+    "option_explanations": [
+      "Salah. Pencatatan ke buku besar dan pembandingan pihak ketiga merupakan aktivitas pembukuan dan rekonsiliasi, bukan rumusan KUK 3.1 dan 3.2.",
+      "Salah. Mengidentifikasi pihak berkepentingan dan menyampaikan laporan adalah KUK 4.1 dan 4.2 pada elemen Mendistribusikan laporan.",
+      "Salah. Validasi warkat merupakan KUK 1.2 dan administrasi keluar-masuk dokumen merupakan KUK 2.3 pada elemen berbeda.",
+      "Benar. KUK 3.1 adalah menyusun laporan hasil pembukuan sesuai peraturan yang berlaku, dan KUK 3.2 adalah meneliti laporan hasil pembukuan sesuai prosedur."
+    ],
+    "answer_index": 3,
+    "explanation": "Elemen kompetensi ketiga (Menyusun laporan hasil pembukuan) mencakup penyusunan laporan sesuai peraturan (KUK 3.1) dan penelitian laporan sesuai prosedur (KUK 3.2).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 63,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Urutan keempat elemen kompetensi pada unit Mengelola Akuntansi dari awal hingga akhir siklus adalah ....",
+    "options": [
+      "Melaksanakan pembukuan, mengadministrasikan dokumen, menyusun laporan, lalu mendistribusikan laporan",
+      "Melaksanakan pembukuan, menyusun laporan, mengadministrasikan dokumen, lalu mendistribusikan laporan",
+      "Menyusun laporan, melaksanakan pembukuan, mengadministrasikan dokumen, lalu mendistribusikan laporan",
+      "Mengadministrasikan dokumen, melaksanakan pembukuan, mendistribusikan laporan, lalu menyusun laporan"
+    ],
+    "option_explanations": [
+      "Benar. Keempat elemen berurutan dari (1) Melaksanakan pembukuan, (2) Mengadministrasikan dokumen transaksi keuangan, (3) Menyusun laporan, hingga (4) Mendistribusikan laporan.",
+      "Salah. Dalam SKKNI modul ini, elemen mengadministrasikan dokumen transaksi keuangan menempati urutan kedua sebelum penyusunan laporan.",
+      "Salah. Laporan hasil pembukuan tidak mungkin disusun sebelum pembukuan transaksi dilaksanakan terlebih dahulu.",
+      "Salah. Pembukuan dilaksanakan sebelum administrasi dokumen, dan penyusunan laporan wajib dilakukan sebelum pendistribusian."
+    ],
+    "answer_index": 0,
+    "explanation": "Siklus kompetensi Mengelola Akuntansi berjalan runtut dari pembukuan (Elemen 1), administrasi dokumen (Elemen 2), penyusunan laporan (Elemen 3), hingga distribusi laporan (Elemen 4).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 64,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Sedang",
+    "question": "Dua capaian utama yang dirumuskan dalam Tujuan Pembelajaran Umum modul Mengelola Akuntansi adalah ....",
+    "options": [
+      "Pencatatan transaksi valuta asing serta retensi arsip, dan penetapan strategi investasi saham",
+      "Pengelolaan arsip fisik harian serta pemetaan akun, dan pelaksanaan audit laporan tahunan",
+      "Validasi warkat nasabah prioritas serta rekonsiliasi kas, dan penyusunan anggaran modal kerja",
+      "Pembukuan dan administrasi dokumen, serta penyusunan dan distribusi laporan keuangan"
+    ],
+    "option_explanations": [
+      "Salah. Penetapan strategi investasi saham bukan termasuk dua poin Tujuan Pembelajaran Umum modul Mengelola Akuntansi.",
+      "Salah. Pelaksanaan audit laporan tahunan oleh auditor eksternal bukan merupakan capaian Tujuan Pembelajaran Umum modul ini.",
+      "Salah. Penyusunan anggaran modal kerja tidak termasuk dalam rumusan Tujuan Pembelajaran Umum modul Mengelola Akuntansi.",
+      "Benar. Tujuan Pembelajaran Umum menggabungkan dua capaian: (1) melaksanakan pembukuan dan mengadministrasikan dokumen transaksi, serta (2) menyusun dan mendistribusikan laporan hasil pembukuan."
+    ],
+    "answer_index": 3,
+    "explanation": "Tujuan Pembelajaran Umum modul ini merangkum empat elemen kompetensi menjadi dua capaian besar: pembukuan-administrasi dokumen dan penyusunan-distribusi laporan keuangan.",
+    "reference": "Bab 1.2 — Tujuan Pembelajaran (Umum dan Khusus)"
+  },
+  {
+    "id": 65,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Sedang",
+    "question": "Kriteria Unjuk Kerja (KUK) 2.1, 2.2, dan 2.3 pada elemen Mengadministrasikan dokumen transaksi keuangan mencakup ....",
+    "options": [
+      "Administrasi dokumen, retensi sesuai peraturan, dan administrasi keluar-masuk dokumen",
+      "Pemetaan nomor akun, pengelompokan laporan bulanan, dan verifikasi tanda tangan pejabat berwenang",
+      "Penyimpanan dokumen di gudang pusat, pemusnahan berkala, dan pengiriman arsip kepada regulator",
+      "Validasi kebenaran warkat, pencocokan saldo buku besar, dan penyusunan berita acara rekonsiliasi"
+    ],
+    "option_explanations": [
+      "Benar. Ketiga KUK elemen 2 mencakup administrasi seluruh dokumen (2.1), retensi dokumen sesuai peraturan (2.2), dan administrasi keluar-masuk dokumen (2.3).",
+      "Salah. Pemetaan nomor akun dan verifikasi tanda tangan warkat bukan merupakan rincian tiga KUK pada elemen administrasi dokumen.",
+      "Salah. Rumusan resmi KUK 2.1–2.3 tidak menyebutkan pemusnahan berkala maupun pengiriman arsip fisik kepada regulator.",
+      "Salah. Validasi kebenaran warkat dan pencocokan sistem akuntansi berada pada elemen 1 (Melaksanakan pembukuan)."
+    ],
+    "answer_index": 0,
+    "explanation": "Elemen Mengadministrasikan dokumen transaksi keuangan terdiri atas tiga KUK: administrasi seluruh dokumen (2.1), retensi dokumen (2.2), dan pencatatan keluar-masuk dokumen (2.3).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 66,
+    "topic": "Bab 2: Alur End-to-End & Prinsip Pembukuan",
+    "difficulty": "Sedang",
+    "question": "Dalam struktur kode General Ledger (GL) perbankan pada modul, kelompok nomor GL yang masuk ke Laporan Posisi Keuangan (Neraca) adalah ....",
+    "options": [
+      "1xxxxxxx (Aset), 4xxxxxxx (Pendapatan), dan 5xxxxxxx (Beban)",
+      "3xxxxxxx (Ekuitas), 4xxxxxxx (Pendapatan), dan 5xxxxxxx (Beban)",
+      "1xxxxxxx (Aset), 2xxxxxxx (Liabilitas), dan 3xxxxxxx (Ekuitas)",
+      "2xxxxxxx (Liabilitas), 3xxxxxxx (Ekuitas), dan 4xxxxxxx (Pendapatan)"
+    ],
+    "option_explanations": [
+      "Salah. Kode 4xxxxxxx (Pendapatan) dan 5xxxxxxx (Beban) merupakan pos Laporan Laba Rugi, bukan Laporan Posisi Keuangan.",
+      "Salah. Hanya Ekuitas (3xxxxxxx) yang masuk Neraca, sedangkan Pendapatan (4xxxxxxx) dan Beban (5xxxxxxx) masuk Laba Rugi.",
+      "Benar. Tiga kelompok pos Neraca adalah Aset (1xxxxxxx), Liabilitas (2xxxxxxx), dan Ekuitas (3xxxxxxx).",
+      "Salah. Kode 4xxxxxxx (Pendapatan) dilaporkan pada Laporan Laba Rugi dan tidak termasuk kelompok akun Neraca."
+    ],
+    "answer_index": 2,
+    "explanation": "Dalam pemetaan GL perbankan, kepala kode 1, 2, dan 3 mewakili unsur Neraca (Aset, Liabilitas, Ekuitas), sedangkan 4 dan 5 mewakili unsur Laba Rugi (Pendapatan dan Beban).",
+    "reference": "Bab 2.1 — Proses End-to-End Pencatatan Transaksi ke Laporan Keuangan"
+  },
+  {
+    "id": 67,
+    "topic": "Bab 2: Alur End-to-End & Prinsip Pembukuan",
+    "difficulty": "Sedang",
+    "question": "Apabila bank membukukan transaksi penerimaan komisi layanan dan pembayaran biaya promosi, kedua pos tersebut masing-masing dipetakan ke kode GL ....",
+    "options": [
+      "3xxxxxxx untuk Ekuitas dan 5xxxxxxx untuk Beban",
+      "1xxxxxxx untuk Aset dan 2xxxxxxx untuk Liabilitas",
+      "2xxxxxxx untuk Liabilitas dan 4xxxxxxx untuk Pendapatan",
+      "4xxxxxxx untuk Pendapatan dan 5xxxxxxx untuk Beban"
+    ],
+    "option_explanations": [
+      "Salah. Penerimaan komisi layanan adalah Pendapatan (4xxxxxxx), bukan penambahan langsung pada akun Ekuitas (3xxxxxxx).",
+      "Salah. Kode 1xxxxxxx dan 2xxxxxxx masing-masing digunakan untuk Aset dan Liabilitas, bukan Pendapatan dan Beban.",
+      "Salah. Pembayaran biaya promosi adalah Beban (5xxxxxxx), sedangkan kode 2xxxxxxx untuk Liabilitas dan 4xxxxxxx untuk Pendapatan.",
+      "Benar. Komisi layanan merupakan kelompok Pendapatan (4xxxxxxx) dan biaya promosi merupakan kelompok Beban (5xxxxxxx)."
+    ],
+    "answer_index": 3,
+    "explanation": "Pada struktur GL bank, seluruh pos pendapatan dipetakan ke kelompok 4xxxxxxx dan seluruh pos beban operasional dipetakan ke kelompok 5xxxxxxx.",
+    "reference": "Bab 2.1 — Proses End-to-End Pencatatan Transaksi ke Laporan Keuangan"
+  },
+  {
+    "id": 68,
+    "topic": "Bab 2: Alur End-to-End & Prinsip Pembukuan",
+    "difficulty": "Mudah",
+    "question": "Pada tahap pertama alur end-to-end pencatatan transaksi bank, contoh aktivitas yang termasuk Transaksi Finansial adalah ....",
+    "options": [
+      "Penilaian kelayakan lokasi kantor cabang baru serta survei kepuasan nasabah",
+      "Pengarsipan surat keputusan direksi, rapat internal, dan evaluasi kinerja pegawai",
+      "Pembuatan jadwal piket cabang, pengadaan seragam, dan pelatihan karyawan baru",
+      "Setoran, penarikan, penyaluran kredit, pembayaran vendor, dan transaksi valas"
+    ],
+    "option_explanations": [
+      "Salah. Survei kepuasan nasabah dan kajian lokasi cabang merupakan aktivitas nonfinansial yang tidak langsung dipetakan ke GL.",
+      "Salah. Pengarsipan surat keputusan dan rapat internal bersifat administratif sehingga tidak langsung membentuk jurnal transaksi finansial.",
+      "Salah. Jadwal piket dan pelatihan karyawan baru tanpa arus transaksi keuangan bukan contoh transaksi finansial pada alur tersebut.",
+      "Benar. Modul mencontohkan setoran, tarikan, kredit, pembayaran vendor, serta transaksi valas/treasury sebagai transaksi finansial yang masuk ke sistem akuntansi."
+    ],
+    "answer_index": 3,
+    "explanation": "Tahap awal alur akuntansi dimulai dari terjadinya transaksi finansial seperti setoran, penarikan, kredit, pembayaran vendor, dan transaksi valas atau treasury.",
+    "reference": "Bab 2.1 — Proses End-to-End Pencatatan Transaksi ke Laporan Keuangan"
+  },
+  {
+    "id": 69,
+    "topic": "Bab 2: Alur End-to-End & Prinsip Pembukuan",
+    "difficulty": "Sedang",
+    "question": "Dalam prinsip pencatatan transaksi keuangan (pembukuan), aspek kelengkapan dan ketepatan waktu menuntut petugas bank untuk ....",
+    "options": [
+      "Menggabungkan seluruh transaksi selama satu pekan agar efisien saat akhir bulan",
+      "Mencatat semua transaksi secara rinci dan tepat waktu sesuai tanggal kejadian",
+      "Menunda pembukuan hingga uang kas fisik diterima atau diserahkan sepenuhnya",
+      "Mencatat hanya transaksi bernilai besar di atas batas nominal materialitas cabang"
+    ],
+    "option_explanations": [
+      "Salah. Menggabungkan transaksi mingguan melanggar prinsip pencatatan rinci dan ketepatan waktu pada tanggal kejadian.",
+      "Benar. Prinsip kelengkapan dan ketepatan waktu mengharuskan pencatatan semua transaksi secara rinci dan tepat waktu sesuai tanggal kejadiannya.",
+      "Salah. Penundaan pencatatan hingga kas diterima bertentangan dengan prinsip ketepatan waktu sesuai tanggal kejadian dan dasar akrual.",
+      "Salah. Semua transaksi keuangan wajib dicatat secara lengkap tanpa mengecualikan transaksi bernilai kecil."
+    ],
+    "answer_index": 1,
+    "explanation": "Setiap transaksi keuangan wajib dicatat secara lengkap, rinci, dan tepat waktu pada tanggal kejadiannya agar pembukuan akurat dan mutakhir.",
+    "reference": "Bab 2.2 — Prinsip Pencatatan Transaksi Keuangan (Pembukuan)"
+  },
+  {
+    "id": 70,
+    "topic": "Bab 2: Alur End-to-End & Prinsip Pembukuan",
+    "difficulty": "Mudah",
+    "question": "Pada tahap kelima alur end-to-end pencatatan transaksi, pemangku kepentingan yang memanfaatkan Laporan Keuangan untuk menentukan strategi bisnis adalah ....",
+    "options": [
+      "Pemasok perlengkapan",
+      "Manajemen internal",
+      "Regulator perbankan",
+      "Investor pasar modal"
+    ],
+    "option_explanations": [
+      "Salah. Pemasok perlengkapan bukan termasuk tiga kelompok pemangku kepentingan utama pada tahap akhir alur end-to-end modul.",
+      "Benar. Sesuai alur end-to-end, Manajemen memanfaatkan Laporan Keuangan dalam rangka menentukan strategi bisnis bank.",
+      "Salah. Regulator memanfaatkan Laporan Keuangan terutama dalam rangka pengawasan kepatuhan (compliance).",
+      "Salah. Investor memanfaatkan Laporan Keuangan terutama untuk menganalisis kelayakan dan kinerja investasi."
+    ],
+    "answer_index": 1,
+    "explanation": "Tahap akhir alur end-to-end membedakan tujuan tiga pengguna utama: Regulator (kepatuhan), Investor (analisis investasi), dan Manajemen (strategi bisnis).",
+    "reference": "Bab 2.1 — Proses End-to-End Pencatatan Transaksi ke Laporan Keuangan"
+  },
+  {
+    "id": 71,
+    "topic": "Bab 2: Alur End-to-End & Prinsip Pembukuan",
+    "difficulty": "Sedang",
+    "question": "Bagaimana keterkaitan langsung antara agregasi nomor General Ledger (GL) dengan penyusunan Laporan Keuangan bank?",
+    "options": [
+      "Hasil pemetaan dan agregasi seluruh nomor GL tercermin langsung pada pos Laporan Keuangan",
+      "Nomor GL hanya dipakai sebagai arsip pengawas internal dan terpisah dari Laporan Keuangan",
+      "Hanya nomor GL yang mencatat transaksi tunai saja yang dirangkum ke Laporan Keuangan",
+      "Laporan Keuangan disusun terlebih dahulu lalu dipecah kembali menjadi kode nomor GL"
+    ],
+    "option_explanations": [
+      "Benar. Modul menegaskan bahwa hasil pemetaan (mapping) dan agregasi seluruh nomor GL tercermin secara langsung pada Laporan Keuangan.",
+      "Salah. GL bukan sekadar arsip terpisah, melainkan fondasi langsung pembentukan angka-angka dalam Laporan Keuangan.",
+      "Salah. Seluruh transaksi finansial baik tunai maupun nontunai dipetakan ke GL dan tercermin dalam Laporan Keuangan.",
+      "Salah. Alur yang benar adalah dari transaksi ke sistem akuntansi, lalu ke GL, baru kemudian menghasilkan Laporan Keuangan."
+    ],
+    "answer_index": 0,
+    "explanation": "Setiap transaksi operasional dipetakan ke nomor GL tertentu, dan agregasi saldo seluruh nomor GL tersebut membentuk Laporan Keuangan secara langsung.",
+    "reference": "Bab 2.1 — Proses End-to-End Pencatatan Transaksi ke Laporan Keuangan"
+  },
+  {
+    "id": 72,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Mudah",
+    "question": "Kelompok lima unsur utama laporan keuangan terbagi menjadi unsur posisi keuangan dan unsur kinerja keuangan. Tiga unsur yang mencerminkan posisi keuangan adalah ....",
+    "options": [
+      "Liabilitas, Ekuitas, dan Pendapatan",
+      "Ekuitas, Pendapatan, dan Beban",
+      "Aset, Liabilitas, dan Ekuitas",
+      "Aset, Pendapatan, dan Beban"
+    ],
+    "option_explanations": [
+      "Salah. Pendapatan termasuk unsur kinerja keuangan pada Laporan Laba Rugi, bukan unsur posisi keuangan.",
+      "Salah. Hanya Ekuitas yang merupakan unsur posisi keuangan, sedangkan Pendapatan dan Beban mencerminkan kinerja keuangan.",
+      "Benar. Aset, Liabilitas, dan Ekuitas adalah tiga unsur posisi keuangan yang dilaporkan pada Laporan Posisi Keuangan (Neraca).",
+      "Salah. Pendapatan dan Beban merupakan unsur kinerja keuangan yang disajikan pada Laporan Laba Rugi."
+    ],
+    "answer_index": 2,
+    "explanation": "Lima unsur laporan keuangan dibagi menjadi unsur posisi keuangan (Aset, Liabilitas, Ekuitas) di Neraca dan unsur kinerja keuangan (Pendapatan, Beban) di Laba Rugi.",
+    "reference": "Bab 3.1 — Lima Unsur Utama Laporan Keuangan"
+  },
+  {
+    "id": 73,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Mudah",
+    "question": "Di antara contoh pos perbankan berikut ini, manakah yang seluruhnya diklasifikasikan sebagai unsur Aset dalam modul?",
+    "options": [
+      "Kas, tabungan, giro, dan Kredit Yang Diberikan (KYD)",
+      "Gedung, saham, beban bunga, dan piutang nasabah",
+      "Kas, piutang, gedung, dan Kredit Yang Diberikan (KYD)",
+      "Piutang, gedung, modal disetor, dan pendapatan bunga"
+    ],
+    "option_explanations": [
+      "Salah. Tabungan dan giro nasabah adalah kewajiban bank kepada nasabah sehingga tergolong Liabilitas, bukan Aset.",
+      "Salah. Saham merupakan unsur Ekuitas dan beban bunga merupakan unsur Beban, bukan unsur Aset bank.",
+      "Benar. Sesuai tabel Bab 3.1 modul, contoh unsur Aset pada perbankan meliputi kas, piutang, gedung, dan KYD (Kredit Yang Diberikan).",
+      "Salah. Modal disetor termasuk Ekuitas dan pendapatan bunga termasuk unsur Pendapatan pada Laporan Laba Rugi."
+    ],
+    "answer_index": 2,
+    "explanation": "Aset adalah sumber daya bernilai ekonomi yang dikuasai bank, dicontohkan dalam modul berupa kas, piutang, gedung, dan Kredit Yang Diberikan (KYD).",
+    "reference": "Bab 3.1 — Lima Unsur Utama Laporan Keuangan"
+  },
+  {
+    "id": 74,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Mudah",
+    "question": "Dalam contoh unsur laporan keuangan perbankan pada modul, kepanjangan dari istilah 'provkom' dan 'BUA' secara berturut-turut adalah ....",
+    "options": [
+      "Produk komersial (Aset) serta Beban Utang Administrasi (Liabilitas)",
+      "Provisi komitmen (Liabilitas) serta Bunga Usaha Akrual (Pendapatan)",
+      "Provisi & komisi (Pendapatan) dan Beban Umum & Administrasi (Beban)",
+      "Program kompensasi (Beban) serta Biaya Usaha Aktiva (Aset)"
+    ],
+    "option_explanations": [
+      "Salah. Provkom tidak merujuk pada produk komersial dan BUA bukan kategori liabilitas.",
+      "Salah. Provkom bukan kewajiban komitmen dan BUA bukan pos pendapatan bunga akrual.",
+      "Benar. Provkom adalah singkatan dari provisi dan komisi (contoh Pendapatan), sedangkan BUA adalah Beban Umum dan Administrasi (contoh Beban).",
+      "Salah. Provkom bukan program kompensasi dan BUA bukan Biaya Usaha Aktiva."
+    ],
+    "answer_index": 2,
+    "explanation": "Modul mencontohkan pendapatan bunga dan provkom (provisi dan komisi) sebagai Pendapatan, serta beban bunga, BUA (Beban Umum dan Administrasi), dan promosi sebagai Beban.",
+    "reference": "Bab 3.1 — Lima Unsur Utama Laporan Keuangan"
+  },
+  {
+    "id": 75,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Mudah",
+    "question": "Manakah pasangan contoh pos perbankan yang tepat untuk unsur Liabilitas dan Ekuitas sesuai modul?",
+    "options": [
+      "Liabilitas: kas, piutang, gedung, KYD; Ekuitas: pendapatan bunga, provkom",
+      "Liabilitas: modal disetor, saham, pajak; Ekuitas: tabungan, giro, hutang",
+      "Liabilitas: tabungan, giro, pajak, hutang; Ekuitas: modal disetor, saham",
+      "Liabilitas: beban bunga, BUA, promosi; Ekuitas: kas, gedung, piutang"
+    ],
+    "option_explanations": [
+      "Salah. Kas, piutang, gedung, dan KYD adalah Aset, sedangkan pendapatan bunga dan provkom adalah Pendapatan.",
+      "Salah. Penempatan contoh terbalik karena modal disetor dan saham adalah Ekuitas, sementara tabungan, giro, dan hutang adalah Liabilitas.",
+      "Benar. Modul mencontohkan Liabilitas berupa tabungan, giro, pajak, dan hutang, serta Ekuitas berupa modal disetor dan saham.",
+      "Salah. Beban bunga, BUA, dan promosi adalah unsur Beban, sedangkan kas, gedung, dan piutang adalah unsur Aset."
+    ],
+    "answer_index": 2,
+    "explanation": "Liabilitas mencakup kewajiban kepada pihak lain (tabungan, giro, pajak, hutang), sedangkan Ekuitas mencakup hak pemilik (modal disetor dan saham).",
+    "reference": "Bab 3.1 — Lima Unsur Utama Laporan Keuangan"
+  },
+  {
+    "id": 76,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sedang",
+    "question": "Apabila total Aset suatu bank tercatat sebesar Rp120 triliun dan total Liabilitas sebesar Rp102 triliun, maka berdasarkan Persamaan Dasar Akuntansi nilai Ekuitas bank adalah ....",
+    "options": [
+      "Rp222 triliun, karena Ekuitas = Aset + Liabilitas",
+      "Rp18 triliun, karena Ekuitas = Aset − Liabilitas",
+      "Rp120 triliun, karena Ekuitas mencerminkan seluruh Aset bank",
+      "Rp102 triliun, karena Ekuitas harus sama dengan Liabilitas"
+    ],
+    "option_explanations": [
+      "Salah. Menjumlahkan Aset dan Liabilitas keliru karena Ekuitas adalah hak residual setelah Aset dikurangi seluruh kewajiban.",
+      "Benar. Dari Asset = Liability + Equity, maka Equity = Rp120 triliun − Rp102 triliun = Rp18 triliun.",
+      "Salah. Seluruh Aset bank didanai oleh Liabilitas dan Ekuitas secara bersamaan, bukan seluruhnya milik pemegang saham.",
+      "Salah. Nilai Ekuitas tidak harus sama dengan Liabilitas; keduanya bersama-sama membentuk total sisi pendanaan yang menyamai Aset."
+    ],
+    "answer_index": 1,
+    "explanation": "Berdasarkan persamaan Asset = Liability + Equity, Ekuitas merupakan selisih antara total Aset dan total Liabilitas (Rp120 triliun − Rp102 triliun = Rp18 triliun).",
+    "reference": "Bab 3.2 — Persamaan Dasar Akuntansi dan Aturan Saldo Normal"
+  },
+  {
+    "id": 77,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sulit",
+    "question": "Berdasarkan Persamaan Dasar Akuntansi yang diperluas, apabila bank mencatat pendapatan Rp50 miliar, beban Rp32 miliar, dan pembagian dividen Rp8 miliar tanpa perubahan modal setor, maka Ekuitas akan ....",
+    "options": [
+      "Bertambah bersih sebesar Rp10 miliar",
+      "Bertambah bersih sebesar Rp26 miliar",
+      "Berkurang bersih sebesar Rp10 miliar",
+      "Bertambah bersih sebesar Rp18 miliar"
+    ],
+    "option_explanations": [
+      "Benar. Perubahan bersih pada sisi Ekuitas dari (Revenue − Expense − Dividend) adalah Rp50 M − Rp32 M − Rp8 M = +Rp10 miliar.",
+      "Salah. Nilai Rp26 miliar keliru karena menjumlahkan dividen, padahal dividen mengurangi ekuitas dalam persamaan diperluas.",
+      "Salah. Karena pendapatan (Rp50 M) lebih besar daripada total beban dan dividen (Rp40 M), Ekuitas bertambah bersih bukan berkurang.",
+      "Salah. Nilai Rp18 miliar baru menghitung selisih pendapatan dikurangi beban tanpa memperhitungkan pembagian dividen Rp8 miliar."
+    ],
+    "answer_index": 0,
+    "explanation": "Dalam persamaan Asset = Liability + Equity + (Revenue − Expense − Dividend), laba bersih Rp18 miliar dikurangi dividen Rp8 miliar menghasilkan kenaikan bersih Rp10 miliar.",
+    "reference": "Bab 3.2 — Persamaan Dasar Akuntansi dan Aturan Saldo Normal"
+  },
+  {
+    "id": 78,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan aturan Saldo Normal pada modul, pencatatan di sisi Kredit akan menyebabkan saldo akun ....",
+    "options": [
+      "Aset, Beban, dan Dividen bertambah, sedangkan Liabilitas, Ekuitas, dan Pendapatan berkurang",
+      "Aset, Ekuitas, dan Pendapatan bertambah, sedangkan Liabilitas, Beban, dan Dividen berkurang",
+      "Liabilitas, Beban, dan Dividen bertambah, sedangkan Aset, Ekuitas, dan Pendapatan berkurang",
+      "Liabilitas, Ekuitas, dan Pendapatan bertambah, sedangkan Aset, Beban, dan Dividen berkurang"
+    ],
+    "option_explanations": [
+      "Salah. Pernyataan tersebut terbalik karena merupakan efek pencatatan di sisi Debit, bukan di sisi Kredit.",
+      "Salah. Aset bersaldo normal Debit sehingga pencatatan di sisi Kredit justru mengurangi saldo Aset, bukan menambahnya.",
+      "Salah. Beban dan Dividen bersaldo normal Debit sehingga keduanya berkurang di Kredit, sedangkan Ekuitas dan Pendapatan bertambah di Kredit.",
+      "Benar. Liabilitas, Ekuitas, dan Pendapatan bersaldo normal Kredit (bertambah di Kredit), sedangkan Aset, Beban, dan Dividen bersaldo normal Debit (berkurang di Kredit)."
+    ],
+    "answer_index": 3,
+    "explanation": "Kaidah saldo normal menetapkan Liability, Equity, dan Revenue bertambah di Kredit, sementara Asset, Dividend, dan Expense bertambah di Debit dan berkurang di Kredit.",
+    "reference": "Bab 3.2 — Persamaan Dasar Akuntansi dan Aturan Saldo Normal"
+  },
+  {
+    "id": 79,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sulit",
+    "question": "Apabila nasabah melakukan setoran tunai sebesar Rp75.000.000 ke rekening Tabungannya di bank, jurnal pembukuan yang tepat berdasarkan aturan saldo normal adalah ....",
+    "options": [
+      "Dr. Piutang Nasabah Rp75.000.000; Cr. Modal Disetor Rp75.000.000",
+      "Dr. Kas Utama Rp75.000.000; Cr. Tabungan Rp75.000.000",
+      "Dr. Kas Utama Rp75.000.000; Cr. Pendapatan Rp75.000.000",
+      "Dr. Tabungan Rp75.000.000; Cr. Kas Utama Rp75.000.000"
+    ],
+    "option_explanations": [
+      "Salah. Setoran tabungan tidak memengaruhi Piutang Nasabah maupun Modal Disetor pemilik bank.",
+      "Benar. Setoran tunai menambah Aset Kas Utama bank di sisi Debit dan menambah Liabilitas Tabungan nasabah di sisi Kredit.",
+      "Salah. Dana setoran nasabah adalah kewajiban bank (Liabilitas Tabungan), bukan Pendapatan bank.",
+      "Salah. Jurnal tersebut menggambarkan transaksi penarikan tunai, bukan setoran tunai yang menambah kas dan simpanan."
+    ],
+    "answer_index": 1,
+    "explanation": "Dari sudut pandang bank, setoran tunai menambah Aset Kas Utama (Dr.) dan secara bersamaan menambah Liabilitas simpanan Tabungan nasabah (Cr.).",
+    "reference": "Bab 3.2 — Persamaan Dasar Akuntansi dan Aturan Saldo Normal"
+  },
+  {
+    "id": 80,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sulit",
+    "question": "Ketika bank menyalurkan Kredit Yang Diberikan (KYD) sebesar Rp300.000.000 dan langsung mengkreditkannya ke rekening Giro debitur, jurnal yang terbentuk adalah ....",
+    "options": [
+      "Dr. Giro Rp300.000.000; Cr. Kredit Yang Diberikan Rp300.000.000",
+      "Dr. Beban Kredit Rp300.000.000; Cr. Kas Utama Rp300.000.000",
+      "Dr. Kredit Yang Diberikan Rp300.000.000; Cr. Giro Rp300.000.000",
+      "Dr. Kredit Yang Diberikan Rp300.000.000; Cr. Pendapatan Rp300.000.000"
+    ],
+    "option_explanations": [
+      "Salah. Posisi jurnal terbalik; pencatatan tersebut justru mengurangi KYD dan mengurangi saldo Giro seperti pelunasan kredit.",
+      "Salah. Pokok kredit yang disalurkan merupakan Aset bank (KYD), bukan Beban, dan dana tidak dibayarkan tunai dari Kas Utama.",
+      "Benar. Penyaluran kredit menambah Aset KYD di sisi Debit dan menambah Liabilitas rekening Giro debitur di sisi Kredit.",
+      "Salah. Pencairan pokok pinjaman menimbulkan dana di Giro nasabah (Liabilitas), bukan diakui sebagai Pendapatan bank."
+    ],
+    "answer_index": 2,
+    "explanation": "KYD adalah unsur Aset (bertambah di Debit) dan rekening Giro debitur adalah unsur Liabilitas (bertambah di Kredit saat dana pinjaman dikreditkan).",
+    "reference": "Bab 3.1 & Bab 3.2 — Unsur Laporan Keuangan dan Aturan Saldo Normal"
+  },
+  {
+    "id": 81,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sedang",
+    "question": "Tahapan ke-5 yang harus dipastikan petugas bank setelah menarik dana dari rekening pembayar warkat Cek adalah ....",
+    "options": [
+      "Memastikan pencatatan telah terbentuk benar pada aplikasi sistem akuntansi",
+      "Mengirimkan tembusan fisik warkat cek secara langsung kepada Bank Indonesia hari itu juga",
+      "Meminta penerima cek menandatangani ulang warkat cek di hadapan pejabat pembayar",
+      "Menghapus catatan mutasi giro pembayar agar saldo harian tidak mengalami pembengkakan"
+    ],
+    "option_explanations": [
+      "Benar. Langkah ke-5 alur proses cek adalah memastikan pencatatan telah terbentuk dengan benar pada aplikasi sistem akuntansi bank.",
+      "Salah. Alur proses pencairan cek dalam modul tidak mengatur pengiriman fisik warkat cek ke Bank Indonesia pada hari transaksi.",
+      "Salah. Penandatanganan dan verifikasi keabsahan warkat dilakukan sebelum dana ditarik dari rekening pembayar, bukan sesudahnya.",
+      "Salah. Catatan mutasi giro tidak boleh dihapus karena merupakan bagian dari jejak pembukuan sah yang harus diarsipkan."
+    ],
+    "answer_index": 0,
+    "explanation": "Lima langkah pencairan cek ditutup dengan memastikan jurnal transaksi telah terbentuk secara benar pada aplikasi sistem akuntansi bank.",
+    "reference": "Bab 3.3 — Konsep Jurnal Transaksi Perbankan"
+  },
+  {
+    "id": 82,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sulit",
+    "question": "Dalam transaksi tarik tunai rekening giro menggunakan warkat cek yang dikenai biaya layanan, bagaimana dampak keseluruhan transaksi terhadap unsur laporan keuangan bank?",
+    "options": [
+      "Aset Giro bertambah, Liabilitas Kas berkurang, dan Beban layanan bertambah",
+      "Liabilitas Giro bertambah, Aset Kas bertambah, dan Pendapatan layanan berkurang",
+      "Ekuitas bank berkurang, Aset Kas bertambah, dan Liabilitas Giro tetap tidak berubah",
+      "Liabilitas Giro berkurang, Aset Kas berkurang, dan Pendapatan layanan bertambah"
+    ],
+    "option_explanations": [
+      "Salah. Giro adalah Liabilitas (bukan Aset), Kas adalah Aset (bukan Liabilitas), dan biaya layanan bagi bank adalah Pendapatan.",
+      "Salah. Penarikan tunai mengurangi Liabilitas Giro dan Aset Kas, sementara biaya layanan menambah Pendapatan bank.",
+      "Salah. Transaksi ini memengaruhi Liabilitas Giro, Aset Kas, dan Pendapatan, bukan langsung menurunkan Ekuitas atau menaikkan Kas.",
+      "Benar. Pendebetan Giro mengurangi Liabilitas bank, penyerahan uang tunai mengurangi Aset Kas Utama, dan pungutan biaya menambah Pendapatan."
+    ],
+    "answer_index": 3,
+    "explanation": "Penarikan giro tunai dengan biaya layanan menghasilkan Dr. Giro (Liabilitas turun), Cr. Kas Utama (Aset turun), dan Cr. Pendapatan (Pendapatan naik).",
+    "reference": "Bab 3.3 — Konsep Jurnal Transaksi Perbankan"
+  },
+  {
+    "id": 83,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sedang",
+    "question": "Pada langkah awal prosedur pembayaran pembelian perlengkapan kantor kepada vendor, unit manakah yang mengirimkan Nota Permohonan Pembayaran beserta dokumen pendukungnya?",
+    "options": [
+      "Unit Pengarsipan Dokumen mengirimkannya kepada Unit Akuntansi Pusat",
+      "Unit Kerja Pemohon Pembayaran mengirimkannya kepada Unit Pembayaran",
+      "Pelaksana Unit Pembayaran mengirimkannya langsung kepada vendor terkait",
+      "Unit Pembayaran mengirimkannya kepada Supervisor Kantor Wilayah"
+    ],
+    "option_explanations": [
+      "Salah. Unit Pengarsipan tidak berperan mengajukan Nota Permohonan Pembayaran pada langkah pertama transaksi pembelian perlengkapan.",
+      "Benar. Langkah pertama alur proses pembayaran vendor adalah Unit Kerja Pemohon Pembayaran mengirimkan Nota Permohonan Pembayaran dan dokumen pendukung ke Unit Pembayaran.",
+      "Salah. Pelaksana Unit Pembayaran bertugas mengecek kelengkapan dokumen dan melakukan posting sistem, bukan mengirim nota permohonan ke vendor.",
+      "Salah. Unit Pembayaran merupakan pihak penerima permohonan pembayaran yang kemudian melakukan pengecekan dan posting."
+    ],
+    "answer_index": 1,
+    "explanation": "Prosedur pembayaran vendor diawali oleh Unit Kerja Pemohon Pembayaran yang menyampaikan Nota Permohonan Pembayaran beserta invoice, faktur pajak, dan SPK ke Unit Pembayaran.",
+    "reference": "Bab 3.3 — Konsep Jurnal Transaksi Perbankan"
+  },
+  {
+    "id": 84,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sedang",
+    "question": "Setelah Supervisor Unit Pembayaran memberikan persetujuan (approval) atas transaksi pembelian perlengkapan kantor pada sistem, langkah terakhir dalam alur proses tersebut adalah ....",
+    "options": [
+      "Bank melakukan pembayaran kepada vendor sesuai nilai neto transaksi",
+      "Supervisor Unit Pembayaran membuat jurnal pembalik atas akun pajak",
+      "Unit Kerja Pemohon Pembayaran menyusun ulang Surat Perjanjian Kerjasama",
+      "Pelaksana Unit Pembayaran baru mulai memeriksa kelengkapan faktur pajak"
+    ],
+    "option_explanations": [
+      "Benar. Langkah ke-6 (terakhir) setelah persetujuan Supervisor adalah bank melaksanakan pembayaran kepada vendor.",
+      "Salah. Akun pajak tidak dibalik setelah approval karena merupakan kewajiban pajak yang harus disetorkan bank.",
+      "Salah. Surat Perjanjian Kerjasama sudah menjadi dokumen pendukung yang dilampirkan sejak langkah ke-1 sebelum pembayaran diproses.",
+      "Salah. Pengecekan kelengkapan dokumen oleh Pelaksana dilakukan pada langkah ke-2 sebelum posting dan approval Supervisor."
+    ],
+    "answer_index": 0,
+    "explanation": "Alur 6 langkah pembayaran vendor diakhiri dengan pelaksanaan pembayaran kepada vendor setelah melalui pengecekan kesesuaian dan persetujuan Supervisor.",
+    "reference": "Bab 3.3 — Konsep Jurnal Transaksi Perbankan"
+  },
+  {
+    "id": 85,
+    "topic": "Bab 3: Unsur Laporan Keuangan, Persamaan Dasar & Jurnal Transaksi",
+    "difficulty": "Sulit",
+    "question": "Pada jurnal pembelian perlengkapan kantor sebesar Rp30.000.000 dengan pajak dipotong Rp2.000.000, mengapa akun Kas Utama dikredit sebesar Rp28.000.000 sementara Beban Perlengkapan didebit Rp30.000.000?",
+    "options": [
+      "Sebesar Rp2.000.000 merupakan potongan diskon dagang dari vendor sehingga tidak perlu dicatat pada sisi Kredit",
+      "Bank membayar tunai Rp30.000.000 penuh lalu menerima pengembalian tunai Rp2.000.000 sebagai pendapatan komisi",
+      "Akun Beban Perlengkapan selalu didebit melebihi kas agar saldo sisi Debit lebih besar daripada sisi Kredit",
+      "Beban diakui penuh Rp30.000.000, kas keluar neto Rp28.000.000, dan Rp2.000.000 ditahan sebagai utang pajak"
+    ],
+    "option_explanations": [
+      "Salah. Nilai Rp2.000.000 bukan diskon dagang, melainkan kewajiban pajak yang dipotong bank dan tetap dicatat pada sisi Kredit akun Pajak.",
+      "Salah. Potongan pajak Rp2.000.000 merupakan liabilitas Utang Pajak bank, bukan pengembalian tunai yang diakui sebagai pendapatan komisi.",
+      "Salah. Dalam pembukuan berpasangan, total sisi Debit harus selalu sama persis dengan total sisi Kredit.",
+      "Benar. Beban diakui sebesar nilai transaksi Rp30.000.000 (Dr.), kas berkurang sebesar jumlah neto ke vendor Rp28.000.000 (Cr.), dan Rp2.000.000 dicatat pada liabilitas Pajak (Cr.) sehingga total Debit = Kredit."
+    ],
+    "answer_index": 3,
+    "explanation": "Beban operasional diakui penuh Rp30.000.000 di Debit, sementara di sisi Kredit tercatat pengurangan Kas Utama neto Rp28.000.000 dan penambahan Liabilitas Pajak Rp2.000.000.",
+    "reference": "Bab 3.3 — Konsep Jurnal Transaksi Perbankan"
+  },
+  {
+    "id": 86,
+    "topic": "Bab 4: Administrasi Dokumen Transaksi & Rekonsiliasi",
+    "difficulty": "Mudah",
+    "question": "Dalam pengelolaan dokumen transaksi keuangan, prinsip penyimpanan rapi dan aman bertujuan melindungi seluruh bukti transaksi atau warkat dari risiko ....",
+    "options": [
+      "Perubahan nilai tukar mata uang asing pada transaksi valas harian",
+      "Kehilangan, kerusakan, dan akses oleh pihak tidak berwenang",
+      "Keterlambatan publikasi laporan tahunan di surat kabar nasional",
+      "Ketidaksesuaian tarif suku bunga kredit antar-kantor cabang"
+    ],
+    "option_explanations": [
+      "Salah. Perubahan nilai tukar merupakan risiko pasar, bukan risiko penyimpanan fisik dokumen transaksi.",
+      "Benar. Modul menyatakan bukti transaksi/warkat disimpan rapi serta terlindungi dari risiko kehilangan, kerusakan, atau akses tidak berwenang.",
+      "Salah. Publikasi laporan tahunan berkaitan dengan tahap distribusi laporan, bukan risiko fisik/keamanan penyimpanan warkat.",
+      "Salah. Tarif suku bunga kredit merupakan kebijakan bisnis, bukan risiko yang dicegah oleh sistem penyimpanan dokumen."
+    ],
+    "answer_index": 1,
+    "explanation": "Penyimpanan dokumen transaksi yang rapi dan aman melindungi warkat sumber dari kehilangan, kerusakan fisik, serta akses tanpa kewenangan.",
+    "reference": "Bab 4.1 — Pengelolaan dan Pengarsipan Dokumen Transaksi"
+  },
+  {
+    "id": 87,
+    "topic": "Bab 4: Administrasi Dokumen Transaksi & Rekonsiliasi",
+    "difficulty": "Mudah",
+    "question": "Pada klasifikasi pengarsipan dokumen transaksi berdasarkan periode waktu, pengelompokan yang lazim diterapkan sesuai modul meliputi periode ....",
+    "options": [
+      "Harian, bulanan, dan tahunan",
+      "Mingguan, semesteran, dan lima tahunan",
+      "Triwulanan, caturwulanan, dan dua tahunan",
+      "Per jam, dua harian, dan dasawarsa"
+    ],
+    "option_explanations": [
+      "Benar. Modul mencontohkan pengarsipan sistematis menurut jenis transaksi atau periode waktu harian, bulanan, dan tahunan.",
+      "Salah. Pengelompokan lima tahunan tidak disebutkan sebagai klasifikasi periode pengarsipan dokumen pada Bab 4.1.",
+      "Salah. Periode caturwulanan dan dua tahunan bukan klasifikasi periode pengarsipan yang dirinci dalam modul.",
+      "Salah. Pengelompokan per jam dan dasawarsa bukan standar klasifikasi periode pengarsipan yang disebutkan dalam modul."
+    ],
+    "answer_index": 0,
+    "explanation": "Klasifikasi pengarsipan dokumen transaksi disusun sistematis berdasarkan jenis transaksi atau periode waktu harian, bulanan, dan tahunan.",
+    "reference": "Bab 4.1 — Pengelolaan dan Pengarsipan Dokumen Transaksi"
+  },
+  {
+    "id": 88,
+    "topic": "Bab 4: Administrasi Dokumen Transaksi & Rekonsiliasi",
+    "difficulty": "Sedang",
+    "question": "Pada tahap pertama rekonsiliasi dan verifikasi transaksi, kebenaran serta kelengkapan transaksi yang tercatat di sistem akuntansi diperiksa kembali terhadap ....",
+    "options": [
+      "Laporan publikasi triwulanan milik bank pesaing",
+      "Warkat sumber transaksi yang telah divalidasi",
+      "Daftar pemegang saham pada bursa efek nasional",
+      "Rencana kerja anggaran tahunan manajemen bank"
+    ],
+    "option_explanations": [
+      "Salah. Laporan publikasi bank pesaing dipakai untuk perbandingan kinerja eksternal, bukan verifikasi jurnal internal.",
+      "Benar. Tahap verifikasi transaksi tercatat mencocokkan kembali kebenaran dan kelengkapan transaksi di sistem terhadap warkat sumber yang telah divalidasi.",
+      "Salah. Daftar pemegang saham tidak memuat rincian bukti transaksi harian untuk memverifikasi pencatatan sistem akuntansi.",
+      "Salah. Rencana kerja anggaran adalah acuan perencanaan manajemen, bukan dokumen pembanding verifikasi pencatatan transaksi."
+    ],
+    "answer_index": 1,
+    "explanation": "Verifikasi transaksi tercatat memastikan seluruh transaksi yang dibukukan dalam sistem akuntansi cocok dengan warkat sumber yang sah dan tervalidasi.",
+    "reference": "Bab 4.2 — Rekonsiliasi dan Verifikasi Transaksi"
+  },
+  {
+    "id": 89,
+    "topic": "Bab 4: Administrasi Dokumen Transaksi & Rekonsiliasi",
+    "difficulty": "Sedang",
+    "question": "Dalam Glosarium modul Mengelola Akuntansi, dokumen atau surat bukti transaksi keuangan baik fisik maupun elektronik yang menjadi dasar sah pencatatan pembukuan disebut ....",
+    "options": [
+      "Rekonsiliasi",
+      "Ekuitas",
+      "Provisi",
+      "Warkat"
+    ],
+    "option_explanations": [
+      "Salah. Rekonsiliasi adalah proses pencocokan saldo pembukuan internal dengan catatan atau laporan pihak ketiga.",
+      "Salah. Ekuitas adalah hak residual pemilik atas aset bank setelah dikurangi seluruh kewajiban.",
+      "Salah. Provisi merupakan bagian dari pendapatan nonbunga (provkom) dari biaya layanan perbankan.",
+      "Benar. Warkat adalah dokumen atau surat bukti transaksi keuangan (seperti cek, bilyet giro, nota debet/kredit, slip setoran/penarikan) sebagai dasar sah pembukuan."
+    ],
+    "answer_index": 3,
+    "explanation": "Warkat mencakup dokumen bukti transaksi fisik maupun elektronik (cek, bilyet giro, slip, nota debet/kredit) yang mendasari pencatatan pembukuan bank.",
+    "reference": "Bab 8 — Glosarium Istilah Teknis"
+  },
+  {
+    "id": 90,
+    "topic": "Bab 4: Administrasi Dokumen Transaksi & Rekonsiliasi",
+    "difficulty": "Sedang",
+    "question": "Perbedaan fokus utama antara pengelolaan dokumen transaksi (Bab 4.1) dan rekonsiliasi transaksi (Bab 4.2) dalam pengendalian akuntansi bank adalah ....",
+    "options": [
+      "Pengelolaan dokumen berfokus pada penghitungan potongan pajak vendor, sedangkan rekonsiliasi berfokus pada penyusunan catatan kebijakan akuntansi",
+      "Pengelolaan dokumen hanya dilakukan pada akhir tahun buku, sedangkan rekonsiliasi hanya dilakukan saat timbul pengaduan tertulis dari nasabah",
+      "Pengelolaan dokumen berfokus pada pemetaan nomor akun buku besar, sedangkan rekonsiliasi berfokus pada publikasi laporan di situs web resmi bank",
+      "Pengelolaan dokumen berfokus pada keamanan arsip dan kemudahan akses, sedangkan rekonsiliasi berfokus pada pencocokan saldo dan koreksi selisih"
+    ],
+    "option_explanations": [
+      "Salah. Penghitungan pajak vendor terkait pembukuan transaksi pembayaran dan kebijakan akuntansi terkait penyusunan CaLK.",
+      "Salah. Baik pengelolaan dokumen maupun rekonsiliasi dilakukan secara berkelanjutan sesuai periode operasional, bukan hanya akhir tahun atau saat ada aduan.",
+      "Salah. Pemetaan GL termasuk tahap pembukuan (Bab 2) dan publikasi di situs web termasuk tahap distribusi laporan (Bab 6).",
+      "Benar. Bab 4.1 mengatur penyimpanan aman, klasifikasi, dan retrievability arsip; Bab 4.2 mengatur verifikasi, pembandingan pihak ketiga, dan perbaikan selisih."
+    ],
+    "answer_index": 3,
+    "explanation": "Pengelolaan dokumen menjaga keamanan, klasifikasi, dan ketersediaan bukti transaksi, sedangkan rekonsiliasi memastikan angka pembukuan akurat dan bebas selisih.",
+    "reference": "Bab 4.1 & Bab 4.2 — Administrasi Dokumen Transaksi dan Rekonsiliasi"
+  },
+  {
+    "id": 91,
+    "topic": "Bab 4: Administrasi Dokumen Transaksi & Rekonsiliasi",
+    "difficulty": "Mudah",
+    "question": "Sistem pembukuan berpasangan di mana setiap transaksi keuangan minimal memengaruhi dua akun dengan total sisi Debit selalu sama dengan total sisi Kredit disebut ....",
+    "options": [
+      "Double-Entry Bookkeeping",
+      "Fair Presentation System",
+      "Accrual Basis Reporting",
+      "Single Customer View"
+    ],
+    "option_explanations": [
+      "Benar. Double-Entry Bookkeeping adalah sistem pembukuan berpasangan yang mensyaratkan keseimbangan total Debit dan total Kredit pada setiap transaksi.",
+      "Salah. Fair Presentation adalah prinsip penyajian wajar laporan keuangan agar menggambarkan kondisi keuangan sesungguhnya.",
+      "Salah. Accrual Basis adalah dasar waktu pengakuan transaksi saat kejadiannya, bukan nama sistem pembukuan berpasangan.",
+      "Salah. Single Customer View (SCV) adalah data simpanan berbasis satu nasabah yang dilaporkan kepada LPS."
+    ],
+    "answer_index": 0,
+    "explanation": "Double-Entry Bookkeeping menjamin persamaan akuntansi selalu seimbang karena setiap transaksi memengaruhi minimal dua akun dengan total Debit sama dengan Kredit.",
+    "reference": "Bab 8 — Glosarium Istilah Teknis"
+  },
+  {
+    "id": 92,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Mudah",
+    "question": "Definisi Laporan Keuangan yang tepat sesuai modul Mengelola Akuntansi adalah ....",
+    "options": [
+      "Daftar seluruh nomor rekening nasabah simpanan dan debitur beserta riwayat transaksi harian di kantor cabang",
+      "Ringkasan peraturan otoritas pengawas yang mengatur tata cara verifikasi dan penyimpanan warkat transaksi",
+      "Catatan tertulis yang menyampaikan hasil kegiatan bisnis dan kinerja keuangan perusahaan",
+      "Dokumen internal berisi target penjualan produk dan strategi pemasaran bank untuk periode lima tahun ke depan"
+    ],
+    "option_explanations": [
+      "Salah. Daftar rekening nasabah merupakan data operasional perbankan, bukan definisi Laporan Keuangan.",
+      "Salah. Ringkasan ketentuan pengawas adalah dokumen kepatuhan/prosedur, bukan definisi Laporan Keuangan.",
+      "Benar. Modul mendefinisikan Laporan Keuangan sebagai catatan tertulis yang menyampaikan hasil kegiatan bisnis dan kinerja keuangan perusahaan kepada pemangku kepentingan.",
+      "Salah. Target penjualan dan strategi pemasaran adalah dokumen rencana bisnis, bukan Laporan Keuangan hasil pembukuan."
+    ],
+    "answer_index": 2,
+    "explanation": "Laporan Keuangan merupakan catatan tertulis yang mengomunikasikan hasil kegiatan bisnis serta kinerja keuangan perusahaan kepada para pemangku kepentingan.",
+    "reference": "Bab 5.1 — Definisi dan Lima Jenis Laporan Keuangan Utama"
+  },
+  {
+    "id": 93,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Sedang",
+    "question": "Perbedaan fungsi informasi antara Laporan Posisi Keuangan (Neraca) dan Laporan Laba Rugi terletak pada aspek ....",
+    "options": [
+      "Neraca hanya menyajikan aset produktif bank, sedangkan Laba Rugi hanya menyajikan rincian kebijakan akuntansi secara naratif",
+      "Neraca disusun berdasarkan arus kas diterima, sedangkan Laba Rugi disusun khusus untuk kebutuhan analisis likuiditas harian",
+      "Neraca memotret kekayaan dan pendanaan pada satu tanggal tertentu, sedangkan Laba Rugi mengukur profitabilitas selama suatu periode",
+      "Neraca merinci arus masuk dan keluar uang tunai aktual, sedangkan Laba Rugi merinci pergerakan modal pemilik selama satu tahun"
+    ],
+    "option_explanations": [
+      "Salah. Neraca menyajikan seluruh aset, liabilitas, dan ekuitas, sedangkan kebijakan akuntansi naratif disajikan dalam CaLK.",
+      "Salah. Baik Neraca maupun Laba Rugi disusun berbasis akrual, sementara evaluasi aliran kas aktual dilakukan melalui Laporan Arus Kas.",
+      "Benar. Laporan Posisi Keuangan menggambarkan potret kekayaan, pendanaan, dan solvabilitas pada satu tanggal tertentu (point in time), sedangkan Laba Rugi mengukur profitabilitas selama periode akuntansi.",
+      "Salah. Rincian arus kas aktual disajikan pada Laporan Arus Kas, sedangkan pergerakan modal pemilik disajikan pada Laporan Perubahan Ekuitas."
+    ],
+    "answer_index": 2,
+    "explanation": "Neraca menyajikan potret posisi keuangan pada satu titik tanggal tertentu, sementara Laporan Laba Rugi mengukur laba atau rugi bersih sepanjang periode pelaporan.",
+    "reference": "Bab 5.1 — Definisi dan Lima Jenis Laporan Keuangan Utama"
+  },
+  {
+    "id": 94,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Sedang",
+    "question": "Fungsi utama Laporan Arus Kas bagi pengguna laporan keuangan perbankan adalah untuk ....",
+    "options": [
+      "Menggambarkan perbandingan total aset terhadap kewajiban dan ekuitas pada tanggal akhir periode",
+      "Menjelaskan perubahan setoran modal saham dan pembagian dividen kepada para pemegang saham saja",
+      "Menguraikan asumsi estimasi akuntansi serta pengungkapan risiko secara deskriptif dan naratif",
+      "Menunjukkan sumber penerimaan dan penggunaan kas aktual guna menilai kualitas likuiditas bank"
+    ],
+    "option_explanations": [
+      "Salah. Potret perbandingan aset, kewajiban, dan ekuitas pada satu tanggal merupakan fungsi Laporan Posisi Keuangan (Neraca).",
+      "Salah. Penjelasan pergerakan modal dan dividen semata merupakan fungsi Laporan Perubahan Ekuitas, bukan keseluruhan Laporan Arus Kas.",
+      "Salah. Pengungkapan asumsi estimasi dan penjelasan naratif merupakan fungsi Catatan atas Laporan Keuangan (CaLK).",
+      "Benar. Modul menjelaskan Laporan Arus Kas menunjukkan sumber penerimaan dan penggunaan kas aktual bank untuk menilai kualitas likuiditas."
+    ],
+    "answer_index": 3,
+    "explanation": "Laporan Arus Kas merinci arus kas dari aktivitas operasi, investasi, dan pendanaan untuk membantu pengguna menilai kualitas likuiditas bank.",
+    "reference": "Bab 5.1 — Definisi dan Lima Jenis Laporan Keuangan Utama"
+  },
+  {
+    "id": 95,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Sedang",
+    "question": "Dalam lima komponen Laporan Keuangan utama, pos yang secara spesifik menjelaskan pergerakan modal bank meliputi setoran modal, laba bersih, dividen, dan penghasilan komprehensif lain adalah ....",
+    "options": [
+      "Catatan atas Laporan Keuangan",
+      "Laporan Arus Kas Pendanaan",
+      "Laporan Perubahan Ekuitas",
+      "Laporan Posisi Keuangan"
+    ],
+    "option_explanations": [
+      "Salah. CaLK berisi kebijakan akuntansi dan penjabaran rincian pos, bukan tabel utama ringkasan pergerakan ekuitas periode berjalan.",
+      "Salah. Arus kas pendanaan hanya mencatat aliran kas aktual pendanaan, bukan seluruh mutasi laba bersih dan penghasilan komprehensif lain.",
+      "Benar. Laporan Perubahan Ekuitas menjelaskan pergerakan modal bank selama periode berjalan, mencakup setoran modal, laba bersih, dividen, dan penghasilan komprehensif lain.",
+      "Salah. Laporan Posisi Keuangan hanya menunjukkan saldo akhir ekuitas pada tanggal pelaporan tanpa merinci mutasi pergerakannya."
+    ],
+    "answer_index": 2,
+    "explanation": "Laporan Perubahan Ekuitas menyajikan perubahan saldo ekuitas dan laba ditahan yang dipengaruhi setoran modal, laba bersih, dividen, dan penghasilan komprehensif lain.",
+    "reference": "Bab 5.1 — Definisi dan Lima Jenis Laporan Keuangan Utama"
+  },
+  {
+    "id": 96,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Sedang",
+    "question": "Prinsip Penyajian Wajar (Fair Presentation) dalam penyusunan laporan hasil pembukuan mewajibkan laporan keuangan untuk ....",
+    "options": [
+      "Menampilkan pertumbuhan laba yang selalu meningkat setiap periode agar menarik minat investor",
+      "Menggambarkan kondisi keuangan sesungguhnya secara konsisten sesuai prinsip akuntansi",
+      "Menyesuaikan angka saldo buku besar dengan proyeksi anggaran manajemen pada awal tahun",
+      "Menyederhanakan seluruh rincian akun menjadi satu tabel ringkas tanpa catatan penjelasan tambahan"
+    ],
+    "option_explanations": [
+      "Salah. Mengubah angka agar laba tampak selalu meningkat melanggar prinsip kejujuran dan penyajian wajar.",
+      "Benar. Penyajian Wajar memastikan laporan keuangan mencerminkan kondisi keuangan sesungguhnya dan konsisten dengan prinsip akuntansi berlaku.",
+      "Salah. Angka laporan keuangan wajib mencerminkan realisasi pembukuan sesuai kejadian aktual, bukan disesuaikan dengan target anggaran.",
+      "Salah. Penyajian laporan justru harus rinci, jelas, dan lengkap termasuk dilengkapi CaLK, bukan dihilangkan rinciannya."
+    ],
+    "answer_index": 1,
+    "explanation": "Prinsip Fair Presentation menuntut laporan keuangan menyajikan kondisi keuangan bank secara jujur, sesungguhnya, dan konsisten dengan prinsip akuntansi.",
+    "reference": "Bab 5.2 — Prinsip Penyusunan Laporan Hasil Pembukuan"
+  },
+  {
+    "id": 97,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Sulit",
+    "question": "Suatu bank telah memberikan jasa layanan pada akhir Desember, tetapi pembayaran biayanya baru diterima tunai pada awal Januari tahun berikutnya. Menurut Dasar Akrual (Accrual Basis), transaksi tersebut ....",
+    "options": [
+      "Tidak perlu dicatat dalam pembukuan sampai seluruh tagihan nasabah selesai diaudit",
+      "Dibagi rata pengakuannya antara periode Desember dan periode Januari sebesar masing-masing 50%",
+      "Diakui dan dilaporkan pada laporan keuangan periode Desember saat transaksi terjadi",
+      "Baru diakui dan dilaporkan pada periode Januari saat uang kas diterima secara tunai"
+    ],
+    "option_explanations": [
+      "Salah. Menunda pencatatan hingga audit melanggar prinsip ketepatan waktu dan Dasar Akrual.",
+      "Salah. Dasar Akrual tidak membagi rata pengakuan pendapatan lintas periode apabila peristiwa ekonomi sepenuhnya terjadi di Desember.",
+      "Benar. Dalam Dasar Akrual, pengaruh transaksi diakui pada saat kejadian (Desember) dan dilaporkan pada periode bersangkutan, bukan saat kas diterima.",
+      "Salah. Pengakuan pada saat kas diterima merupakan ciri dasar kas, bukan Dasar Akrual yang wajib diterapkan dalam penyusunan laporan keuangan."
+    ],
+    "answer_index": 2,
+    "explanation": "Berdasarkan Dasar Akrual, transaksi diakui pada saat kejadiannya dan dicatat serta dilaporkan dalam laporan keuangan periode bersangkutan, bukan saat kas diterima/dibayar.",
+    "reference": "Bab 5.3 — Tujuan, Dasar Akrual, dan Karakteristik Kualitatif Laporan Keuangan"
+  },
+  {
+    "id": 98,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Sedang",
+    "question": "Dalam karakteristik kualitatif Relevan (Relevant), informasi laporan keuangan dikatakan mampu memengaruhi keputusan ekonomi pengguna apabila memiliki dua nilai, yaitu ....",
+    "options": [
+      "Nilai kerahasiaan untuk melindungi data nasabah dan nilai kepatuhan untuk menghindari sanksi pajak",
+      "Nilai konfirmatif untuk evaluasi masa lalu/kini dan nilai prediktif untuk memprediksi hasil masa depan",
+      "Nilai nominal historis untuk pencatatan warkat dan nilai pasar untuk penentuan tarif bunga harian",
+      "Nilai estetika penyajian grafis laporan dan nilai ringkas untuk menghemat jumlah halaman publikasi"
+    ],
+    "option_explanations": [
+      "Salah. Kerahasiaan data dan kepatuhan pajak bukan komponen definisi karakteristik kualitatif Relevan.",
+      "Benar. Modul menyatakan informasi yang relevan membantu mengevaluasi peristiwa masa lalu/kini (nilai konfirmatif) atau memprediksi hasil masa depan (nilai prediktif).",
+      "Salah. Nilai historis dan nilai pasar merupakan basis pengukuran angka, bukan dua nilai penyusun karakteristik kualitatif Relevan.",
+      "Salah. Aspek grafis dan jumlah halaman bukan ukuran relevansi informasi ekonomi bagi pengambilan keputusan."
+    ],
+    "answer_index": 1,
+    "explanation": "Karakteristik Relevan terwujud ketika informasi memiliki nilai konfirmatif (mengevaluasi peristiwa masa lalu/kini) dan nilai prediktif (memprediksi hasil masa depan).",
+    "reference": "Bab 5.3 — Tujuan, Dasar Akrual, dan Karakteristik Kualitatif Laporan Keuangan"
+  },
+  {
+    "id": 99,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Mudah",
+    "question": "Karakteristik kualitatif Dapat Dipahami (Understandable) mensyaratkan bahwa informasi laporan keuangan disajikan secara jelas, terstruktur, dan ringkas bagi pengguna yang ....",
+    "options": [
+      "Tidak perlu memahami sama sekali istilah dasar akuntansi dan perbankan",
+      "Hanya berasal dari kalangan auditor eksternal dan pejabat regulator",
+      "Memiliki pengetahuan memadai tentang aktivitas bisnis dan keuangan",
+      "Memiliki akses langsung ke sistem komputerisasi pembukuan internal bank"
+    ],
+    "option_explanations": [
+      "Salah. Karakteristik Dapat Dipahami mengasumsikan pengguna memiliki pengetahuan memadai mengenai aktivitas bisnis dan keuangan.",
+      "Salah. Laporan keuangan ditujukan bagi berbagai pemangku kepentingan (termasuk investor dan manajemen), tidak terbatas pada auditor dan regulator.",
+      "Benar. Modul menjelaskan informasi disajikan jelas, terstruktur, dan ringkas sehingga mudah dipahami pengguna yang memiliki pengetahuan memadai tentang bisnis dan keuangan.",
+      "Salah. Pengguna eksternal tidak memiliki akses langsung ke sistem akuntansi internal bank, melainkan membaca laporan keuangan yang disajikan."
+    ],
+    "answer_index": 2,
+    "explanation": "Informasi yang Dapat Dipahami disusun jelas, terstruktur, dan ringkas dengan asumsi pengguna memiliki pemahaman memadai mengenai aktivitas bisnis dan keuangan.",
+    "reference": "Bab 5.3 — Tujuan, Dasar Akrual, dan Karakteristik Kualitatif Laporan Keuangan"
+  },
+  {
+    "id": 100,
+    "topic": "Bab 5: Penyusunan Laporan Hasil Pembukuan",
+    "difficulty": "Sulit",
+    "question": "Seorang analis menyoroti bahwa penyajian laporan keuangan suatu bank bersifat netral, lengkap, hati-hati (prudent), serta dapat diverifikasi kebenarannya. Penilaian tersebut merujuk pada karakteristik kualitatif ....",
+    "options": [
+      "Dapat Dibandingkan (Comparable)",
+      "Relevan (Relevant)",
+      "Dapat Dipahami (Understandable)",
+      "Keandalan (Reliability)"
+    ],
+    "option_explanations": [
+      "Salah. Dapat Dibandingkan berfokus pada kemampuan perbandingan antar-periode maupun antar-bank.",
+      "Salah. Relevan berfokus pada kemampuan informasi memengaruhi keputusan ekonomi melalui nilai konfirmatif dan prediktif.",
+      "Salah. Dapat Dipahami berfokus pada kejelasan, keteraturan struktur, dan keringkasan penyajian informasi.",
+      "Benar. Dalam modul, Keandalan (Reliability) ditandai dengan informasi bebas dari kesalahan material, jujur menyajikan kondisi ekonomi, dapat diverifikasi, netral, lengkap, dan prudent."
+    ],
+    "answer_index": 3,
+    "explanation": "Keandalan (Reliability) mensyaratkan informasi bebas dari pengertian menyesatkan dan kesalahan material, jujur, dapat diverifikasi, netral, lengkap, serta prudent.",
+    "reference": "Bab 5.3 — Tujuan, Dasar Akrual, dan Karakteristik Kualitatif Laporan Keuangan"
+  },
+  {
+    "id": 101,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Mudah",
+    "question": "Dalam pemanfaatan Laporan Keuangan oleh tiga kelompok pemangku kepentingan utama, tujuan utama Regulator menerima laporan bank adalah untuk ....",
+    "options": [
+      "Menentukan strategi ekspansi cabang dan alokasi bonus tahunan pegawai internal bank",
+      "Pengawasan kepatuhan, stabilitas sistem keuangan, kesehatan bank, dan perlindungan nasabah",
+      "Menilai valuasi harga saham harian demi memperoleh keuntungan jual beli di pasar modal",
+      "Menghitung potongan pajak atas pengadaan perlengkapan kantor dari para pemasok bank"
+    ],
+    "option_explanations": [
+      "Salah. Evaluasi kinerja internal dan perumusan strategi bisnis merupakan tujuan pemanfaatan laporan oleh Manajemen Internal.",
+      "Benar. Modul menguraikan tujuan Regulator meliputi pengawasan kepatuhan (compliance), stabilitas sistem keuangan, kesehatan bank, dan perlindungan nasabah.",
+      "Salah. Analisis valuasi saham dan kelayakan investasi merupakan tujuan pemanfaatan laporan oleh Investor dan Pemegang Saham.",
+      "Salah. Penghitungan pajak pembelian vendor merupakan proses pembukuan transaksi operasional, bukan fungsi pelaporan kepada regulator perbankan."
+    ],
+    "answer_index": 1,
+    "explanation": "Regulator (BI, OJK, LPS, KBUMN) memanfaatkan laporan keuangan bank untuk pengawasan kepatuhan, stabilitas sistem keuangan, kesehatan bank, dan perlindungan nasabah.",
+    "reference": "Bab 6.1 — Pemangku Kepentingan Utama dan Kepatuhan Penyampaian Laporan"
+  },
+  {
+    "id": 102,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Sedang",
+    "question": "Periode penyampaian Laporan kepada Lembaga Penjamin Simpanan (LPS) beserta syarat khusus untuk Laporan Keuangan Tahunannya sesuai modul adalah ....",
+    "options": [
+      "Bulanan dan Tahunan, dengan Laporan Keuangan Tahunan telah diaudit oleh Akuntan Publik",
+      "Harian dan Mingguan, dengan Laporan Keuangan disahkan langsung oleh kepala cabang utama",
+      "Triwulanan saja, dengan Laporan Keuangan cukup berupa ringkasan neraca internal bank",
+      "Tahunan saja, dengan Laporan Keuangan disampaikan tanpa perlu diaudit Akuntan Publik"
+    ],
+    "option_explanations": [
+      "Benar. Tabel 9 jenis laporan modul mencatat Laporan kepada LPS disampaikan secara Bulanan dan Tahunan, termasuk Laporan SCV serta Laporan Keuangan Tahunan yang telah diaudit Akuntan Publik.",
+      "Salah. Pelaporan kepada LPS pada modul tidak dilakukan harian dan mingguan, serta tidak cukup disahkan kepala cabang.",
+      "Salah. Periode pelaporan LPS pada modul adalah Bulanan dan Tahunan, bukan triwulanan berupa ringkasan internal saja.",
+      "Salah. Selain laporan tahunan auditan, bank juga menyampaikan laporan bulanan (seperti SCV) kepada LPS."
+    ],
+    "answer_index": 0,
+    "explanation": "Bank menyampaikan laporan kepada LPS secara Bulanan dan Tahunan, antara lain Laporan SCV serta Laporan Keuangan Tahunan yang telah diaudit Akuntan Publik.",
+    "reference": "Bab 6.2 — Sembilan Jenis Laporan Keuangan dan Laporan Lainnya Bank"
+  },
+  {
+    "id": 103,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Sedang",
+    "question": "Laporan Keuangan Internal (LKI) yang disusun secara bulanan untuk Manajemen Internal Bank memiliki cakupan pelaporan berupa ....",
+    "options": [
+      "LKI Individual dan LKI Konsolidasian yang disusun berdasarkan SAK dan ketentuan regulator",
+      "LKI Triwulanan yang hanya memuat rincian transaksi spot, derivatif, dan rasio KPMM",
+      "LKI Individual saja yang disusun tanpa perlu mengacu pada Standar Akuntansi Keuangan",
+      "LKI Konsolidasian saja yang wajib dipublikasikan secara terbuka di surat kabar nasional"
+    ],
+    "option_explanations": [
+      "Benar. Sesuai tabel Bab 6.2, LKI disusun bulanan berdasarkan SAK dan ketentuan regulator, mencakup LKI Individual dan LKI Konsolidasian.",
+      "Salah. LKI disampaikan bulanan (bukan triwulanan) dengan isi Laporan Posisi Keuangan serta Laba Rugi dan PKL.",
+      "Salah. LKI tetap disusun berdasarkan SAK dan ketentuan regulator, serta mencakup Individual maupun Konsolidasian.",
+      "Salah. LKI ditujukan bagi Manajemen Internal Bank (bukan publikasi surat kabar) dan tidak terbatas pada konsolidasian saja."
+    ],
+    "answer_index": 0,
+    "explanation": "LKI disusun bulanan sesuai SAK dan ketentuan regulator untuk Manajemen Internal, terdiri atas Neraca dan Laba Rugi & PKL secara Individual maupun Konsolidasian.",
+    "reference": "Bab 6.2 — Sembilan Jenis Laporan Keuangan dan Laporan Lainnya Bank"
+  },
+  {
+    "id": 104,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Sedang",
+    "question": "Berikut ini yang BUKAN termasuk enam komponen wajib dalam Laporan Keuangan Long Form yang disampaikan bank secara triwulanan kepada regulator adalah ....",
+    "options": [
+      "Laporan Transaksi Spot dan Derivatif",
+      "Laporan Perubahan Ekuitas selama periode",
+      "Informasi Komparatif periode terdekat sebelumnya",
+      "Catatan atas Laporan Keuangan (CaLK)"
+    ],
+    "option_explanations": [
+      "Benar. Laporan Transaksi Spot dan Derivatif merupakan komponen Laporan Keuangan Publikasi Triwulanan (9 komponen), bukan termasuk 6 komponen Laporan Keuangan Long Form.",
+      "Salah. Laporan Perubahan Ekuitas merupakan komponen ke-3 dari 6 komponen wajib Laporan Keuangan Long Form.",
+      "Salah. Informasi Komparatif periode terdekat sebelumnya merupakan komponen ke-6 dari Laporan Keuangan Long Form.",
+      "Salah. Catatan atas Laporan Keuangan (CaLK) merupakan komponen ke-5 dari 6 komponen wajib Laporan Keuangan Long Form."
+    ],
+    "answer_index": 0,
+    "explanation": "Enam komponen Laporan Keuangan Long Form terdiri atas Neraca, Laba Rugi & PKL, Perubahan Ekuitas, Arus Kas, CaLK, dan Informasi Komparatif.",
+    "reference": "Bab 6.2 — Sembilan Jenis Laporan Keuangan dan Laporan Lainnya Bank"
+  },
+  {
+    "id": 105,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Sulit",
+    "question": "Manakah empat pos dalam Laporan Keuangan Publikasi Triwulanan bank yang seluruhnya hanya diwajibkan disajikan secara Individual?",
+    "options": [
+      "Kualitas Aset Produktif, CKPN dan PPKA, Rasio Keuangan, serta Transaksi Spot dan Derivatif",
+      "Laporan Kualitas Aset Produktif, Laporan Arus Kas, Perhitungan KPMM, serta Komitmen dan Kontinjensi",
+      "Laporan Arus Kas, Laporan Perubahan Ekuitas, Catatan atas Laporan Keuangan, serta Rasio Keuangan",
+      "Laporan Posisi Keuangan, Laba Rugi dan PKL, Komitmen dan Kontinjensi, serta Perhitungan KPMM"
+    ],
+    "option_explanations": [
+      "Benar. Keempat komponen publikasi triwulanan yang disajikan secara Individual saja adalah Kualitas Aset Produktif, CKPN & PPKA, Rasio Keuangan, serta Transaksi Spot & Derivatif.",
+      "Salah. Laporan Arus Kas disajikan Konsolidasi, sementara KPMM dan Komitmen & Kontinjensi disajikan secara Individual dan Konsolidasian.",
+      "Salah. Laporan Arus Kas disajikan secara Konsolidasi, sedangkan Perubahan Ekuitas dan CaLK tidak termasuk dalam daftar 9 komponen publikasi triwulanan.",
+      "Salah. Keempat laporan tersebut disajikan secara Individual dan Konsolidasian, bukan Individual saja."
+    ],
+    "answer_index": 0,
+    "explanation": "Dari 9 komponen Publikasi Triwulanan: 4 disajikan Individual & Konsolidasi, 4 disajikan Individual saja (Kualitas Aset, CKPN & PPKA, Rasio Keuangan, Spot & Derivatif), dan 1 Konsolidasi (Arus Kas).",
+    "reference": "Bab 6.2 — Sembilan Jenis Laporan Keuangan dan Laporan Lainnya Bank"
+  },
+  {
+    "id": 106,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Sulit",
+    "question": "Di antara komponen berikut, manakah yang termasuk dalam Laporan Keuangan Long Form namun TIDAK tercantum dalam sembilan komponen Laporan Keuangan Publikasi Triwulanan?",
+    "options": [
+      "Laporan Komitmen dan Kontinjensi serta Laporan Rasio Keuangan",
+      "Laporan Arus Kas dan Laporan Perhitungan KPMM Bank Umum",
+      "Laporan Perubahan Ekuitas dan Catatan atas Laporan Keuangan (CaLK)",
+      "Laporan Posisi Keuangan dan Laporan Laba Rugi serta PKL"
+    ],
+    "option_explanations": [
+      "Salah. Komitmen & Kontinjensi serta Rasio Keuangan merupakan komponen Publikasi Triwulanan, bukan daftar 6 komponen Long Form.",
+      "Salah. Laporan Arus Kas ada di keduanya, sedangkan Perhitungan KPMM tercantum dalam 9 komponen Publikasi Triwulanan.",
+      "Benar. Laporan Perubahan Ekuitas dan CaLK adalah komponen wajib Laporan Keuangan Long Form (6 komponen), namun tidak masuk daftar 9 komponen Publikasi Triwulanan.",
+      "Salah. Laporan Posisi Keuangan serta Laba Rugi dan PKL tercantum di kedua jenis laporan (Long Form maupun Publikasi Triwulanan)."
+    ],
+    "answer_index": 2,
+    "explanation": "Laporan Keuangan Long Form berfokus pada 5 laporan SAK plus Informasi Komparatif, sedangkan Publikasi Triwulanan (9 komponen) mengganti Perubahan Ekuitas/CaLK dengan laporan prudensial seperti KPMM, CKPN/PPKA, Rasio, dan Spot/Derivatif.",
+    "reference": "Bab 6.2 — Sembilan Jenis Laporan Keuangan dan Laporan Lainnya Bank"
+  },
+  {
+    "id": 107,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Sedang",
+    "question": "Dalam sembilan jenis laporan bank pada modul, dua laporan utama yang disampaikan oleh Bank Pelapor kepada Bank Indonesia adalah ....",
+    "options": [
+      "Laporan Keuangan Long Form dan Laporan Kualitas Aset Produktif Konsolidasian",
+      "Laporan Keuangan Internal (LKI) dan Laporan kepada Kementerian BUMN (KBUMN)",
+      "Laporan Bank Umum Terintegrasi (LBUT) dan Laporan Lalu Lintas Devisa (LLD)",
+      "Laporan Single Customer View (SCV) dan Laporan Keuangan Publikasi Bulanan"
+    ],
+    "option_explanations": [
+      "Salah. Laporan Keuangan Long Form dan Laporan Kualitas Aset Produktif ditujukan kepada regulator pengawas bank secara umum, bukan khusus pasangan laporan BI dalam modul.",
+      "Salah. LKI ditujukan kepada Manajemen Internal Bank dan laporan KBUMN ditujukan kepada Kementerian BUMN bagi bank BUMN.",
+      "Benar. Sesuai tabel Bab 6.2, LBUT dan LLD merupakan dua jenis laporan yang disampaikan Bank Pelapor kepada Bank Indonesia.",
+      "Salah. Laporan SCV disampaikan kepada Lembaga Penjamin Simpanan (LPS), bukan Bank Indonesia."
+    ],
+    "answer_index": 2,
+    "explanation": "Pada tabel 9 jenis laporan bank, Bank Indonesia secara khusus tercatat sebagai penerima Laporan Bank Umum Terintegrasi (LBUT) dan Laporan Lalu Lintas Devisa (LLD).",
+    "reference": "Bab 6.2 — Sembilan Jenis Laporan Keuangan dan Laporan Lainnya Bank"
+  },
+  {
+    "id": 108,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Mudah",
+    "question": "Perbedaan antara Laporan Keuangan Individual dan Laporan Keuangan Konsolidasian sesuai Glosarium modul adalah ....",
+    "options": [
+      "Individual menyajikan entitas tunggal (bank only), sedangkan Konsolidasian menggabungkan bank induk dan entitas anaknya",
+      "Individual menyajikan angka dalam mata uang rupiah, sedangkan Konsolidasian wajib disajikan dalam mata uang valuta asing",
+      "Individual disusun secara harian untuk teller cabang, sedangkan Konsolidasian disusun hanya setiap lima tahun sekali",
+      "Individual hanya memuat laporan kantor cabang daerah, sedangkan Konsolidasian hanya memuat laporan kantor pusat saja"
+    ],
+    "option_explanations": [
+      "Benar. Laporan Individual menyajikan posisi dan kinerja bank sebagai entitas tunggal (bank only), sedangkan Konsolidasian menggabungkan bank induk beserta seluruh entitas anaknya.",
+      "Salah. Perbedaan Individual dan Konsolidasian terletak pada cakupan entitas usaha, bukan jenis mata uang pelaporannya.",
+      "Salah. Laporan Individual dan Konsolidasian sama-sama dapat disusun secara bulanan (LKI), triwulanan (Publikasi), maupun tahunan.",
+      "Salah. Laporan Individual sudah mencakup keseluruhan satu badan hukum bank (kantor pusat dan seluruh cabang), bukan hanya cabang daerah."
+    ],
+    "answer_index": 0,
+    "explanation": "Laporan Keuangan Individual mencerminkan kinerja bank sebagai entitas tunggal, sementara Konsolidasian menggabungkan bank induk dan seluruh entitas anaknya sebagai satu kesatuan ekonomi.",
+    "reference": "Bab 8 — Glosarium Istilah Teknis"
+  },
+  {
+    "id": 109,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Sedang",
+    "question": "Pada lima periode pelaporan keuangan wajib bank, fokus utama pemanfaatan Laporan Keuangan Harian dan Mingguan secara berurutan adalah ....",
+    "options": [
+      "Harian untuk penyusunan Laporan Perubahan Ekuitas; Mingguan untuk penyampaian laporan periodik kepada Kementerian BUMN",
+      "Harian untuk likuiditas harian dan anomali cabang; Mingguan untuk DPK, kredit, dan likuiditas jangka pendek",
+      "Harian untuk Rapat Umum Pemegang Saham tahunan; Mingguan untuk penyampaian Laporan Keuangan Long Form kepada regulator",
+      "Harian untuk publikasi terbuka di situs web bank; Mingguan untuk audit menyeluruh oleh Kantor Akuntan Publik"
+    ],
+    "option_explanations": [
+      "Salah. Laporan Perubahan Ekuitas tidak disusun harian dan laporan KBUMN tidak dirancang khusus pada siklus mingguan.",
+      "Benar. Sesuai tabel Bab 6.3, Laporan Harian memantau posisi likuiditas harian, trial balance harian, dan anomali cabang; Laporan Mingguan memantau perkembangan DPK, kredit, dan likuiditas jangka pendek.",
+      "Salah. RUPS menggunakan Laporan Keuangan Tahunan auditan dan Long Form disampaikan secara triwulanan.",
+      "Salah. Publikasi situs web bank dilakukan secara bulanan dan triwulanan, sedangkan audit penuh KAP berlaku pada Laporan Tahunan."
+    ],
+    "answer_index": 1,
+    "explanation": "Laporan Harian berfokus pada likuiditas harian, trial balance harian, dan deteksi dini anomali cabang, sementara Laporan Mingguan memantau tren DPK, kredit, dan likuiditas jangka pendek.",
+    "reference": "Bab 6.3 — Periode Pelaporan Keuangan Wajib Bank"
+  },
+  {
+    "id": 110,
+    "topic": "Bab 6: Distribusi Laporan, Kepatuhan & Jenis Laporan Perbankan",
+    "difficulty": "Mudah",
+    "question": "Informasi Komparatif pada Laporan Keuangan Long Form disajikan untuk seluruh jumlah yang dilaporkan pada periode berjalan dengan membandingkannya terhadap ....",
+    "options": [
+      "Saldo pembukaan awal bank sejak pertama kali memperoleh izin usaha",
+      "Periode terdekat sebelumnya, kecuali diizinkan atau disyaratkan lain oleh SAK",
+      "Target anggaran manajemen untuk lima tahun mendatang secara kumulatif",
+      "Rata-rata kinerja seluruh bank pesaing yang beroperasi pada periode berjalan"
+    ],
+    "option_explanations": [
+      "Salah. Perbandingan dilakukan terhadap periode terdekat sebelumnya, bukan sejak awal pendirian izin usaha bank.",
+      "Benar. Sesuai rincian komponen ke-6 Laporan Keuangan Long Form, Informasi Komparatif menyajikan data periode terdekat sebelumnya, kecuali diizinkan atau disyaratkan lain oleh SAK.",
+      "Salah. Informasi komparatif membandingkan realisasi periode sebelumnya, bukan target anggaran masa depan.",
+      "Salah. Informasi komparatif dalam laporan keuangan bank menyajikan perbandingan kinerja bank itu sendiri antar-periode, bukan rata-rata bank pesaing."
+    ],
+    "answer_index": 1,
+    "explanation": "Informasi Komparatif menyajikan angka periode terdekat sebelumnya berdampingan dengan periode berjalan agar pengguna melihat tren kinerja, kecuali diatur lain oleh SAK.",
+    "reference": "Bab 6.2 — Sembilan Jenis Laporan Keuangan dan Laporan Lainnya Bank"
+  }
+]

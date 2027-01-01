@@ -1,0 +1,2102 @@
+[
+  {
+    "id": 1,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Mudah",
+    "question": "Kode unit kompetensi SKKNI untuk modul Melakukan Pelayanan Informasi Produk dan Jasa Perbankan adalah...",
+    "options": [
+      "K.64GEB00.009.1",
+      "K.64GEB00.007.1",
+      "K.64GEB00.008.1",
+      "K.64GEB00.010.1"
+    ],
+    "option_explanations": [
+      "Benar. Kode unit kompetensi SKKNI untuk Melakukan Pelayanan Informasi Produk dan Jasa Perbankan adalah K.64GEB00.009.1.",
+      "Salah. Kode K.64GEB00.007.1 tidak merujuk pada unit kompetensi Melakukan Pelayanan Informasi Produk dan Jasa Perbankan.",
+      "Salah. Kode K.64GEB00.008.1 bukan merupakan kode resmi unit kompetensi pada modul pelayanan informasi produk dan jasa.",
+      "Salah. Kode K.64GEB00.010.1 bukan merupakan kode unit kompetensi untuk pelayanan informasi produk dan jasa perbankan."
+    ],
+    "answer_index": 0,
+    "explanation": "Unit kompetensi Melakukan Pelayanan Informasi Produk dan Jasa Perbankan memiliki kode SKKNI K.64GEB00.009.1.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 2,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Mudah",
+    "question": "Berapa jumlah elemen kompetensi dan Kriteria Unjuk Kerja (KUK) dalam unit kompetensi K.64GEB00.009.1?",
+    "options": [
+      "4 elemen kompetensi dan 8 Kriteria Unjuk Kerja",
+      "2 elemen kompetensi dan 6 Kriteria Unjuk Kerja",
+      "2 elemen kompetensi dan 5 Kriteria Unjuk Kerja",
+      "3 elemen kompetensi dan 6 Kriteria Unjuk Kerja"
+    ],
+    "option_explanations": [
+      "Salah. Jumlah 4 elemen kompetensi dan 8 KUK tidak sesuai dengan struktur unit kompetensi K.64GEB00.009.1.",
+      "Salah. Jumlah KUK pada unit kompetensi ini adalah 5 KUK (2 pada Elemen 1 dan 3 pada Elemen 2), bukan 6 KUK.",
+      "Benar. Unit kompetensi K.64GEB00.009.1 terdiri atas 2 elemen kompetensi dan 5 Kriteria Unjuk Kerja (KUK).",
+      "Salah. Modul hanya menetapkan 2 elemen kompetensi, bukan 3 elemen kompetensi dengan 6 KUK."
+    ],
+    "answer_index": 2,
+    "explanation": "Unit kompetensi K.64GEB00.009.1 terdiri dari 2 elemen kompetensi (Merencanakan dan Melaksanakan) dengan total 5 KUK.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 3,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Pada Elemen Kompetensi 1 (Merencanakan pelayanan informasi produk dan jasa perbankan), aktivitas yang tercakup dalam KUK 1.1 dan 1.2 adalah...",
+    "options": [
+      "Menetapkan tujuan layanan informasi dan menyiapkan sarana atau media informasi",
+      "Melakukan segmentasi portofolio nasabah dan menyusun laporan survei kepuasan",
+      "Menindaklanjuti umpan balik nasabah dan mengevaluasi kepuasan layanan cabang",
+      "Mengidentifikasi kebutuhan informasi nasabah dan menjelaskan fitur produk bank"
+    ],
+    "option_explanations": [
+      "Benar. KUK 1.1 mencakup penetapan tujuan pelayanan informasi dan KUK 1.2 mencakup penyiapan sarana atau media informasi sesuai prosedur.",
+      "Salah. Segmentasi portofolio dan survei kepuasan adalah strategi klasifikasi, bukan rumusan KUK 1.1 dan 1.2.",
+      "Salah. Menindaklanjuti umpan balik nasabah termasuk dalam KUK 2.3 pada Elemen Kompetensi 2, bukan tahap perencanaan.",
+      "Salah. Mengidentifikasi dan menjelaskan informasi produk merupakan cakupan KUK 2.1 dan KUK 2.2 pada Elemen Kompetensi 2."
+    ],
+    "answer_index": 0,
+    "explanation": "Elemen 1 berfokus pada perencanaan melalui penetapan tujuan pelayanan (KUK 1.1) dan penyiapan sarana/media informasi (KUK 1.2).",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 4,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Manakah aktivitas berikut yang termasuk dalam KUK 2.3 pada Elemen Kompetensi Melaksanakan pelayanan informasi produk dan jasa perbankan?",
+    "options": [
+      "Menyiapkan sarana atau media informasi yang dibutuhkan dalam pelayanan nasabah",
+      "Menjelaskan informasi produk dan jasa perbankan sesuai prosedur yang berlaku",
+      "Menindaklanjuti umpan balik nasabah atas informasi produk dan jasa perbankan",
+      "Mengidentifikasi informasi produk dan jasa perbankan sesuai kebutuhan nasabah"
+    ],
+    "option_explanations": [
+      "Salah. Menyiapkan sarana atau media informasi merupakan cakupan KUK 1.2 pada Elemen Kompetensi 1.",
+      "Salah. Menjelaskan informasi produk dan jasa perbankan sesuai kebutuhan nasabah adalah cakupan KUK 2.2.",
+      "Benar. KUK 2.3 secara khusus mengatur tindak lanjut umpan balik nasabah atas informasi produk dan jasa perbankan sesuai prosedur.",
+      "Salah. Mengidentifikasi informasi produk dan jasa sesuai kebutuhan nasabah adalah cakupan KUK 2.1."
+    ],
+    "answer_index": 2,
+    "explanation": "Elemen 2 terdiri atas KUK 2.1 (mengidentifikasi), KUK 2.2 (menjelaskan), dan KUK 2.3 (menindaklanjuti umpan balik nasabah).",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 5,
+    "topic": "Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Berikut ini yang BUKAN merupakan bagian dari empat Tujuan Pembelajaran Umum modul Pelayanan Informasi Produk dan Jasa Perbankan adalah...",
+    "options": [
+      "Mengidentifikasi umpan balik pelanggan dan memberikan solusi yang tepat",
+      "Menyusun laporan audit kepatuhan operasional atas seluruh transaksi nasabah cabang",
+      "Menjelaskan informasi berbagai produk dan jasa perbankan yang ditawarkan bank",
+      "Menyampaikan informasi produk dan jasa perbankan sesuai kebutuhan pelanggan"
+    ],
+    "option_explanations": [
+      "Salah. Mengidentifikasi umpan balik pelanggan serta memberikan solusi yang tepat merupakan tujuan pembelajaran umum keempat.",
+      "Benar. Menyusun laporan audit kepatuhan operasional tidak termasuk dalam empat tujuan pembelajaran umum modul ini.",
+      "Salah. Menjelaskan informasi berbagai produk dan jasa perbankan adalah tujuan pembelajaran umum pertama pada modul.",
+      "Salah. Menyampaikan informasi produk dan jasa sesuai kebutuhan pelanggan adalah tujuan pembelajaran umum kedua."
+    ],
+    "answer_index": 1,
+    "explanation": "Empat tujuan pembelajaran modul mencakup penjelasan produk/jasa, kesesuaian kebutuhan, penerapan prosedur standar, serta tindak lanjut umpan balik dan solusi.",
+    "reference": "Bab 1.3 — Tujuan Pembelajaran Umum"
+  },
+  {
+    "id": 6,
+    "topic": "Pokok Bahasan Modul",
+    "difficulty": "Mudah",
+    "question": "Modul Melakukan Pelayanan Informasi Produk dan Jasa Perbankan merangkum berapa pokok bahasan utama (Main Points)?",
+    "options": [
+      "6 pokok bahasan utama dari tujuan pembelajaran hingga strategi klasifikasi",
+      "8 pokok bahasan utama dari perencanaan anggaran hingga evaluasi kinerja cabang",
+      "5 pokok bahasan utama dari definisi layanan hingga umpan balik pelanggan",
+      "7 pokok bahasan utama dari unit kompetensi hingga sarana layanan informasi"
+    ],
+    "option_explanations": [
+      "Salah. Modul mencakup 7 pokok bahasan utama, termasuk Unit Kompetensi di awal dan Sarana Layanan Informasi di akhir.",
+      "Salah. Modul tidak memuat 8 pokok bahasan dan tidak membahas perencanaan anggaran atau evaluasi kinerja cabang.",
+      "Salah. Jumlah pokok bahasan utama pada modul bukan 5, melainkan 7 pokok bahasan yang tersusun berurutan.",
+      "Benar. Modul ini merangkum 7 pokok bahasan utama mulai dari Unit Kompetensi hingga Sarana Layanan Informasi bagi Pelanggan."
+    ],
+    "answer_index": 3,
+    "explanation": "Terdapat 7 pokok bahasan utama dalam modul yang disusun berurutan dari kerangka kompetensi hingga sarana operasional.",
+    "reference": "Bab 1.1 — Pokok Bahasan Modul (Main Points)"
+  },
+  {
+    "id": 7,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Seorang petugas Customer Service memeriksa ketersediaan brosur digital, tautan situs web resmi, dan informasi promo terbaru sebelum membuka loket layanan. Tindakan ini mencerminkan penerapan...",
+    "options": [
+      "KUK 1.2 tentang menyiapkan sarana atau media informasi sesuai prosedur",
+      "KUK 2.3 tentang menindaklanjuti umpan balik nasabah atas layanan informasi",
+      "KUK 1.1 tentang menetapkan tujuan pelayanan informasi produk dan jasa",
+      "KUK 2.1 tentang mengidentifikasi informasi produk sesuai kebutuhan nasabah"
+    ],
+    "option_explanations": [
+      "Benar. Memastikan kesiapan brosur digital, situs web, dan materi informasi sebelum melayani merupakan wujud KUK 1.2.",
+      "Salah. KUK 2.3 dilakukan setelah layanan informasi disampaikan guna menindaklanjuti umpan balik pelanggan.",
+      "Salah. KUK 1.1 berfokus pada penetapan tujuan pelayanan informasi, bukan penyiapan fisik atau digital sarana informasi.",
+      "Salah. KUK 2.1 dilakukan saat berinteraksi dengan nasabah untuk mencocokkan informasi dengan kebutuhannya."
+    ],
+    "answer_index": 0,
+    "explanation": "Penyiapan sarana dan media informasi sebelum pelaksanaan layanan merupakan implementasi langsung KUK 1.2.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 8,
+    "topic": "Definisi Layanan Informasi",
+    "difficulty": "Mudah",
+    "question": "Menurut modul, tiga pilar mutu informasi yang wajib dipenuhi saat memberikan layanan informasi produk dan jasa perbankan adalah...",
+    "options": [
+      "Formal, teknis, dan rahasia",
+      "Cepat, singkat, dan persuasif",
+      "Akurat, jelas, dan lengkap",
+      "Ringkas, menarik, dan kompetitif"
+    ],
+    "option_explanations": [
+      "Salah. Bahasa yang terlalu teknis justru dapat menghambat kejelasan informasi bagi nasabah.",
+      "Salah. Informasi yang singkat atau persuasif belum tentu memenuhi standar akurat, jelas, dan lengkap sesuai modul.",
+      "Benar. Definisi modul menetapkan bahwa informasi yang disampaikan kepada nasabah harus akurat, jelas, dan lengkap.",
+      "Salah. Meskipun penyampaian perlu menarik, tiga pilar mutu informasi dalam modul adalah akurat, jelas, dan lengkap."
+    ],
+    "answer_index": 2,
+    "explanation": "Layanan informasi produk dan jasa perbankan bertujuan memberikan informasi yang akurat, jelas, dan lengkap kepada nasabah.",
+    "reference": "Bab 2.1 — Definisi Layanan Informasi Produk dan Jasa Perbankan"
+  },
+  {
+    "id": 9,
+    "topic": "Definisi Layanan Informasi",
+    "difficulty": "Mudah",
+    "question": "Substansi informasi produk dan jasa perbankan yang disampaikan petugas kepada nasabah pada definisi modul secara eksplisit mencakup...",
+    "options": [
+      "Target penjualan cabang, struktur organisasi bank, dan rincian gaji petugas",
+      "Profil kompetitor perbankan, rahasia bisnis bank, dan rencana ekspansi cabang",
+      "Fitur, manfaat, persyaratan, dan hal lain yang relevan bagi kebutuhan nasabah",
+      "Riwayat audit internal bank, daftar pemegang saham, dan anggaran promosi"
+    ],
+    "option_explanations": [
+      "Salah. Informasi internal perusahaan seperti target penjualan dan struktur gaji bukan substansi layanan informasi produk bagi nasabah.",
+      "Salah. Layanan informasi produk berfokus pada fitur, manfaat, persyaratan, serta hal relevan bagi kebutuhan nasabah.",
+      "Benar. Modul menyatakan informasi mencakup fitur, manfaat, persyaratan, dan segala hal yang relevan dengan kebutuhan nasabah.",
+      "Salah. Materi tersebut bukan substansi utama yang menjadi fokus layanan informasi produk dan jasa kepada nasabah."
+    ],
+    "answer_index": 2,
+    "explanation": "Informasi produk dan jasa meliputi fitur, manfaat, persyaratan, biaya, tata cara penggunaan, potensi risiko, dan hal lain yang relevan.",
+    "reference": "Bab 2.1 — Definisi Layanan Informasi Produk dan Jasa Perbankan"
+  },
+  {
+    "id": 10,
+    "topic": "Definisi Layanan Informasi",
+    "difficulty": "Sedang",
+    "question": "Dalam empat komponen kunci standar layanan informasi perbankan, makna operasional dari 'Proses Interaksi Dua Arah' adalah...",
+    "options": [
+      "Nasabah mencari seluruh informasi secara mandiri melalui brosur tanpa bantuan",
+      "Layanan bersifat dialogis antara petugas dan nasabah sesuai konteks kebutuhan",
+      "Petugas hanya menyampaikan produk unggulan bank tanpa memperhatikan pertanyaan",
+      "Petugas membacakan skrip produk secara seragam tanpa perlu menanyakan kebutuhan"
+    ],
+    "option_explanations": [
+      "Salah. Tanpa dialog dengan petugas, proses interaksi dua arah dalam pelayanan informasi tidak terwujud.",
+      "Benar. Interaksi dua arah berarti komunikasi berlangsung dialogis, bukan pembacaan skrip satu arah, agar sesuai konteks kebutuhan nasabah.",
+      "Salah. Mengabaikan pertanyaan nasabah membuat informasi tidak relevan dan melanggar prinsip interaksi dua arah.",
+      "Salah. Membacakan skrip satu arah justru bertentangan dengan hakikat interaksi dua arah yang dialogis."
+    ],
+    "answer_index": 1,
+    "explanation": "Proses interaksi dua arah memastikan petugas dan nasabah berdialog sehingga informasi yang disampaikan benar-benar relevan.",
+    "reference": "Bab 2.1 — Definisi Layanan Informasi Produk dan Jasa Perbankan"
+  },
+  {
+    "id": 11,
+    "topic": "Definisi Layanan Informasi",
+    "difficulty": "Sedang",
+    "question": "Seorang petugas menjelaskan keuntungan produk tabungan secara rinci, namun sengaja tidak menyebutkan biaya administrasi bulanan dan ketentuan saldo minimum agar nasabah tertarik membuka rekening. Pilar mutu informasi yang paling dilanggar adalah...",
+    "options": [
+      "Jelas, karena petugas menggunakan istilah asing yang sulit dipahami",
+      "Lengkap, karena petugas menyembunyikan informasi material produk",
+      "Relevan, karena nasabah sebenarnya sedang mencari produk kredit usaha",
+      "Dialogis, karena petugas menolak menjawab pertanyaan lanjutan dari nasabah"
+    ],
+    "option_explanations": [
+      "Salah. Masalah utama pada kasus ini bukan penggunaan bahasa ambigu, melainkan penghilangan informasi penting secara sengaja.",
+      "Benar. Pilar lengkap menuntut petugas tidak menyembunyikan informasi material seperti biaya dan persyaratan produk.",
+      "Salah. Kasus tersebut tidak menunjukkan ketidaksesuaian jenis produk, melainkan informasi produk yang tidak utuh.",
+      "Salah. Kasus menyoroti penyembunyian informasi material yang secara langsung melanggar pilar kelengkapan informasi."
+    ],
+    "answer_index": 1,
+    "explanation": "Informasi yang lengkap berarti tidak menyembunyikan informasi material seperti biaya, persyaratan, dan potensi risiko produk.",
+    "reference": "Bab 2.1 — Definisi Layanan Informasi Produk dan Jasa Perbankan"
+  },
+  {
+    "id": 12,
+    "topic": "Definisi Layanan Informasi",
+    "difficulty": "Sedang",
+    "question": "Dalam komponen 'Tiga Pilar Mutu Informasi', makna operasional dari pilar 'Akurat' bagi petugas layanan bank adalah...",
+    "options": [
+      "Informasi sesuai fakta dan ketentuan produk perbankan yang berlaku terkini",
+      "Informasi mencakup seluruh syarat penting tanpa ada rincian yang disembunyikan",
+      "Informasi disesuaikan dengan tujuan finansial nasabah sebagai dasar keputusan",
+      "Informasi disampaikan dengan gaya bahasa lugas sehingga mudah dipahami nasabah"
+    ],
+    "option_explanations": [
+      "Benar. Pilar akurat mengharuskan setiap informasi produk dan jasa sesuai dengan fakta serta ketentuan terkini yang berlaku.",
+      "Salah. Tidak menyembunyikan informasi material merupakan makna operasional dari pilar Lengkap, bukan Akurat.",
+      "Salah. Menyesuaikan informasi dengan tujuan finansial nasabah merupakan komponen Relevansi terhadap Kebutuhan Nasabah.",
+      "Salah. Penggunaan bahasa yang lugas dan tidak ambigu merupakan makna operasional dari pilar Jelas, bukan Akurat."
+    ],
+    "answer_index": 0,
+    "explanation": "Tiga pilar mutu informasi terdiri dari Akurat (sesuai fakta & ketentuan terkini), Jelas (lugas & tidak ambigu), dan Lengkap (utuh).",
+    "reference": "Bab 2.1 — Definisi Layanan Informasi Produk dan Jasa Perbankan"
+  },
+  {
+    "id": 13,
+    "topic": "Definisi Layanan Informasi",
+    "difficulty": "Sulit",
+    "question": "Seorang nasabah menanyakan produk simpanan untuk dana darurat yang sewaktu-waktu dapat ditarik. Petugas menjelaskan ketentuan deposito berjangka 12 bulan dengan sangat tepat dan rinci, tetapi tidak membahas tabungan reguler. Komponen standar layanan informasi yang belum terpenuhi secara optimal adalah...",
+    "options": [
+      "Kejelasan bahasa karena petugas menyampaikan materi dengan kalimat yang berbelit",
+      "Ketersediaan media cetak karena petugas tidak memberikan formulir pembukaan rekening",
+      "Keakuratan informasi karena petugas salah menyebutkan tenor produk deposito",
+      "Relevansi terhadap kebutuhan nasabah dalam mendukung pengambilan keputusan"
+    ],
+    "option_explanations": [
+      "Salah. Tidak disebutkan adanya bahasa yang ambigu; persoalan utamanya adalah ketidaksesuaian produk dengan kebutuhan nasabah.",
+      "Salah. Akar masalah kasus ini adalah ketidakselarasan substansi informasi dengan kebutuhan aktual nasabah.",
+      "Salah. Dalam kasus ini petugas telah menjelaskan ketentuan deposito secara tepat, bukan keliru mengenai tenornya.",
+      "Benar. Meskipun penjelasan akurat, informasi belum diprioritaskan pada hal yang relevan dengan tujuan finansial nasabah (dana darurat cair sewaktu-waktu)."
+    ],
+    "answer_index": 3,
+    "explanation": "Relevansi menuntut petugas memprioritaskan informasi yang sesuai dengan tujuan finansial nasabah agar mudah dijadikan dasar keputusan.",
+    "reference": "Bab 2.1 — Definisi Layanan Informasi Produk dan Jasa Perbankan"
+  },
+  {
+    "id": 14,
+    "topic": "Langkah Layanan Informasi",
+    "difficulty": "Mudah",
+    "question": "Apa langkah pertama dalam tujuh langkah operasional melayani kebutuhan informasi pelanggan menurut modul?",
+    "options": [
+      "Sediakan berbagai saluran komunikasi seperti telepon dan email",
+      "Dengarkan dengan baik dan identifikasi kebutuhan pelanggan",
+      "Berikan informasi tambahan dan penawaran promosi terbaru",
+      "Perhatikan umpan balik pelanggan untuk perbaikan layanan"
+    ],
+    "option_explanations": [
+      "Salah. Menyediakan berbagai saluran komunikasi merupakan langkah kelima dalam tujuh langkah operasional.",
+      "Benar. Langkah pertama dalam alur layanan informasi adalah mendengarkan dengan baik dan mengidentifikasi kebutuhan pelanggan.",
+      "Salah. Memberikan informasi tambahan atau edukasi promosi merupakan langkah keenam, bukan langkah pertama.",
+      "Salah. Memperhatikan umpan balik pelanggan merupakan langkah ketujuh atau tahap akhir dari siklus layanan informasi."
+    ],
+    "answer_index": 1,
+    "explanation": "Langkah pertama melayani kebutuhan informasi pelanggan adalah mendengarkan dengan saksama dan mengidentifikasi kebutuhannya.",
+    "reference": "Bab 3.1 — Tujuh Langkah Operasional dan Bagan Alur Layanan Informasi"
+  },
+  {
+    "id": 15,
+    "topic": "Langkah Layanan Informasi",
+    "difficulty": "Mudah",
+    "question": "Apa yang harus dilakukan petugas pada Langkah 1 apabila penyampaian kebutuhan informasi dari nasabah dirasa belum sepenuhnya jelas?",
+    "options": [
+      "Mengalihkan nasabah ke saluran layanan lain sebelum pertanyaan selesai disampaikan",
+      "Memberikan perhatian penuh dan meminta klarifikasi agar kebutuhan jelas",
+      "Membagikan seluruh brosur produk yang tersedia agar nasabah memilih sendiri",
+      "Langsung menebak kebutuhan nasabah berdasarkan penampilan agar menghemat waktu"
+    ],
+    "option_explanations": [
+      "Salah. Mengalihkan nasabah secara prematur melanggar prinsip mendengarkan dengan saksama pada Langkah 1.",
+      "Benar. Pada Langkah 1, petugas wajib memberikan perhatian penuh dan tidak ragu meminta klarifikasi bila diperlukan.",
+      "Salah. Membagikan seluruh brosur tanpa klarifikasi tidak membantu mengidentifikasi kebutuhan informasi secara tepat.",
+      "Salah. Menebak atau berasumsi tanpa klarifikasi berisiko menghasilkan informasi yang tidak sesuai kebutuhan nasabah."
+    ],
+    "answer_index": 1,
+    "explanation": "Pada Langkah 1, petugas harus mendengarkan dengan saksama dan tidak ragu meminta klarifikasi agar kebutuhan pelanggan teridentifikasi tepat.",
+    "reference": "Bab 3.1 — Tujuh Langkah Operasional dan Bagan Alur Layanan Informasi"
+  },
+  {
+    "id": 16,
+    "topic": "Langkah Layanan Informasi",
+    "difficulty": "Sedang",
+    "question": "Pada Langkah 3 (Jawab pertanyaan dengan cepat), tindakan profesional yang tepat ketika petugas belum memiliki jawaban secara langsung saat itu adalah...",
+    "options": [
+      "Meminta nasabah mencari sendiri jawabannya melalui mesin pencari di internet",
+      "Memberikan jawaban perkiraan seadanya agar nasabah tidak menunggu terlalu lama",
+      "Menutup percakapan sementara dan menunggu nasabah menghubungi kembali di lain hari",
+      "Berjanji mencari informasi lanjutan dan kembali dalam waktu singkat"
+    ],
+    "option_explanations": [
+      "Salah. Menyerahkan pencarian informasi kepada nasabah bertentangan dengan tanggung jawab petugas dalam Langkah 3.",
+      "Salah. Memberikan jawaban perkiraan melanggar Langkah 2 yang melarang penyampaian informasi yang salah atau tidak lengkap.",
+      "Salah. Petugas harus proaktif berjanji mencari informasi dan menghubungi kembali nasabah, bukan bersikap pasif.",
+      "Benar. Modul menegaskan bila jawaban belum tersedia segera, petugas harus berjanji mencari informasi lebih lanjut dan kembali dalam waktu singkat."
+    ],
+    "answer_index": 3,
+    "explanation": "Kecepatan respons pada Langkah 3 mencakup komitmen mencari informasi lebih lanjut dan kembali kepada nasabah dalam waktu singkat jika jawaban belum tersedia.",
+    "reference": "Bab 3.1 — Tujuh Langkah Operasional dan Bagan Alur Layanan Informasi"
+  },
+  {
+    "id": 17,
+    "topic": "Langkah Layanan Informasi",
+    "difficulty": "Sedang",
+    "question": "Urutan yang benar untuk Langkah 2, Langkah 3, dan Langkah 4 dalam tujuh langkah operasional melayani kebutuhan informasi pelanggan adalah...",
+    "options": [
+      "Berikan solusi -> Berikan informasi jelas & akurat -> Sediakan berbagai saluran",
+      "Berikan informasi jelas & akurat -> Jawab pertanyaan dengan cepat -> Berikan solusi",
+      "Jawab pertanyaan dengan cepat -> Berikan solusi -> Berikan informasi jelas & akurat",
+      "Sediakan berbagai saluran -> Berikan informasi jelas & akurat -> Jawab dengan cepat"
+    ],
+    "option_explanations": [
+      "Salah. Pemberian solusi berada pada Langkah 4, setelah petugas memberikan informasi jelas dan menjawab pertanyaan dengan cepat.",
+      "Benar. Urutan alur modul setelah Langkah 1 adalah Langkah 2 (informasi jelas & akurat), Langkah 3 (jawab cepat), dan Langkah 4 (berikan solusi).",
+      "Salah. Pemberian informasi yang jelas dan akurat (Langkah 2) mendahului kecepatan respons (Langkah 3) dan pemberian solusi (Langkah 4).",
+      "Salah. Penyediaan berbagai saluran komunikasi berada pada Langkah 5, bukan sebelum Langkah 2 dan Langkah 3."
+    ],
+    "answer_index": 1,
+    "explanation": "Alur operasional berjalan berurutan: (1) Dengarkan & identifikasi, (2) Info jelas & akurat, (3) Jawab cepat, (4) Berikan solusi, (5) Berbagai saluran, (6) Edukasi/info tambahan, (7) Perhatikan umpan balik.",
+    "reference": "Bab 3.1 — Tujuh Langkah Operasional dan Bagan Alur Layanan Informasi"
+  },
+  {
+    "id": 18,
+    "topic": "Langkah Layanan Informasi",
+    "difficulty": "Mudah",
+    "question": "Contoh saluran komunikasi yang secara eksplisit disebutkan pada Langkah 5 (Sediakan berbagai saluran komunikasi) dalam modul adalah...",
+    "options": [
+      "Surat kabar lokal, papan reklame, dan siaran televisi nasional",
+      "Mesin faks, telegram pos, dan pengumuman papan tulis cabang",
+      "Rapat pemegang saham, buletin internal, dan nota dinas cabang",
+      "Telepon, email, dan obrolan langsung (live chat)"
+    ],
+    "option_explanations": [
+      "Salah. Media periklanan massal tersebut bukan saluran komunikasi interaktif yang dicontohkan pada Langkah 5.",
+      "Salah. Saluran komunikasi konvensional tersebut tidak tercantum sebagai contoh pada Langkah 5 modul.",
+      "Salah. Media komunikasi internal perusahaan tersebut bukan saluran informasi bagi pelanggan.",
+      "Benar. Modul secara eksplisit menyebut telepon, email, dan obrolan langsung (live chat) sebagai contoh ragam saluran komunikasi pada Langkah 5."
+    ],
+    "answer_index": 3,
+    "explanation": "Langkah 5 memastikan pelanggan memiliki akses ke berbagai saluran komunikasi seperti telepon, email, dan live chat.",
+    "reference": "Bab 3.1 — Tujuh Langkah Operasional dan Bagan Alur Layanan Informasi"
+  },
+  {
+    "id": 19,
+    "topic": "Langkah Layanan Informasi",
+    "difficulty": "Sedang",
+    "question": "Setelah membantu nasabah memahami cara mengaktifkan kartu debit baru, petugas juga menyampaikan tips transaksi aman dan informasi program promo yang sedang berlangsung. Tindakan ini termasuk dalam...",
+    "options": [
+      "Langkah 7: Perhatikan umpan balik pelanggan",
+      "Langkah 2: Berikan informasi yang jelas dan akurat",
+      "Langkah 4: Berikan solusi atas masalah pelanggan",
+      "Langkah 6: Berikan informasi tambahan atau edukasi"
+    ],
+    "option_explanations": [
+      "Salah. Langkah 7 berfokus pada penerimaan dan pemanfaatan umpan balik pelanggan untuk perbaikan layanan ke depan.",
+      "Salah. Langkah 2 berfokus pada penyampaian informasi inti yang ditanyakan nasabah secara jelas dan akurat.",
+      "Salah. Langkah 4 berfokus pada penyelesaian masalah atau kebutuhan spesifik yang dihadapi nasabah.",
+      "Benar. Menyampaikan tips penggunaan produk/layanan, informasi produk baru, atau promosi yang berlangsung adalah isi Langkah 6."
+    ],
+    "answer_index": 3,
+    "explanation": "Langkah 6 mendorong petugas memberikan nilai tambah berupa tips penggunaan produk/layanan, info produk baru, atau promosi berjalan.",
+    "reference": "Bab 3.1 — Tujuh Langkah Operasional dan Bagan Alur Layanan Informasi"
+  },
+  {
+    "id": 20,
+    "topic": "Langkah Layanan Informasi",
+    "difficulty": "Sedang",
+    "question": "Pada Langkah 7 (Perhatikan umpan balik pelanggan), bagan modul memvisualisasikan delapan elemen umpan balik yang perlu diperhatikan, yaitu...",
+    "options": [
+      "Idea, response, opinion, survey, comment, rating, result, dan advice",
+      "Debit, kredit, transfer, kliring, inkaso, giro, deposito, dan valas",
+      "Plan, do, check, act, review, audit, control, dan report",
+      "Price, place, product, promotion, people, process, physical, dan profit"
+    ],
+    "option_explanations": [
+      "Benar. Bagan pada modul mencantumkan delapan elemen umpan balik: idea, response, opinion, survey, comment, rating, result, dan advice.",
+      "Salah. Istilah tersebut merupakan jenis transaksi dan produk perbankan, bukan elemen umpan balik pelanggan.",
+      "Salah. Istilah tersebut berkaitan dengan siklus manajemen mutu, bukan delapan elemen umpan balik pada bagan Langkah 7.",
+      "Salah. Daftar tersebut merupakan unsur bauran pemasaran jasa, bukan elemen umpan balik pada Langkah 7 modul."
+    ],
+    "answer_index": 0,
+    "explanation": "Langkah 7 menekankan perhatian terhadap seluruh bentuk umpan balik pelanggan (idea, response, opinion, survey, comment, rating, result, advice).",
+    "reference": "Bab 3.1 — Tujuh Langkah Operasional dan Bagan Alur Layanan Informasi"
+  },
+  {
+    "id": 21,
+    "topic": "Langkah Layanan Informasi",
+    "difficulty": "Sulit",
+    "question": "Seorang nasabah mengeluhkan kesulitan memahami biaya transfer antarbank di aplikasi mobile banking. Petugas mendengarkan tanpa menyela, menjelaskan rincian biaya terbaru secara tepat, lalu memandu langkah memilih metode transfer paling hemat. Kombinasi langkah operasional yang telah diterapkan petugas adalah...",
+    "options": [
+      "Langkah 2, Langkah 5, dan Langkah 6",
+      "Langkah 3, Langkah 6, dan Langkah 7",
+      "Langkah 1, Langkah 5, dan Langkah 7",
+      "Langkah 1, Langkah 2, dan Langkah 4"
+    ],
+    "option_explanations": [
+      "Salah. Kasus dimulai dari menyimak masalah (Langkah 1) dan memberikan solusi konkret (Langkah 4), bukan membuka saluran baru (Langkah 5).",
+      "Salah. Fokus utama pada skenario ini adalah menyimak, memberi informasi akurat, dan memberi solusi, bukan promosi atau survei umpan balik.",
+      "Salah. Kasus tersebut tidak menggambarkan penyediaan ragam saluran komunikasi (Langkah 5) maupun pengumpulan umpan balik (Langkah 7).",
+      "Benar. Mendengarkan keluhan (Langkah 1), menjelaskan rincian biaya akurat (Langkah 2), dan memandu cara penyelesaian masalah (Langkah 4) telah diterapkan."
+    ],
+    "answer_index": 3,
+    "explanation": "Skenario tersebut memadukan Langkah 1 (dengarkan & identifikasi), Langkah 2 (informasi jelas & akurat), dan Langkah 4 (berikan solusi).",
+    "reference": "Bab 3.1 — Tujuh Langkah Operasional dan Bagan Alur Layanan Informasi"
+  },
+  {
+    "id": 22,
+    "topic": "Langkah Layanan Informasi",
+    "difficulty": "Sulit",
+    "question": "Mengapa Langkah 7 (Perhatikan umpan balik pelanggan) ditempatkan pada tahap akhir siklus tujuh langkah operasional layanan informasi?",
+    "options": [
+      "Sebagai syarat administratif wajib sebelum petugas boleh menjawab pertanyaan nasabah",
+      "Sebagai bahan evaluasi berkelanjutan untuk meningkatkan mutu layanan informasi",
+      "Sebagai pengganti kewajiban petugas dalam menyampaikan informasi produk yang lengkap",
+      "Sebagai dasar bagi petugas untuk menolak melayani nasabah yang sering mengajukan keluhan"
+    ],
+    "option_explanations": [
+      "Salah. Umpan balik dikumpulkan setelah pelayanan diberikan, bukan sebagai syarat sebelum menjawab pertanyaan.",
+      "Benar. Umpan balik pelanggan diperhatikan pada akhir interaksi guna terus meningkatkan kualitas pelayanan informasi di masa mendatang.",
+      "Salah. Umpan balik tidak pernah menggantikan kewajiban memberikan informasi yang jelas, akurat, dan lengkap.",
+      "Salah. Umpan balik justru digunakan untuk memperbaiki layanan, bukan untuk menolak melayani nasabah."
+    ],
+    "answer_index": 1,
+    "explanation": "Memperhatikan umpan balik pelanggan pada Langkah 7 berfungsi untuk perbaikan berkelanjutan layanan informasi di masa mendatang.",
+    "reference": "Bab 3.1 — Tujuh Langkah Operasional dan Bagan Alur Layanan Informasi"
+  },
+  {
+    "id": 23,
+    "topic": "Strategi Klasifikasi Kebutuhan",
+    "difficulty": "Mudah",
+    "question": "Tiga strategi utama yang ditetapkan modul untuk mengklasifikasikan kebutuhan informasi nasabah adalah...",
+    "options": [
+      "Segmentasi profil & portofolio, identifikasi urgensi, dan pertimbangan feedback",
+      "Penentuan harga produk, promosi massal, dan perluasan jaringan kantor cabang",
+      "Verifikasi dokumen fisik, pencatatan transaksi harian, dan pelaporan keuangan",
+      "Penetapan suku bunga, analisis kredit korporasi, dan pengelolaan kas ATM"
+    ],
+    "option_explanations": [
+      "Benar. Modul menetapkan tiga strategi klasifikasi: segmentasi profil & portofolio, identifikasi kebutuhan sesuai tingkat urgensi, dan mempertimbangkan feedback.",
+      "Salah. Ketiga hal tersebut merupakan aktivitas bisnis umum, bukan strategi klasifikasi kebutuhan informasi nasabah.",
+      "Salah. Aktivitas administratif tersebut bukan tiga strategi klasifikasi kebutuhan informasi yang dirumuskan dalam modul.",
+      "Salah. Fungsi operasional perbankan tersebut tidak termasuk dalam tiga strategi klasifikasi kebutuhan informasi nasabah."
+    ],
+    "answer_index": 0,
+    "explanation": "Tiga strategi klasifikasi kebutuhan nasabah meliputi segmentasi profil & portofolio, identifikasi tingkat urgensi, serta pertimbangan feedback.",
+    "reference": "Bab 4.1 — Tiga Strategi Klasifikasi Kebutuhan Nasabah"
+  },
+  {
+    "id": 24,
+    "topic": "Strategi Klasifikasi Kebutuhan",
+    "difficulty": "Sedang",
+    "question": "Dalam Strategi 1 (segmentasi data profil nasabah), manakah kelompok contoh berikut yang seluruhnya termasuk data DEMOGRAFIS sebagaimana dicontohkan dalam modul?",
+    "options": [
+      "Hobi sepak bola, gemar berlibur, penabung yang baik, dan menyukai musik",
+      "Status keluarga, profesi medis, penghasilan, usia, dan lokasi domisili",
+      "Pecinta hewan, usia 32 tahun, menyukai musik, dan gemar berlibur",
+      "Penabung yang baik, hobi sepak bola, profesi medis, dan pecinta hewan"
+    ],
+    "option_explanations": [
+      "Salah. Hobi, kegemaran berlibur, kebiasaan menabung, dan minat musik merupakan contoh data psikografis, bukan demografis.",
+      "Benar. Modul mencontohkan status keluarga, profesi medis, penghasilan, usia (32 tahun), dan lokasi domisili sebagai data demografis.",
+      "Salah. Pecinta hewan, menyukai musik, dan gemar berlibur adalah data psikografis; hanya usia 32 tahun yang termasuk demografis.",
+      "Salah. Hanya profesi medis yang merupakan data demografis, sedangkan tiga karakteristik lainnya termasuk data psikografis."
+    ],
+    "answer_index": 1,
+    "explanation": "Data demografis mencakup karakteristik objektif seperti status keluarga, profesi, penghasilan, usia, dan lokasi domisili.",
+    "reference": "Bab 4.1 — Tiga Strategi Klasifikasi Kebutuhan Nasabah"
+  },
+  {
+    "id": 25,
+    "topic": "Strategi Klasifikasi Kebutuhan",
+    "difficulty": "Sedang",
+    "question": "Dalam Strategi 1, karakteristik nasabah seperti hobi sepak bola, gemar berlibur, penabung yang baik, pecinta hewan, dan menyukai musik dikelompokkan sebagai data...",
+    "options": [
+      "Transaksional",
+      "Portofolio",
+      "Demografis",
+      "Psikografis"
+    ],
+    "option_explanations": [
+      "Salah. Modul mengelompokkan hobi, minat, dan kebiasaan hidup tersebut secara eksplisit sebagai data psikografis.",
+      "Salah. Portofolio merujuk pada rangkaian produk dan layanan keuangan yang sedang dimiliki atau digunakan nasabah di bank.",
+      "Salah. Data demografis mencakup faktor kependudukan objektif seperti usia, profesi, penghasilan, status keluarga, dan domisili.",
+      "Benar. Gaya hidup, hobi, minat, dan kebiasaan seperti contoh pada modul termasuk dalam kategori data psikografis."
+    ],
+    "answer_index": 3,
+    "explanation": "Data psikografis menggambarkan sisi psikologis dan gaya hidup nasabah, seperti hobi, minat, dan kebiasaan menabung.",
+    "reference": "Bab 4.1 — Tiga Strategi Klasifikasi Kebutuhan Nasabah"
+  },
+  {
+    "id": 26,
+    "topic": "Strategi Klasifikasi Kebutuhan",
+    "difficulty": "Sedang",
+    "question": "Inti pendekatan pada Strategi 2 (Identifikasi kebutuhan nasabah sesuai tingkat urgensi) sebagaimana digambarkan pada modul adalah...",
+    "options": [
+      "Mengelompokkan nasabah semata-mata berdasarkan urutan waktu kedatangan di cabang",
+      "Menawarkan seluruh produk investasi berisiko tinggi kepada setiap nasabah baru",
+      "Mengumpulkan ulasan video dari media sosial untuk menggantikan wawancara langsung",
+      "Menjembatani jarak antara kebutuhan aktual dan harapan nasabah sesuai kemendesakannya"
+    ],
+    "option_explanations": [
+      "Salah. Urutan antrean kedatangan tidak mencerminkan tingkat urgensi maupun kesenjangan antara kebutuhan dan harapan nasabah.",
+      "Salah. Penawaran produk secara seragam tanpa menilai urgensi dan harapan nasabah bertentangan dengan Strategi 2.",
+      "Salah. Ulasan video merupakan salah satu kanal feedback (Strategi 3), bukan inti pendekatan tingkat urgensi.",
+      "Benar. Strategi 2 menekankan upaya menjembatani jarak antara Kebutuhan dan Harapan nasabah serta memprioritaskan berdasarkan tingkat urgensi."
+    ],
+    "answer_index": 3,
+    "explanation": "Strategi 2 memetakan jarak antara Kebutuhan dan Harapan nasabah serta memprioritaskan informasi berdasarkan tingkat kemendesakannya.",
+    "reference": "Bab 4.1 — Tiga Strategi Klasifikasi Kebutuhan Nasabah"
+  },
+  {
+    "id": 27,
+    "topic": "Profiling Pelanggan",
+    "difficulty": "Sedang",
+    "question": "Menurut modul, profiling pelanggan dilakukan berdasarkan variabel tertentu, khususnya melalui pemahaman terhadap...",
+    "options": [
+      "Lokasi kantor cabang terdekat dan jam operasional transaksi nasabah",
+      "Psikografis dan perilaku penggunaan produk oleh pelanggan",
+      "Riwayat pendidikan formal dan jumlah anggota keluarga besar pelanggan",
+      "Jumlah pengikut media sosial dan frekuensi kunjungan situs web bank"
+    ],
+    "option_explanations": [
+      "Salah. Lokasi cabang dan jam operasional bukan variabel utama profiling pelanggan sebagaimana dirumuskan dalam modul.",
+      "Benar. Modul menyatakan profiling pelanggan dilakukan khususnya melalui pemahaman terhadap psikografis dan perilaku penggunaan produk.",
+      "Salah. Variabel yang secara khusus ditekankan pada poin profiling pelanggan dalam modul adalah psikografis dan perilaku penggunaan produk.",
+      "Salah. Modul menegaskan dua variabel utama profiling pelanggan yaitu psikografis dan perilaku penggunaan produk."
+    ],
+    "answer_index": 1,
+    "explanation": "Profiling pelanggan memetakan karakteristik nasabah terutama berdasarkan variabel psikografis dan perilaku penggunaan produk.",
+    "reference": "Bab 4.2 — Profiling Pelanggan"
+  },
+  {
+    "id": 28,
+    "topic": "Profiling Pelanggan",
+    "difficulty": "Sedang",
+    "question": "Manakah yang merupakan tiga manfaat mempelajari perilaku pelanggan bagi petugas atau perusahaan menurut modul?",
+    "options": [
+      "Mempercepat proses audit internal, menyederhanakan formulir, dan mengganti sistem TI",
+      "Menghapus seluruh kanal layanan fisik, membatasi produk simpanan, dan menghindari survei",
+      "Memuaskan pelanggan, menerapkan pemasaran efektif, dan memperluas legitimasi",
+      "Menekan biaya operasional cabang, mengurangi jumlah karyawan, dan menaikkan biaya admin"
+    ],
+    "option_explanations": [
+      "Salah. Ketiga hal tersebut berkaitan dengan tata kelola operasional internal, bukan tiga manfaat mempelajari perilaku pelanggan.",
+      "Salah. Modul tidak menyebutkan penghapusan layanan fisik atau pembatasan produk sebagai manfaat mempelajari perilaku pelanggan.",
+      "Benar. Memahami perilaku pelanggan membantu memuaskan pelanggan, menerapkan konsep pemasaran secara efektif, dan memperluas legitimasi perusahaan.",
+      "Salah. Efisiensi biaya internal atau kenaikan tarif bukan merupakan tiga manfaat mempelajari perilaku pelanggan dalam modul."
+    ],
+    "answer_index": 2,
+    "explanation": "Mempelajari perilaku pelanggan memberi tiga manfaat: memuaskan pelanggan, menerapkan konsep pemasaran efektif, dan memperluas legitimasi.",
+    "reference": "Bab 4.2 — Profiling Pelanggan"
+  },
+  {
+    "id": 29,
+    "topic": "Profiling Pelanggan",
+    "difficulty": "Sulit",
+    "question": "Sebuah bank menerapkan strategi multi-segmen dengan melayani kelompok mahasiswa, pekerja profesional, dan pensiunan secara bersamaan. Berdasarkan prinsip profiling pelanggan pada modul, kewajiban yang harus diterapkan bank adalah...",
+    "options": [
+      "Membedakan pendekatan layanan dan informasi untuk setiap kelompok konsumen",
+      "Menghilangkan proses profiling agar seluruh nasabah diperlakukan identik tanpa kategori",
+      "Memfokuskan layanan informasi hanya pada segmen dengan saldo rekening terbesar",
+      "Menyeragamkan skrip informasi dan penawaran produk agar efisien di semua segmen"
+    ],
+    "option_explanations": [
+      "Benar. Modul menegaskan bila perusahaan melayani beberapa segmen sekaligus, pendekatan layanan tetap harus dibedakan untuk tiap kelompok konsumen.",
+      "Salah. Menghilangkan profiling bertentangan dengan prinsip diferensiasi layanan pada strategi multi-segmen.",
+      "Salah. Strategi multi-segmen menuntut pelayanan terdiferensiasi untuk tiap segmen yang dilayani, bukan mengabaikan segmen lain.",
+      "Salah. Penyeragaman pendekatan pada strategi multi-segmen justru menyulitkan tercapainya kepuasan setiap kelompok konsumen."
+    ],
+    "answer_index": 0,
+    "explanation": "Pada strategi multi-segmen, diferensiasi pendekatan layanan dan informasi untuk tiap kelompok konsumen wajib dilakukan agar kepuasan mudah tercapai.",
+    "reference": "Bab 4.2 — Profiling Pelanggan"
+  },
+  {
+    "id": 30,
+    "topic": "Identifikasi Kebutuhan Pelanggan",
+    "difficulty": "Mudah",
+    "question": "Tiga metode identifikasi kebutuhan pelanggan yang dirinci dalam modul adalah...",
+    "options": [
+      "Promosi langsung, pembagian brosur, dan pameran produk di pusat perbelanjaan",
+      "Pengawasan audit internal, rapat evaluasi cabang, dan pelatihan petugas baru",
+      "Observasi diam-diam, wawancara karyawan, dan analisis laporan keuangan bank",
+      "Bertanya kepada pelanggan, kuesioner dan survei, serta statistik pelanggan"
+    ],
+    "option_explanations": [
+      "Salah. Aktivitas pemasaran tersebut bertujuan memperkenalkan produk, bukan tiga metode identifikasi kebutuhan pelanggan.",
+      "Salah. Aktivitas pengendalian internal tersebut bukan metode identifikasi kebutuhan pelanggan dalam modul.",
+      "Salah. Ketiga metode tersebut bukan tiga metode identifikasi kebutuhan pelanggan yang ditetapkan dalam modul.",
+      "Benar. Modul merinci tiga metode identifikasi kebutuhan: (a) bertanya kepada pelanggan, (b) kuesioner dan survei, dan (c) statistik pelanggan."
+    ],
+    "answer_index": 3,
+    "explanation": "Identifikasi kebutuhan pelanggan dilakukan melalui tiga metode: bertanya langsung, kuesioner dan survei, serta analisis statistik pelanggan.",
+    "reference": "Bab 4.3 — Identifikasi Kebutuhan Pelanggan"
+  },
+  {
+    "id": 31,
+    "topic": "Identifikasi Kebutuhan Pelanggan",
+    "difficulty": "Sedang",
+    "question": "Mengapa metode 'Bertanya kepada pelanggan' dalam modul justru disebut sebagai cara sederhana yang sering dilupakan petugas saat menawarkan produk?",
+    "options": [
+      "Karena data statistik pelanggan sudah selalu cukup tanpa perlu komunikasi lisan",
+      "Karena nasabah umumnya menolak menjawab pertanyaan mengenai tujuan keuangannya",
+      "Karena petugas terlalu yakin dengan asumsinya sendiri tentang keinginan pelanggan",
+      "Karena prosedur bank melarang petugas mengajukan pertanyaan terbuka di loket cabang"
+    ],
+    "option_explanations": [
+      "Salah. Statistik pelanggan adalah metode pelengkap, bukan alasan untuk meninggalkan komunikasi langsung dengan pelanggan.",
+      "Salah. Modul tidak menyatakan nasabah menolak menjawab, melainkan petugas yang terjebak pada asumsinya sendiri.",
+      "Benar. Modul menyoroti bahwa petugas sering lupa bertanya karena terlalu yakin dengan asumsinya sendiri, seperti analogi tukang potong rambut.",
+      "Salah. Prosedur pelayanan informasi justru mendorong klarifikasi dan pertanyaan terbuka untuk menggali kebutuhan riil."
+    ],
+    "answer_index": 2,
+    "explanation": "Petugas tidak boleh berasumsi sendiri; seperti tukang potong rambut yang selalu bertanya model rambut sebelum memangkas, petugas harus bertanya terlebih dahulu.",
+    "reference": "Bab 4.3 — Identifikasi Kebutuhan Pelanggan"
+  },
+  {
+    "id": 32,
+    "topic": "Identifikasi Kebutuhan Pelanggan",
+    "difficulty": "Sulit",
+    "question": "Bagaimana metode 'Statistik pelanggan' digunakan untuk mengetahui tingkat kepuasan dan kesesuaian produk terhadap kebutuhan nasabah menurut modul?",
+    "options": [
+      "Membandingkan jumlah nasabah yang mengisi kuesioner cetak dengan kuesioner daring",
+      "Menganalisis apakah pelanggan terus menggunakan produk berulang atau hanya sekali saja",
+      "Mengukur rata-rata lama waktu tunggu nasabah di ruang antrean kantor cabang",
+      "Menghitung jumlah keluhan yang viral di media sosial selama satu tahun terakhir"
+    ],
+    "option_explanations": [
+      "Salah. Pengumpulan opini melalui kuesioner termasuk metode kuesioner dan survei, bukan analisis pola transaksi berulang.",
+      "Benar. Melalui statistik pelanggan, bank melihat pola transaksi: jika pelanggan terus kembali berulang-ulang, berarti produk sesuai kebutuhannya.",
+      "Salah. Waktu tunggu antrean mengukur kecepatan layanan cabang, bukan kesesuaian produk melalui pola penggunaan berulang.",
+      "Salah. Keluhan di media sosial termasuk kanal umpan balik (Bab 5), bukan definisi metode statistik pelanggan pada Bab 4.3."
+    ],
+    "answer_index": 1,
+    "explanation": "Statistik pelanggan menganalisis riwayat transaksi untuk melihat penggunaan berulang sebagai indikator kesesuaian produk dengan kebutuhan nasabah.",
+    "reference": "Bab 4.3 — Identifikasi Kebutuhan Pelanggan"
+  },
+  {
+    "id": 33,
+    "topic": "Umpan Balik Pelanggan",
+    "difficulty": "Mudah",
+    "question": "Dalam kelompok substansi atau isi umpan balik pelanggan, tiga bentuk umpan balik yang disebutkan dalam modul adalah...",
+    "options": [
+      "Ulasan online, survei kepuasan, dan pesan melalui email",
+      "Program kontes, hashtag media sosial, dan mention akun resmi",
+      "Umpan balik positif, kritik konstruktif, dan keluhan",
+      "Telepon langsung, percakapan tatap muka, dan ulasan video"
+    ],
+    "option_explanations": [
+      "Salah. Ketiganya termasuk dalam kelompok kanal tertulis dan terstruktur, bukan kelompok substansi/isi umpan balik.",
+      "Salah. Ketiganya termasuk kelompok partisipasi aktif dan media sosial/digital, bukan kelompok substansi umpan balik.",
+      "Benar. Kelompok substansi/isi umpan balik terdiri atas umpan balik positif, kritik konstruktif, dan keluhan.",
+      "Salah. Ketiganya merupakan kanal penyampaian (lisan dan multimedia), bukan kategori substansi/isi umpan balik."
+    ],
+    "answer_index": 2,
+    "explanation": "Berdasarkan substansinya, umpan balik pelanggan dibagi menjadi umpan balik positif, kritik konstruktif, dan keluhan.",
+    "reference": "Bab 5.1 — Sepuluh Bentuk dan Kanal Umpan Balik Pelanggan"
+  },
+  {
+    "id": 34,
+    "topic": "Umpan Balik Pelanggan",
+    "difficulty": "Mudah",
+    "question": "Apa perbedaan utama antara 'Kritik Konstruktif' dan 'Keluhan' dalam sepuluh bentuk umpan balik pelanggan?",
+    "options": [
+      "Kritik konstruktif hanya berasal dari nasabah prioritas, sedangkan keluhan dari nasabah umum",
+      "Kritik konstruktif selalu disampaikan secara lisan, sedangkan keluhan selalu tertulis",
+      "Kritik konstruktif menyertakan saran konkret perbaikan, sedangkan keluhan menyampaikan ketidakpuasan",
+      "Kritik konstruktif berisi pujian atas kecepatan layanan, sedangkan keluhan berisi saran fitur"
+    ],
+    "option_explanations": [
+      "Salah. Pembedaan keduanya didasarkan pada isi/substansi masukan, bukan pada segmen nasabah yang menyampaikan.",
+      "Salah. Baik kritik konstruktif maupun keluhan dapat disampaikan melalui berbagai kanal lisan maupun tertulis.",
+      "Benar. Kritik konstruktif berisi saran atau rekomendasi konkret perbaikan, sedangkan keluhan menyampaikan ketidakpuasan atau kekecewaan.",
+      "Salah. Pujian atas kecepatan layanan merupakan contoh umpan balik positif, bukan kritik konstruktif."
+    ],
+    "answer_index": 2,
+    "explanation": "Kritik konstruktif disertai saran perbaikan konkret, sementara keluhan mengungkapkan ketidakpuasan atau kekecewaan atas produk/layanan.",
+    "reference": "Bab 5.1 — Sepuluh Bentuk dan Kanal Umpan Balik Pelanggan"
+  },
+  {
+    "id": 35,
+    "topic": "Umpan Balik Pelanggan",
+    "difficulty": "Sedang",
+    "question": "Keunggulan khusus dari kanal umpan balik 'Telepon atau Percakapan Tatap Muka' dibandingkan kanal tertulis menurut modul adalah...",
+    "options": [
+      "Menyediakan data angka terstruktur secara massal tanpa perlu dialog dengan pelanggan",
+      "Menghasilkan publikasi terbuka yang otomatis dapat dibaca oleh seluruh pengguna internet",
+      "Memberi kesempatan petugas menangkap ekspresi suara dan nuansa emosional pelanggan",
+      "Menyimpan rekaman visual multimedia yang diunggah langsung oleh pelanggan di situs ulasan"
+    ],
+    "option_explanations": [
+      "Salah. Pengumpulan data terstruktur secara massal merupakan karakteristik hasil survei kepuasan pelanggan.",
+      "Salah. Publikasi terbuka bagi publik merupakan karakteristik ulasan online atau hashtag/mention di media sosial.",
+      "Benar. Interaksi lisan langsung memungkinkan petugas menangkap ekspresi suara dan nuansa emosional pelanggan secara langsung.",
+      "Salah. Rekaman visual dan suara yang diunggah merupakan karakteristik ulasan video atau multimedia."
+    ],
+    "answer_index": 2,
+    "explanation": "Interaksi lisan melalui telepon atau tatap muka memungkinkan petugas menangkap ekspresi suara serta nuansa emosional nasabah.",
+    "reference": "Bab 5.1 — Sepuluh Bentuk dan Kanal Umpan Balik Pelanggan"
+  },
+  {
+    "id": 36,
+    "topic": "Umpan Balik Pelanggan",
+    "difficulty": "Sedang",
+    "question": "Seorang nasabah menuliskan tanggapan mengenai kemudahan fitur transfer bank pada kolom review aplikasi dan situs ulasan daring. Bentuk umpan balik ini termasuk kategori...",
+    "options": [
+      "Ulasan online",
+      "Partisipasi dalam program umpan balik",
+      "Hasil survei kepuasan pelanggan",
+      "Pesan melalui email atau surat"
+    ],
+    "option_explanations": [
+      "Benar. Feedback yang dipublikasikan pelanggan di situs ulasan, media sosial, atau platform e-commerce termasuk kategori ulasan online.",
+      "Salah. Program umpan balik merujuk pada partisipasi aktif dalam program atau kontes yang diselenggarakan perusahaan.",
+      "Salah. Hasil survei diperoleh melalui pertanyaan terstruktur yang dirancang bank, bukan ulasan bebas di situs review.",
+      "Salah. Pesan melalui email atau surat merupakan komunikasi tertulis langsung ke bank, bukan publikasi di platform ulasan."
+    ],
+    "answer_index": 0,
+    "explanation": "Ulasan online adalah umpan balik yang dipublikasikan pelanggan di platform daring seperti situs ulasan, media sosial, atau e-commerce.",
+    "reference": "Bab 5.1 — Sepuluh Bentuk dan Kanal Umpan Balik Pelanggan"
+  },
+  {
+    "id": 37,
+    "topic": "Umpan Balik Pelanggan",
+    "difficulty": "Sedang",
+    "question": "Manakah fungsi utama dari 'Hasil Survei Kepuasan Pelanggan' dalam sepuluh bentuk dan kanal umpan balik menurut modul?",
+    "options": [
+      "Menangkap nuansa emosional dan intonasi suara nasabah secara langsung saat bercakap",
+      "Menyampaikan pujian spontan pelanggan dalam bentuk tayangan visual dan suara",
+      "Memfasilitasi visibilitas publik di media sosial melalui tagar dan sebutan akun resmi",
+      "Memberi gambaran menyeluruh tingkat kepuasan serta area perbaikan potensial"
+    ],
+    "option_explanations": [
+      "Salah. Menangkap ekspresi suara dan nuansa emosional merupakan ciri kanal telepon atau percakapan tatap muka.",
+      "Salah. Tayangan visual dan suara merupakan karakteristik kanal ulasan video atau multimedia.",
+      "Salah. Visibilitas publik melalui tagar dan sebutan akun merupakan fungsi hashtag atau mention di media sosial.",
+      "Benar. Survei kepuasan pelanggan menggunakan pertanyaan terstruktur untuk memberi gambaran menyeluruh tingkat kepuasan dan area perbaikan."
+    ],
+    "answer_index": 3,
+    "explanation": "Hasil survei kepuasan pelanggan menyajikan feedback terstruktur untuk memetakan tingkat kepuasan dan area perbaikan potensial.",
+    "reference": "Bab 5.1 — Sepuluh Bentuk dan Kanal Umpan Balik Pelanggan"
+  },
+  {
+    "id": 38,
+    "topic": "Umpan Balik Pelanggan",
+    "difficulty": "Sedang",
+    "question": "Seorang nasabah mengunggah cuitan di media sosial X dengan menyertakan tagar resmi bank dan menandai akun layanan pelanggan untuk menanyakan kejelasan promo. Kanal umpan balik ini adalah...",
+    "options": [
+      "Pesan melalui email atau surat resmi",
+      "Hashtag atau mention di media sosial",
+      "Ulasan video atau multimedia",
+      "Partisipasi dalam program umpan balik"
+    ],
+    "option_explanations": [
+      "Salah. Email atau surat resmi bersifat tertulis langsung dan privat, bukan unggahan publik dengan tagar di media sosial.",
+      "Benar. Penggunaan tagar (hashtag) atau sebutan (mention) di media sosial memberi visibilitas publik dan memfasilitasi tanggapan langsung.",
+      "Salah. Cuitan teks dengan tagar dan sebutan akun tidak termasuk kategori ulasan video atau multimedia.",
+      "Salah. Program umpan balik merujuk pada partisipasi dalam program khusus atau kontes yang diselenggarakan perusahaan."
+    ],
+    "answer_index": 1,
+    "explanation": "Hashtag atau mention di media sosial memberikan visibilitas kepada perusahaan sekaligus memfasilitasi tanggapan langsung.",
+    "reference": "Bab 5.1 — Sepuluh Bentuk dan Kanal Umpan Balik Pelanggan"
+  },
+  {
+    "id": 39,
+    "topic": "Umpan Balik Pelanggan",
+    "difficulty": "Sulit",
+    "question": "Seorang nasabah mengirimkan surat elektronik resmi kepada bank berisi rincian kendala pendaftaran layanan digital beserta saran perbaikan alur menu aplikasi. Dalam sepuluh bentuk dan kanal umpan balik modul, hal ini menggabungkan...",
+    "options": [
+      "Pesan email/surat dengan substansi keluhan serta kritik konstruktif",
+      "Ulasan online dengan substansi umpan balik positif serta partisipasi kontes",
+      "Telepon tatap muka dengan substansi umpan balik positif serta ulasan multimedia",
+      "Hasil survei kepuasan dengan substansi keluhan serta hashtag media sosial"
+    ],
+    "option_explanations": [
+      "Benar. Kanal yang dipakai adalah pesan melalui email/surat yang berisi rincian keluhan (kendala) sekaligus kritik konstruktif (saran perbaikan).",
+      "Salah. Nasabah mengirim email langsung yang memuat kendala dan saran, bukan publikasi ulasan online berisi pujian.",
+      "Salah. Pengiriman surat elektronik bukan interaksi lisan tatap muka dan tidak berbentuk ulasan multimedia.",
+      "Salah. Pesan email rinci dari inisiatif nasabah bukan merupakan hasil survei terstruktur maupun unggahan media sosial."
+    ],
+    "answer_index": 0,
+    "explanation": "Pesan melalui email atau surat merupakan kanal tertulis langsung yang lazim memuat pertanyaan, saran (kritik konstruktif), atau keluhan secara rinci.",
+    "reference": "Bab 5.1 — Sepuluh Bentuk dan Kanal Umpan Balik Pelanggan"
+  },
+  {
+    "id": 40,
+    "topic": "Umpan Balik Pelanggan",
+    "difficulty": "Mudah",
+    "question": "Bentuk umpan balik pelanggan yang disampaikan melalui gabungan media visual dan/atau suara pada modul diklasifikasikan sebagai...",
+    "options": [
+      "Pesan melalui email atau surat",
+      "Ulasan video atau multimedia",
+      "Hasil survei kepuasan pelanggan",
+      "Partisipasi dalam program umpan balik"
+    ],
+    "option_explanations": [
+      "Salah. Pesan melalui email atau surat merupakan kanal umpan balik tertulis langsung, bukan ulasan video/multimedia.",
+      "Benar. Ulasan video atau multimedia adalah bentuk feedback pelanggan yang disampaikan melalui media visual dan/atau suara.",
+      "Salah. Survei kepuasan pelanggan umumnya berbentuk kuesioner pertanyaan terstruktur, bukan ulasan multimedia.",
+      "Salah. Partisipasi program umpan balik merujuk pada kontribusi nasabah dalam program atau kontes yang dibuat perusahaan."
+    ],
+    "answer_index": 1,
+    "explanation": "Ulasan video atau multimedia merupakan bentuk ke-10 dalam sepuluh bentuk dan kanal umpan balik pelanggan pada modul.",
+    "reference": "Bab 5.1 — Sepuluh Bentuk dan Kanal Umpan Balik Pelanggan"
+  },
+  {
+    "id": 41,
+    "topic": "Sarana Layanan Informasi",
+    "difficulty": "Mudah",
+    "question": "Dua prasyarat utama yang ditekankan modul dalam penyediaan sarana layanan informasi bagi nasabah adalah...",
+    "options": [
+      "Pengurangan jumlah kanal digital serta pembatasan akses informasi di luar jam kerja",
+      "Penyerahan seluruh edukasi nasabah kepada pihak ketiga serta pembatasan media sosial",
+      "Penghapusan seluruh kantor cabang fisik serta pemusatan layanan hanya di telepon",
+      "Sarana informasi lengkap & mudah diakses serta edukasi produk dan keamanan data"
+    ],
+    "option_explanations": [
+      "Salah. Bank justru menyediakan sarana informasi lengkap dan mudah diakses termasuk layanan digital 24/7.",
+      "Salah. Bank secara aktif melakukan edukasi produk, layanan, dan keamanan data melalui berbagai kanal resminya.",
+      "Salah. Kantor cabang fisik tetap menjadi salah satu dari empat klaster saluran utama layanan informasi perbankan.",
+      "Benar. Modul menekankan ketersediaan sarana informasi/pengaduan yang lengkap & mudah diakses serta edukasi memadai terkait produk, layanan, dan keamanan data."
+    ],
+    "answer_index": 3,
+    "explanation": "Penyediaan layanan informasi bertumpu pada sarana informasi yang lengkap & mudah diakses serta edukasi produk, layanan, dan keamanan data.",
+    "reference": "Bab 6 — Sarana Layanan Informasi dan Edukasi Bagi Pelanggan"
+  },
+  {
+    "id": 42,
+    "topic": "Sarana Layanan Informasi",
+    "difficulty": "Mudah",
+    "question": "Berapa jumlah kanal resmi penyampaian pengaduan nasabah secara tertulis pada Bank Mandiri yang tercantum dalam modul?",
+    "options": [
+      "4 kanal resmi yang hanya mencakup media sosial dan email",
+      "10 kanal resmi yang mencakup seluruh bentuk survei kepuasan pelanggan",
+      "8 kanal resmi dari kantor cabang hingga surat resmi",
+      "6 kanal resmi yang tidak mencakup kantor cabang dan surat resmi"
+    ],
+    "option_explanations": [
+      "Salah. Angka 4 adalah jumlah klaster ekosistem sarana informasi, sedangkan kanal pengaduan tertulis berjumlah 8 kanal.",
+      "Salah. Angka 10 adalah jumlah bentuk dan kanal umpan balik pelanggan, bukan jumlah kanal pengaduan tertulis.",
+      "Benar. Modul mencantumkan 8 kanal resmi pengaduan tertulis: Cabang, Email, Website, WhatsApp MITA, Twitter/X, Instagram, Facebook, dan Surat Resmi.",
+      "Salah. Kantor cabang dan surat resmi termasuk dalam daftar 8 kanal resmi pengaduan tertulis pada modul."
+    ],
+    "answer_index": 2,
+    "explanation": "Terdapat 8 kanal resmi pengaduan tertulis: Cabang, Email, Mandiri Website, WhatsApp MITA, Twitter/X, Instagram, Facebook, dan Surat Resmi.",
+    "reference": "Bab 6.1 — Media Penyampaian Pengaduan Nasabah Secara Tertulis (8 Kanal Resmi)"
+  },
+  {
+    "id": 43,
+    "topic": "Sarana Layanan Informasi",
+    "difficulty": "Sedang",
+    "question": "Nomor WhatsApp Official MITA (Mandiri Intelligent Assistant) dan alamat email resmi yang tercantum pada modul adalah...",
+    "options": [
+      "0811-84-14000 dan mandiricare@bankmandiri.co.id",
+      "0811-14-00084 dan care@bankmandiri.com",
+      "0811-84-14400 dan cs@bankmandiri.co.id",
+      "0800-14-14000 dan info@mandiricare.co.id"
+    ],
+    "option_explanations": [
+      "Benar. WhatsApp Official MITA menggunakan nomor 0811-84-14000 dan email resmi adalah mandiricare@bankmandiri.co.id.",
+      "Salah. Nomor WhatsApp resmi MITA adalah 0811-84-14000 dan alamat email resminya menggunakan mandiricare@bankmandiri.co.id.",
+      "Salah. Terdapat kesalahan digit pada nomor WhatsApp maupun nama alamat email dibandingkan daftar resmi modul.",
+      "Salah. Nomor dan domain email tersebut tidak sesuai dengan kanal resmi yang tercantum dalam modul."
+    ],
+    "answer_index": 0,
+    "explanation": "Kontak tertulis resmi pada modul mencakup WhatsApp MITA 0811-84-14000 dan email mandiricare@bankmandiri.co.id.",
+    "reference": "Bab 6.1 — Media Penyampaian Pengaduan Nasabah Secara Tertulis (8 Kanal Resmi)"
+  },
+  {
+    "id": 44,
+    "topic": "Edukasi Keamanan Data",
+    "difficulty": "Mudah",
+    "question": "Manakah yang BUKAN merupakan bagian dari empat modus penipuan pengurasan rekening yang diedukasikan dalam modul?",
+    "options": [
+      "Pengiriman formulir survei kepuasan nasabah melalui kantor cabang resmi",
+      "Pengiriman file APK atau aplikasi palsu melalui pesan singkat atau chat",
+      "Iming-iming menang undian palsu dan akun media sosial tiruan layanan bank",
+      "Telepon dari penipu yang mengaku sebagai pihak bank atau instansi resmi"
+    ],
+    "option_explanations": [
+      "Benar. Formulir survei di kantor cabang resmi bukan modus penipuan; empat modus pada modul adalah file APK palsu, telepon penipu, undian palsu, dan akun medsos tipu-tipu.",
+      "Salah. Waspada file APK/aplikasi palsu merupakan modus penipuan pertama yang disoroti dalam edukasi modul.",
+      "Salah. Undian palsu (undian halu) dan akun media sosial tipu-tipu termasuk empat modus penipuan pada modul.",
+      "Salah. Telepon dari penipu merupakan salah satu dari empat modus penipuan yang wajib diedukasikan kepada nasabah."
+    ],
+    "answer_index": 0,
+    "explanation": "Empat modus penipuan yang diedukasikan adalah file APK palsu, telepon penipu, iming-iming undian palsu, dan akun media sosial tipu-tipu.",
+    "reference": "Bab 6.2 — Edukasi Memadai Terkait Produk, Layanan, dan Keamanan Data Rahasia"
+  },
+  {
+    "id": 45,
+    "topic": "Edukasi Keamanan Data",
+    "difficulty": "Sedang",
+    "question": "Dalam edukasi 9 Data Rahasia Nasabah yang wajib dijaga, kelompok 'Data Kartu Pembayaran' mencakup tiga data berikut, yaitu...",
+    "options": [
+      "PIN kartu, kode OTP transaksi, dan password aplikasi mobile banking",
+      "Nomor Kartu debit/kredit, masa berlaku kartu, dan kode CVC/CVV",
+      "Tanggal lahir, nama Ibu kandung, dan nomor telepon seluler nasabah",
+      "Username aplikasi, kode CVC/CVV, dan nama lengkap sesuai e-KTP"
+    ],
+    "option_explanations": [
+      "Salah. PIN, kode OTP, dan password termasuk dalam kategori Kredensial Akses dan Otorisasi, bukan Data Kartu Pembayaran.",
+      "Benar. Tiga data rahasia pada kategori Data Kartu Pembayaran adalah Nomor Kartu, masa berlaku kartu, dan kode CVC/CVV.",
+      "Salah. Tanggal lahir dan nama Ibu kandung termasuk kategori Data Verifikasi Pribadi, sedangkan nomor telepon bukan bagian dari 9 data rahasia.",
+      "Salah. Username termasuk Kredensial Akses, sedangkan nama lengkap bukan termasuk dalam tiga data pada kategori Data Kartu Pembayaran."
+    ],
+    "answer_index": 1,
+    "explanation": "Sembilan data rahasia terbagi menjadi Data Kartu Pembayaran (Nomor Kartu, masa berlaku, CVC/CVV), Kredensial (PIN, Username, Password, OTP), dan Verifikasi Pribadi (Tanggal lahir, Nama Ibu kandung).",
+    "reference": "Bab 6.2 — Edukasi Memadai Terkait Produk, Layanan, dan Keamanan Data Rahasia"
+  },
+  {
+    "id": 46,
+    "topic": "Edukasi Keamanan Data",
+    "difficulty": "Sedang",
+    "question": "Dua data verifikasi pribadi yang termasuk dalam daftar 9 Data Rahasia Nasabah yang TIDAK boleh dibagikan kepada siapa pun menurut modul adalah...",
+    "options": [
+      "Tanggal lahir dan nama Ibu kandung",
+      "Alamat email kantor dan kota tempat domisili",
+      "Profesi pekerjaan dan status pernikahan nasabah",
+      "Nomor rekening tabungan dan nama kantor cabang asal"
+    ],
+    "option_explanations": [
+      "Benar. Tanggal lahir dan nama Ibu kandung merupakan dua data verifikasi pribadi yang termasuk dalam 9 data rahasia wajib dijaga.",
+      "Salah. Alamat email dan kota domisili tidak termasuk dalam daftar 9 data rahasia nasabah pada modul.",
+      "Salah. Profesi dan status keluarga adalah data demografis, bukan dua data verifikasi pribadi dalam daftar 9 data rahasia.",
+      "Salah. Nomor rekening dan nama kantor cabang bukan termasuk dalam daftar 9 data rahasia yang tercantum di modul."
+    ],
+    "answer_index": 0,
+    "explanation": "Kategori Data Verifikasi Pribadi dalam 9 Data Rahasia Nasabah terdiri atas Tanggal lahir dan Nama Ibu kandung.",
+    "reference": "Bab 6.2 — Edukasi Memadai Terkait Produk, Layanan, dan Keamanan Data Rahasia"
+  },
+  {
+    "id": 47,
+    "topic": "Edukasi Keamanan Data",
+    "difficulty": "Sulit",
+    "question": "Seorang nasabah menerima pesan WhatsApp dari nomor tidak dikenal yang mengaku petugas bank dan meminta kode OTP serta kode CVV dengan alasan pemblokiran biaya admin. Berdasarkan materi edukasi modul, tindakan yang tepat bagi nasabah adalah...",
+    "options": [
+      "Mengunduh file APK yang dikirimkan nomor tersebut untuk mengecek status rekening",
+      "Menyebutkan tanggal lahir dan nama Ibu kandung sebagai pengganti kode OTP transaksi",
+      "Menolak memberikan data rahasia tersebut dan mengonfirmasi lewat kanal resmi seperti 14000",
+      "Memberikan kode CVV saja tanpa memberikan kode OTP agar verifikasi tetap berjalan"
+    ],
+    "option_explanations": [
+      "Salah. Mengunduh file APK dari pesan mencurigakan justru merupakan salah satu dari empat modus penipuan pengurasan rekening.",
+      "Salah. Tanggal lahir dan nama Ibu kandung juga termasuk dalam 9 data rahasia nasabah yang wajib dijaga kerahasiaannya.",
+      "Benar. Kode OTP dan CVV termasuk 9 data rahasia yang tidak boleh dibagikan kepada siapa pun; konfirmasi hanya dilakukan lewat kanal resmi.",
+      "Salah. Baik kode CVV maupun kode OTP sama-sama merupakan data rahasia yang dilarang keras dibagikan kepada siapa pun."
+    ],
+    "answer_index": 2,
+    "explanation": "Nasabah wajib menjaga seluruh 9 data rahasia (termasuk OTP, CVV, tanggal lahir, dan nama Ibu kandung) serta hanya menghubungi kanal resmi.",
+    "reference": "Bab 6.2 — Edukasi Memadai Terkait Produk, Layanan, dan Keamanan Data Rahasia"
+  },
+  {
+    "id": 48,
+    "topic": "Edukasi Produk dan Layanan",
+    "difficulty": "Mudah",
+    "question": "Edukasi fitur layanan digital tanpa kartu (cardless) yang disoroti dalam modul memungkinkan nasabah melakukan transaksi...",
+    "options": [
+      "Transaksi tukar valuta asing tunai lintas negara melalui panggilan telepon 14000",
+      "Pembukaan kredit korporasi dan penerbitan surat jaminan bank langsung di mesin ATM",
+      "Penggantian kartu debit rusak dan pencetakan buku tabungan tanpa verifikasi identitas",
+      "Setor dan tarik tunai di ATM Setor Tarik (CRM) tanpa kartu fisik via Livin' by Mandiri"
+    ],
+    "option_explanations": [
+      "Salah. Fitur cardless pada modul merujuk pada setor dan tarik tunai di mesin CRM tanpa kartu fisik melalui aplikasi Livin' by Mandiri.",
+      "Salah. Layanan cardless di ATM Setor Tarik (CRM) berfokus pada setor dan tarik tunai tanpa kartu fisik, bukan kredit korporasi.",
+      "Salah. Modul tidak menyebut pencetakan buku tabungan tanpa verifikasi sebagai fitur layanan digital cardless.",
+      "Benar. Modul menyoroti edukasi kemudahan setor dan tarik tunai tanpa kartu fisik di ATM Setor Tarik (CRM) yang terintegrasi dengan Livin' by Mandiri."
+    ],
+    "answer_index": 3,
+    "explanation": "Edukasi layanan digital tanpa kartu (cardless) membantu nasabah melakukan setor dan tarik tunai di ATM Setor Tarik (CRM) melalui Livin' by Mandiri.",
+    "reference": "Bab 6.2 — Edukasi Memadai Terkait Produk, Layanan, dan Keamanan Data Rahasia"
+  },
+  {
+    "id": 49,
+    "topic": "Ekosistem Sarana Informasi",
+    "difficulty": "Sedang",
+    "question": "Dalam 4 klaster ekosistem sarana informasi Bank Mandiri pada modul, tiga platform yang tergabung di dalam klaster MITA (Mandiri Intelligent Assistant) adalah...",
+    "options": [
+      "Facebook Messenger (@bankmandiri), Website (www.bankmandiri.co.id), dan WhatsApp (08118414000)",
+      "Mandiri Call 14000, Kantor Cabang Bank Mandiri, dan Surat Resmi tertulis",
+      "Email mandiricare@bankmandiri.co.id, Instagram @bankmandiri, dan Twitter @mandiricare",
+      "Mesin ATM Setor Tarik (CRM), aplikasi Livin' by Mandiri, dan layanan cabang fisik"
+    ],
+    "option_explanations": [
+      "Benar. Klaster MITA melayani asisten virtual 24/7 melalui Facebook Messenger @bankmandiri, Website www.bankmandiri.co.id, dan WhatsApp 08118414000.",
+      "Salah. Mandiri Call 14000 dan Kantor Cabang merupakan klaster terpisah, bukan bagian dari platform asisten virtual MITA.",
+      "Salah. Email, Instagram, dan Twitter/X tergabung dalam klaster Digital Media, bukan dalam klaster MITA.",
+      "Salah. Ketiganya bukan merupakan tiga platform akses asisten virtual MITA sebagaimana dikelompokkan dalam modul."
+    ],
+    "answer_index": 0,
+    "explanation": "MITA (Mandiri Intelligent Assistant) hadir lintas platform melalui Facebook Messenger (@bankmandiri), Website (www.bankmandiri.co.id), dan WhatsApp (08118414000).",
+    "reference": "Bab 6.3 — Ekosistem Sarana Informasi Lengkap dan Mudah Diakses (4 Klaster Saluran)"
+  },
+  {
+    "id": 50,
+    "topic": "Ekosistem Sarana Informasi",
+    "difficulty": "Sulit",
+    "question": "Seorang nasabah kehilangan kartu debit pada malam hari dan membutuhkan respons lisan segera untuk pemblokiran kartu, sementara nasabah lain ingin berkonsultasi tatap muka mendalam disertai verifikasi dokumen fisik. Klaster saluran yang paling tepat bagi kedua nasabah tersebut secara berurutan adalah...",
+    "options": [
+      "Digital Media dan MITA (Mandiri Intelligent Assistant)",
+      "MITA (Mandiri Intelligent Assistant) dan Mandiri Call 14000",
+      "Mandiri Call 14000 dan Kantor Cabang Bank Mandiri",
+      "Kantor Cabang Bank Mandiri dan Digital Media"
+    ],
+    "option_explanations": [
+      "Salah. Digital Media dan MITA melayani interaksi tertulis/asisten virtual, bukan respons lisan darurat dan verifikasi dokumen fisik tatap muka.",
+      "Salah. MITA berbasis chat asisten virtual, sedangkan konsultasi tatap muka dengan verifikasi dokumen fisik dilakukan di Kantor Cabang.",
+      "Benar. Mandiri Call 14000 menyediakan respons lisan cepat 24 jam untuk kendala mendesak seperti blokir kartu, sedangkan Kantor Cabang melayani konsultasi tatap muka dan verifikasi dokumen fisik.",
+      "Salah. Kantor Cabang tidak melayani respons lisan malam hari, dan Digital Media tidak melakukan verifikasi dokumen fisik tatap muka."
+    ],
+    "answer_index": 2,
+    "explanation": "Empat klaster sarana informasi memiliki peran saling melengkapi: Kantor Cabang (tatap muka/dokumen fisik), Mandiri Call 14000 (lisan 24 jam), Digital Media, dan MITA.",
+    "reference": "Bab 6.3 — Ekosistem Sarana Informasi Lengkap dan Mudah Diakses (4 Klaster Saluran)"
+  },
+  {
+    "id": 51,
+    "topic": "Pokok Bahasan Modul",
+    "difficulty": "Sedang",
+    "question": "Urutan empat pokok bahasan terakhir (pokok bahasan ke-4 hingga ke-7) pada modul Pelayanan Informasi Produk dan Jasa Perbankan adalah...",
+    "options": [
+      "Langkah melayani informasi -> Strategi klasifikasi -> Umpan balik -> Sarana layanan informasi",
+      "Umpan balik pelanggan -> Strategi klasifikasi -> Langkah melayani -> Sarana layanan informasi",
+      "Definisi layanan informasi -> Langkah melayani informasi -> Sarana layanan -> Umpan balik",
+      "Strategi klasifikasi -> Langkah melayani informasi -> Sarana layanan -> Umpan balik pelanggan"
+    ],
+    "option_explanations": [
+      "Benar. Pokok bahasan ke-4 hingga ke-7 tersusun berurutan: Langkah-Langkah Melayani Informasi, Strategi Klasifikasi, Mempertimbangkan Feedback, dan Sarana Layanan Informasi.",
+      "Salah. Mempertimbangkan Feedback berada di pokok bahasan ke-6, bukan sebelum Strategi Klasifikasi dan Langkah Melayani.",
+      "Salah. Definisi Layanan Informasi adalah pokok bahasan ke-3, dan Sarana Layanan Informasi berada di urutan terakhir (ke-7).",
+      "Salah. Langkah-Langkah Melayani Kebutuhan Informasi mendahului Strategi Klasifikasi, dan Umpan Balik mendahului Sarana Layanan Informasi."
+    ],
+    "answer_index": 0,
+    "explanation": "Empat pokok bahasan terakhir modul disusun berurutan dari langkah operasional, strategi klasifikasi, umpan balik, hingga sarana layanan.",
+    "reference": "Bab 1.1 — Pokok Bahasan Modul (Main Points)"
+  },
+  {
+    "id": 52,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Mudah",
+    "question": "Bagaimana pembagian jumlah Kriteria Unjuk Kerja (KUK) antara Elemen Kompetensi 1 dan Elemen Kompetensi 2 pada unit K.64GEB00.009.1?",
+    "options": [
+      "Elemen 1 memiliki 2 KUK (pelaksanaan) dan Elemen 2 memiliki 3 KUK (perencanaan)",
+      "Elemen 1 memiliki 1 KUK (perencanaan) dan Elemen 2 memiliki 4 KUK (pelaksanaan)",
+      "Elemen 1 memiliki 2 KUK (perencanaan) dan Elemen 2 memiliki 3 KUK (pelaksanaan)",
+      "Elemen 1 memiliki 3 KUK (perencanaan) dan Elemen 2 memiliki 2 KUK (pelaksanaan)"
+    ],
+    "option_explanations": [
+      "Salah. Urutan judul elemen terbalik; Elemen 1 adalah Merencanakan dan Elemen 2 adalah Melaksanakan.",
+      "Salah. Elemen 1 memuat 2 KUK (menetapkan tujuan dan menyiapkan sarana), bukan 1 KUK.",
+      "Benar. Elemen 1 (Merencanakan) terdiri dari KUK 1.1–1.2 (2 KUK) dan Elemen 2 (Melaksanakan) terdiri dari KUK 2.1–2.3 (3 KUK).",
+      "Salah. Jumlah KUK terbalik; Elemen 1 hanya memuat 2 KUK sedangkan Elemen 2 memuat 3 KUK."
+    ],
+    "answer_index": 2,
+    "explanation": "Elemen 1 (Merencanakan) mencakup 2 KUK, sedangkan Elemen 2 (Melaksanakan) mencakup 3 KUK sehingga totalnya 5 KUK.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 53,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Sebelum memulai kegiatan edukasi produk simpanan di kantor cabang, penyelia layanan merumuskan sasaran dan arah informasi yang hendak dicapai sesuai SOP. Tindakan ini mencerminkan...",
+    "options": [
+      "KUK 1.1 mengenai penetapan tujuan pelayanan informasi sesuai prosedur berlaku",
+      "KUK 2.3 mengenai tindak lanjut umpan balik nasabah pasca sesi layanan cabang",
+      "KUK 2.2 mengenai penjelasan fitur dan syarat produk secara langsung ke nasabah",
+      "KUK 1.2 mengenai penyiapan sarana atau media informasi sebelum layanan dibuka"
+    ],
+    "option_explanations": [
+      "Benar. Merumuskan tujuan pelayanan informasi produk dan jasa perbankan sesuai prosedur berlaku adalah wujud langsung KUK 1.1.",
+      "Salah. KUK 2.3 dilakukan untuk menindaklanjuti umpan balik nasabah setelah informasi produk disampaikan.",
+      "Salah. KUK 2.2 merupakan tahap pelaksanaan penjelasan produk kepada nasabah, bukan perumusan tujuan pra-layanan.",
+      "Salah. KUK 1.2 berfokus pada penyiapan sarana atau media informasi, bukan penetapan tujuan layanan."
+    ],
+    "answer_index": 0,
+    "explanation": "Menetapkan tujuan pelayanan informasi produk dan jasa perbankan sesuai prosedur merupakan isi dari KUK 1.1 pada Elemen 1.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 54,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sulit",
+    "question": "Saat nasabah bertanya produk untuk dana pendidikan anak, petugas terlebih dahulu memetakan produk yang cocok lalu memaparkan fitur serta syaratnya sesuai SOP. Urutan KUK yang diterapkan petugas adalah...",
+    "options": [
+      "KUK 1.1 (menetapkan tujuan layanan) lalu KUK 2.3 (menindaklanjuti umpan balik nasabah)",
+      "KUK 1.2 (menyiapkan media informasi) lalu KUK 2.1 (mengidentifikasi informasi produk)",
+      "KUK 2.1 (identifikasi info kebutuhan) lalu KUK 2.2 (penjelasan informasi produk)",
+      "KUK 2.2 (menjelaskan informasi produk) lalu KUK 1.2 (menyiapkan sarana informasi cabang)"
+    ],
+    "option_explanations": [
+      "Salah. Kedua aktivitas dalam kasus berada pada tahap pelaksanaan interaksi (Elemen 2), bukan penetapan tujuan atau tindak lanjut umpan balik.",
+      "Salah. Kasus tersebut tidak menggambarkan penyiapan media pra-layanan (KUK 1.2), melainkan identifikasi lalu penjelasan informasi.",
+      "Benar. Memetakan produk yang cocok dengan kebutuhan nasabah adalah KUK 2.1, dilanjutkan pemaparan fitur dan syarat sesuai prosedur yaitu KUK 2.2.",
+      "Salah. Petugas mengidentifikasi informasi sesuai kebutuhan terlebih dahulu sebelum menjelaskannya, bukan mundur ke tahap penyiapan sarana."
+    ],
+    "answer_index": 2,
+    "explanation": "Pada tahap pelaksanaan (Elemen 2), petugas mengidentifikasi informasi sesuai kebutuhan (KUK 2.1) sebelum menjelaskannya (KUK 2.2).",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 55,
+    "topic": "Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Salah satu dari empat Tujuan Pembelajaran Umum modul ini menekankan kewajiban petugas untuk menerapkan...",
+    "options": [
+      "Pemeriksaan laporan pajak tahunan seluruh nasabah giro korporasi di cabang",
+      "Prosedur standar dalam memberikan layanan informasi produk dan jasa perbankan",
+      "Strategi penagihan kredit macet pada nasabah dengan tunggakan jangka panjang",
+      "Penilaian kelayakan agunan properti bagi permohonan pembiayaan komersial baru"
+    ],
+    "option_explanations": [
+      "Salah. Pemeriksaan laporan pajak nasabah bukan bagian dari tujuan pembelajaran modul K.64GEB00.009.1.",
+      "Benar. Tujuan pembelajaran umum ketiga menuntut peserta mampu menerapkan prosedur standar dalam memberikan layanan informasi produk dan jasa.",
+      "Salah. Penagihan kredit macet berada di luar cakupan empat tujuan pembelajaran umum modul pelayanan informasi produk dan jasa.",
+      "Salah. Penilaian agunan kredit komersial tidak termasuk dalam tujuan pembelajaran modul pelayanan informasi ini."
+    ],
+    "answer_index": 1,
+    "explanation": "Tujuan pembelajaran umum ketiga adalah menerapkan prosedur standar dalam memberikan layanan informasi produk dan jasa perbankan.",
+    "reference": "Bab 1.3 — Tujuan Pembelajaran Umum"
+  },
+  {
+    "id": 56,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Dalam ringkasan alur end-to-end unit kompetensi K.64GEB00.009.1, tahap kerja yang mengacu secara spesifik pada KUK 2.1 adalah...",
+    "options": [
+      "Penyampaian informasi akurat, jelas, lengkap disertai edukasi keamanan data nasabah",
+      "Pengelolaan sepuluh bentuk umpan balik pelanggan untuk perbaikan layanan lanjutan",
+      "Perencanaan layanan dan penyiapan kesiapan empat klaster sarana informasi bank",
+      "Klasifikasi dan identifikasi kebutuhan nasabah memakai strategi dan metode"
+    ],
+    "option_explanations": [
+      "Salah. Tahap penyampaian informasi produk dan edukasi mengacu pada KUK 2.2, bukan KUK 2.1.",
+      "Salah. Tahap pengelolaan umpan balik dan tindak lanjut mengacu pada KUK 2.3, bukan KUK 2.1.",
+      "Salah. Tahap perencanaan dan kesiapan sarana informasi mengacu pada Elemen 1 (KUK 1.1 dan KUK 1.2), bukan KUK 2.1.",
+      "Benar. Pada alur end-to-end, KUK 2.1 menjadi acuan tahap Klasifikasi & Identifikasi Kebutuhan melalui segmentasi, urgensi, dan 3 metode identifikasi."
+    ],
+    "answer_index": 3,
+    "explanation": "Tahap Klasifikasi & Identifikasi Kebutuhan pada alur end-to-end merupakan wujud implementasi KUK 2.1.",
+    "reference": "Bab 7 — Ringkasan Alur End-to-End (Referensi Cepat)"
+  },
+  {
+    "id": 57,
+    "topic": "Definisi Layanan Informasi",
+    "difficulty": "Mudah",
+    "question": "Menurut definisi dalam modul, layanan informasi produk dan jasa perbankan pada hakikatnya merupakan suatu proses interaksi antara...",
+    "options": [
+      "Petugas layanan dengan nasabah demi informasi akurat, jelas, dan lengkap",
+      "Bagian teknologi dengan vendor luar untuk memperbarui tampilan situs web bank",
+      "Manajemen pusat dengan auditor untuk memeriksa kesesuaian brosur cetak cabang",
+      "Divisi pemasaran dengan media massa untuk memasang iklan komersial produk baru"
+    ],
+    "option_explanations": [
+      "Benar. Modul mendefinisikan layanan informasi sebagai proses interaksi antara petugas layanan dengan nasabah untuk memberikan informasi akurat, jelas, dan lengkap.",
+      "Salah. Pembaruan teknis situs web bersama vendor bukan hakikat interaksi petugas layanan dengan nasabah.",
+      "Salah. Interaksi audit internal dengan manajemen bukan definisi layanan informasi produk dan jasa kepada nasabah.",
+      "Salah. Kerja sama periklanan dengan media massa bukan definisi proses interaksi pelayanan informasi pada modul."
+    ],
+    "answer_index": 0,
+    "explanation": "Layanan informasi adalah proses interaksi antara petugas layanan dengan nasabah guna menyajikan informasi produk yang akurat, jelas, dan lengkap.",
+    "reference": "Bab 2.1 — Definisi Layanan Informasi Produk dan Jasa Perbankan"
+  },
+  {
+    "id": 58,
+    "topic": "Definisi Layanan Informasi",
+    "difficulty": "Sedang",
+    "question": "Seorang petugas menjelaskan ketentuan produk secara utuh sesuai aturan terbaru, namun memakai istilah teknis internal yang berbelit sehingga nasabah bingung dan salah paham. Pilar mutu informasi yang belum terpenuhi adalah...",
+    "options": [
+      "Lengkap, karena petugas sengaja menyembunyikan informasi biaya dan potensi risiko",
+      "Akurat, karena ketentuan produk yang disampaikan sudah kedaluwarsa dan tidak benar",
+      "Jelas, karena bahasa penyampaian tidak lugas dan berpotensi menimbulkan ambiguitas",
+      "Interaktif, karena petugas membiarkan nasabah membaca brosur tanpa penjelasan lisan"
+    ],
+    "option_explanations": [
+      "Salah. Petugas telah menyampaikan ketentuan secara utuh tanpa menyembunyikan informasi material, sehingga bukan pelanggaran pilar Lengkap.",
+      "Salah. Dalam kasus ini data yang disampaikan sudah sesuai aturan terbaru, sehingga pilar Akurat telah terpenuhi.",
+      "Benar. Pilar Jelas menuntut petugas menggunakan bahasa yang lugas dan tidak ambigu agar informasi mudah dipahami nasabah.",
+      "Salah. Petugas sudah menjelaskan secara lisan, namun kendala utamanya adalah pilihan bahasa yang berbelit dan tidak jelas."
+    ],
+    "answer_index": 2,
+    "explanation": "Pilar Jelas mengharuskan penyampaian informasi memakai bahasa yang lugas dan tidak ambigu agar dipahami tepat oleh nasabah.",
+    "reference": "Bab 2.1 — Definisi Layanan Informasi Produk dan Jasa Perbankan"
+  },
+  {
+    "id": 59,
+    "topic": "Definisi Layanan Informasi",
+    "difficulty": "Sedang",
+    "question": "Seorang petugas menjelaskan tarif biaya administrasi rekening dengan lancar dan ramah, tetapi masih memakai daftar tarif tahun lalu yang sudah direvisi bank bulan ini. Pilar mutu informasi yang dilanggar adalah...",
+    "options": [
+      "Jelas, karena petugas berbicara terlalu cepat dengan istilah asing yang rumit",
+      "Relevan, karena nasabah sebenarnya ingin menanyakan tata cara pengajuan kartu",
+      "Akurat, karena informasi tidak sesuai fakta dan ketentuan berlaku terkini",
+      "Lengkap, karena petugas sama sekali tidak menyebut jenis produk simpanan bank"
+    ],
+    "option_explanations": [
+      "Salah. Penyampaian petugas sudah lancar dan mudah dimengerti, sehingga masalah utamanya bukan ketidakjelasan bahasa.",
+      "Salah. Tidak ada ketidaksesuaian topik dengan permintaan nasabah; pelanggaran utama ada pada ketidaktepatan data terkini.",
+      "Benar. Pilar Akurat menuntut informasi sesuai fakta dan ketentuan terkini; memakai tarif lama yang sudah direvisi melanggar keakuratan.",
+      "Salah. Petugas sudah menyebutkan rincian biaya, namun angka yang disampaikan keliru karena tidak mutakhir."
+    ],
+    "answer_index": 2,
+    "explanation": "Pilar Akurat mewajibkan petugas selalu merujuk pada fakta dan ketentuan produk terkini agar tidak menyesatkan nasabah.",
+    "reference": "Bab 2.1 — Definisi Layanan Informasi Produk dan Jasa Perbankan"
+  },
+  {
+    "id": 60,
+    "topic": "Definisi Layanan Informasi",
+    "difficulty": "Sedang",
+    "question": "Selain fitur, manfaat, dan persyaratan, komponen 'Substansi Informasi Produk & Jasa' pada modul juga mencakup empat informasi penting lain, yaitu...",
+    "options": [
+      "Target laba tahunan, kinerja saham bank, jumlah pegawai, dan nama vendor TI",
+      "Biaya, suku bunga atau imbal hasil, tata cara penggunaan, dan potensi risiko",
+      "Jadwal rapat cabang, evaluasi petugas, kuota promosi, dan anggaran operasional",
+      "Daftar direksi, struktur organisasi, alamat kantor pusat, dan jumlah cabang"
+    ],
+    "option_explanations": [
+      "Salah. Indikator kinerja internal dan daftar vendor bukan substansi produk yang menjadi dasar keputusan nasabah.",
+      "Benar. Tabel komponen inti modul menegaskan substansi informasi turut mencakup biaya, suku bunga/imbal hasil, tata cara penggunaan, dan potensi risiko.",
+      "Salah. Ketentuan operasional internal cabang tersebut bukan cakupan substansi informasi produk dan jasa bagi nasabah.",
+      "Salah. Informasi profil korporasi tersebut bukan empat substansi penting produk dan jasa pada tabel komponen inti."
+    ],
+    "answer_index": 1,
+    "explanation": "Substansi informasi produk mencakup fitur, manfaat, persyaratan, serta biaya, suku bunga/imbal hasil, tata cara penggunaan, dan potensi risiko.",
+    "reference": "Bab 2.1 — Definisi Layanan Informasi Produk dan Jasa Perbankan"
+  },
+  {
+    "id": 61,
+    "topic": "Definisi Layanan Informasi",
+    "difficulty": "Sulit",
+    "question": "Mengapa pembacaan skrip produk secara satu arah dinilai TIDAK memenuhi standar layanan informasi produk dan jasa perbankan menurut modul?",
+    "options": [
+      "Karena skrip produk selalu berisi informasi biaya yang keliru dan sudah tidak berlaku",
+      "Karena layanan harus dialogis agar menjawab konteks kebutuhan nasabah",
+      "Karena nasabah dilarang mendengarkan penjelasan lisan lebih dari tiga menit di cabang",
+      "Karena seluruh informasi produk wajib disampaikan hanya melalui surat elektronik resmi"
+    ],
+    "option_explanations": [
+      "Salah. Skrip produk tidak selalu keliru secara data, tetapi pendekatan satu arah gagal menyesuaikan informasi dengan konteks nasabah.",
+      "Benar. Modul menegaskan layanan informasi adalah proses interaksi dua arah yang dialogis—bukan skrip satu arah—agar menjawab konteks kebutuhan nasabah.",
+      "Salah. Modul tidak menetapkan larangan durasi penjelasan lisan tiga menit bagi nasabah di kantor cabang.",
+      "Salah. Informasi produk dapat disampaikan lintas saluran lisan maupun tertulis, bukan terbatas pada surat elektronik."
+    ],
+    "answer_index": 1,
+    "explanation": "Proses interaksi dua arah memastikan komunikasi dialogis sehingga informasi yang diberikan benar-benar relevan dengan kebutuhan nasabah.",
+    "reference": "Bab 2.1 — Definisi Layanan Informasi Produk dan Jasa Perbankan"
+  },
+  {
+    "id": 62,
+    "topic": "Langkah Layanan Informasi",
+    "difficulty": "Sedang",
+    "question": "Seorang petugas belum yakin dengan syarat limit transaksi harian sebuah produk, namun tetap menebak angka perkiraan agar terlihat sigap. Langkah operasional yang paling langsung dilanggar adalah...",
+    "options": [
+      "Langkah 2: Berikan informasi yang jelas dan akurat tanpa memberi info salah",
+      "Langkah 6: Berikan informasi tambahan atau edukasi promosi yang berlangsung",
+      "Langkah 7: Perhatikan umpan balik pelanggan untuk peningkatan mutu layanan",
+      "Langkah 5: Sediakan berbagai saluran komunikasi seperti telepon dan live chat"
+    ],
+    "option_explanations": [
+      "Benar. Langkah 2 secara tegas mengharuskan informasi jelas, akurat, serta menghindari penyampaian informasi yang salah atau tidak lengkap.",
+      "Salah. Langkah 6 berkaitan dengan tips tambahan atau promosi, bukan keakuratan jawaban atas pertanyaan inti nasabah.",
+      "Salah. Langkah 7 berkaitan dengan penerimaan umpan balik di akhir interaksi, bukan kesalahan informasi saat menjawab.",
+      "Salah. Langkah 5 berkaitan dengan akses berbagai saluran komunikasi, bukan larangan menebak informasi yang tidak pasti."
+    ],
+    "answer_index": 0,
+    "explanation": "Langkah 2 mewajibkan penyampaian informasi yang jelas, akurat, sesuai kebutuhan, serta menghindari informasi yang salah atau tidak lengkap.",
+    "reference": "Bab 3.1 — Tujuh Langkah Operasional dan Bagan Alur Layanan Informasi"
+  },
+  {
+    "id": 63,
+    "topic": "Langkah Layanan Informasi",
+    "difficulty": "Mudah",
+    "question": "Urutan yang tepat untuk tiga tahap terakhir (Langkah 5, Langkah 6, dan Langkah 7) dalam bagan alur layanan informasi pelanggan adalah...",
+    "options": [
+      "Perhatikan umpan balik -> Sediakan berbagai saluran -> Berikan info tambahan/edukasi",
+      "Sediakan berbagai saluran -> Perhatikan umpan balik -> Berikan info tambahan/edukasi",
+      "Berikan info tambahan/edukasi -> Sediakan berbagai saluran -> Perhatikan umpan balik",
+      "Sediakan berbagai saluran -> Berikan info tambahan/edukasi -> Perhatikan umpan balik"
+    ],
+    "option_explanations": [
+      "Salah. Memperhatikan umpan balik pelanggan selalu berada pada Langkah 7 di akhir alur, bukan pada Langkah 5.",
+      "Salah. Pemberian informasi tambahan/edukasi (Langkah 6) dilakukan sebelum tahap akhir memperhatikan umpan balik (Langkah 7).",
+      "Salah. Penyediaan berbagai saluran komunikasi (Langkah 5) berada sebelum pemberian informasi tambahan/edukasi (Langkah 6).",
+      "Benar. Bagan alur operasional berakhir berurutan dari Langkah 5 (sediakan berbagai saluran), Langkah 6 (info tambahan/edukasi), hingga Langkah 7 (umpan balik)."
+    ],
+    "answer_index": 3,
+    "explanation": "Tiga langkah terakhir alur layanan informasi adalah menyediakan berbagai saluran (5), memberi edukasi/info tambahan (6), dan memperhatikan umpan balik (7).",
+    "reference": "Bab 3.1 — Tujuh Langkah Operasional dan Bagan Alur Layanan Informasi"
+  },
+  {
+    "id": 64,
+    "topic": "Langkah Layanan Informasi",
+    "difficulty": "Sedang",
+    "question": "Seorang nasabah pemilik usaha kecil bingung memilih fasilitas transaksi agar pembayaran pemasok lebih praktis. Petugas lalu merekomendasikan layanan yang nyata mengatasi kendala tersebut. Tindakan petugas mencerminkan...",
+    "options": [
+      "Langkah 5: Sediakan berbagai saluran komunikasi seperti email dan live chat",
+      "Langkah 4: Berikan solusi yang sesuai dan nyata menyelesaikan masalah pelanggan",
+      "Langkah 1: Dengarkan dengan baik dan minta klarifikasi atas pertanyaan awal",
+      "Langkah 7: Perhatikan umpan balik pelanggan dalam bentuk rating dan ulasan"
+    ],
+    "option_explanations": [
+      "Salah. Langkah 5 berfokus pada penyediaan akses beragam kanal komunikasi, bukan perumusan solusi atas kendala usaha nasabah.",
+      "Benar. Langkah 4 berfokus memberikan solusi yang sesuai dan nyata membantu menyelesaikan masalah atau kebutuhan pelanggan.",
+      "Salah. Langkah 1 adalah tahap awal mendengarkan dan mengidentifikasi kebutuhan, belum sampai pada pemberian rekomendasi solusi.",
+      "Salah. Langkah 7 adalah penerimaan umpan balik pasca layanan, bukan pemberian solusi atas permasalahan nasabah."
+    ],
+    "answer_index": 1,
+    "explanation": "Langkah 4 menuntut petugas memberikan solusi yang sesuai dan nyata membantu menyelesaikan masalah atau kebutuhan pelanggan.",
+    "reference": "Bab 3.1 — Tujuh Langkah Operasional dan Bagan Alur Layanan Informasi"
+  },
+  {
+    "id": 65,
+    "topic": "Langkah Layanan Informasi",
+    "difficulty": "Mudah",
+    "question": "Agar nasabah yang sibuk tetap mudah mengakses informasi tanpa selalu harus datang ke cabang, bank menghadirkan layanan telepon, email, dan live chat. Kebijakan ini merupakan perwujudan dari...",
+    "options": [
+      "Langkah 4: Berikan solusi yang nyata menyelesaikan masalah nasabah",
+      "Langkah 5: Sediakan berbagai saluran komunikasi bagi pelanggan",
+      "Langkah 6: Berikan informasi tambahan mengenai promosi yang berjalan",
+      "Langkah 3: Jawab pertanyaan pelanggan dengan cepat dan sigap"
+    ],
+    "option_explanations": [
+      "Salah. Langkah 4 berfokus pada pemberian solusi konkret atas masalah pelanggan, bukan ragam kanal komunikasi.",
+      "Benar. Langkah 5 memastikan pelanggan memiliki akses ke berbagai saluran komunikasi—seperti telepon, email, atau live chat—agar mudah memperoleh informasi.",
+      "Salah. Langkah 6 berfokus pada pemberian tips penggunaan, info produk baru, atau promosi, bukan penyediaan ragam saluran.",
+      "Salah. Langkah 3 berfokus pada kecepatan respons petugas dan janji menghubungi kembali bila jawaban belum tersedia."
+    ],
+    "answer_index": 1,
+    "explanation": "Langkah 5 memastikan kemudahan akses informasi pelanggan melalui berbagai saluran komunikasi seperti telepon, email, dan live chat.",
+    "reference": "Bab 3.1 — Tujuh Langkah Operasional dan Bagan Alur Layanan Informasi"
+  },
+  {
+    "id": 66,
+    "topic": "Langkah Layanan Informasi",
+    "difficulty": "Mudah",
+    "question": "Tiga contoh informasi tambahan atau edukasi bermanfaat yang secara eksplisit disebutkan pada Langkah 6 dalam modul adalah...",
+    "options": [
+      "Riwayat keluhan nasabah lain, hasil survei internal, dan perbandingan produk pesaing",
+      "Daftar alamat seluruh cabang, nama direksi bank, dan laporan keuangan kuartalan",
+      "Prosedur audit cabang, jadwal rotasi petugas loket, dan target penjualan bulanan",
+      "Tips penggunaan produk/layanan, informasi produk baru, dan promosi yang berlangsung"
+    ],
+    "option_explanations": [
+      "Salah. Riwayat keluhan nasabah lain bersifat rahasia dan bukan contoh informasi tambahan pada Langkah 6.",
+      "Salah. Informasi kelembagaan tersebut tidak termasuk tiga contoh edukasi tambahan yang disebut pada Langkah 6.",
+      "Salah. Prosedur internal dan target penjualan cabang tidak relevan sebagai edukasi tambahan bagi pelanggan.",
+      "Benar. Langkah 6 secara eksplisit mencontohkan tips penggunaan produk/layanan, informasi produk baru, dan promosi yang sedang berlangsung."
+    ],
+    "answer_index": 3,
+    "explanation": "Langkah 6 mendorong petugas menyampaikan tips penggunaan produk/layanan, informasi produk baru, atau promosi yang sedang berlangsung.",
+    "reference": "Bab 3.1 — Tujuh Langkah Operasional dan Bagan Alur Layanan Informasi"
+  },
+  {
+    "id": 67,
+    "topic": "Langkah Layanan Informasi",
+    "difficulty": "Sulit",
+    "question": "Manakah istilah berikut yang BUKAN termasuk delapan elemen umpan balik pelanggan yang divisualisasikan pada bagan Langkah 7 dalam modul?",
+    "options": [
+      "Opinion dan survey",
+      "Budget dan invoice",
+      "Idea dan response",
+      "Comment dan rating"
+    ],
+    "option_explanations": [
+      "Salah. Opinion dan survey termasuk dalam delapan elemen umpan balik pelanggan yang tercantum di Langkah 7.",
+      "Benar. Budget dan invoice tidak termasuk delapan elemen umpan balik pada bagan Langkah 7 (idea, response, opinion, survey, comment, rating, result, advice).",
+      "Salah. Idea dan response merupakan dua dari delapan elemen umpan balik pelanggan pada bagan Langkah 7.",
+      "Salah. Comment dan rating merupakan bagian dari delapan elemen umpan balik pada bagan Langkah 7 modul."
+    ],
+    "answer_index": 1,
+    "explanation": "Delapan elemen umpan balik pada bagan Langkah 7 adalah idea, response, opinion, survey, comment, rating, result, dan advice.",
+    "reference": "Bab 3.1 — Tujuh Langkah Operasional dan Bagan Alur Layanan Informasi"
+  },
+  {
+    "id": 68,
+    "topic": "Langkah Layanan Informasi",
+    "difficulty": "Sulit",
+    "question": "Petugas belum memiliki jawaban atas pertanyaan teknis biaya transaksi khusus, lalu berjanji mencari kepastiannya dan menghubungi nasabah kembali satu jam kemudian sambil memberi tips hemat fitur transaksi. Langkah yang dipadukan petugas adalah...",
+    "options": [
+      "Langkah 1 (minta klarifikasi awal) dan Langkah 5 (menyediakan ragam saluran komunikasi)",
+      "Langkah 4 (memberikan solusi pengaduan) dan Langkah 7 (mencatat rating kepuasan)",
+      "Langkah 2 (membacakan brosur cetak) dan Langkah 5 (membuka kanal obrolan langsung)",
+      "Langkah 3 (jawab cepat dengan janji kembali) dan Langkah 6 (info tambahan/edukasi)"
+    ],
+    "option_explanations": [
+      "Salah. Skenario tidak menonjolkan permintaan klarifikasi awal (Langkah 1) maupun penyediaan saluran baru (Langkah 5).",
+      "Salah. Kasus tersebut berfokus pada komitmen respons cepat (Langkah 3) dan edukasi tips tambahan (Langkah 6), bukan rating umpan balik.",
+      "Salah. Kasus menyoroti komitmen menghubungi kembali dalam waktu singkat (Langkah 3) disertai pemberian tips tambahan (Langkah 6).",
+      "Benar. Berjanji mencari informasi dan kembali dalam waktu singkat adalah Langkah 3, sedangkan memberi tips penggunaan fitur adalah Langkah 6."
+    ],
+    "answer_index": 3,
+    "explanation": "Menepati janji menghubungi kembali dalam waktu singkat (Langkah 3) dan menyertakan tips penggunaan produk (Langkah 6) memperkuat mutu layanan.",
+    "reference": "Bab 3.1 — Tujuh Langkah Operasional dan Bagan Alur Layanan Informasi"
+  },
+  {
+    "id": 69,
+    "topic": "Strategi Klasifikasi Kebutuhan",
+    "difficulty": "Mudah",
+    "question": "Pada Strategi 1 klasifikasi kebutuhan nasabah (segmentasi), tiga jenis informasi nasabah yang dipadukan petugas menurut modul adalah...",
+    "options": [
+      "Lokasi mesin ATM terdekat, jam buka cabang, dan jenis formulir pengaduan",
+      "Data kehadiran cabang, jumlah keluhan lisan, dan lama waktu antrean loket",
+      "Riwayat panggilan telepon, skor survei tahunan, dan akun media sosial petugas",
+      "Data demografis, data psikografis, dan portofolio produk yang dimiliki nasabah"
+    ],
+    "option_explanations": [
+      "Salah. Informasi fasilitas cabang tersebut bukan data profil maupun portofolio yang digunakan dalam segmentasi nasabah.",
+      "Salah. Ketiga indikator operasional cabang tersebut bukan tiga komponen data segmentasi pada Strategi 1.",
+      "Salah. Data tersebut tidak merepresentasikan kombinasi demografis, psikografis, dan portofolio produk nasabah.",
+      "Benar. Strategi 1 memadukan data demografis, data psikografis, serta portofolio produk yang dimiliki oleh nasabah."
+    ],
+    "answer_index": 3,
+    "explanation": "Segmentasi pada Strategi 1 memadukan data demografis, data psikografis, dan portofolio produk yang dimiliki nasabah.",
+    "reference": "Bab 4.1 — Tiga Strategi Klasifikasi Kebutuhan Nasabah"
+  },
+  {
+    "id": 70,
+    "topic": "Strategi Klasifikasi Kebutuhan",
+    "difficulty": "Sedang",
+    "question": "Bagaimana fungsi Strategi 3 (Pertimbangkan feedback dari Nasabah) dalam kerangka klasifikasi kebutuhan informasi nasabah menurut modul?",
+    "options": [
+      "Menjadi kompas penyesuaian klasifikasi kebutuhan dan perbaikan mutu penyampaian info",
+      "Menggantikan seluruh fungsi kuesioner dan analisis statistik transaksi pelanggan",
+      "Membatasi layanan informasi hanya bagi nasabah yang pernah memberi ulasan positif",
+      "Menghapus perlunya pemetaan data demografis dan portofolio produk milik nasabah"
+    ],
+    "option_explanations": [
+      "Benar. Strategi 3 menjadikan seluruh umpan balik nasabah sebagai kompas penyesuaian klasifikasi kebutuhan dan perbaikan mutu penyampaian informasi.",
+      "Salah. Kuesioner dan statistik pelanggan tetap merupakan metode identifikasi kebutuhan yang saling melengkapi dengan feedback.",
+      "Salah. Umpan balik berupa kritik maupun keluhan justru penting diperhatikan untuk memperbaiki layanan, bukan hanya ulasan positif.",
+      "Salah. Strategi 3 melengkapi Strategi 1 (segmentasi profil & portofolio) dan Strategi 2 (urgensi), bukan menghapusnya."
+    ],
+    "answer_index": 0,
+    "explanation": "Pertimbangan feedback pada Strategi 3 berfungsi sebagai kompas untuk menyesuaikan klasifikasi kebutuhan dan memperbaiki mutu informasi.",
+    "reference": "Bab 4.1 — Tiga Strategi Klasifikasi Kebutuhan Nasabah"
+  },
+  {
+    "id": 71,
+    "topic": "Strategi Klasifikasi Kebutuhan",
+    "difficulty": "Sulit",
+    "question": "Data seorang nasabah menunjukkan: berusia 32 tahun dan berprofesi medis, gemar berlibur serta menyukai musik, dan saat ini memiliki rekening tabungan serta kartu kredit. Pengelompokan ketiga informasi tersebut secara berurutan adalah...",
+    "options": [
+      "Portofolio produk nasabah, data demografis, dan data psikografis",
+      "Data demografis, portofolio produk nasabah, dan data psikografis",
+      "Data psikografis, data demografis, dan portofolio produk nasabah",
+      "Data demografis, data psikografis, dan portofolio produk nasabah"
+    ],
+    "option_explanations": [
+      "Salah. Usia dan profesi bukan portofolio produk, melainkan data demografis objektif nasabah.",
+      "Salah. Gemar berlibur dan menyukai musik adalah data psikografis, bukan portofolio produk bank.",
+      "Salah. Urutan pertama dan kedua tertukar; usia serta profesi merupakan data demografis, bukan psikografis.",
+      "Benar. Usia 32 tahun dan profesi medis adalah demografis; gemar berlibur dan menyukai musik adalah psikografis; tabungan dan kartu kredit adalah portofolio."
+    ],
+    "answer_index": 3,
+    "explanation": "Segmentasi Strategi 1 membedakan data demografis (usia, profesi), psikografis (minat, hobi), dan portofolio produk yang dimiliki nasabah.",
+    "reference": "Bab 4.1 — Tiga Strategi Klasifikasi Kebutuhan Nasabah"
+  },
+  {
+    "id": 72,
+    "topic": "Strategi Klasifikasi Kebutuhan",
+    "difficulty": "Sedang",
+    "question": "Pada ilustrasi Strategi 2 (Identifikasi kebutuhan nasabah sesuai tingkat urgensi), simbol hubungan 'Kebutuhan <-> ? <-> Harapan' menggambarkan tugas petugas untuk...",
+    "options": [
+      "Menyamakan harapan seluruh nasabah tanpa melihat perbedaan kondisi finansialnya",
+      "Menunda penjelasan kebutuhan mendesak sampai seluruh harapan nasabah terdata penuh",
+      "Menjembatani jarak kebutuhan aktual dengan harapan nasabah sesuai kemendesakannya",
+      "Memisahkan kebutuhan produk simpanan dari harapan nasabah terhadap layanan cabang"
+    ],
+    "option_explanations": [
+      "Salah. Setiap nasabah memiliki kebutuhan dan harapan berbeda sehingga tidak dapat disamaratakan tanpa melihat konteksnya.",
+      "Salah. Kebutuhan dengan tingkat urgensi tinggi justru harus diprioritaskan, bukan ditunda penjelasannya.",
+      "Benar. Strategi 2 menekankan upaya menjembatani jarak antara Kebutuhan aktual dan Harapan nasabah serta memprioritaskannya berdasarkan urgensi.",
+      "Salah. Tugas petugas adalah menjembatani kebutuhan dan harapan nasabah, bukan memisahkannya."
+    ],
+    "answer_index": 2,
+    "explanation": "Diagram pada Strategi 2 menegaskan peran petugas menjembatani kesenjangan antara kebutuhan aktual dan harapan nasabah sesuai tingkat urgensi.",
+    "reference": "Bab 4.1 — Tiga Strategi Klasifikasi Kebutuhan Nasabah"
+  },
+  {
+    "id": 73,
+    "topic": "Profiling Pelanggan",
+    "difficulty": "Mudah",
+    "question": "Menurut poin ketiga profiling pelanggan dalam modul, arah strategi segmentasi dan targeting perusahaan ditentukan sesuai kebijakannya, yakni memilih antara...",
+    "options": [
+      "Melayani multi-segmen sekaligus atau berfokus pada segmen tertentu",
+      "Menggunakan kantor cabang fisik saja atau menutup seluruh kanal digital",
+      "Mewajibkan survei tertulis saja atau menghapus seluruh umpan balik lisan",
+      "Menawarkan produk simpanan saja atau menghentikan seluruh layanan transfer"
+    ],
+    "option_explanations": [
+      "Benar. Modul menyatakan strategi segmentasi dan targeting disesuaikan kebijakan perusahaan: melayani multi-segmen atau fokus pada segmen tertentu.",
+      "Salah. Pilihan arah segmentasi dan targeting berkaitan dengan kelompok sasaran nasabah, bukan penutupan kanal layanan.",
+      "Salah. Penentuan survei atau umpan balik lisan bukan merupakan dua pilihan arah segmentasi dan targeting perusahaan.",
+      "Salah. Penghentian layanan transfer bukan pilihan kebijakan segmentasi dan targeting dalam profiling pelanggan."
+    ],
+    "answer_index": 0,
+    "explanation": "Kebijakan segmentasi dan targeting perusahaan dapat diarahkan untuk melayani multi-segmen atau berfokus pada segmen tertentu.",
+    "reference": "Bab 4.2 — Profiling Pelanggan"
+  },
+  {
+    "id": 74,
+    "topic": "Profiling Pelanggan",
+    "difficulty": "Sedang",
+    "question": "Selain memuaskan pelanggan dan menerapkan konsep pemasaran secara efektif, manfaat ketiga dari memahami perilaku pelanggan menurut modul adalah...",
+    "options": [
+      "Menghilangkan kewajiban petugas menjelaskan biaya serta risiko produk",
+      "Memperluas legitimasi dan kepercayaan perusahaan di tengah masyarakat",
+      "Mengurangi kebutuhan perusahaan menyediakan berbagai saluran komunikasi",
+      "Menghapus perbedaan layanan antar kelompok konsumen pada multi-segmen"
+    ],
+    "option_explanations": [
+      "Salah. Pemahaman perilaku pelanggan tidak pernah menghilangkan kewajiban menyampaikan informasi produk yang lengkap.",
+      "Benar. Manfaat ketiga mempelajari perilaku pelanggan pada modul adalah memperluas legitimasi dan kepercayaan perusahaan di masyarakat.",
+      "Salah. Berbagai saluran komunikasi tetap dibutuhkan agar pelanggan mudah mengakses informasi sesuai preferensinya.",
+      "Salah. Pada strategi multi-segmen, diferensiasi pendekatan antar kelompok konsumen justru tetap wajib dipertahankan."
+    ],
+    "answer_index": 1,
+    "explanation": "Tiga manfaat memahami perilaku pelanggan adalah memuaskan pelanggan, menerapkan pemasaran efektif, dan memperluas legitimasi perusahaan.",
+    "reference": "Bab 4.2 — Profiling Pelanggan"
+  },
+  {
+    "id": 75,
+    "topic": "Profiling Pelanggan",
+    "difficulty": "Sedang",
+    "question": "Apa tujuan utama dibedakannya pendekatan layanan dan informasi bagi setiap kelompok konsumen saat bank menerapkan strategi multi-segmen?",
+    "options": [
+      "Agar petugas tidak perlu melakukan identifikasi kebutuhan saat berinteraksi lagi",
+      "Agar seluruh kelompok konsumen menerima brosur dan penjelasan yang sama persis",
+      "Agar bank hanya perlu melayani segmen yang paling sedikit mengajukan pertanyaan",
+      "Agar tujuan menciptakan kepuasan pelanggan pada tiap segmen lebih mudah tercapai"
+    ],
+    "option_explanations": [
+      "Salah. Identifikasi kebutuhan tetap diperlukan meski bank sudah melakukan segmentasi dan diferensiasi pendekatan.",
+      "Salah. Memberikan penjelasan sama persis justru bertentangan dengan kewajiban diferensiasi pada strategi multi-segmen.",
+      "Salah. Diferensiasi bertujuan memenuhi karakteristik unik tiap segmen, bukan menghindari segmen yang banyak bertanya.",
+      "Benar. Modul menegaskan pembedaan pendekatan untuk tiap kelompok konsumen bertujuan agar penciptaan kepuasan pelanggan lebih mudah tercapai."
+    ],
+    "answer_index": 3,
+    "explanation": "Diferensiasi pendekatan tiap kelompok konsumen pada strategi multi-segmen memudahkan bank mencapai kepuasan pelanggan.",
+    "reference": "Bab 4.2 — Profiling Pelanggan"
+  },
+  {
+    "id": 76,
+    "topic": "Identifikasi Kebutuhan Pelanggan",
+    "difficulty": "Mudah",
+    "question": "Pelajaran operasional utama dari analogi tukang potong rambut pada metode 'Bertanya kepada pelanggan' dalam modul adalah...",
+    "options": [
+      "Gunakan kuesioner panjang terlebih dahulu sebelum menyapa nasabah di loket cabang",
+      "Langsung tawarkan produk terlaris bank tanpa perlu menanyakan kebutuhan nasabah",
+      "Biarkan nasabah menjelaskan sendiri seluruh fitur produk yang ia ketahui sebelumnya",
+      "Jangan berasumsi sendiri; ajukan pertanyaan terbuka sebelum merekomendasikan produk"
+    ],
+    "option_explanations": [
+      "Salah. Analogi tukang potong rambut merujuk pada komunikasi bertanya langsung secara sederhana, bukan kuesioner panjang.",
+      "Salah. Menawarkan produk tanpa bertanya terlebih dahulu justru merupakan kesalahan asumsi yang dikritik oleh analogi tersebut.",
+      "Salah. Petugas tetap bertugas menggali kebutuhan dengan bertanya aktif lalu menjelaskan fitur produk yang relevan.",
+      "Benar. Seperti tukang potong rambut yang selalu bertanya model rambut sebelum memangkas, petugas harus mengajukan pertanyaan terbuka dan tidak berasumsi."
+    ],
+    "answer_index": 3,
+    "explanation": "Analogi tukang potong rambut mengajarkan agar petugas tidak berasumsi, melainkan bertanya terbuka untuk memastikan kebutuhan riil nasabah.",
+    "reference": "Bab 4.3 — Identifikasi Kebutuhan Pelanggan"
+  },
+  {
+    "id": 77,
+    "topic": "Identifikasi Kebutuhan Pelanggan",
+    "difficulty": "Sedang",
+    "question": "Keunggulan utama metode 'Kuesioner dan survei' dibandingkan metode 'Bertanya kepada pelanggan' dalam mengidentifikasi kebutuhan pelanggan adalah...",
+    "options": [
+      "Menggantikan interaksi dialogis dua arah antara petugas cabang dan calon nasabah",
+      "Menggali keinginan, preferensi, dan ekspektasi banyak pelanggan secara terstruktur",
+      "Melihat riwayat frekuensi transaksi ulang nasabah tanpa perlu mengajukan pertanyaan",
+      "Menangkap perubahan intonasi suara dan ekspresi emosi nasabah secara langsung"
+    ],
+    "option_explanations": [
+      "Salah. Kuesioner dan survei melengkapi interaksi langsung, bukan menggantikan dialog dua arah petugas dengan nasabah.",
+      "Benar. Kuesioner dan survei adalah cara populer yang terstruktur untuk menghimpun dan memetakan keinginan, preferensi, serta ekspektasi banyak pelanggan secara sistematis.",
+      "Salah. Melihat pola frekuensi transaksi berulang tanpa bertanya merupakan karakteristik metode statistik pelanggan.",
+      "Salah. Menangkap ekspresi suara dan nuansa emosional adalah keunggulan kanal telepon atau tatap muka pada Bab 5.1."
+    ],
+    "answer_index": 1,
+    "explanation": "Kuesioner dan survei efektif menghimpun preferensi dan ekspektasi banyak nasabah secara terstruktur sebagai dasar perbaikan informasi dan fitur.",
+    "reference": "Bab 4.3 — Identifikasi Kebutuhan Pelanggan"
+  },
+  {
+    "id": 78,
+    "topic": "Identifikasi Kebutuhan Pelanggan",
+    "difficulty": "Sulit",
+    "question": "Hasil analisis statistik pelanggan menunjukkan mayoritas nasabah yang mencoba suatu fitur layanan baru hanya menggunakannya satu kali lalu tidak pernah kembali. Berdasarkan modul, indikasi yang tepat dari pola tersebut adalah...",
+    "options": [
+      "Nasabah sudah memahami seluruh fitur sehingga bank tidak perlu melakukan tindak lanjut",
+      "Metode statistik pelanggan gagal bekerja sehingga harus diganti dengan brosur cetak",
+      "Fitur kemungkinan belum sesuai kebutuhan atau belum memuaskan sehingga perlu evaluasi",
+      "Fitur sudah sangat sesuai kebutuhan nasabah karena tidak lagi memerlukan transaksi ulang"
+    ],
+    "option_explanations": [
+      "Salah. Berhentinya nasabah menggunakan layanan setelah percobaan pertama menjadi sinyal perlunya evaluasi produk dan edukasi.",
+      "Salah. Statistik pelanggan justru berhasil mendeteksi masalah pola penggunaan sehingga bank dapat melakukan evaluasi.",
+      "Benar. Modul menjelaskan bahwa jika pelanggan terus kembali berulang-ulang berarti produk sesuai kebutuhan; penggunaan sekali saja menandakan potensi ketidaksesuaian yang perlu dievaluasi.",
+      "Salah. Kesesuaian produk pada metode statistik pelanggan justru ditandai oleh penggunaan berulang (repeat usage), bukan sekali pakai lalu berhenti."
+    ],
+    "answer_index": 2,
+    "explanation": "Pada metode statistik pelanggan, penggunaan berulang menandakan kesesuaian produk dengan kebutuhan, sedangkan penggunaan sekali saja mengindikasikan perlunya evaluasi.",
+    "reference": "Bab 4.3 — Identifikasi Kebutuhan Pelanggan"
+  },
+  {
+    "id": 79,
+    "topic": "Umpan Balik Pelanggan",
+    "difficulty": "Sedang",
+    "question": "Dalam tabel sepuluh bentuk dan kanal umpan balik pelanggan pada modul, sepuluh item tersebut dikelompokkan ke dalam empat kategori besar, yaitu...",
+    "options": [
+      "Data kartu pembayaran, kredensial otorisasi, verifikasi pribadi, dan edukasi penipuan",
+      "Substansi/isi, tertulis & terstruktur, lisan langsung, serta partisipasi/medsos",
+      "Kantor cabang fisik, pusat panggilan telepon, situs web resmi, dan asisten virtual MITA",
+      "Segmentasi demografis, segmentasi psikografis, statistik transaksi, dan portofolio produk"
+    ],
+    "option_explanations": [
+      "Salah. Keempat unsur tersebut berkaitan dengan materi edukasi keamanan data rahasia (Bab 6.2), bukan kelompok umpan balik.",
+      "Benar. Modul mengelompokkan 10 bentuk umpan balik menjadi Substansi/Isi (1–3), Kanal Tertulis & Terstruktur (4–6), Interaksi Lisan Langsung (7), dan Partisipasi Aktif & Media Sosial/Digital (8–10).",
+      "Salah. Keempat unsur tersebut adalah 4 klaster ekosistem sarana informasi (Bab 6.3), bukan kelompok 10 umpan balik.",
+      "Salah. Keempat unsur tersebut berkaitan dengan strategi klasifikasi dan identifikasi kebutuhan (Bab 4), bukan pengelompokan 10 umpan balik."
+    ],
+    "answer_index": 1,
+    "explanation": "Sepuluh bentuk/kanal umpan balik dibagi menjadi 4 kelompok: Substansi/Isi, Kanal Tertulis & Terstruktur, Interaksi Lisan Langsung, serta Partisipasi Aktif & Media Sosial/Digital.",
+    "reference": "Bab 5.1 — Sepuluh Bentuk dan Kanal Umpan Balik Pelanggan"
+  },
+  {
+    "id": 80,
+    "topic": "Umpan Balik Pelanggan",
+    "difficulty": "Mudah",
+    "question": "Seorang nasabah menyampaikan apresiasi atas kecepatan pelayanan loket dan kemudahan penggunaan aplikasi transaksi bank. Bentuk umpan balik ini termasuk kategori...",
+    "options": [
+      "Keluhan pelanggan yang menunjukkan kekecewaan terhadap aspek layanan",
+      "Partisipasi kontes yang diselenggarakan perusahaan untuk pelanggan baru",
+      "Kritik konstruktif yang memuat rekomendasi konkret untuk perbaikan proses",
+      "Umpan balik positif yang mencerminkan kepuasan atas produk atau layanan"
+    ],
+    "option_explanations": [
+      "Salah. Keluhan menyampaikan ketidakpuasan atau kekecewaan, berkebalikan dengan apresiasi kepuasan pada skenario ini.",
+      "Salah. Apresiasi spontan atas kecepatan layanan tidak mengindikasikan partisipasi dalam kontes perusahaan.",
+      "Salah. Kritik konstruktif menyertakan saran perbaikan konkret, sedangkan kasus ini hanya berisi pujian dan apresiasi.",
+      "Benar. Umpan balik positif disampaikan saat pelanggan puas, misalnya berupa pujian atas kualitas produk, kecepatan layanan, atau pengalaman pengguna yang baik."
+    ],
+    "answer_index": 3,
+    "explanation": "Umpan balik positif berupa pujian atas kualitas produk, kecepatan layanan, atau pengalaman pengguna yang memuaskan.",
+    "reference": "Bab 5.1 — Sepuluh Bentuk dan Kanal Umpan Balik Pelanggan"
+  },
+  {
+    "id": 81,
+    "topic": "Umpan Balik Pelanggan",
+    "difficulty": "Sedang",
+    "question": "Bank menyelenggarakan program kontes gagasan perbaikan fitur aplikasi dan mengundang nasabah berkontribusi menyampaikan pandangannya. Kanal umpan balik ini diklasifikasikan sebagai...",
+    "options": [
+      "Telepon atau percakapan tatap muka",
+      "Hasil survei kepuasan pelanggan",
+      "Partisipasi dalam program umpan balik",
+      "Pesan melalui email atau surat"
+    ],
+    "option_explanations": [
+      "Salah. Program kontes gagasan perbaikan fitur bukan merupakan interaksi lisan telepon atau tatap muka.",
+      "Salah. Hasil survei kepuasan pelanggan berupa kuesioner pertanyaan terstruktur, bukan program atau kontes gagasan.",
+      "Benar. Modul mendefinisikan poin ke-8 sebagai partisipasi aktif pelanggan dalam program umpan balik atau kontes yang diselenggarakan perusahaan.",
+      "Salah. Pesan melalui email atau surat merupakan korespondensi tertulis langsung, bukan penyelenggaraan program/kontes umpan balik."
+    ],
+    "answer_index": 2,
+    "explanation": "Partisipasi dalam program umpan balik mencakup keterlibatan aktif pelanggan pada program atau kontes yang diselenggarakan perusahaan.",
+    "reference": "Bab 5.1 — Sepuluh Bentuk dan Kanal Umpan Balik Pelanggan"
+  },
+  {
+    "id": 82,
+    "topic": "Umpan Balik Pelanggan",
+    "difficulty": "Mudah",
+    "question": "Tiga jenis platform daring yang dicontohkan modul sebagai tempat pelanggan memublikasikan 'Ulasan Online' adalah...",
+    "options": [
+      "Rapat internal cabang, telepon cabang, dan nota dinas",
+      "Formulir cetak cabang, buku tabungan, dan kartu debit",
+      "Situs ulasan, media sosial, dan platform e-commerce",
+      "Kantor cabang, surat resmi, dan mesin ATM setor tarik"
+    ],
+    "option_explanations": [
+      "Salah. Media komunikasi internal bank tersebut tidak digunakan pelanggan untuk memublikasikan ulasan daring.",
+      "Salah. Sarana fisik perbankan tersebut bukan platform publikasi ulasan online pelanggan.",
+      "Benar. Modul secara eksplisit menyebut ulasan online dipublikasikan pelanggan di situs ulasan, media sosial, atau platform e-commerce.",
+      "Salah. Kantor cabang, surat resmi, dan mesin ATM bukan platform daring tempat publikasi ulasan online."
+    ],
+    "answer_index": 2,
+    "explanation": "Ulasan online adalah umpan balik yang dipublikasikan pelanggan di platform daring seperti situs ulasan, media sosial, atau platform e-commerce.",
+    "reference": "Bab 5.1 — Sepuluh Bentuk dan Kanal Umpan Balik Pelanggan"
+  },
+  {
+    "id": 83,
+    "topic": "Umpan Balik Pelanggan",
+    "difficulty": "Sedang",
+    "question": "Seorang nasabah merekam tayangan visual beserta penjelasan suara mengenai pengalamannya memakai fitur setor tunai tanpa kartu, lalu mengunggahnya di kanal video. Dalam modul, hal ini termasuk...",
+    "options": [
+      "Hasil survei kepuasan pelanggan melalui pertanyaan terstruktur",
+      "Pesan melalui email atau surat resmi tertulis kepada perusahaan",
+      "Ulasan video atau multimedia melalui media visual dan suara",
+      "Telepon atau percakapan tatap muka secara lisan dengan petugas"
+    ],
+    "option_explanations": [
+      "Salah. Unggahan rekaman video pengalaman pengguna bukan merupakan jawaban atas pertanyaan survei terstruktur.",
+      "Salah. Rekaman visual dan suara yang diunggah ke kanal video bukan merupakan korespondensi tertulis email atau surat.",
+      "Benar. Umpan balik pelanggan yang disampaikan melalui media visual dan/atau suara diklasifikasikan sebagai ulasan video atau multimedia (poin 10).",
+      "Salah. Meski memuat suara, rekaman video yang diunggah bukan interaksi lisan langsung dua arah dengan petugas."
+    ],
+    "answer_index": 2,
+    "explanation": "Ulasan video atau multimedia merupakan kanal umpan balik pelanggan berbentuk tayangan visual dan/atau suara.",
+    "reference": "Bab 5.1 — Sepuluh Bentuk dan Kanal Umpan Balik Pelanggan"
+  },
+  {
+    "id": 84,
+    "topic": "Umpan Balik Pelanggan",
+    "difficulty": "Sulit",
+    "question": "Apa perbedaan karakteristik utama antara 'Pesan Melalui Email atau Surat' dengan 'Hasil Survei Kepuasan Pelanggan' pada kelompok kanal tertulis dan terstruktur dalam modul?",
+    "options": [
+      "Email/surat bersifat publik di situs ulasan; survei hanya disampaikan secara lisan lewat telepon",
+      "Email/surat selalu berisi pujian singkat; survei hanya dipakai untuk mencatat keluhan berat",
+      "Email/surat memuat pertanyaan, saran, atau keluhan rinci; survei memakai pertanyaan terstruktur",
+      "Email/surat tidak memerlukan tindak lanjut; survei menjadi satu-satunya dasar perbaikan produk"
+    ],
+    "option_explanations": [
+      "Salah. Email atau surat bersifat tertulis langsung kepada bank (bukan publik di situs ulasan), dan survei tergolong kanal tertulis/terstruktur.",
+      "Salah. Email atau surat dapat berisi pertanyaan, saran, maupun keluhan rinci, sedangkan survei mengukur kepuasan menyeluruh, bukan hanya keluhan berat.",
+      "Benar. Pesan melalui email/surat berisi pertanyaan, saran, atau keluhan rinci secara langsung, sedangkan survei memakai pertanyaan terstruktur untuk memetakan kepuasan dan area perbaikan.",
+      "Salah. Seluruh bentuk umpan balik—baik email/surat maupun survei—perlu diperhatikan dan ditindaklanjuti untuk perbaikan layanan."
+    ],
+    "answer_index": 2,
+    "explanation": "Pesan email/surat menghimpun masukan langsung secara rinci, sedangkan survei kepuasan menggunakan pertanyaan terstruktur untuk gambaran menyeluruh.",
+    "reference": "Bab 5.1 — Sepuluh Bentuk dan Kanal Umpan Balik Pelanggan"
+  },
+  {
+    "id": 85,
+    "topic": "Umpan Balik Pelanggan",
+    "difficulty": "Sedang",
+    "question": "Menurut modul, dua manfaat utama yang diperoleh perusahaan dari kanal umpan balik 'Hashtag atau Mention di Media Sosial' adalah...",
+    "options": [
+      "Mengumpulkan data statistik transaksi sekaligus menutup kebutuhan kantor cabang",
+      "Menjaga kerahasiaan data pribadi sekaligus menggantikan verifikasi dokumen fisik",
+      "Memberi visibilitas kepada perusahaan sekaligus memfasilitasi tanggapan langsung",
+      "Merekam intonasi suara nasabah sekaligus menyusun kuesioner kepuasan tahunan"
+    ],
+    "option_explanations": [
+      "Salah. Hashtag media sosial tidak mengumpulkan data statistik transaksi maupun menggantikan peran kantor cabang.",
+      "Salah. Unggahan tagar dan sebutan di media sosial bersifat publik sehingga bukan sarana verifikasi dokumen fisik.",
+      "Benar. Modul menyatakan penggunaan hashtag atau mention di media sosial memberi visibilitas kepada perusahaan sekaligus memfasilitasi tanggapan langsung.",
+      "Salah. Merekam intonasi suara merupakan keunggulan interaksi lisan telepon/tatap muka, bukan tagar media sosial."
+    ],
+    "answer_index": 2,
+    "explanation": "Hashtag atau mention di media sosial menghadirkan umpan balik publik yang memberi visibilitas perusahaan dan memfasilitasi tanggapan langsung.",
+    "reference": "Bab 5.1 — Sepuluh Bentuk dan Kanal Umpan Balik Pelanggan"
+  },
+  {
+    "id": 86,
+    "topic": "Sarana Layanan Informasi",
+    "difficulty": "Sedang",
+    "question": "Empat akun resmi Twitter (X) Official Bank Mandiri yang tercantum pada daftar 8 kanal resmi pengaduan tertulis dalam modul adalah...",
+    "options": [
+      "@bankmandiri, @mandiricare, @livinpoin, dan @mandiricard",
+      "@mandiricare, @mitamandiri, @mandirikredit, dan @mandiricabang",
+      "@bankmandiri, @cs_mandiri, @mandiriinfo, dan @mandiridebit",
+      "@bankmandiri, @mandiricall, @livinapp, dan @mandiripromo"
+    ],
+    "option_explanations": [
+      "Benar. Modul mencantumkan empat akun resmi Twitter/X Official Bank Mandiri: @bankmandiri, @mandiricare, @livinpoin, dan @mandiricard.",
+      "Salah. Nama akun @mitamandiri, @mandirikredit, dan @mandiricabang bukan akun resmi Twitter/X yang disebut dalam modul.",
+      "Salah. Nama akun @cs_mandiri, @mandiriinfo, dan @mandiridebit tidak sesuai dengan daftar resmi pada modul.",
+      "Salah. Nama akun @mandiricall, @livinapp, dan @mandiripromo tidak tercantum pada tabel kanal resmi modul."
+    ],
+    "answer_index": 0,
+    "explanation": "Kanal Twitter (X) Official Bank Mandiri pada modul mencakup @bankmandiri, @mandiricare, @livinpoin, dan @mandiricard.",
+    "reference": "Bab 6.1 — Media Penyampaian Pengaduan Nasabah Secara Tertulis (8 Kanal Resmi)"
+  },
+  {
+    "id": 87,
+    "topic": "Sarana Layanan Informasi",
+    "difficulty": "Sedang",
+    "question": "Seorang nasabah ingin memastikan keaslian akun Facebook layanan pelanggan Bank Mandiri agar terhindar dari akun tiruan. Manakah kelompok empat halaman Facebook Official yang benar sesuai modul?",
+    "options": [
+      "Bank Mandiri, Mandiri Call 14000, MITA Care, dan Mandiri Tabungan",
+      "Bank Mandiri, Livin Promo, Mandiri Bisnis, dan Mandiri Kontak Resmi",
+      "Mandiri Care, Mandiri Investasi, Mandiri Cabang, dan Mandiri Debit",
+      "Bank Mandiri, Mandiri Care, Livin Poin, dan Mandiri Kartu Kredit"
+    ],
+    "option_explanations": [
+      "Salah. Mandiri Call 14000, MITA Care, dan Mandiri Tabungan bukan halaman Facebook Official yang tercantum pada modul.",
+      "Salah. Livin Promo, Mandiri Bisnis, dan Mandiri Kontak Resmi bukan nama halaman resmi Facebook pada tabel modul.",
+      "Salah. Mandiri Investasi, Mandiri Cabang, dan Mandiri Debit tidak tercantum dalam daftar halaman Facebook Official modul.",
+      "Benar. Tabel 8 kanal resmi modul mencantumkan Facebook Official: Bank Mandiri, Mandiri Care, Livin Poin, dan Mandiri Kartu Kredit."
+    ],
+    "answer_index": 3,
+    "explanation": "Facebook Official Bank Mandiri dalam daftar kanal pengaduan tertulis terdiri atas Bank Mandiri, Mandiri Care, Livin Poin, dan Mandiri Kartu Kredit.",
+    "reference": "Bab 6.1 — Media Penyampaian Pengaduan Nasabah Secara Tertulis (8 Kanal Resmi)"
+  },
+  {
+    "id": 88,
+    "topic": "Sarana Layanan Informasi",
+    "difficulty": "Mudah",
+    "question": "Pada daftar 8 kanal resmi penyampaian pengaduan tertulis, akses resmi untuk kanal Mandiri Website dan Instagram Official adalah...",
+    "options": [
+      "Menu Promo di www.mandiricare.com dan akun @mandiricare_id",
+      "Menu Contact Us di www.bankmandiri.co.id dan akun @bankmandiri",
+      "Menu Karir di www.bankmandiri.id dan akun @livinbymandiri",
+      "Menu Kurs di www.bankmandiri.org dan akun @mandiriofficial"
+    ],
+    "option_explanations": [
+      "Salah. Domain situs resmi bank adalah www.bankmandiri.co.id (menu Contact Us) dan akun Instagram resmi adalah @bankmandiri.",
+      "Benar. Kanal Mandiri Website diakses melalui menu Contact Us pada www.bankmandiri.co.id, sedangkan Instagram Official adalah @bankmandiri.",
+      "Salah. Menu Contact Us (bukan Menu Karir) pada www.bankmandiri.co.id serta akun Instagram @bankmandiri yang tercantum di modul.",
+      "Salah. Domain resmi yang benar berakhiran .co.id pada menu Contact Us dan Instagram resmi adalah @bankmandiri."
+    ],
+    "answer_index": 1,
+    "explanation": "Pengaduan tertulis melalui situs web memakai menu Contact Us di www.bankmandiri.co.id dan melalui Instagram memakai @bankmandiri.",
+    "reference": "Bab 6.1 — Media Penyampaian Pengaduan Nasabah Secara Tertulis (8 Kanal Resmi)"
+  },
+  {
+    "id": 89,
+    "topic": "Edukasi Produk dan Layanan",
+    "difficulty": "Sedang",
+    "question": "Empat fokus materi edukasi yang disoroti dalam modul untuk menyeimbangkan pemanfaatan fitur layanan dan kewaspadaan transaksi adalah...",
+    "options": [
+      "Waspada penipuan, fitur cardless, produk investasi/pengelolaan dana, dan 9 data rahasia",
+      "Sejarah pendirian bank, struktur dewan direksi, laporan laba rugi, dan jadwal dividen",
+      "Cara mengajukan kredit korporasi, ekspor impor, perdagangan valas, dan garansi bank",
+      "Tata cara pembukaan cabang, rekrutmen pegawai, audit sistem TI, dan lelang agunan"
+    ],
+    "option_explanations": [
+      "Benar. Modul menyoroti 4 fokus edukasi: waspada modus penipuan, fitur digital tanpa kartu (cardless), produk investasi & pengelolaan dana, serta 9 data rahasia.",
+      "Salah. Informasi kelembagaan dan keuangan korporasi tersebut bukan empat fokus edukasi nasabah pada Bab 6.2.",
+      "Salah. Layanan perbankan korporasi tersebut tidak termasuk dalam empat fokus materi edukasi pada modul.",
+      "Salah. Aktivitas operasional internal bank tersebut bukan materi edukasi yang ditujukan bagi nasabah."
+    ],
+    "answer_index": 0,
+    "explanation": "Empat fokus edukasi modul meliputi fraud awareness, fitur cardless, produk investasi & pengelolaan dana, serta 9 data rahasia.",
+    "reference": "Bab 6.2 — Edukasi Memadai Terkait Produk, Layanan, dan Keamanan Data Rahasia"
+  },
+  {
+    "id": 90,
+    "topic": "Edukasi Keamanan Data",
+    "difficulty": "Mudah",
+    "question": "Dalam daftar 9 Data Rahasia Nasabah yang wajib dijaga, empat item yang termasuk kategori 'Kredensial Akses & Otorisasi' adalah...",
+    "options": [
+      "Nomor Kartu, masa berlaku kartu, CVC/CVV, dan PIN",
+      "PIN, Username, Password, dan Kode OTP",
+      "Tanggal lahir, nama Ibu kandung, PIN, dan Kode OTP",
+      "Username, alamat email, nomor telepon, dan Password"
+    ],
+    "option_explanations": [
+      "Salah. Nomor Kartu, masa berlaku kartu, dan CVC/CVV tergolong kategori Data Kartu Pembayaran, bukan Kredensial Akses.",
+      "Benar. Kategori Kredensial Akses & Otorisasi dalam 9 data rahasia terdiri atas empat item: PIN, Username, Password, dan Kode OTP.",
+      "Salah. Tanggal lahir dan nama Ibu kandung tergolong kategori Data Verifikasi Pribadi, bukan Kredensial Akses & Otorisasi.",
+      "Salah. Alamat email dan nomor telepon tidak tercantum dalam empat item Kredensial Akses & Otorisasi pada tabel 9 data rahasia."
+    ],
+    "answer_index": 1,
+    "explanation": "Kategori Kredensial Akses & Otorisasi dalam 9 Data Rahasia mencakup PIN, Username, Password, dan Kode OTP.",
+    "reference": "Bab 6.2 — Edukasi Memadai Terkait Produk, Layanan, dan Keamanan Data Rahasia"
+  },
+  {
+    "id": 91,
+    "topic": "Edukasi Keamanan Data",
+    "difficulty": "Sedang",
+    "question": "Manakah kombinasi informasi berikut yang BUKAN merupakan bagian dari daftar 9 Data Rahasia Nasabah pada tabel edukasi modul?",
+    "options": [
+      "Username akun layanan digital dan password masuk aplikasi",
+      "Tanggal lahir nasabah dan nama lengkap Ibu kandung nasabah",
+      "Masa berlaku kartu debit/kredit dan kode keamanan CVC/CVV",
+      "Nama kantor cabang pembuka rekening dan jenis produk tabungan"
+    ],
+    "option_explanations": [
+      "Salah. Username dan password termasuk kategori Kredensial Akses & Otorisasi dalam 9 data rahasia.",
+      "Salah. Tanggal lahir dan nama Ibu kandung termasuk kategori Data Verifikasi Pribadi dalam 9 data rahasia.",
+      "Salah. Masa berlaku kartu dan kode CVC/CVV termasuk kategori Data Kartu Pembayaran dalam 9 data rahasia.",
+      "Benar. Nama kantor cabang dan jenis produk tabungan tidak termasuk dalam daftar 9 data rahasia nasabah pada tabel modul."
+    ],
+    "answer_index": 3,
+    "explanation": "Sembilan data rahasia meliputi Nomor Kartu, masa berlaku, CVC/CVV, PIN, Username, Password, Kode OTP, Tanggal lahir, dan Nama Ibu kandung.",
+    "reference": "Bab 6.2 — Edukasi Memadai Terkait Produk, Layanan, dan Keamanan Data Rahasia"
+  },
+  {
+    "id": 92,
+    "topic": "Edukasi Produk dan Layanan",
+    "difficulty": "Sedang",
+    "question": "Selain keterangan berizin dan diawasi OJK serta peserta penjaminan LPS, tiga kontak resmi yang dicantumkan pada seluruh materi edukasi resmi dalam modul adalah...",
+    "options": [
+      "Surat pos resmi, nomor faks cabang, dan alamat email pribadi petugas",
+      "WhatsApp 080014000, Instagram @mandiricare, dan situs www.bankmandiri.com",
+      "MITA 08118414000, Mandiri Call 14000, dan situs www.bankmandiri.co.id",
+      "Mandiri Call 15000, akun Twitter @livinpoin, dan nomor telepon cabang"
+    ],
+    "option_explanations": [
+      "Salah. Nomor faks dan email pribadi petugas bukan tiga kontak resmi yang dicantumkan pada materi edukasi modul.",
+      "Salah. Nomor WhatsApp MITA yang benar adalah 08118414000 dan situs resminya beralamat www.bankmandiri.co.id.",
+      "Benar. Materi edukasi resmi pada modul dilengkapi tiga kontak resmi: MITA 08118414000, Mandiri Call 14000, dan www.bankmandiri.co.id.",
+      "Salah. Nomor Mandiri Call yang benar adalah 14000 (bukan 15000) beserta MITA 08118414000 dan www.bankmandiri.co.id."
+    ],
+    "answer_index": 2,
+    "explanation": "Materi edukasi resmi memuat pernyataan izin OJK & penjaminan LPS serta kontak MITA 08118414000, Mandiri Call 14000, dan www.bankmandiri.co.id.",
+    "reference": "Bab 6.2 — Edukasi Memadai Terkait Produk, Layanan, dan Keamanan Data Rahasia"
+  },
+  {
+    "id": 93,
+    "topic": "Edukasi Produk dan Layanan",
+    "difficulty": "Mudah",
+    "question": "Apa tujuan utama fokus edukasi ketiga dalam modul, yaitu 'Edukasi Produk Investasi dan Pengelolaan Dana'?",
+    "options": [
+      "Membantu nasabah memahami alternatif alokasi dana investasi sesuai kebutuhan dan profilnya",
+      "Mewajibkan setiap nasabah tabungan memindahkan seluruh saldonya ke instrumen berisiko tinggi",
+      "Melatih nasabah memblokir nomor telepon asing yang menawarkan undian berhadiah palsu",
+      "Mengajarkan nasabah cara mencetak struk setoran tunai tanpa kartu di mesin ATM Setor Tarik"
+    ],
+    "option_explanations": [
+      "Benar. Fokus edukasi ketiga bertujuan membantu nasabah memahami alternatif penempatan alokasi dana investasi sesuai kebutuhan dan profilnya melalui layanan digital bank.",
+      "Salah. Edukasi investasi bersifat informatif menyesuaikan kebutuhan dan profil nasabah, bukan mewajibkan pemindahan seluruh saldo.",
+      "Salah. Kewaspadaan terhadap telepon penipu dan undian palsu adalah isi fokus edukasi pertama (fraud awareness).",
+      "Salah. Kemudahan transaksi setor dan tarik tunai tanpa kartu di CRM adalah isi fokus edukasi kedua (fitur cardless)."
+    ],
+    "answer_index": 0,
+    "explanation": "Edukasi produk investasi dan pengelolaan dana membantu nasabah memahami alternatif alokasi dana sesuai kebutuhan dan profilnya lewat layanan digital.",
+    "reference": "Bab 6.2 — Edukasi Memadai Terkait Produk, Layanan, dan Keamanan Data Rahasia"
+  },
+  {
+    "id": 94,
+    "topic": "Ekosistem Sarana Informasi",
+    "difficulty": "Sedang",
+    "question": "Dalam 4 klaster ekosistem sarana informasi pada modul, peran utama dari klaster 'Digital Media' (Email, Facebook Mandiri Care, Twitter/X, dan Instagram) adalah...",
+    "options": [
+      "Publikasi edukasi & promo, info tertulis, serta interaksi cepat medsos",
+      "Konsultasi tatap muka mendalam, transaksi komprehensif, dan verifikasi dokumen fisik",
+      "Layanan asisten virtual otomatis berbasis percakapan pada situs web dan WhatsApp",
+      "Respons lisan 24 jam melalui sambungan telepon untuk kendala darurat blokir kartu"
+    ],
+    "option_explanations": [
+      "Benar. Klaster Digital Media berperan dalam publikasi edukasi & promo resmi, permintaan informasi tertulis, serta interaksi dan respons cepat di media sosial resmi.",
+      "Salah. Konsultasi tatap muka dan verifikasi dokumen fisik merupakan peran utama klaster Kantor Cabang Bank Mandiri.",
+      "Salah. Layanan asisten virtual otomatis 24/7 lintas platform pesan merupakan peran utama klaster MITA.",
+      "Salah. Respons lisan telepon 24 jam untuk kendala mendesak merupakan peran utama klaster Mandiri Call 14000."
+    ],
+    "answer_index": 0,
+    "explanation": "Klaster Digital Media mendukung publikasi edukasi & promo resmi, permintaan informasi tertulis, serta interaksi cepat di media sosial.",
+    "reference": "Bab 6.3 — Ekosistem Sarana Informasi Lengkap dan Mudah Diakses (4 Klaster Saluran)"
+  },
+  {
+    "id": 95,
+    "topic": "Ekosistem Sarana Informasi",
+    "difficulty": "Sedang",
+    "question": "Seorang nasabah ingin mengecek kurs valuta asing, lokasi cabang terdekat, dan promo terbaru pada pukul 23.00 secara mandiri lewat asisten virtual 24/7. Klaster saluran yang dirancang untuk peran tersebut adalah...",
+    "options": [
+      "Kantor Cabang Bank Mandiri melalui pendampingan petugas layanan tatap muka",
+      "MITA (Mandiri Intelligent Assistant) melalui WhatsApp, Website, dan Messenger",
+      "Mandiri Call 14000 khusus untuk pengaduan lisan darurat pemblokiran kartu",
+      "Surat Resmi tertulis yang dikirimkan melalui layanan pos ke kantor pusat"
+    ],
+    "option_explanations": [
+      "Salah. Kantor Cabang tidak melayani interaksi tatap muka secara mandiri pada pukul 23.00 malam.",
+      "Benar. Klaster MITA berperan sebagai asisten virtual interaktif 24/7 untuk akses informasi produk, promo, kurs, lokasi, serta kanal pengaduan tertulis.",
+      "Salah. Mandiri Call 14000 adalah pusat panggilan lisan berbasis telepon, bukan asisten virtual mandiri lintas platform pesan.",
+      "Salah. Surat resmi tertulis bukan asisten virtual interaktif 24/7 dan tidak termasuk empat klaster sarana informasi cepat."
+    ],
+    "answer_index": 1,
+    "explanation": "MITA menyediakan layanan asisten virtual interaktif 24/7 untuk akses informasi produk, promo, kurs, lokasi, dan pengaduan tertulis.",
+    "reference": "Bab 6.3 — Ekosistem Sarana Informasi Lengkap dan Mudah Diakses (4 Klaster Saluran)"
+  },
+  {
+    "id": 96,
+    "topic": "Glosarium Istilah Teknis",
+    "difficulty": "Mudah",
+    "question": "Dalam Glosarium modul, apa yang dimaksud dengan kode CVC/CVV (Card Verification Code / Value)?",
+    "options": [
+      "Tiga digit kode keamanan di belakang kartu untuk verifikasi transaksi daring",
+      "Enam digit sandi acak sekali pakai yang dikirim melalui SMS untuk mengesahkan transaksi",
+      "Nomor identitas unik sepuluh digit yang tercetak pada sampul depan buku tabungan nasabah",
+      "Kode unit kompetensi resmi SKKNI yang digunakan untuk sertifikasi profesi perbankan"
+    ],
+    "option_explanations": [
+      "Benar. CVC/CVV adalah tiga digit angka keamanan rahasia di bagian belakang kartu debit atau kredit untuk memverifikasi transaksi daring.",
+      "Salah. Kode sandi acak sekali pakai yang dikirim melalui SMS/aplikasi adalah definisi OTP (One-Time Password), bukan CVC/CVV.",
+      "Salah. CVC/CVV bukan nomor identitas pada buku tabungan, melainkan tiga digit angka keamanan di belakang kartu pembayaran.",
+      "Salah. Kode unit kompetensi SKKNI untuk modul ini adalah K.64GEB00.009.1, bukan kode keamanan CVC/CVV."
+    ],
+    "answer_index": 0,
+    "explanation": "CVC/CVV adalah tiga digit angka keamanan rahasia di bagian belakang kartu debit/kredit untuk verifikasi transaksi daring yang tidak boleh dibagikan.",
+    "reference": "Bab 8 — Glosarium Istilah Teknis"
+  },
+  {
+    "id": 97,
+    "topic": "Glosarium Istilah Teknis",
+    "difficulty": "Mudah",
+    "question": "Menurut Glosarium modul, fungsi utama dari OTP (One-Time Password) dalam layanan perbankan adalah...",
+    "options": [
+      "Tiga digit kode verifikasi tetap yang tercetak di sisi belakang kartu debit atau kredit",
+      "Nomor layanan pusat panggilan 24 jam milik bank untuk menerima keluhan lisan nasabah",
+      "Nama pengguna permanen yang dibuat nasabah saat pertama kali mendaftar layanan digital",
+      "Kode sandi acak sekali pakai via SMS atau aplikasi untuk mengesahkan transaksi keuangan"
+    ],
+    "option_explanations": [
+      "Salah. Tiga digit kode di bagian belakang kartu pembayaran merupakan definisi CVC/CVV, bukan OTP.",
+      "Salah. Nomor layanan pusat panggilan 24 jam adalah Mandiri Call 14000, bukan kode otorisasi transaksi OTP.",
+      "Salah. Nama pengguna permanen untuk masuk aplikasi merupakan pengertian Username, bukan kode OTP sekali pakai.",
+      "Benar. OTP adalah kode sandi acak sekali pakai yang dikirim melalui SMS/aplikasi untuk mengesahkan transaksi keuangan dan bersifat sangat rahasia."
+    ],
+    "answer_index": 3,
+    "explanation": "OTP (One-Time Password) adalah kode sandi acak sekali pakai melalui SMS/aplikasi untuk mengesahkan transaksi keuangan dan wajib dirahasiakan.",
+    "reference": "Bab 8 — Glosarium Istilah Teknis"
+  },
+  {
+    "id": 98,
+    "topic": "Glosarium Istilah Teknis",
+    "difficulty": "Sedang",
+    "question": "Bagaimana cara kerja modus 'APK Palsu (Malicious APK)' dalam menguras rekening korban sebagaimana dijelaskan pada Glosarium modul?",
+    "options": [
+      "Pemasangan alat pembaca fisik pada mesin setor tunai untuk mencetak ulang buku tabungan",
+      "Penelepon menghubungi nasabah lewat cabang resmi untuk menanyakan nama produk tabungan",
+      "Pengiriman surat cetak berisi tautan situs web resmi bank berakhiran domain .co.id",
+      "File aplikasi Android ilegal dikirim via pesan berkedok undangan/resi untuk mencuri OTP"
+    ],
+    "option_explanations": [
+      "Salah. Pencetakan buku tabungan dengan alat fisik tidak menjelaskan cara kerja file pemasangan aplikasi ilegal (.apk).",
+      "Salah. Modus APK palsu bekerja melalui pengiriman file pemasangan aplikasi ilegal (.apk), bukan menanyakan nama produk tabungan.",
+      "Salah. Domain resmi bank .co.id bukan modus penipuan APK palsu yang menggunakan file aplikasi Android ilegal.",
+      "Benar. APK palsu adalah file pemasangan aplikasi Android ilegal (.apk) yang dikirim lewat pesan/chat (misal berkedok undangan atau resi paket) untuk mencuri SMS OTP dan menguras rekening."
+    ],
+    "answer_index": 3,
+    "explanation": "APK palsu adalah file aplikasi Android ilegal (.apk) yang dikirim lewat pesan/chat berkedok undangan atau resi paket guna mencuri SMS OTP korban.",
+    "reference": "Bab 8 — Glosarium Istilah Teknis"
+  },
+  {
+    "id": 99,
+    "topic": "Glosarium Istilah Teknis",
+    "difficulty": "Mudah",
+    "question": "Istilah 'Portofolio Nasabah' dalam Glosarium modul mengacu pada...",
+    "options": [
+      "Keseluruhan rangkaian produk dan layanan keuangan yang dimiliki atau digunakan nasabah",
+      "Kumpulan hobi, minat, gaya hidup, dan kebiasaan menabung yang dianut oleh nasabah",
+      "Data kependudukan objektif nasabah meliputi usia, profesi, pendapatan, dan domisili",
+      "Seluruh keluhan tertulis dan ulasan video yang pernah dikirimkan nasabah ke bank"
+    ],
+    "option_explanations": [
+      "Benar. Portofolio nasabah adalah keseluruhan rangkaian produk dan layanan keuangan yang sedang dimiliki atau digunakan nasabah di bank (tabungan, deposito, kredit, kartu, investasi).",
+      "Salah. Hobi, minat, gaya hidup, dan kebiasaan menabung merupakan definisi data Psikografis, bukan Portofolio Nasabah.",
+      "Salah. Usia, profesi, pendapatan, dan domisili merupakan definisi data Demografis, bukan Portofolio Nasabah.",
+      "Salah. Keluhan tertulis dan ulasan video merupakan bentuk umpan balik pelanggan, bukan definisi Portofolio Nasabah."
+    ],
+    "answer_index": 0,
+    "explanation": "Portofolio nasabah mencakup seluruh produk dan layanan keuangan yang sedang dimiliki atau digunakan nasabah di bank.",
+    "reference": "Bab 8 — Glosarium Istilah Teknis"
+  },
+  {
+    "id": 100,
+    "topic": "Glosarium Istilah Teknis",
+    "difficulty": "Mudah",
+    "question": "Dalam Glosarium modul, keunggulan mesin 'ATM Setor Tarik / CRM (Cash Recycling Machine)' dibandingkan ATM tarik tunai biasa adalah...",
+    "options": [
+      "Dapat memproses persetujuan kredit korporasi sekaligus menerbitkan sertifikat deposito fisik",
+      "Dapat menggantikan seluruh fungsi verifikasi dokumen fisik saat pembukaan rekening giro",
+      "Dapat dipakai setor dan tarik tunai sekaligus, termasuk transaksi tanpa kartu via aplikasi",
+      "Dapat menghubungkan nasabah ke panggilan video langsung dengan kantor cabang pusat"
+    ],
+    "option_explanations": [
+      "Salah. Persetujuan kredit korporasi dan penerbitan sertifikat deposito tidak termasuk fungsi mesin CRM pada glosarium modul.",
+      "Salah. Verifikasi dokumen fisik pembukaan rekening tetap memerlukan layanan cabang, bukan digantikan oleh mesin CRM.",
+      "Benar. ATM Setor Tarik/CRM adalah mesin ATM modern untuk setor tunai sekaligus tarik tunai, termasuk transaksi tanpa kartu fisik (cardless) melalui aplikasi mobile banking.",
+      "Salah. Glosarium mendefinisikan CRM berdasarkan fungsi setor dan tarik tunai termasuk fitur cardless, bukan panggilan video cabang."
+    ],
+    "answer_index": 2,
+    "explanation": "ATM Setor Tarik (CRM) adalah mesin ATM modern yang melayani setor dan tarik tunai sekaligus, termasuk transaksi tanpa kartu (cardless).",
+    "reference": "Bab 8 — Glosarium Istilah Teknis"
+  }
+]

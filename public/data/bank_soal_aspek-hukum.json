@@ -1,0 +1,2732 @@
+[
+  {
+    "id": 1,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Kode unit kompetensi SKKNI untuk modul Mengelola Aspek Hukum dalam pelatihan General Banking adalah ....",
+    "options": [
+      "K.64GEB00.017.1",
+      "K.64GEB00.018.1",
+      "K.64GEB00.015.1",
+      "K.64GEB00.016.1"
+    ],
+    "option_explanations": [
+      "Benar. Kode unit kompetensi SKKNI untuk modul Mengelola Aspek Hukum adalah K.64GEB00.017.1.",
+      "Salah. Kode K.64GEB00.018.1 tidak merujuk pada unit kompetensi Mengelola Aspek Hukum.",
+      "Salah. Kode K.64GEB00.015.1 bukan kode resmi unit kompetensi Mengelola Aspek Hukum.",
+      "Salah. Kode K.64GEB00.016.1 bukan kode unit kompetensi untuk modul Mengelola Aspek Hukum."
+    ],
+    "answer_index": 0,
+    "explanation": "Unit kompetensi Mengelola Aspek Hukum berkode K.64GEB00.017.1 dan terdiri atas 2 elemen kompetensi serta 10 Kriteria Unjuk Kerja (KUK).",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 2,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Dua elemen kompetensi utama dalam unit kompetensi Mengelola Aspek Hukum (K.64GEB00.017.1) adalah ....",
+    "options": [
+      "Melakukan kajian hukum dan mengaudit laporan keuangan",
+      "Memproses pengikatan dan menyusun perizinan berusaha",
+      "Melakukan kajian hukum dan memproses pengikatan",
+      "Mengidentifikasi nasabah dan menetapkan suku bunga kredit"
+    ],
+    "option_explanations": [
+      "Salah. Mengaudit laporan keuangan bukan bagian dari elemen kompetensi Mengelola Aspek Hukum.",
+      "Salah. Menyusun perizinan berusaha bukan nama elemen kompetensi dalam unit Mengelola Aspek Hukum.",
+      "Benar. Unit kompetensi Mengelola Aspek Hukum terdiri atas 2 elemen: Melakukan kajian hukum (4 KUK) dan Memproses pengikatan (6 KUK).",
+      "Salah. Menetapkan suku bunga kredit merupakan fungsi bisnis, bukan elemen kompetensi aspek hukum."
+    ],
+    "answer_index": 2,
+    "explanation": "Unit kompetensi K.64GEB00.017.1 terdiri atas elemen Melakukan kajian hukum (KUK 1.1–1.4) dan Memproses pengikatan (KUK 2.1–2.6).",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 3,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Sedang",
+    "question": "Manakah di bawah ini yang termasuk Kriteria Unjuk Kerja (KUK) pada elemen Melakukan kajian hukum?",
+    "options": [
+      "Menyusun draf pengikatan bawah tangan dan me-review akta notariil",
+      "Melaksanakan pengikatan dengan notaris sesuai jadwal yang ditetapkan",
+      "Mengadministrasikan dan menyimpan dokumen hukum sesuai prosedur",
+      "Mengidentifikasi subjek dan objek hukum serta menyusun opini hukum"
+    ],
+    "option_explanations": [
+      "Salah. Menyusun draf bawah tangan (KUK 2.2) dan me-review dokumen notariil (KUK 2.3) termasuk elemen Memproses pengikatan.",
+      "Salah. Melaksanakan pengikatan dengan notaris (KUK 2.4) merupakan bagian dari elemen Memproses pengikatan.",
+      "Salah. Administrasi (KUK 2.5) dan penyimpanan dokumen hukum (KUK 2.6) termasuk elemen Memproses pengikatan.",
+      "Benar. Identifikasi subjek & objek hukum (KUK 1.1) dan penyusunan opini hukum (KUK 1.4) termasuk elemen Melakukan kajian hukum."
+    ],
+    "answer_index": 3,
+    "explanation": "Elemen Melakukan kajian hukum mencakup identifikasi subjek & objek hukum (1.1), penyusunan kajian (1.2), identifikasi dalil hukum (1.3), dan penyusunan opini hukum (1.4).",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 4,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Berikut ini yang BUKAN termasuk lima pokok bahasan (main points) dalam modul Mengelola Aspek Hukum adalah ....",
+    "options": [
+      "Perjanjian dan perikatan dalam perbankan",
+      "Penyusunan laporan arus kas perbankan",
+      "Identifikasi subjek hukum nasabah bank",
+      "Pengelolaan dokumen hukum perbankan"
+    ],
+    "option_explanations": [
+      "Salah. Perjanjian & perikatan merupakan pilar keempat dalam lima pokok bahasan modul ini.",
+      "Benar. Penyusunan laporan arus kas bukan merupakan bagian dari lima pokok bahasan modul Mengelola Aspek Hukum.",
+      "Salah. Subjek hukum merupakan pilar ketiga dalam lima pokok bahasan modul Mengelola Aspek Hukum.",
+      "Salah. Pengelolaan dokumen merupakan pilar kelima dalam lima pokok bahasan modul ini."
+    ],
+    "answer_index": 1,
+    "explanation": "Lima pokok bahasan modul Mengelola Aspek Hukum meliputi Unit Kompetensi, Tujuan Pembelajaran, Subjek Hukum, Perjanjian & Perikatan, dan Pengelolaan Dokumen.",
+    "reference": "Bab 1.1 — Pokok Bahasan Modul (Main Points)"
+  },
+  {
+    "id": 5,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Sesuai Tujuan Pembelajaran Umum modul Mengelola Aspek Hukum, perbankan termasuk ke dalam industri yang bersifat ....",
+    "options": [
+      "Self regulated, sehingga pegawai bebas menentukan syarat sah perjanjian secara sepihak",
+      "Loosely regulated, sehingga dokumen asli nasabah cukup disimpan pada meja kerja PIC",
+      "Unregulated, sehingga bank dapat mengesampingkan bentuk tertulis pada setiap kontrak",
+      "Highly regulated, sehingga pegawai wajib patuh aturan dan terjaga dari risiko hukum"
+    ],
+    "option_explanations": [
+      "Salah. Perbankan bukan industri self regulated yang membebaskan pegawai menentukan syarat perjanjian sepihak.",
+      "Salah. Dokumen asli wajib disimpan di Strong Room, bukan di meja kerja PIC.",
+      "Salah. Perbankan justru diatur sangat ketat dan mewajibkan perjanjian dituangkan secara tertulis.",
+      "Benar. Bank termasuk industri yang highly regulated sehingga setiap pegawai wajib tunduk pada peraturan perundang-undangan dan terjaga dari risiko hukum."
+    ],
+    "answer_index": 3,
+    "explanation": "Tujuan Pembelajaran Umum menekankan bahwa bank adalah industri highly regulated sehingga pegawai harus patuh hukum dan terlindungi dari risiko hukum.",
+    "reference": "Bab 1.3 — Tujuan Pembelajaran Umum"
+  },
+  {
+    "id": 6,
+    "topic": "Bab 2: Subjek Hukum & Nasabah Perorangan",
+    "difficulty": "Mudah",
+    "question": "Nasabah yang menempatkan dananya di Bank dalam bentuk simpanan berdasarkan perjanjian antara Bank dengan Nasabah disebut ....",
+    "options": [
+      "Nasabah Debitur",
+      "Penerima Kuasa",
+      "Nasabah Penyimpan",
+      "Sekutu Komanditer"
+    ],
+    "option_explanations": [
+      "Salah. Nasabah Debitur adalah nasabah yang memperoleh fasilitas kredit atau pembiayaan dari Bank.",
+      "Salah. Penerima Kuasa adalah pihak yang menerima pelimpahan wewenang dari pemberi kuasa untuk tindakan hukum.",
+      "Benar. Nasabah Penyimpan adalah nasabah yang menempatkan dananya di Bank dalam bentuk simpanan berdasarkan perjanjian.",
+      "Salah. Sekutu Komanditer adalah pemodal pasif dalam Perseroan Komanditer (CV), bukan definisi nasabah penyimpan."
+    ],
+    "answer_index": 2,
+    "explanation": "Modul membedakan Nasabah (pengguna jasa bank), Nasabah Penyimpan (penempat dana simpanan), dan Nasabah Debitur (penerima fasilitas kredit/pembiayaan).",
+    "reference": "Bab 2.1 — Definisi Nasabah Perbankan"
+  },
+  {
+    "id": 7,
+    "topic": "Bab 2: Subjek Hukum & Nasabah Perorangan",
+    "difficulty": "Mudah",
+    "question": "Nasabah yang memperoleh fasilitas kredit atau pembiayaan berdasarkan perjanjian dengan Bank disebut ....",
+    "options": [
+      "Nasabah Penyimpan",
+      "Pemberi Kuasa",
+      "Wali Pengampu",
+      "Nasabah Debitur"
+    ],
+    "option_explanations": [
+      "Salah. Nasabah Penyimpan adalah pihak yang menempatkan dana dalam bentuk simpanan di Bank.",
+      "Salah. Pemberi Kuasa adalah pihak yang melimpahkan wewenang kepada penerima kuasa melalui surat kuasa.",
+      "Salah. Wali atau Pengampu adalah pihak yang mewakili subjek hukum orang yang tidak cakap hukum.",
+      "Benar. Nasabah Debitur adalah nasabah yang memperoleh fasilitas kredit/pembiayaan atau yang dipersamakan berdasarkan perjanjian dengan Bank."
+    ],
+    "answer_index": 3,
+    "explanation": "Nasabah Debitur memperoleh fasilitas kredit atau pembiayaan (termasuk prinsip syariah) berdasarkan perjanjian antara Bank dengan nasabah.",
+    "reference": "Bab 2.1 — Definisi Nasabah Perbankan"
+  },
+  {
+    "id": 8,
+    "topic": "Bab 2: Subjek Hukum & Nasabah Perorangan",
+    "difficulty": "Mudah",
+    "question": "Secara hukum, pengertian Subjek Hukum yang tepat adalah ....",
+    "options": [
+      "Segala benda bergerak maupun tidak bergerak yang menjadi objek agunan",
+      "Segala sesuatu yang dapat menyandang hak dan kewajiban secara hukum",
+      "Seluruh peraturan tertulis yang diterbitkan oleh otoritas pengawas bank",
+      "Peristiwa kesepakatan tertulis yang ditandatangani di hadapan notaris"
+    ],
+    "option_explanations": [
+      "Salah. Benda yang menjadi agunan merupakan objek hukum, bukan subjek hukum.",
+      "Benar. Subjek Hukum didefinisikan sebagai segala sesuatu yang dapat menyandang hak dan kewajiban secara hukum.",
+      "Salah. Peraturan tertulis dari otoritas merupakan norma/regulasi hukum, bukan subjek hukum.",
+      "Salah. Kesepakatan tertulis di hadapan notaris merupakan bentuk akta otentik, bukan definisi subjek hukum."
+    ],
+    "answer_index": 1,
+    "explanation": "Subjek Hukum adalah segala sesuatu yang dapat menyandang hak dan kewajiban secara hukum, yang terbagi menjadi Orang (Naturlijk Persoon) dan Badan (Rechtspersoon).",
+    "reference": "Bab 2.2 — Pengertian dan Klasifikasi Subjek Hukum"
+  },
+  {
+    "id": 9,
+    "topic": "Bab 2: Subjek Hukum & Nasabah Perorangan",
+    "difficulty": "Mudah",
+    "question": "Dalam klasifikasi subjek hukum, istilah Naturlijk Persoon dan Rechtspersoon secara berurutan merujuk pada ....",
+    "options": [
+      "Subjek hukum Pemberi Kuasa dan subjek hukum Penerima Kuasa",
+      "Subjek hukum Cakap Hukum dan subjek hukum Tidak Cakap Hukum",
+      "Subjek hukum Orang (Perorangan) dan subjek hukum Badan (Badan Usaha)",
+      "Subjek hukum Badan Hukum dan subjek hukum Bukan Badan Hukum"
+    ],
+    "option_explanations": [
+      "Salah. Pemberi dan Penerima Kuasa adalah para pihak dalam perjanjian pemberian kuasa.",
+      "Salah. Cakap dan Tidak Cakap Hukum adalah status kewenangan bertindak subjek hukum orang.",
+      "Benar. Naturlijk Persoon adalah subjek hukum Orang/Perorangan secara alamiah, sedangkan Rechtspersoon adalah subjek hukum Badan buatan hukum.",
+      "Salah. Badan Hukum dan Bukan Badan Hukum adalah sub-kategori di dalam Badan Usaha, bukan arti Naturlijk Persoon."
+    ],
+    "answer_index": 2,
+    "explanation": "Subjek hukum terbagi dua: Orang (Naturlijk Persoon) secara alamiah/kodrat dan Badan (Rechtspersoon) sebagai subjek hukum artifisial.",
+    "reference": "Bab 2.2 — Pengertian dan Klasifikasi Subjek Hukum"
+  },
+  {
+    "id": 10,
+    "topic": "Bab 2: Subjek Hukum & Nasabah Perorangan",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan klasifikasi subjek hukum dalam modul, kelompok entitas yang seluruhnya termasuk Badan Usaha Bukan Badan Hukum adalah ....",
+    "options": [
+      "Firma, Perseroan Komanditer (CV), dan Perseroan Perorangan",
+      "Perseroan Terbatas (PT), Yayasan, dan Koperasi Primer",
+      "Persekutuan Perdata (Maatschap), Koperasi, dan Yayasan",
+      "Persekutuan Perdata (Maatschap), Firma, dan Perseroan Komanditer (CV)"
+    ],
+    "option_explanations": [
+      "Salah. Perseroan Perorangan merupakan bentuk PT yang berstatus Badan Hukum, bukan Badan Usaha Bukan Badan Hukum.",
+      "Salah. PT, Yayasan, dan Koperasi merupakan kelompok Badan Usaha berstatus Badan Hukum.",
+      "Salah. Koperasi dan Yayasan merupakan entitas berstatus Badan Hukum.",
+      "Benar. Tiga bentuk Badan Usaha Bukan Badan Hukum adalah Persekutuan Perdata (Maatschap), Firma, dan Perseroan Komanditer (CV)."
+    ],
+    "answer_index": 3,
+    "explanation": "Badan Usaha Bukan Badan Hukum terdiri atas Persekutuan Perdata (Maatschap), Firma, dan CV, sedangkan PT, Yayasan, dan Koperasi adalah Badan Hukum.",
+    "reference": "Bab 2.2 — Pengertian dan Klasifikasi Subjek Hukum"
+  },
+  {
+    "id": 11,
+    "topic": "Bab 2: Subjek Hukum & Nasabah Perorangan",
+    "difficulty": "Mudah",
+    "question": "Menurut kriteria dalam modul, seseorang perorangan dinyatakan Cakap Hukum apabila ....",
+    "options": [
+      "Berusia 17 tahun dan memiliki kartu identitas, meskipun berada di bawah pengampuan",
+      "Berusia 21 tahun atau sudah pernah menikah, serta tidak di bawah pengampuan atau pailit",
+      "Berusia 21 tahun dan belum menikah, meskipun telah dinyatakan pailit oleh pengadilan",
+      "Sudah pernah bekerja pada perusahaan berbadan hukum minimal selama dua tahun"
+    ],
+    "option_explanations": [
+      "Salah. Seseorang yang berada di bawah pengampuan termasuk kategori tidak cakap hukum.",
+      "Benar. Kriteria cakap hukum dalam modul adalah sudah berusia 21 tahun atau sudah pernah menikah, dan tidak berada di bawah pengampuan atau pailit.",
+      "Salah. Seseorang yang ditetapkan pailit oleh pengadilan termasuk kategori tidak cakap hukum dalam mengurus harta.",
+      "Salah. Status pekerjaan bukan merupakan kriteria yuridis kecakapan hukum seseorang."
+    ],
+    "answer_index": 1,
+    "explanation": "Subjek hukum orang dinyatakan cakap hukum apabila telah berusia 21 tahun atau sudah pernah menikah serta tidak di bawah pengampuan atau pailit.",
+    "reference": "Bab 2.3 — Subjek Hukum Orang: Cakap Hukum, Tidak Cakap Hukum, Perwalian, dan Pengampuan"
+  },
+  {
+    "id": 12,
+    "topic": "Bab 2: Subjek Hukum & Nasabah Perorangan",
+    "difficulty": "Sedang",
+    "question": "Konsekuensi hukum bagi subjek hukum orang yang tergolong Tidak Cakap Hukum ketika hendak melakukan perbuatan hukum di bank adalah ....",
+    "options": [
+      "Bebas membuka fasilitas pinjaman modal kerja selama menyertakan Nomor Induk Berusaha",
+      "Tidak dapat mempertanggungjawabkan sendiri hak dan kewajibannya sehingga harus diwakili",
+      "Dapat menandatangani akad kredit sendiri asalkan disertai saksi dua orang pegawai bank",
+      "Otomatis kehilangan seluruh statusnya sebagai subjek hukum secara permanen"
+    ],
+    "option_explanations": [
+      "Salah. Kepemilikan NIB tidak menghapus ketidakcakapan hukum seseorang untuk bertindak sendiri dalam perjanjian.",
+      "Benar. Pihak tidak cakap hukum tidak dapat mempertanggungjawabkan sendiri hak dan kewajibannya sehingga harus diwakili orang tua, wali, pengampu, atau kurator.",
+      "Salah. Kehadiran saksi tidak menggantikan syarat kecakapan hukum; pihak tidak cakap tetap wajib diwakili pihak yang berwenang.",
+      "Salah. Pihak tidak cakap hukum tetap berstatus subjek hukum (tetap menyandang hak dan kewajiban), hanya saja tindakannya harus diwakili."
+    ],
+    "answer_index": 1,
+    "explanation": "Orang yang tidak cakap hukum (belum dewasa, di bawah pengampuan, atau pailit) tetap subjek hukum namun tidak dapat bertindak sendiri sehingga harus diwakili.",
+    "reference": "Bab 2.3 — Subjek Hukum Orang: Cakap Hukum, Tidak Cakap Hukum, Perwalian, dan Pengampuan"
+  },
+  {
+    "id": 13,
+    "topic": "Bab 2: Subjek Hukum & Nasabah Perorangan",
+    "difficulty": "Sedang",
+    "question": "Mekanisme perwakilan hukum bagi mereka yang belum dewasa dan tidak berada di bawah kekuasaan orang tua disebut ....",
+    "options": [
+      "Konsinyasi (Penitipan)",
+      "Perwalian (Voogdij)",
+      "Pemberian Kuasa (Lastgeving)",
+      "Pengampuan (Curatele)"
+    ],
+    "option_explanations": [
+      "Salah. Konsinyasi adalah salah satu sebab hapusnya perikatan berupa penawaran pembayaran diikuti penitipan ke pengadilan.",
+      "Benar. Perwalian (Voogdij) berlaku bagi mereka yang belum dewasa dan tidak berada di bawah kekuasaan orang tua.",
+      "Salah. Pemberian kuasa adalah perjanjian pelimpahan wewenang dari pemberi kuasa yang cakap hukum kepada penerima kuasa.",
+      "Salah. Pengampuan (Curatele) berlaku bagi orang dewasa yang karena keadaannya dianggap tidak cakap hukum."
+    ],
+    "answer_index": 1,
+    "explanation": "Perwalian (Voogdij) melindungi anak belum dewasa yang tidak berada di bawah kekuasaan orang tua, melalui wali yang ditetapkan orang tua atau hakim.",
+    "reference": "Bab 2.3 — Subjek Hukum Orang: Cakap Hukum, Tidak Cakap Hukum, Perwalian, dan Pengampuan"
+  },
+  {
+    "id": 14,
+    "topic": "Bab 2: Subjek Hukum & Nasabah Perorangan",
+    "difficulty": "Sedang",
+    "question": "Empat alasan yang dapat menyebabkan seorang dewasa ditempatkan di bawah Pengampuan (Curatele) sesuai modul adalah ....",
+    "options": [
+      "Dungu, belum berusia 21 tahun, boros, atau menjadi sekutu CV",
+      "Sakit jiwa/otak, berutang di bank, mata gelap, atau pensiun",
+      "Mata gelap, dungu, sakit jiwa/otak, atau boros",
+      "Belum menikah, belum bekerja, boros, atau pindah domisili"
+    ],
+    "option_explanations": [
+      "Salah. Belum berusia 21 tahun termasuk ranah perwalian (belum dewasa), bukan pengampuan bagi orang dewasa.",
+      "Salah. Berutang di bank dan pensiun bukan alasan penetapan pengampuan seseorang.",
+      "Benar. Empat alasan pengampuan bagi orang dewasa adalah mata gelap, dungu, sakit jiwa/otak, atau boros.",
+      "Salah. Belum menikah, belum bekerja, dan pindah domisili bukan alasan hukum untuk menetapkan pengampuan."
+    ],
+    "answer_index": 2,
+    "explanation": "Pengampuan (Curatele) ditetapkan melalui Penetapan Pengadilan atas orang dewasa karena alasan mata gelap, dungu, sakit jiwa/otak, atau boros.",
+    "reference": "Bab 2.3 — Subjek Hukum Orang: Cakap Hukum, Tidak Cakap Hukum, Perwalian, dan Pengampuan"
+  },
+  {
+    "id": 15,
+    "topic": "Bab 2: Subjek Hukum & Nasabah Perorangan",
+    "difficulty": "Sulit",
+    "question": "Permohonan penetapan Pengampuan (Curatele) ke Pengadilan dapat diajukan oleh ....",
+    "options": [
+      "Notaris pembuat akta pendirian usaha tanpa memerlukan Penetapan Pengadilan",
+      "Hanya orang tua kandung yang masih hidup terlama melalui surat wasiat bermeterai",
+      "Setiap rekan bisnis atau kreditur bank yang memiliki tagihan jatuh tempo pada nasabah",
+      "Keluarga sedarah garis lurus atau garis samping sampai derajat ke-4, atau suami/istri"
+    ],
+    "option_explanations": [
+      "Salah. Pengampuan wajib didasarkan pada Penetapan Pengadilan, bukan ditetapkan oleh Notaris.",
+      "Salah. Penunjukan lewat surat wasiat oleh orang tua merupakan mekanisme penetapan wali dalam Perwalian, bukan Pengampuan.",
+      "Salah. Rekan bisnis atau kreditur bank bukan pihak pemohon pengampuan yang disebutkan dalam ketentuan tersebut.",
+      "Benar. Permohonan pengampuan diajukan ke Pengadilan oleh keluarga sedarah (garis lurus maupun samping s.d. derajat ke-4) atau suami/istri."
+    ],
+    "answer_index": 3,
+    "explanation": "Pengampuan diajukan ke Pengadilan oleh keluarga sedarah (garis lurus/samping hingga derajat ke-4) atau suami/istri dan sah berdasarkan Penetapan Pengadilan.",
+    "reference": "Bab 2.3 — Subjek Hukum Orang: Cakap Hukum, Tidak Cakap Hukum, Perwalian, dan Pengampuan"
+  },
+  {
+    "id": 16,
+    "topic": "Bab 3: Badan Usaha Bukan Badan Hukum",
+    "difficulty": "Mudah",
+    "question": "Perbedaan paling mendasar antara Badan Usaha Badan Hukum dan Badan Usaha Bukan Badan Hukum terletak pada ....",
+    "options": [
+      "Kewajiban memiliki Nomor Induk Berusaha (NIB) melalui sistem OSS pemerintah",
+      "Kebolehan menjalankan kegiatan usaha komersial dan membuka rekening di bank",
+      "Pemisahan harta kekayaan dan kemandirian tanggung jawab atas hak dan kewajiban",
+      "Jumlah minimal pegawai tetap yang wajib dipekerjakan sejak tahun pertama"
+    ],
+    "option_explanations": [
+      "Salah. Baik Badan Hukum maupun Bukan Badan Hukum sebagai pelaku usaha sama-sama wajib memiliki NIB.",
+      "Salah. Kedua kategori badan usaha tersebut sama-sama boleh menjalankan usaha komersial dan menjadi nasabah bank.",
+      "Benar. Badan Hukum dapat bertanggung jawab sendiri dengan harta kekayaan terpisah, sedangkan Bukan Badan Hukum tanggung jawabnya meluas ke harta pribadi pemilik.",
+      "Salah. Jumlah pegawai tetap bukan kriteria pembeda status badan hukum dan bukan badan hukum."
+    ],
+    "answer_index": 2,
+    "explanation": "Badan Hukum memiliki harta kekayaan terpisah dan dapat bertanggung jawab sendiri, sedangkan Bukan Badan Hukum tidak dapat bertanggung jawab sendiri sehingga meluas ke harta pribadi pemilik.",
+    "reference": "Bab 3.1 — Perbedaan Prinsip: Badan Hukum vs. Bukan Badan Hukum"
+  },
+  {
+    "id": 17,
+    "topic": "Bab 3: Badan Usaha Bukan Badan Hukum",
+    "difficulty": "Sedang",
+    "question": "Dalam Persekutuan Perdata (Maatschap), pemasukan modal yang disetorkan oleh dua orang atau lebih untuk membagi keuntungan disebut inbreng, yang dapat berupa ....",
+    "options": [
+      "Uang, barang, atau kerajinan/keahlian",
+      "Hanya uang tunai yang disetor ke rekening giro",
+      "Saham beredar, obligasi negara, atau dividen",
+      "Hanya tanah dan bangunan berakta notariil"
+    ],
+    "option_explanations": [
+      "Benar. Inbreng dalam Persekutuan Perdata (Maatschap) dapat berupa uang, barang, atau kerajinan/keahlian.",
+      "Salah. Inbreng tidak dibatasi hanya pada uang tunai karena barang dan keahlian juga diperkenankan.",
+      "Salah. Saham dan dividen adalah instrumen permodalan Perseroan Terbatas, bukan jenis inbreng Maatschap.",
+      "Salah. Inbreng tidak terbatas pada tanah dan bangunan saja."
+    ],
+    "answer_index": 0,
+    "explanation": "Persekutuan Perdata (Maatschap) dibentuk oleh 2 orang atau lebih dengan pemasukan (inbreng) berupa uang, barang, atau kerajinan/keahlian.",
+    "reference": "Bab 3.2 — Jenis Badan Usaha Bukan Badan Hukum (Maatschap, Firma, dan CV)"
+  },
+  {
+    "id": 18,
+    "topic": "Bab 3: Badan Usaha Bukan Badan Hukum",
+    "difficulty": "Sedang",
+    "question": "Berikut ini yang BUKAN merupakan sebab berakhirnya Persekutuan Perdata (Maatschap) sesuai modul adalah ....",
+    "options": [
+      "Berakhirnya jangka waktu pendirian yang disepakati para sekutu",
+      "Musnahnya barang yang menjadi objek persekutuan perdata",
+      "Perubahan alamat kantor cabang persekutuan di dalam satu provinsi",
+      "Salah satu sekutu meninggal dunia, di bawah pengampuan, atau pailit"
+    ],
+    "option_explanations": [
+      "Salah. Berakhirnya jangka waktu pendirian merupakan salah satu dari 4 sebab berakhirnya Maatschap.",
+      "Salah. Musnahnya barang yang menjadi objek persekutuan merupakan sebab berakhirnya Maatschap.",
+      "Benar. Perubahan alamat kantor cabang tidak menyebabkan berakhirnya Persekutuan Perdata (Maatschap).",
+      "Salah. Meninggalnya, pengampuan, atau kepailitan salah satu sekutu merupakan sebab berakhirnya Maatschap."
+    ],
+    "answer_index": 2,
+    "explanation": "Maatschap berakhir karena kesepakatan para sekutu, berakhirnya jangka waktu, musnahnya barang objek, atau salah satu sekutu meninggal/pengampuan/pailit.",
+    "reference": "Bab 3.2 — Jenis Badan Usaha Bukan Badan Hukum (Maatschap, Firma, dan CV)"
+  },
+  {
+    "id": 19,
+    "topic": "Bab 3: Badan Usaha Bukan Badan Hukum",
+    "difficulty": "Mudah",
+    "question": "Badan usaha bukan badan hukum yang menjalankan usaha di bawah satu nama bersama, di mana seluruh pesero berhak mewakili perseroan dan bertanggung jawab secara tanggung renteng hingga harta pribadi adalah ....",
+    "options": [
+      "Perseroan Perorangan (UMK)",
+      "Yayasan (Stichting)",
+      "Perseroan Terbatas (PT)",
+      "Firma (Vennootschap Onder Firma / Fa)"
+    ],
+    "option_explanations": [
+      "Salah. Perseroan Perorangan adalah bentuk PT berbadan hukum yang didirikan oleh 1 orang saja.",
+      "Salah. Yayasan adalah Badan Hukum nirlaba yang memiliki organ Pembina, Pengurus, dan Pengawas.",
+      "Salah. PT adalah Badan Hukum dengan tanggung jawab pemegang saham terbatas pada jumlah saham yang dimilikinya.",
+      "Benar. Firma menjalankan usaha di bawah satu nama bersama, seluruh pesero berhak mewakili, dan bertanggung jawab tanggung renteng hingga harta pribadi."
+    ],
+    "answer_index": 3,
+    "explanation": "Firma didirikan oleh 2 orang atau lebih dengan akta otentik di bawah satu nama bersama, dan seluruh peseronya bertanggung jawab tanggung renteng sampai harta pribadi.",
+    "reference": "Bab 3.2 — Jenis Badan Usaha Bukan Badan Hukum (Maatschap, Firma, dan CV)"
+  },
+  {
+    "id": 20,
+    "topic": "Bab 3: Badan Usaha Bukan Badan Hukum",
+    "difficulty": "Mudah",
+    "question": "Dalam struktur Perseroan Komanditer (CV), sekutu yang berhak mewakili serta mengelola perseroan dan bertanggung jawab sampai ke harta pribadi disebut ....",
+    "options": [
+      "Dewan Komisaris (Pengawas Perseroan)",
+      "Sekutu Komanditer (Sekutu Pasif / Pelepas Uang)",
+      "Sekutu Komplementer (Sekutu Aktif / Pengurus)",
+      "Pembina (Organ Tertinggi Yayasan)"
+    ],
+    "option_explanations": [
+      "Salah. Dewan Komisaris merupakan organ pengawas pada Perseroan Terbatas (PT), bukan pada CV.",
+      "Salah. Sekutu Komanditer (pasif) tidak berhak mengelola CV dan tanggung jawabnya hanya sebatas modal yang disetorkan.",
+      "Benar. Sekutu Komplementer (sekutu aktif/pengurus) berhak mewakili dan mengelola CV serta bertanggung jawab sampai harta pribadinya.",
+      "Salah. Pembina merupakan organ tertinggi pada badan hukum Yayasan, bukan pada CV."
+    ],
+    "answer_index": 2,
+    "explanation": "CV memiliki dua jenis sekutu: Sekutu Komplementer (aktif, berhak mewakili/mengelola, tanggung jawab sampai harta pribadi) dan Sekutu Komanditer (pasif).",
+    "reference": "Bab 3.2 — Jenis Badan Usaha Bukan Badan Hukum (Maatschap, Firma, dan CV)"
+  },
+  {
+    "id": 21,
+    "topic": "Bab 3: Badan Usaha Bukan Badan Hukum",
+    "difficulty": "Mudah",
+    "question": "Kedudukan dan batas tanggung jawab Sekutu Komanditer (Sekutu Pasif / Pelepas Uang) pada Perseroan Komanditer (CV) adalah ....",
+    "options": [
+      "Berhak mengelola operasional harian CV dan bertanggung jawab sampai harta pribadi",
+      "Berhak menandatangani perjanjian kredit CV secara tanggung renteng dengan sekutu lain",
+      "Tidak wajib menyetorkan modal dan bebas dari seluruh risiko kerugian perseroan",
+      "Tidak berhak mewakili atau mengelola CV dan bertanggung jawab sebatas modal disetor"
+    ],
+    "option_explanations": [
+      "Salah. Kewenangan mengelola dan tanggung jawab sampai harta pribadi melekat pada Sekutu Komplementer, bukan Sekutu Komanditer.",
+      "Salah. Sekutu Komanditer tidak berhak mewakili CV untuk menandatangani perjanjian.",
+      "Salah. Sekutu Komanditer tetap menanggung risiko kerugian sebatas jumlah modal yang disetorkannya ke dalam CV.",
+      "Benar. Sekutu Komanditer tidak berhak mewakili atau mengelola CV dan tanggung jawabnya terbatas sebatas modal yang disetorkannya."
+    ],
+    "answer_index": 3,
+    "explanation": "Sekutu Komanditer berperan sebagai pemodal pasif yang tidak berhak mengurus CV dan hanya bertanggung jawab sebesar modal yang disetorkannya.",
+    "reference": "Bab 3.2 — Jenis Badan Usaha Bukan Badan Hukum (Maatschap, Firma, dan CV)"
+  },
+  {
+    "id": 22,
+    "topic": "Bab 3: Badan Usaha Bukan Badan Hukum",
+    "difficulty": "Sedang",
+    "question": "Pembubaran Firma dan Perseroan Komanditer (CV) dilakukan dengan cara membuat ....",
+    "options": [
+      "Laporan pembubaran melalui formulir SABH tanpa akta notaris",
+      "Surat kuasa khusus yang diserahkan kepada kepala cabang bank",
+      "Pernyataan pembubaran lisan yang diumumkan pada rapat anggota",
+      "Akta pembubaran yang didaftarkan kepada Menteri melalui SABU"
+    ],
+    "option_explanations": [
+      "Salah. SABH digunakan untuk Badan Hukum (seperti PT), sedangkan Firma dan CV didaftarkan melalui SABU.",
+      "Salah. Surat kuasa ke cabang bank bukan mekanisme hukum pembubaran Firma maupun CV.",
+      "Salah. Pembubaran Firma dan CV tidak dilakukan secara lisan pada rapat anggota.",
+      "Benar. Pembubaran Firma dan CV dilakukan dengan akta pembubaran yang didaftarkan kepada Menteri melalui Sistem Administrasi Badan Usaha (SABU)."
+    ],
+    "answer_index": 3,
+    "explanation": "Baik Firma maupun CV dibubarkan melalui akta pembubaran yang didaftarkan kepada Menteri melalui Sistem Administrasi Badan Usaha (SABU).",
+    "reference": "Bab 3.2 — Jenis Badan Usaha Bukan Badan Hukum (Maatschap, Firma, dan CV)"
+  },
+  {
+    "id": 23,
+    "topic": "Bab 3: Badan Usaha Bukan Badan Hukum",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan Permenkumham Nomor 17 Tahun 2018, tiga tahapan elektronik pendaftaran CV, Firma, dan Persekutuan Perdata secara berurutan adalah ....",
+    "options": [
+      "Pengajuan nama melalui SABU → Permohonan pendaftaran melalui SABU → Penerbitan SKT",
+      "Penerbitan SKT → Pengajuan nama melalui SABH → Pengesahan status badan hukum",
+      "Permohonan pendaftaran di Pengadilan Negeri → Pengumuman koran → Penerbitan NIB",
+      "Pengajuan nama melalui OSS → Pembuatan Anggaran Dasar → Penerbitan bukti badan hukum"
+    ],
+    "option_explanations": [
+      "Benar. Tiga tahap pendaftaran di SABU sesuai Permenkumham 17/2018 adalah Pengajuan Nama, Permohonan Pendaftaran, dan Penerbitan SKT.",
+      "Salah. Urutan terbalik, sistem yang dipakai adalah SABU (bukan SABH), dan tidak menghasilkan pengesahan badan hukum.",
+      "Salah. Pendaftaran di Pengadilan Negeri adalah mekanisme historis lama yang telah dialihkan secara elektronik melalui SABU.",
+      "Salah. Pengajuan nama CV/Firma dilakukan melalui SABU Kemenkumham, bukan melalui OSS."
+    ],
+    "answer_index": 0,
+    "explanation": "Permenkumham No. 17/2018 mengatur pendaftaran elektronik via SABU dalam tiga langkah: pengajuan nama, permohonan pendaftaran, dan penerbitan SKT.",
+    "reference": "Bab 3.3 — Mekanisme Pendaftaran Persekutuan Perdata, Firma, dan CV (Permenkumham No. 17/2018)"
+  },
+  {
+    "id": 24,
+    "topic": "Bab 3: Badan Usaha Bukan Badan Hukum",
+    "difficulty": "Sedang",
+    "question": "Sifat hukum dari Surat Keterangan Terdaftar (SKT) yang diterbitkan Menteri Hukum dan HAM melalui SABU untuk CV, Firma, dan Persekutuan Perdata adalah ....",
+    "options": [
+      "Merupakan izin lingkungan dan izin lokasi yang menggantikan seluruh izin usaha",
+      "Bukan merupakan bukti pengesahan atau pengukuhan sebagai badan hukum",
+      "Merupakan bukti pengesahan resmi bahwa entitas berubah menjadi badan hukum",
+      "Merupakan pengganti akta notaris sehingga pendirian tidak perlu akta otentik"
+    ],
+    "option_explanations": [
+      "Salah. SKT adalah bukti pendaftaran badan usaha, bukan pengganti izin lingkungan atau izin lokasi.",
+      "Benar. SKT hanya bukti pendaftaran administratif di SABU dan BUKAN bukti pengesahan atau pengukuhan sebagai badan hukum.",
+      "Salah. Meskipun memperoleh SKT dari Menteri, status CV, Firma, dan Maatschap tetap Badan Usaha Bukan Badan Hukum.",
+      "Salah. Pendirian Firma dan CV tetap wajib dibuat dengan akta otentik sebelum didaftarkan ke SABU."
+    ],
+    "answer_index": 1,
+    "explanation": "Ketentuan krusial Permenkumham No. 17/2018 menegaskan bahwa SKT bukan merupakan bukti pengesahan atau pengukuhan sebagai badan hukum.",
+    "reference": "Bab 3.3 — Mekanisme Pendaftaran Persekutuan Perdata, Firma, dan CV (Permenkumham No. 17/2018)"
+  },
+  {
+    "id": 25,
+    "topic": "Bab 3: Badan Usaha Bukan Badan Hukum",
+    "difficulty": "Sulit",
+    "question": "Sesuai Permenkumham Nomor 17 Tahun 2018 (berlaku 1 Agustus 2018), CV, Firma, dan Persekutuan Perdata yang sebelumnya telah terdaftar di Pengadilan Negeri wajib melakukan pencatatan ulang secara elektronik paling lambat tanggal ....",
+    "options": [
+      "1 Januari 2020",
+      "31 Desember 2021",
+      "1 Agustus 2019",
+      "1 Agustus 2018"
+    ],
+    "option_explanations": [
+      "Salah. Batas akhir kewajiban pencatatan ulang yang ditetapkan adalah 1 Agustus 2019, bukan 1 Januari 2020.",
+      "Salah. Tenggang waktu pencatatan ulang berakhir pada 1 Agustus 2019, bukan 31 Desember 2021.",
+      "Benar. Permenkumham No. 17 Tahun 2018 mewajibkan pencatatan pendaftaran ulang secara elektronik paling lambat 1 Agustus 2019 (1 tahun sejak berlaku).",
+      "Salah. Tanggal 1 Agustus 2018 adalah tanggal mulai berlakunya Permenkumham No. 17/2018, bukan batas akhir pencatatan ulang."
+    ],
+    "answer_index": 2,
+    "explanation": "CV, Firma, dan Persekutuan Perdata yang sebelumnya terdaftar di Pengadilan Negeri wajib melakukan pencatatan ulang elektronik via SABU paling lambat 1 Agustus 2019.",
+    "reference": "Bab 3.3 — Mekanisme Pendaftaran Persekutuan Perdata, Firma, dan CV (Permenkumham No. 17/2018)"
+  },
+  {
+    "id": 26,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Mudah",
+    "question": "Tiga organ utama dalam struktur badan hukum Perseroan Terbatas (PT) adalah ....",
+    "options": [
+      "Pembina, Pengurus, dan Pengawas",
+      "Rapat Umum Pemegang Saham (RUPS), Direksi, dan Dewan Komisaris",
+      "Sekutu Komplementer, Sekutu Komanditer, dan Pemegang Saham",
+      "Rapat Anggota, Pengurus, dan Pengawas"
+    ],
+    "option_explanations": [
+      "Salah. Pembina, Pengurus, dan Pengawas merupakan tiga organ pada badan hukum Yayasan.",
+      "Benar. Tiga organ Perseroan Terbatas (PT) adalah RUPS, Direksi, dan Dewan Komisaris.",
+      "Salah. Sekutu Komplementer dan Sekutu Komanditer adalah struktur sekutu pada CV.",
+      "Salah. Rapat Anggota, Pengurus, dan Pengawas merupakan tiga organ pada badan hukum Koperasi."
+    ],
+    "answer_index": 1,
+    "explanation": "Sesuai UU Perseroan Terbatas, struktur organ PT terdiri atas Rapat Umum Pemegang Saham (RUPS), Direksi, dan Dewan Komisaris.",
+    "reference": "Bab 4.1 — Perseroan Terbatas (PT): Pendirian, Organ, Kewenangan Direksi, dan PT Belum Berbadan Hukum"
+  },
+  {
+    "id": 27,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan Pasal 7 UU PT sebagaimana telah diubah melalui UU Cipta Kerja, suatu Perseroan Terbatas (PT) memperoleh status badan hukum setelah ....",
+    "options": [
+      "Memperoleh Surat Keterangan Terdaftar (SKT) dari Pengadilan Negeri",
+      "Didaftarkan kepada Menteri dan mendapatkan bukti pendaftaran",
+      "Akta pendiriannya ditandatangani oleh para pendiri di depan saksi",
+      "Menyelenggarakan RUPS pertama dalam jangka waktu enam puluh hari"
+    ],
+    "option_explanations": [
+      "Salah. SKT merupakan bukti pendaftaran badan usaha bukan badan hukum (CV/Firma/Maatschap) di SABU, bukan status badan hukum PT.",
+      "Benar. Sesuai Pasal 7 UU PT jo. UU Cipta Kerja, PT memperoleh status badan hukum setelah didaftarkan kepada Menteri dan mendapatkan bukti pendaftaran.",
+      "Salah. Penandatanganan akta pendirian saja belum memberikan status badan hukum sebelum didaftarkan kepada Menteri.",
+      "Salah. RUPS pertama dalam 60 hari adalah mekanisme pengambilalihan tindakan hukum PT yang dilakukan sebelum berbadan hukum."
+    ],
+    "answer_index": 1,
+    "explanation": "Pasal 7 UU PT jo. UU Cipta Kerja menetapkan bahwa PT memperoleh status badan hukum setelah didaftarkan kepada Menteri dan mendapatkan bukti pendaftaran.",
+    "reference": "Bab 4.1 — Perseroan Terbatas (PT): Pendirian, Organ, Kewenangan Direksi, dan PT Belum Berbadan Hukum"
+  },
+  {
+    "id": 28,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan Pasal 92 ayat (1) UU Nomor 40 Tahun 2007, tiga fungsi utama Direksi dalam mewakili Perseroan Terbatas adalah ....",
+    "options": [
+      "Mengatur dan menjalankan usaha, mengelola kekayaan, serta mewakili perseroan di dalam dan luar pengadilan",
+      "Menentukan susunan Pembina, mengawasi pelaksanaan tugas pengurus, serta menetapkan kuasa substitusi",
+      "Menyusun akta otentik pendirian, menerbitkan NIB usaha, serta menyetujui permohonan pengampuan",
+      "Mengubah Anggaran Dasar, memberhentikan Dewan Komisaris, serta menetapkan pembagian SHU koperasi"
+    ],
+    "option_explanations": [
+      "Benar. Pasal 92 ayat (1) UU PT menetapkan Direksi mengatur & menjalankan usaha, mengelola kekayaan, dan mewakili perseroan di dalam maupun di luar pengadilan.",
+      "Salah. Pembina adalah organ Yayasan, bukan kewenangan Direksi PT.",
+      "Salah. Akta otentik dibuat notaris, NIB diterbitkan OSS, dan pengampuan ditetapkan Pengadilan.",
+      "Salah. Mengubah AD dan memberhentikan komisaris adalah wewenang RUPS, sedangkan SHU adalah milik Koperasi."
+    ],
+    "answer_index": 0,
+    "explanation": "Pasal 92 ayat (1) UU PT memberikan kewenangan kepada Direksi untuk menjalankan usaha, mengelola kekayaan, dan mewakili PT di dalam maupun di luar pengadilan.",
+    "reference": "Bab 4.1 — Perseroan Terbatas (PT): Pendirian, Organ, Kewenangan Direksi, dan PT Belum Berbadan Hukum"
+  },
+  {
+    "id": 29,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Sedang",
+    "question": "Doktrin hukum korporasi yang mewajibkan Direksi melaksanakan amanah dengan itikad baik semata-mata demi kepentingan Perseroan disertai kemampuan (skill) dan kehati-hatian (care) adalah ....",
+    "options": [
+      "Pacta Sunt Servanda",
+      "Business Judgement Rule",
+      "Fiduciary Duty",
+      "Freedom of Contract"
+    ],
+    "option_explanations": [
+      "Salah. Pacta Sunt Servanda adalah asas hukum perjanjian bahwa kontrak sah berlaku sebagai undang-undang bagi pembuatnya.",
+      "Salah. Business Judgement Rule adalah doktrin yang melindungi Direksi atas keputusan bisnis sepanjang sesuai standar kehati-hatian dan kewenangan.",
+      "Benar. Fiduciary Duty adalah kewajiban Direksi menjalankan amanah dengan itikad baik, skill, dan care semata-mata demi kepentingan dan tujuan Perseroan.",
+      "Salah. Freedom of Contract adalah asas kebebasan berkontrak dalam membuat perjanjian."
+    ],
+    "answer_index": 2,
+    "explanation": "Fiduciary Duty menuntut Direksi bertindak berdasarkan amanah dengan itikad baik, kemampuan (skill), dan kehati-hatian (care) demi kepentingan Perseroan.",
+    "reference": "Bab 4.1 — Perseroan Terbatas (PT): Pendirian, Organ, Kewenangan Direksi, dan PT Belum Berbadan Hukum"
+  },
+  {
+    "id": 30,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Sedang",
+    "question": "Doktrin yang melindungi Direksi atas keputusan bisnis yang merupakan transaksi perseroan sepanjang dilakukan dalam batas kewenangan, penuh kehati-hatian, itikad baik, dan sesuai standard of conduct disebut ....",
+    "options": [
+      "Hak Substitusi",
+      "Business Judgement Rule",
+      "Tanggung Renteng",
+      "Fiduciary Duty"
+    ],
+    "option_explanations": [
+      "Salah. Hak Substitusi adalah hak penerima kuasa melimpahkan kewenangan kuasanya kepada pengganti.",
+      "Benar. Business Judgement Rule melindungi Direksi atas keputusan bisnis perseroan selama diambil dalam batas kewenangan, itikad baik, dan penuh kehati-hatian.",
+      "Salah. Tanggung Renteng adalah bentuk pertanggungjawaban penuh bersama hingga harta pribadi.",
+      "Salah. Fiduciary Duty adalah kewajiban amanah Direksi dalam mengurus perseroan, bukan doktrin perlindungan atas keputusan bisnis."
+    ],
+    "answer_index": 1,
+    "explanation": "Business Judgement Rule memberikan perlindungan hukum bagi Direksi atas keputusan bisnis perseroan yang diambil dengan itikad baik, hati-hati, dan dalam batas kewenangan.",
+    "reference": "Bab 4.1 — Perseroan Terbatas (PT): Pendirian, Organ, Kewenangan Direksi, dan PT Belum Berbadan Hukum"
+  },
+  {
+    "id": 31,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Sulit",
+    "question": "Pada prinsipnya PT didirikan oleh minimal 2 orang, KECUALI lima entitas berdasarkan Pasal 7 UU PT jo. UU Cipta Kerja. Manakah yang BUKAN termasuk lima pengecualian tersebut?",
+    "options": [
+      "Persero yang seluruh sahamnya dimiliki oleh negara (BUMN)",
+      "Badan Usaha Milik Daerah (BUMD) dan BUMDesa",
+      "Perseroan yang memenuhi kriteria Usaha Mikro dan Kecil (UMK)",
+      "Perseroan swasta berskala usaha besar milik satu keluarga"
+    ],
+    "option_explanations": [
+      "Salah. Persero BUMN yang seluruh sahamnya milik negara termasuk dalam 5 pengecualian pendirian PT oleh 1 pihak.",
+      "Salah. BUMD dan BUMDesa termasuk dalam 5 pengecualian pendirian PT oleh 1 pihak.",
+      "Salah. Perseroan yang memenuhi kriteria UMK (Perseroan Perorangan) termasuk dalam 5 pengecualian tersebut.",
+      "Benar. Perseroan swasta berskala usaha besar tidak termasuk dalam 5 pengecualian pendirian PT oleh 1 orang sehingga tetap wajib minimal 2 orang."
+    ],
+    "answer_index": 3,
+    "explanation": "Lima pengecualian pendirian PT oleh 1 pihak adalah Persero BUMN, BUMD, BUMDesa, Perseroan pengelola pasar modal, dan Perseroan kriteria UMK.",
+    "reference": "Bab 4.1 — Perseroan Terbatas (PT): Pendirian, Organ, Kewenangan Direksi, dan PT Belum Berbadan Hukum"
+  },
+  {
+    "id": 32,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Sulit",
+    "question": "Sesuai Pasal 14 UU PT, tindakan hukum yang dilakukan atas nama PT sebelum memperoleh status badan hukum baru mengikat dan beralih menjadi tanggung jawab PT apabila ....",
+    "options": [
+      "Dilakukan oleh Direktur Utama seorang diri, lalu dilaporkan secara tertulis kepada bank pemberi fasilitas kredit dalam 30 hari",
+      "Dilakukan bersama pendiri, Direksi, dan Komisaris, lalu disetujui seluruh pemegang saham pada RUPS Pertama maksimal 60 hari setelah berbadan hukum",
+      "Dilakukan oleh seluruh pendiri dan notaris, lalu didaftarkan melalui SABU untuk memperoleh Surat Keterangan Terdaftar dalam 14 hari",
+      "Dilakukan oleh salah satu pendiri mayoritas, lalu disetujui Dewan Komisaris dalam rapat internal maksimal 90 hari setelah akta ditandatangani"
+    ],
+    "option_explanations": [
+      "Salah. Direktur Utama tidak dapat bertindak sendiri untuk mengikat PT sebelum berbadan hukum, dan batas RUPS Pertama adalah 60 hari.",
+      "Benar. Pasal 14 UU PT mensyaratkan tindakan dilakukan bersama pendiri, Direksi, & Komisaris (tanggung renteng) dan disetujui seluruh pemegang saham dalam RUPS Pertama maksimal 60 hari setelah berbadan hukum.",
+      "Salah. PT didaftarkan melalui SABH (bukan SABU) dan pengambilalihan tindakan hukum memerlukan persetujuan bulat RUPS Pertama dalam 60 hari.",
+      "Salah. Persetujuan pengambilalihan wajib diberikan oleh seluruh pemegang saham dalam RUPS Pertama (bukan hanya Komisaris) paling lambat 60 hari."
+    ],
+    "answer_index": 1,
+    "explanation": "Menurut Pasal 14 UU PT, perbuatan hukum sebelum PT berbadan hukum dilakukan bersama-sama secara tanggung renteng oleh pendiri, Direksi, dan Komisaris, serta disetujui RUPS Pertama seluruh pemegang saham maksimal 60 hari setelah berbadan hukum.",
+    "reference": "Bab 4.1 — Perseroan Terbatas (PT): Pendirian, Organ, Kewenangan Direksi, dan PT Belum Berbadan Hukum"
+  },
+  {
+    "id": 33,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Mudah",
+    "question": "Tiga organ yang membentuk struktur badan hukum Koperasi sesuai modul adalah ....",
+    "options": [
+      "Pembina, Pengurus, dan Pengawas",
+      "Rapat Anggota, Pengawas, dan Pengurus",
+      "Pendiri, Direktur, dan Pemegang Saham",
+      "RUPS, Direksi, dan Dewan Komisaris"
+    ],
+    "option_explanations": [
+      "Salah. Pembina, Pengurus, dan Pengawas adalah tiga organ badan hukum Yayasan.",
+      "Benar. Tiga organ Koperasi adalah Rapat Anggota (kekuasaan tertinggi), Pengawas, dan Pengurus.",
+      "Salah. Direktur sekaligus Pemegang Saham tunggal merupakan struktur Perseroan Perorangan.",
+      "Salah. RUPS, Direksi, dan Dewan Komisaris adalah tiga organ Perseroan Terbatas (PT)."
+    ],
+    "answer_index": 1,
+    "explanation": "Struktur organisasi badan hukum Koperasi terdiri atas Rapat Anggota sebagai pemegang kekuasaan tertinggi, Pengawas, dan Pengurus.",
+    "reference": "Bab 4.2 — Badan Hukum Koperasi"
+  },
+  {
+    "id": 34,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Sedang",
+    "question": "Berikut ini yang merupakan kewenangan utama Rapat Anggota pada badan hukum Koperasi sesuai modul adalah ....",
+    "options": [
+      "Menjalankan transaksi operasional harian koperasi dan menandatangani seluruh cek penarikan rekening bank",
+      "Menetapkan kebijakan umum, mengubah Anggaran Dasar, memilih Pengawas/Pengurus, dan menetapkan pembagian SHU",
+      "Menerbitkan Surat Keterangan Terdaftar (SKT) bagi koperasi melalui Sistem Administrasi Badan Usaha",
+      "Menetapkan pengampuan bagi anggota koperasi yang mengalami kesulitan pelunasan pinjaman"
+    ],
+    "option_explanations": [
+      "Salah. Operasional harian koperasi dijalankan oleh Pengurus, bukan oleh Rapat Anggota.",
+      "Benar. Rapat Anggota berwenang menetapkan kebijakan umum, mengubah AD, memilih/mengangkat/memberhentikan Pengawas & Pengurus, dan menetapkan pembagian SHU.",
+      "Salah. Pengesahan badan hukum koperasi diterbitkan oleh Kementerian Hukum dan HAM, bukan Rapat Anggota.",
+      "Salah. Pengampuan hanya dapat ditetapkan melalui Penetapan Pengadilan."
+    ],
+    "answer_index": 1,
+    "explanation": "Rapat Anggota sebagai organ tertinggi Koperasi berwenang menetapkan kebijakan umum, mengubah AD, mengangkat/memberhentikan Pengawas & Pengurus, serta menetapkan pembagian SHU.",
+    "reference": "Bab 4.2 — Badan Hukum Koperasi"
+  },
+  {
+    "id": 35,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Mudah",
+    "question": "Organ tertinggi dalam badan hukum Yayasan yang berwenang mengubah Anggaran Dasar serta mengangkat dan memberhentikan Pengurus maupun Pengawas adalah ....",
+    "options": [
+      "Pengawas",
+      "Pengurus",
+      "Rapat Anggota",
+      "Pembina"
+    ],
+    "option_explanations": [
+      "Salah. Pengawas bertugas mengawasi dan memberi nasihat kepada Pengurus dalam menjalankan kegiatan yayasan.",
+      "Salah. Pengurus adalah organ pelaksana kepengurusan dan perwakilan yayasan.",
+      "Salah. Rapat Anggota adalah organ tertinggi pada Koperasi, bukan pada Yayasan.",
+      "Benar. Pembina adalah organ tertinggi Yayasan yang berwenang mengubah AD, mengangkat/memberhentikan Pengurus & Pengawas, dan menetapkan kebijakan umum."
+    ],
+    "answer_index": 3,
+    "explanation": "Yayasan (UU No. 28/2004 jo. UU No. 16/2001) didirikan oleh 1 orang atau lebih dengan akta notaris dan memiliki tiga organ: Pembina, Pengurus, dan Pengawas.",
+    "reference": "Bab 4.3 — Badan Hukum Yayasan"
+  },
+  {
+    "id": 36,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Sedang",
+    "question": "Karakteristik pendirian Perseroan Perorangan menurut UU Cipta Kerja dan Permenkumham Nomor 21 Tahun 2021 adalah ....",
+    "options": [
+      "Didirikan khusus untuk perusahaan besar bermodal di atas Rp5 miliar dengan organ Dewan Komisaris",
+      "Didirikan 1 orang tanpa status badan hukum sehingga tanggung jawabnya selalu sampai harta pribadi",
+      "Didirikan minimal 2 orang dengan akta notaris dan wajib menyerahkan dokumen pendukung ke SABU",
+      "Didirikan 1 orang tanpa akta notaris dan Anggaran Dasar, cukup Pernyataan Pendirian via SABH"
+    ],
+    "option_explanations": [
+      "Salah. Perseroan Perorangan khusus untuk kriteria Usaha Mikro dan Kecil (modal s.d. Rp5 miliar) tanpa Dewan Komisaris.",
+      "Salah. Perseroan Perorangan merupakan bentuk PT yang berstatus Badan Hukum penuh.",
+      "Salah. Perseroan Perorangan didirikan 1 orang, didaftarkan via SABH (bukan SABU), dan tidak diwajibkan menyerahkan dokumen pendukung.",
+      "Benar. Perseroan Perorangan didirikan 1 orang (Direktur sekaligus Pemegang Saham) tanpa akta notaris/AD, cukup mengisi Pernyataan Pendirian di SABH."
+    ],
+    "answer_index": 3,
+    "explanation": "Perseroan Perorangan berstatus badan hukum, didirikan 1 orang untuk kriteria UMK, cukup menggunakan Pernyataan Pendirian elektronik via SABH tanpa akta notaris dan Anggaran Dasar.",
+    "reference": "Bab 4.4 — Perseroan Perorangan (UU Cipta Kerja & Permenkumham No. 21/2021)"
+  },
+  {
+    "id": 37,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Sedang",
+    "question": "Perseroan Perorangan WAJIB mengubah status badan hukumnya menjadi PT Biasa (Non-Perorangan) melalui akta notaris apabila ....",
+    "options": [
+      "Perseroan telah beroperasi selama lebih dari dua tahun buku secara berturut-turut",
+      "Perseroan mengalami perubahan lokasi kantor di dalam wilayah kabupaten yang sama",
+      "Pendiri ingin membuka rekening giro di bank umum atau mengajukan perizinan NIB di OSS",
+      "Jumlah pemegang saham menjadi lebih dari 1 orang dan/atau kriteria UMK tidak lagi terpenuhi"
+    ],
+    "option_explanations": [
+      "Salah. Tidak ada batasan lama operasi dua tahun yang mewajibkan perubahan status Perseroan Perorangan.",
+      "Salah. Perubahan alamat kantor tidak memicu kewajiban perubahan status menjadi PT Non-Perorangan.",
+      "Salah. Pembukaan rekening bank dan pengurusan NIB dapat dilakukan langsung oleh Perseroan Perorangan tanpa mengubah status.",
+      "Benar. Perubahan status menjadi PT Non-Perorangan wajib dilakukan jika pemegang saham meningkat > 1 orang dan/atau kriteria UMK tidak lagi terpenuhi."
+    ],
+    "answer_index": 3,
+    "explanation": "Perseroan Perorangan wajib diubah menjadi PT Non-Perorangan dengan akta notaris jika pemegang saham menjadi lebih dari 1 orang dan/atau tidak lagi memenuhi kriteria UMK.",
+    "reference": "Bab 4.4 — Perseroan Perorangan (UU Cipta Kerja & Permenkumham No. 21/2021)"
+  },
+  {
+    "id": 38,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Sulit",
+    "question": "Berdasarkan ketentuan Perseroan Perorangan dalam modul, pencabutan status badan hukum Perseroan Perorangan dapat terjadi akibat ....",
+    "options": [
+      "Kelalaian penyampaian laporan keuangan dan pengenaan sanksi administratif",
+      "Tidak dimilikinya akta notaris dan Anggaran Dasar saat awal pendaftaran SABH",
+      "Keputusan sepihak dari pihak bank karena keterlambatan pembayaran bunga kredit",
+      "Tidak diangkatnya Dewan Komisaris dalam jangka waktu enam puluh hari pendirian"
+    ],
+    "option_explanations": [
+      "Benar. Pencabutan status badan hukum Perseroan Perorangan dapat terjadi karena kelalaian penyampaian laporan keuangan dan pengenaan sanksi administratif.",
+      "Salah. Perseroan Perorangan memang tidak memerlukan akta notaris maupun Anggaran Dasar saat pendirian.",
+      "Salah. Bank tidak berwenang mencabut status badan hukum suatu perseroan.",
+      "Salah. Perseroan Perorangan tidak memiliki organ Dewan Komisaris karena pendiri merangkap Direktur dan Pemegang Saham."
+    ],
+    "answer_index": 0,
+    "explanation": "Selain pembubaran sukarela via SABH dan kepailitan setelah pemberesan Kurator, status badan hukum Perseroan Perorangan dapat dicabut karena kelalaian lapor keuangan dan sanksi administratif.",
+    "reference": "Bab 4.4 — Perseroan Perorangan (UU Cipta Kerja & Permenkumham No. 21/2021)"
+  },
+  {
+    "id": 39,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Mudah",
+    "question": "Identitas resmi pelaku usaha yang wajib dimiliki oleh semua pelaku usaha dan diperoleh melalui sistem OSS (Online Single Submission) adalah ....",
+    "options": [
+      "Izin Lokasi Tata Ruang",
+      "Nomor Induk Berusaha (NIB)",
+      "Surat Keterangan Terdaftar (SKT)",
+      "Izin Lingkungan Hidup"
+    ],
+    "option_explanations": [
+      "Salah. Izin Lokasi berfungsi memastikan kesesuaian lokasi usaha dengan rencana tata ruang wilayah (RTRW).",
+      "Benar. NIB merupakan identitas resmi pelaku usaha yang wajib dimiliki semua pelaku usaha dan diterbitkan melalui sistem OSS.",
+      "Salah. SKT adalah bukti pendaftaran badan usaha bukan badan hukum (CV/Firma/Maatschap) yang diterbitkan melalui SABU.",
+      "Salah. Izin Lingkungan hanya diperlukan bagi usaha yang berpotensi menimbulkan dampak terhadap lingkungan hidup."
+    ],
+    "answer_index": 1,
+    "explanation": "Empat perizinan berusaha umum dalam modul meliputi NIB (identitas wajib semua pelaku usaha via OSS), Izin Usaha (misalnya IUMK), Izin Lokasi, dan Izin Lingkungan.",
+    "reference": "Bab 4.5 — Jenis Perizinan Berusaha Secara Umum"
+  },
+  {
+    "id": 40,
+    "topic": "Bab 5: Perjanjian & Perikatan",
+    "difficulty": "Mudah",
+    "question": "Perbedaan hakikat hubungan antara Perjanjian (Overeenkomst) dan Perikatan (Verbintenis) adalah ....",
+    "options": [
+      "Perjanjian adalah peristiwa hukum (sumber), sedangkan Perikatan adalah hubungan hukum hak dan kewajiban (akibat)",
+      "Perjanjian berlaku khusus untuk nasabah perorangan, sedangkan Perikatan berlaku khusus untuk badan hukum",
+      "Perjanjian adalah hubungan hukum yang abstrak, sedangkan Perikatan adalah dokumen tertulis bermeterai",
+      "Perjanjian hanya lahir dari undang-undang, sedangkan Perikatan hanya lahir dari kesepakatan lisan"
+    ],
+    "option_explanations": [
+      "Benar. Perjanjian merupakan peristiwa hukum di mana satu pihak berjanji kepada pihak lain (sumber), yang melahirkan Perikatan berupa hubungan hukum hak dan kewajiban prestasi (akibat).",
+      "Salah. Baik Perjanjian maupun Perikatan berlaku untuk seluruh subjek hukum (perorangan maupun badan usaha).",
+      "Salah. Justru Perikatan adalah hubungan hukum abstrak antara dua pihak, bukan dokumen tertulis semata.",
+      "Salah. Perjanjian lahir dari kesepakatan para pihak, sedangkan Perikatan dapat lahir dari Perjanjian maupun Undang-Undang."
+    ],
+    "answer_index": 0,
+    "explanation": "Perjanjian (Overeenkomst) adalah peristiwa hukum yang menjadi sumber lahirnya Perikatan (Verbintenis), yakni hubungan hukum hak dan kewajiban prestasi antara dua pihak.",
+    "reference": "Bab 5.1 — Tujuan Khusus, Pengertian Perjanjian, dan Perikatan"
+  },
+  {
+    "id": 41,
+    "topic": "Bab 5: Perjanjian & Perikatan",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan sistematika KUHPerdata dalam modul, pasal yang menjadi payung timbulnya perikatan dan pasal yang mengatur Perbuatan Melawan Hukum secara berurutan adalah ....",
+    "options": [
+      "Pasal 1792 KUHPerdata dan Pasal 1813 KUHPerdata",
+      "Pasal 1313 KUHPerdata dan Pasal 1320 KUHPerdata",
+      "Pasal 1338 KUHPerdata dan Pasal 1381 KUHPerdata",
+      "Pasal 1233 KUHPerdata dan Pasal 1365 KUHPerdata"
+    ],
+    "option_explanations": [
+      "Salah. Pasal 1792 dan Pasal 1813 KUHPerdata mengatur pemberian kuasa serta sebab berakhirnya pemberian kuasa.",
+      "Salah. Pasal 1313 mengatur definisi perjanjian dan Pasal 1320 mengatur empat syarat sah perjanjian.",
+      "Salah. Pasal 1338 mengatur asas Pacta Sunt Servanda dan Pasal 1381 mengatur sepuluh sebab hapusnya perikatan.",
+      "Benar. Pasal 1233 KUHPerdata adalah payung timbulnya perikatan (dari perjanjian dan UU), dan Pasal 1365 KUHPerdata mengatur Perbuatan Melawan Hukum."
+    ],
+    "answer_index": 3,
+    "explanation": "Timbulnya perikatan berpayung pada Pasal 1233 KUHPerdata, yang bersumber dari Perjanjian (Ps. 1313), Undang-Undang (Ps. 1352), dan Perbuatan Manusia (Ps. 1353) termasuk Perbuatan Melawan Hukum (Ps. 1365).",
+    "reference": "Bab 5.2 — Dasar Hukum Timbulnya Perikatan"
+  },
+  {
+    "id": 42,
+    "topic": "Bab 5: Perjanjian & Perikatan",
+    "difficulty": "Sedang",
+    "question": "Dalam bagan dasar hukum timbulnya perikatan, perikatan yang timbul dari Perbuatan Manusia (Pasal 1353 KUHPerdata) terbagi menjadi dua cabang, yaitu ....",
+    "options": [
+      "Perjanjian Lisan (Pasal 1313) dan Perjanjian Tertulis Otentik (Pasal 1868)",
+      "Syarat Subjektif Perjanjian (Pasal 1320) dan Syarat Objektif Perjanjian (Pasal 1320)",
+      "Perbuatan Menurut Hukum (Pasal 1354 & 1359) dan Perbuatan Melawan Hukum (Pasal 1365)",
+      "Kuasa Umum (Pasal 1792) dan Kuasa Khusus dengan Hak Substitusi (Pasal 1803)"
+    ],
+    "option_explanations": [
+      "Salah. Perjanjian lisan dan tertulis merupakan klasifikasi bentuk perjanjian, bukan cabang Pasal 1353 KUHPerdata.",
+      "Salah. Syarat subjektif dan objektif adalah syarat sah perjanjian pada Pasal 1320, bukan cabang perbuatan manusia.",
+      "Benar. Perikatan dari Perbuatan Manusia (Ps. 1353) terbagi menjadi Perbuatan Menurut Hukum (Ps. 1354 & 1359) dan Perbuatan Melawan Hukum (Ps. 1365).",
+      "Salah. Kuasa umum dan khusus merupakan jenis surat kuasa, bukan cabang sumber perikatan Pasal 1353."
+    ],
+    "answer_index": 2,
+    "explanation": "Perikatan akibat Undang-Undang karena Perbuatan Manusia (Ps. 1353) terdiri atas Perbuatan Menurut Hukum (Ps. 1354 & 1359) dan Perbuatan Melawan Hukum (Ps. 1365).",
+    "reference": "Bab 5.2 — Dasar Hukum Timbulnya Perikatan"
+  },
+  {
+    "id": 43,
+    "topic": "Bab 5: Perjanjian & Perikatan",
+    "difficulty": "Mudah",
+    "question": "Asas perjanjian berdasarkan Pasal 1338 ayat (1) KUHPerdata yang menyatakan bahwa semua perjanjian yang dibuat secara sah berlaku sebagai undang-undang bagi mereka yang membuatnya disebut ....",
+    "options": [
+      "Asas Business Judgement Rule",
+      "Asas Kebebasan Berkontrak",
+      "Asas Fiduciary Duty",
+      "Asas Pacta Sunt Servanda"
+    ],
+    "option_explanations": [
+      "Salah. Business Judgement Rule adalah doktrin perlindungan Direksi atas keputusan bisnis perseroan.",
+      "Salah. Asas Kebebasan Berkontrak mengatur keleluasaan membuat, memilih pihak, menentukan isi, dan bentuk perjanjian.",
+      "Salah. Fiduciary Duty adalah doktrin hukum korporasi terkait amanah pengurusan Direksi PT.",
+      "Benar. Asas Pacta Sunt Servanda (Pasal 1338 ayat 1 KUHPerdata) menegaskan perjanjian sah berlaku mengikat layaknya undang-undang bagi para pembuatnya."
+    ],
+    "answer_index": 3,
+    "explanation": "Asas Pacta Sunt Servanda (Pasal 1338 ayat 1 KUHPerdata) memastikan para pihak wajib menaati kontrak yang sah layaknya undang-undang dan tidak boleh mengubahnya sepihak.",
+    "reference": "Bab 5.3 — Asas-Asas Perjanjian"
+  },
+  {
+    "id": 44,
+    "topic": "Bab 5: Perjanjian & Perikatan",
+    "difficulty": "Sedang",
+    "question": "Batas hukum yang wajib dipatuhi para pihak ketika menerapkan Asas Kebebasan Berkontrak (Freedom of Contract) adalah bahwa perjanjian TIDAK boleh bertentangan dengan ....",
+    "options": [
+      "Undang-undang, kesusilaan, dan ketertiban umum",
+      "Kebiasaan cabang, anggaran tahunan, dan target laba",
+      "Keinginan pihak ketiga, opini publik, dan tren pasar",
+      "Format akta bawah tangan, warna kertas, dan bahasa asing"
+    ],
+    "option_explanations": [
+      "Benar. Kebebasan berkontrak berlaku sepanjang tidak bertentangan dengan undang-undang, kesusilaan, dan ketertiban umum.",
+      "Salah. Kebiasaan cabang dan target laba bukan tiga batasan yuridis asas kebebasan berkontrak.",
+      "Salah. Opini publik dan tren pasar bukan batasan normatif asas kebebasan berkontrak.",
+      "Salah. Format bawah tangan dan warna kertas bukan batasan substansial asas kebebasan berkontrak."
+    ],
+    "answer_index": 0,
+    "explanation": "Asas Kebebasan Berkontrak memberi lima keleluasaan berkontrak sepanjang tidak bertentangan dengan undang-undang, kesusilaan, dan ketertiban umum.",
+    "reference": "Bab 5.3 — Asas-Asas Perjanjian"
+  },
+  {
+    "id": 45,
+    "topic": "Bab 5: Perjanjian & Perikatan",
+    "difficulty": "Sedang",
+    "question": "Berikut ini yang BUKAN termasuk lima aspek kebebasan dalam Asas Kebebasan Berkontrak sesuai modul adalah kebebasan untuk ....",
+    "options": [
+      "Membatalkan perjanjian secara sepihak kapan saja tanpa alasan hukum",
+      "Menentukan dengan siapa akan membuat perjanjian serta isinya",
+      "Menentukan bentuk perjanjian serta mengadopsi atau tidak aturan pelengkap",
+      "Membuat atau tidak membuat perjanjian sesuai kehendak pihak"
+    ],
+    "option_explanations": [
+      "Benar. Membatalkan perjanjian secara sepihak bertentangan dengan asas Pacta Sunt Servanda dan bukan bagian dari lima aspek kebebasan berkontrak.",
+      "Salah. Menentukan pihak dan menentukan isi perjanjian adalah aspek kedua dan ketiga kebebasan berkontrak.",
+      "Salah. Menentukan bentuk perjanjian dan mengadopsi/tidak ketentuan pelengkap (aanvullend recht) adalah aspek keempat dan kelima.",
+      "Salah. Membuat atau tidak membuat perjanjian merupakan aspek pertama dalam Asas Kebebasan Berkontrak."
+    ],
+    "answer_index": 0,
+    "explanation": "Lima aspek kebebasan berkontrak meliputi: membuat/tidak membuat perjanjian, memilih pihak, menentukan isi, menentukan bentuk, dan mengadopsi/tidak ketentuan UU pelengkap.",
+    "reference": "Bab 5.3 — Asas-Asas Perjanjian"
+  },
+  {
+    "id": 46,
+    "topic": "Bab 5: Perjanjian & Perikatan",
+    "difficulty": "Mudah",
+    "question": "Empat syarat sah perjanjian menurut Pasal 1320 KUHPerdata secara lengkap dan berurutan terdiri atas ....",
+    "options": [
+      "Bentuk tertulis, kehadiran notaris, objek perjanjian tertentu, dan pendaftaran pada SABU",
+      "Kesepakatan para pihak, kecakapan hukum, objek perjanjian tertentu, dan causa yang halal",
+      "Kecakapan hukum, kepemilikan NIB, objek agunan fisik, dan tanda tangan kedua pihak",
+      "Kesepakatan para pihak, persetujuan bank, keberadaan saksi, dan jangka waktu tertentu"
+    ],
+    "option_explanations": [
+      "Salah. Bentuk tertulis, kehadiran notaris, dan pendaftaran SABU bukan rumusan empat syarat sah Pasal 1320 KUHPerdata.",
+      "Benar. Pasal 1320 KUHPerdata menetapkan 4 syarat sah perjanjian: kesepakatan, kecakapan, suatu hal/objek tertentu, dan causa yang halal.",
+      "Salah. Kepemilikan NIB dan agunan fisik bukan empat syarat sah perjanjian Pasal 1320 KUHPerdata.",
+      "Salah. Persetujuan bank dan kehadiran saksi bukan termasuk empat syarat sah perjanjian dalam Pasal 1320."
+    ],
+    "answer_index": 1,
+    "explanation": "Pasal 1320 KUHPerdata mensyaratkan 2 syarat subjektif (kesepakatan dan kecakapan) serta 2 syarat objektif (objek tertentu dan causa yang halal).",
+    "reference": "Bab 5.4 — Syarat Sah Perjanjian (Pasal 1320 KUHPerdata)"
+  },
+  {
+    "id": 47,
+    "topic": "Bab 5: Perjanjian & Perikatan",
+    "difficulty": "Sedang",
+    "question": "Apabila suatu perjanjian dibuat oleh nasabah yang masih di bawah umur (tidak cakap hukum) tanpa diwakili wali, maka syarat yang dilanggar dan akibat hukumnya adalah ....",
+    "options": [
+      "Melanggar syarat subjektif sehingga perjanjian Batal Demi Hukum sejak awal",
+      "Melanggar syarat objektif sehingga perjanjian tetap sah tanpa bisa dibatalkan",
+      "Melanggar syarat subjektif sehingga perjanjian Dapat Dibatalkan (Voidable)",
+      "Melanggar syarat objektif sehingga perjanjian Batal Demi Hukum (Null and Void)"
+    ],
+    "option_explanations": [
+      "Salah. Pelanggaran syarat subjektif mengakibatkan Dapat Dibatalkan, bukan Batal Demi Hukum.",
+      "Salah. Kecakapan merupakan syarat subjektif (bukan objektif), dan perjanjiannya dapat dimintakan pembatalan.",
+      "Benar. Kecakapan hukum adalah syarat subjektif; pelanggarannya mengakibatkan perjanjian Dapat Dibatalkan (Vernietigbaar/Voidable) melalui permohonan ke hakim.",
+      "Salah. Batal Demi Hukum hanya terjadi jika syarat objektif (objek tertentu atau causa halal) tidak terpenuhi."
+    ],
+    "answer_index": 2,
+    "explanation": "Tidak terpenuhinya syarat subjektif (kesepakatan atau kecakapan) berakibat perjanjian Dapat Dibatalkan (Vernietigbaar/Voidable) sampai hakim membatalkannya.",
+    "reference": "Bab 5.4 — Syarat Sah Perjanjian (Pasal 1320 KUHPerdata)"
+  },
+  {
+    "id": 48,
+    "topic": "Bab 5: Perjanjian & Perikatan",
+    "difficulty": "Sedang",
+    "question": "Suatu perjanjian yang dibuat untuk membiayai kegiatan usaha ilegal yang bertentangan dengan undang-undang melanggar syarat sah berupa ....",
+    "options": [
+      "Syarat subjektif (kesepakatan), sehingga Dapat Dibatalkan",
+      "Syarat subjektif (causa yang halal), sehingga Batal Demi Hukum",
+      "Syarat objektif (causa yang halal), sehingga Batal Demi Hukum",
+      "Syarat objektif (kecakapan), sehingga Dapat Dibatalkan"
+    ],
+    "option_explanations": [
+      "Salah. Kegiatan ilegal melanggar syarat objektif (causa yang halal), bukan sekadar syarat subjektif kesepakatan.",
+      "Salah. Causa yang halal termasuk kategori syarat objektif, bukan syarat subjektif.",
+      "Benar. Causa yang halal adalah syarat objektif; jika bertentangan dengan UU, kesusilaan, atau ketertiban umum, perjanjian Batal Demi Hukum (Null and Void).",
+      "Salah. Kecakapan merupakan syarat subjektif, bukan syarat objektif."
+    ],
+    "answer_index": 2,
+    "explanation": "Objek tertentu dan causa yang halal adalah syarat objektif; ketidakpenuhannya mengakibatkan perjanjian Batal Demi Hukum (dianggap tidak pernah ada sejak semula).",
+    "reference": "Bab 5.4 — Syarat Sah Perjanjian (Pasal 1320 KUHPerdata)"
+  },
+  {
+    "id": 49,
+    "topic": "Bab 5: Perjanjian & Perikatan",
+    "difficulty": "Sulit",
+    "question": "Perbedaan konsekuensi yuridis antara perjanjian yang 'Dapat Dibatalkan' (Vernietigbaar) dan 'Batal Demi Hukum' (Nietig) adalah ....",
+    "options": [
+      "Dapat Dibatalkan hanya berlaku untuk perjanjian lisan; Batal Demi Hukum hanya berlaku untuk akta otentik notariil",
+      "Dapat Dibatalkan tetap mengikat sampai dimintakan batal ke hakim; Batal Demi Hukum dianggap tidak pernah ada sejak semula",
+      "Dapat Dibatalkan dianggap tidak pernah ada sejak semula; Batal Demi Hukum tetap mengikat sampai diputus pengadilan",
+      "Dapat Dibatalkan dapat dibatalkan sepihak oleh bank; Batal Demi Hukum hanya dapat dibatalkan oleh notaris"
+    ],
+    "option_explanations": [
+      "Salah. Kedua konsekuensi tersebut berlaku baik bagi perjanjian lisan maupun tertulis tergantung syarat Pasal 1320 yang dilanggar.",
+      "Benar. Perjanjian Dapat Dibatalkan tetap berlaku sampai ada pihak memintakan pembatalan ke hakim, sedangkan Batal Demi Hukum dianggap tidak pernah ada sejak awal (ab initio).",
+      "Salah. Pengertian keduanya tertukar terbalik antara Vernietigbaar dan Nietig.",
+      "Salah. Pembatalan perjanjian dilakukan melalui hakim di pengadilan, bukan sepihak oleh bank atau notaris."
+    ],
+    "answer_index": 1,
+    "explanation": "Pelanggaran syarat subjektif membuat kontrak tetap berlaku sampai dibatalkan hakim (Vernietigbaar), sedangkan pelanggaran syarat objektif membuat kontrak dianggap tak pernah ada sejak awal (Nietig).",
+    "reference": "Bab 5.4 — Syarat Sah Perjanjian (Pasal 1320 KUHPerdata)"
+  },
+  {
+    "id": 50,
+    "topic": "Bab 6: Surat Kuasa dalam Transaksi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Berdasarkan Pasal 1792 KUHPerdata, Pemberian Kuasa (Lastgeving) pada hakikatnya merupakan ....",
+    "options": [
+      "Suatu penetapan pengadilan yang menunjuk wali bagi anak di bawah umur yang tidak berada di bawah orang tua",
+      "Suatu perjanjian di mana seseorang memberi kekuasaan kepada orang lain untuk dan atas namanya melakukan tindakan hukum",
+      "Suatu akta pendirian badan usaha bukan badan hukum yang didaftarkan melalui Sistem Administrasi Badan Usaha",
+      "Suatu perintah sepihak dari bank kepada nasabah debitur untuk melunasi seluruh fasilitas kredit jatuh tempo"
+    ],
+    "option_explanations": [
+      "Salah. Penunjukan wali bagi anak belum dewasa adalah mekanisme Perwalian (Voogdij), bukan pemberian kuasa.",
+      "Benar. Pasal 1792 KUHPerdata mendefinisikan pemberian kuasa sebagai perjanjian pemberian kekuasaan kepada orang lain untuk dan atas namanya melakukan tindakan hukum.",
+      "Salah. Akta pendirian yang didaftarkan di SABU adalah pendirian CV/Firma/Maatschap, bukan definisi surat kuasa.",
+      "Salah. Perintah pelunasan kredit dari bank bukan definisi pemberian kuasa (Lastgeving)."
+    ],
+    "answer_index": 1,
+    "explanation": "Pasal 1792 KUHPerdata mendefinisikan Pemberian Kuasa (Lastgeving) sebagai perjanjian pemberian kekuasaan kepada orang lain untuk dan atas namanya melakukan tindakan hukum.",
+    "reference": "Bab 6.1 — Definisi dan Empat Unsur Surat Kuasa"
+  },
+  {
+    "id": 51,
+    "topic": "Bab 6: Surat Kuasa dalam Transaksi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Berikut ini yang merupakan empat unsur pembentuk Surat Kuasa sesuai Pasal 1792 KUHPerdata adalah ....",
+    "options": [
+      "Akta notaris, kehadiran dua saksi, penyerahan agunan fisik, serta pendaftaran pada sistem SABH",
+      "Identitas badan hukum, Nomor Induk Berusaha, pembagian keuntungan, serta tanggung jawab renteng",
+      "Kesepakatan lisan, pembayaran imbalan jasa, persetujuan pengadilan, serta hak substitusi wajib",
+      "Perjanjian, pemberian kuasa kepada orang lain, untuk dan atas nama pemberi kuasa, serta melakukan tindakan hukum"
+    ],
+    "option_explanations": [
+      "Salah. Surat kuasa tidak selalu harus berupa akta notaris, penyerahan agunan, atau didaftarkan ke SABH.",
+      "Salah. Pembagian keuntungan dan tanggung renteng adalah unsur persekutuan/Firma, bukan unsur surat kuasa.",
+      "Salah. Hak substitusi bersifat opsional (dapat diberikan dengan atau tanpa hak substitusi) dan tidak memerlukan persetujuan pengadilan.",
+      "Benar. Empat unsur surat kuasa adalah perjanjian, pemberian kuasa dari pemberi ke penerima, untuk dan atas nama pemberi kuasa, dan melakukan suatu tindakan hukum."
+    ],
+    "answer_index": 3,
+    "explanation": "Empat unsur surat kuasa meliputi: adanya perjanjian, pemberian kuasa ke orang lain, bertindak untuk dan atas nama pemberi kuasa, dan untuk melakukan tindakan hukum.",
+    "reference": "Bab 6.1 — Definisi dan Empat Unsur Surat Kuasa"
+  },
+  {
+    "id": 52,
+    "topic": "Bab 6: Surat Kuasa dalam Transaksi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Perbedaan utama antara Kuasa Umum dan Kuasa Khusus terletak pada ....",
+    "options": [
+      "Kuasa Umum meliputi segala kepentingan pemberi kuasa; Kuasa Khusus meliputi satu atau lebih kepentingan tertentu",
+      "Kuasa Umum selalu memiliki Hak Substitusi; Kuasa Khusus tidak pernah boleh diberikan Hak Substitusi",
+      "Kuasa Umum hanya dibuat secara lisan; Kuasa Khusus wajib dibuat di hadapan Pengadilan Negeri",
+      "Kuasa Umum tidak dapat ditarik kembali; Kuasa Khusus otomatis berakhir dalam enam puluh hari"
+    ],
+    "option_explanations": [
+      "Benar. Kuasa Umum mencakup segala kepentingan pemberi kuasa secara umum, sedangkan Kuasa Khusus merinci satu atau lebih kepentingan tertentu secara tegas.",
+      "Salah. Baik Kuasa Umum maupun Kuasa Khusus sama-sama dapat diberikan dengan atau tanpa Hak Substitusi.",
+      "Salah. Surat kuasa tidak dibuat di hadapan Pengadilan Negeri dan Kuasa Umum dapat dibuat secara tertulis.",
+      "Salah. Pemberian kuasa dapat ditarik kembali oleh pemberi kuasa dan tidak otomatis berakhir dalam 60 hari."
+    ],
+    "answer_index": 0,
+    "explanation": "Kuasa Umum meliputi segala kepentingan pemberi kuasa (pengurusan sehari-hari), sedangkan Kuasa Khusus meliputi satu atau lebih kepentingan tertentu yang dirinci tegas.",
+    "reference": "Bab 6.2 — Macam-Macam Surat Kuasa dan Hak Substitusi"
+  },
+  {
+    "id": 53,
+    "topic": "Bab 6: Surat Kuasa dalam Transaksi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Hak bagi penerima kuasa untuk melimpahkan kewenangannya sebagai penerima kuasa kepada orang lain agar bertindak sebagai penggantinya (Pasal 1803 KUHPerdata) disebut ....",
+    "options": [
+      "Hak Novasi",
+      "Hak Konsinyasi",
+      "Hak Substitusi",
+      "Hak Kompensasi"
+    ],
+    "option_explanations": [
+      "Salah. Novasi adalah pembaharuan utang lama menjadi perikatan utang baru.",
+      "Salah. Konsinyasi adalah penawaran pembayaran diikuti penitipan ke pengadilan.",
+      "Benar. Hak Substitusi (Pasal 1803 KUHPerdata) adalah hak penerima kuasa untuk melimpahkan kewenangannya kepada orang lain sebagai penggantinya.",
+      "Salah. Kompensasi adalah perjumpaan utang (set-off) yang menjadi salah satu sebab hapusnya perikatan."
+    ],
+    "answer_index": 2,
+    "explanation": "Sesuai Pasal 1803 KUHPerdata, Hak Substitusi memungkinkan penerima kuasa menunjuk penerima substitusi sebagai pengganti untuk menjalankan kewenangannya.",
+    "reference": "Bab 6.2 — Macam-Macam Surat Kuasa dan Hak Substitusi"
+  },
+  {
+    "id": 54,
+    "topic": "Bab 6: Surat Kuasa dalam Transaksi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Manakah di bawah ini yang merupakan sebab berakhirnya pemberian kuasa yang SUDAH DICABUT dan tidak berlaku lagi berdasarkan SEMA No. 3 Tahun 1963 jo. Pasal 31 UU Perkawinan?",
+    "options": [
+      "Menikahnya pemberi kuasa dengan penerima kuasa",
+      "Pemberi atau penerima kuasa meninggal dunia atau pailit",
+      "Adanya penunjukan penerima kuasa baru untuk urusan sama",
+      "Ditariknya kembali kuasa oleh pemberi kuasa"
+    ],
+    "option_explanations": [
+      "Benar. Sebab berakhirnya kuasa karena menikahnya pemberi dengan penerima kuasa telah dicabut melalui SEMA No. 3/1963 jo. Pasal 31 UU Perkawinan.",
+      "Salah. Meninggalnya, pengampuan, atau kepailitan pemberi/penerima kuasa tetap mengakhiri pemberian kuasa.",
+      "Salah. Penunjukan kuasa baru (Pasal 1816 KUHPerdata) tetap berlaku mengakhiri kuasa lama.",
+      "Salah. Penarikan kembali kuasa oleh pemberi kuasa (herroeping) masih berlaku sah sebagai sebab berakhirnya kuasa."
+    ],
+    "answer_index": 0,
+    "explanation": "Dari lima sebab berakhirnya pemberian kuasa dalam modul, butir menikahnya pemberi dengan penerima kuasa telah dicabut (SEMA No. 3/1963 jo. Pasal 31 UU Perkawinan).",
+    "reference": "Bab 6.3 — Sebab Berakhirnya Pemberian Kuasa"
+  },
+  {
+    "id": 55,
+    "topic": "Bab 6: Surat Kuasa dalam Transaksi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan Pasal 1816 KUHPerdata, apabila pemberi kuasa menunjuk penerima kuasa yang baru untuk mengurus kepentingan yang sama, akibat hukumnya terhadap kuasa pertama adalah ....",
+    "options": [
+      "Kedua penerima kuasa wajib bertindak bersama-sama secara tanggung renteng",
+      "Kuasa baru dianggap batal demi hukum sampai kuasa lama berakhir lewat daluarsa",
+      "Otomatis mencabut kuasa lama sejak diberitahukan kepada penerima kuasa pertama",
+      "Penerima kuasa pertama otomatis beralih status menjadi penerima substitusi"
+    ],
+    "option_explanations": [
+      "Salah. Penunjukan kuasa baru untuk urusan yang sama justru mengakhiri kuasa lama, bukan menggabungkan keduanya.",
+      "Salah. Penunjukan kuasa baru adalah hak sah pemberi kuasa yang mengakhiri kuasa sebelumnya.",
+      "Benar. Penunjukan penerima kuasa baru untuk urusan yang sama (Pasal 1816 KUHPerdata) otomatis mencabut kuasa lama sejak diberitahukan kepada penerima kuasa pertama.",
+      "Salah. Kuasa lama dicabut, bukan berubah status menjadi penerima substitusi."
+    ],
+    "answer_index": 2,
+    "explanation": "Sesuai Pasal 1816 KUHPerdata, penunjukan kuasa baru untuk urusan yang sama otomatis mengakhiri pemberian kuasa lama sejak diberitahukan kepada penerima kuasa pertama.",
+    "reference": "Bab 6.3 — Sebab Berakhirnya Pemberian Kuasa"
+  },
+  {
+    "id": 56,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Mudah",
+    "question": "Meskipun hukum perdata mengenal perjanjian lisan dan tertulis, prinsip wajib dalam perbankan menetapkan bahwa setiap perjanjian antara Bank dengan nasabah dan pihak mana pun wajib dituangkan secara tertulis dengan tujuan ....",
+    "options": [
+      "Menghindari kewajiban pemenuhan syarat sah Pasal 1320 KUHPerdata",
+      "Menghapuskan hak nasabah untuk menyangkal isi perjanjian di pengadilan",
+      "Memberikan kepastian hukum dan memperoleh bukti tertulis",
+      "Menggantikan kewajiban pendaftaran badan usaha pada sistem SABU"
+    ],
+    "option_explanations": [
+      "Salah. Syarat sah Pasal 1320 KUHPerdata tetap wajib dipenuhi pada setiap perjanjian tertulis.",
+      "Salah. Bentuk tertulis bertujuan memperkuat kepastian hukum dan alat bukti, bukan menghapus hak hukum nasabah.",
+      "Benar. Prinsip wajib perbankan mensyaratkan perjanjian dibuat secara tertulis guna memberikan kepastian hukum dan memperoleh bukti tertulis.",
+      "Salah. Perjanjian tertulis dengan bank tidak menggantikan pendaftaran badan usaha di SABU."
+    ],
+    "answer_index": 2,
+    "explanation": "Perjanjian di perbankan wajib dibuat secara tertulis (baik akta otentik maupun akta di bawah tangan) demi memberikan kepastian hukum dan bukti tertulis.",
+    "reference": "Bab 7.1 — Bentuk Perjanjian dan Prinsip Tertulis di Perbankan"
+  },
+  {
+    "id": 57,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Mudah",
+    "question": "Tiga esensi utama yang membentuk suatu Akta sesuai modul adalah ....",
+    "options": [
+      "Dokumen yang ditandatangani, memuat suatu peristiwa hukum, dan dibuat sebagai alat bukti",
+      "Dokumen tercetak warna, disahkan oleh bank sentral, dan disimpan selama lima tahun",
+      "Dokumen elektronik, memuat laporan laba rugi, dan ditujukan kepada pemegang saham",
+      "Dokumen bermeterai, memuat daftar harga barang, dan diumumkan dalam surat kabar"
+    ],
+    "option_explanations": [
+      "Benar. Tiga esensi akta adalah merupakan dokumen yang ditandatangani, memuat suatu peristiwa hukum, dan dibuat sebagai alat bukti.",
+      "Salah. Akta tidak harus disahkan oleh bank sentral atau tercetak warna.",
+      "Salah. Laporan laba rugi untuk pemegang saham adalah laporan keuangan, bukan tiga esensi akta.",
+      "Salah. Pengumuman di surat kabar bukan merupakan esensi definisi akta."
+    ],
+    "answer_index": 0,
+    "explanation": "Akta adalah dokumen tertulis yang memiliki tiga esensi: ditandatangani, memuat suatu peristiwa hukum, dan sengaja dibuat sebagai alat bukti.",
+    "reference": "Bab 7.2 — Akta: Pengertian, Esensi, serta Akta Otentik vs. Akta di Bawah Tangan"
+  },
+  {
+    "id": 58,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Mudah",
+    "question": "Perbedaan utama Akta Otentik dibandingkan Akta di Bawah Tangan dari sisi pembuat dan bentuknya adalah ....",
+    "options": [
+      "Akta Otentik dibuat oleh/di hadapan pejabat umum berwenang sesuai bentuk UU; Akta di Bawah Tangan dibuat para pihak sendiri secara bebas",
+      "Akta Otentik dibuat oleh para pihak sendiri secara bebas; Akta di Bawah Tangan dibuat di hadapan Notaris atau PPAT",
+      "Akta Otentik tidak memerlukan tanda tangan para pihak; Akta di Bawah Tangan wajib ditandatangani oleh Hakim Pengadilan",
+      "Akta Otentik hanya berlaku untuk perjanjian kredit; Akta di Bawah Tangan tidak pernah sah secara hukum perdata"
+    ],
+    "option_explanations": [
+      "Benar. Akta Otentik dibuat oleh atau di hadapan pejabat umum (Notaris/PPAT) dengan bentuk ditetapkan UU, sedangkan Akta di Bawah Tangan dibuat langsung para pihak tanpa pejabat umum.",
+      "Salah. Pengertian Akta Otentik dan Akta di Bawah Tangan tertukar terbalik.",
+      "Salah. Akta Otentik tetap melibatkan tanda tangan sesuai ketentuan UUJN, dan Akta di Bawah Tangan tidak ditandatangani Hakim.",
+      "Salah. Akta di Bawah Tangan tetap sah secara hukum dan memiliki kekuatan pembuktian setara akta otentik bila diakui para pihaknya."
+    ],
+    "answer_index": 0,
+    "explanation": "Akta Otentik dibuat oleh/di hadapan pejabat umum (Notaris/PPAT) sesuai bentuk UU (Ps. 1868), sedangkan Akta di Bawah Tangan dibuat sendiri oleh para pihak tanpa pejabat umum.",
+    "reference": "Bab 7.2 — Akta: Pengertian, Esensi, serta Akta Otentik vs. Akta di Bawah Tangan"
+  },
+  {
+    "id": 59,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan Pasal 1875–1877 KUHPerdata, suatu Akta di Bawah Tangan memiliki kekuatan pembuktian yang setara dengan Akta Otentik apabila ....",
+    "options": [
+      "Diakui kebenaran isi dan tanda tangannya oleh pihak-pihak yang membuatnya",
+      "Ditandatangani di kantor cabang bank dengan menggunakan kop surat resmi bank",
+      "Disimpan secara terus-menerus di dalam Strong Room selama minimal satu tahun",
+      "Memuat klausula pengecualian tanggung jawab bagi salah satu pihak"
+    ],
+    "option_explanations": [
+      "Benar. Kekuatan pembuktian Akta di Bawah Tangan setara akta otentik hanya apabila diakui kebenaran isi dan tanda tangannya oleh para pihaknya.",
+      "Salah. Penggunaan kop surat resmi bank tidak otomatis membuat akta bawah tangan berkekuatan pembuktian sempurna jika disangkal.",
+      "Salah. Penyimpanan di Strong Room menjaga keutuhan fisik dokumen, bukan mengubah status kekuatan pembuktian akta bawah tangan.",
+      "Salah. Klausula pengecualian (except clause) tidak menentukan kesetaraan kekuatan pembuktian akta."
+    ],
+    "answer_index": 0,
+    "explanation": "Akta Otentik langsung memiliki kekuatan pembuktian sempurna (Ps. 1870 & Ps. 165 HIR), sedangkan Akta di Bawah Tangan setara akta otentik hanya jika diakui kebenarannya (Ps. 1875–1877).",
+    "reference": "Bab 7.2 — Akta: Pengertian, Esensi, serta Akta Otentik vs. Akta di Bawah Tangan"
+  },
+  {
+    "id": 60,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Sulit",
+    "question": "Dalam sengketa di pengadilan, apabila pihak lawan menyangkal kebenaran isi suatu Akta Otentik dan juga menyangkal suatu Akta di Bawah Tangan yang diajukan Bank, maka beban pembuktian berada pada ....",
+    "options": [
+      "Bank (pihak pemakai akta) untuk Akta Otentik, dan pihak penyangkal untuk Akta di Bawah Tangan",
+      "Pihak penyangkal untuk kedua jenis akta karena seluruh perjanjian bank wajib tertulis",
+      "Notaris pembuat akta untuk Akta Otentik dan Hakim Pengadilan untuk Akta di Bawah Tangan",
+      "Pihak penyangkal untuk Akta Otentik, dan Bank (pihak pemakai akta) untuk Akta di Bawah Tangan"
+    ],
+    "option_explanations": [
+      "Salah. Pembagian beban pembuktiannya tertukar terbalik antara Akta Otentik dan Akta di Bawah Tangan.",
+      "Salah. Pada Akta di Bawah Tangan yang disangkal, beban pembuktian jatuh pada pihak yang memakai/mengajukan akta tersebut.",
+      "Salah. Beban pembuktian di persidangan perdata dipikul oleh para pihak yang berperkara, bukan oleh Hakim atau Notaris.",
+      "Benar. Pada Akta Otentik, pihak penyangkal wajib membuktikan ketidakbenarannya; pada Akta di Bawah Tangan, pihak pemakai akta (Bank) wajib membuktikan kebenarannya."
+    ],
+    "answer_index": 3,
+    "explanation": "Akta Otentik menguntungkan Bank karena pihak penyangkal yang wajib membuktikan ketidakbenarannya; sebaliknya pada Akta di Bawah Tangan, pihak pemakai akta harus membuktikan kebenarannya.",
+    "reference": "Bab 7.3 — Beban Pembuktian Akta di Pengadilan"
+  },
+  {
+    "id": 61,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Mudah",
+    "question": "Urutan tujuh bagian Anatomi Perjanjian yang sistematis dari awal hingga akhir adalah ....",
+    "options": [
+      "Pembukaan, Judul, Premise, Komparisi, Except Clause, Isi Perjanjian, dan Penutup",
+      "Judul, Pembukaan, Komparisi, Premise, Isi Perjanjian, Except Clause, dan Penutup",
+      "Judul, Komparisi, Pembukaan, Isi Perjanjian, Premise, Penutup, dan Except Clause",
+      "Judul, Pembukaan, Premise, Komparisi, Isi Perjanjian, Penutup, dan Except Clause"
+    ],
+    "option_explanations": [
+      "Salah. Judul selalu berada di posisi pertama dan Komparisi mendahului Premise.",
+      "Benar. Tujuh bagian anatomi perjanjian berurutan: Judul, Pembukaan, Komparisi, Premise, Isi Perjanjian, Except Clause, dan Penutup.",
+      "Salah. Pembukaan mendahului Komparisi, Premise mendahului Isi Perjanjian, dan Penutup berada di bagian paling akhir.",
+      "Salah. Komparisi mendahului Premise dan Except Clause mendahului Penutup."
+    ],
+    "answer_index": 1,
+    "explanation": "Struktur kontrak tertulis tersusun atas 7 bagian: (1) Judul, (2) Pembukaan, (3) Komparisi, (4) Premise, (5) Isi Perjanjian, (6) Except Clause, dan (7) Penutup.",
+    "reference": "Bab 7.4 — Anatomi Perjanjian (Tujuh Bagian Struktur Kontrak)"
+  },
+  {
+    "id": 62,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Mudah",
+    "question": "Bagian dalam anatomi perjanjian yang menjelaskan identitas lengkap para pihak beserta kapasitas dan dasar kewenangan bertindaknya disebut ....",
+    "options": [
+      "Except Clause",
+      "Komparisi (Parties)",
+      "Pembukaan (Opening)",
+      "Premise (Recitals)"
+    ],
+    "option_explanations": [
+      "Salah. Except Clause berisi syarat-syarat pengecualian tanggung jawab dalam kondisi tertentu.",
+      "Benar. Komparisi (Parties) merinci identitas lengkap para pihak yang terlibat dalam kontrak beserta kapasitas dan dasar kewenangan bertindaknya.",
+      "Salah. Pembukaan (Opening) memuat informasi waktu (hari, tanggal, bulan, tahun) dan tempat pembuatan kontrak.",
+      "Salah. Premise (Recitals/Considérant) menjelaskan latar belakang atau alasan dibuatnya perjanjian."
+    ],
+    "answer_index": 1,
+    "explanation": "Komparisi merupakan bagian ketiga anatomi kontrak yang menguraikan identitas para pihak serta kapasitas hukumnya (perorangan atau mewakili badan hukum).",
+    "reference": "Bab 7.4 — Anatomi Perjanjian (Tujuh Bagian Struktur Kontrak)"
+  },
+  {
+    "id": 63,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Sedang",
+    "question": "Bagian anatomi perjanjian yang berisi latar belakang atau alasan mengapa kontrak dibuat dan bagian yang berisi syarat pengecualian tanggung jawab secara berurutan adalah ....",
+    "options": [
+      "Premise (Recitals) dan Except Clause",
+      "Judul (Heading) dan Premise (Recitals)",
+      "Komparisi (Parties) dan Isi Perjanjian",
+      "Pembukaan (Opening) dan Penutup (Closing)"
+    ],
+    "option_explanations": [
+      "Benar. Premise menjelaskan latar belakang/alasan dibuatnya kontrak, sedangkan Except Clause memuat syarat pengecualian tanggung jawab.",
+      "Salah. Judul mencerminkan jenis perjanjian secara ringkas, bukan latar belakang atau pengecualian tanggung jawab.",
+      "Salah. Komparisi memuat identitas para pihak dan Isi Perjanjian memuat hak dan kewajiban inti.",
+      "Salah. Pembukaan memuat waktu & tempat pembuatan, sedangkan Penutup memuat pernyataan persetujuan dan tanda tangan."
+    ],
+    "answer_index": 0,
+    "explanation": "Premise (Recitals) menguraikan latar belakang/alasan kontrak, sedangkan Except Clause memuat syarat pengecualian tanggung jawab pada kondisi tertentu.",
+    "reference": "Bab 7.4 — Anatomi Perjanjian (Tujuh Bagian Struktur Kontrak)"
+  },
+  {
+    "id": 64,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Sedang",
+    "question": "Dalam sepuluh sebab berakhirnya perjanjian menurut Pasal 1381 KUHPerdata, pembuatan perjanjian utang baru yang sekaligus menghapuskan perikatan utang lama disebut ....",
+    "options": [
+      "Perjumpaan utang (Kompensasi)",
+      "Percampuran utang (Konfusio)",
+      "Pembaharuan utang (Novasi)",
+      "Pembebasan utang (Kwijtschelding)"
+    ],
+    "option_explanations": [
+      "Salah. Kompensasi (perjumpaan utang/set-off) adalah saling menghapuskan utang antara dua pihak yang sama-sama berutang sejenis.",
+      "Salah. Konfusio (percampuran utang) terjadi bila kedudukan kreditur dan debitur menyatu pada satu subjek hukum yang sama.",
+      "Benar. Novasi (pembaharuan utang) adalah pembuatan perjanjian utang baru yang sekaligus menghapuskan perikatan utang lama.",
+      "Salah. Kwijtschelding (pembebasan utang) adalah pernyataan sukarela kreditur melepaskan hak tagih atas utang debitur."
+    ],
+    "answer_index": 2,
+    "explanation": "Novasi (pembaharuan utang) menghapus perikatan utang lama dengan menggantinya melalui perikatan utang baru (novasi objektif maupun subjektif).",
+    "reference": "Bab 7.5 — Berakhirnya Perjanjian (Sepuluh Sebab Hapusnya Perikatan)"
+  },
+  {
+    "id": 65,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Sedang",
+    "question": "Ketika Bank melakukan set-off antara agunan deposito milik debitur dengan kewajiban kredit macet yang sama-sama sudah jatuh tempo, mekanisme berakhirnya perikatan tersebut adalah ....",
+    "options": [
+      "Perjumpaan utang (Kompensasi / set-off)",
+      "Penawaran pembayaran diikuti penitipan (Konsinyasi)",
+      "Musnahnya barang yang terutang",
+      "Percampuran utang (Konfusio)"
+    ],
+    "option_explanations": [
+      "Benar. Kompensasi (perjumpaan utang/set-off) saling menghapuskan utang antara dua pihak yang sama-sama berutang sejenis dan dapat ditagih.",
+      "Salah. Konsinyasi terjadi ketika kreditur menolak pembayaran tunai yang sah lalu debitur menitipkannya ke Pengadilan Negeri.",
+      "Salah. Musnahnya barang terutang hanya berlaku untuk barang tertentu di luar kesalahan debitur, sedangkan uang bersifat generik.",
+      "Salah. Konfusio terjadi ketika status kreditur dan debitur menyatu pada satu subjek hukum (misalnya merger)."
+    ],
+    "answer_index": 0,
+    "explanation": "Perjumpaan utang (kompensasi/set-off) menghapuskan utang-piutang sejenis yang saling berhadapan dan sama-sama dapat ditagih, seperti set-off deposito dengan kredit.",
+    "reference": "Bab 7.5 — Berakhirnya Perjanjian (Sepuluh Sebab Hapusnya Perikatan)"
+  },
+  {
+    "id": 66,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Sulit",
+    "question": "Apabila dua perusahaan yang sebelumnya memiliki hubungan kreditur dan debitur melakukan merger sehingga kedudukan kreditur dan debitur menyatu pada satu subjek hukum yang sama, perikatan berakhir karena ....",
+    "options": [
+      "Pembaharuan utang (Novasi)",
+      "Pembebasan utang (Kwijtschelding)",
+      "Percampuran utang (Konfusio)",
+      "Berlakunya syarat batal (Ontbindende voorwaarde)"
+    ],
+    "option_explanations": [
+      "Salah. Novasi adalah penggantian perikatan utang lama dengan perjanjian utang baru.",
+      "Salah. Kwijtschelding adalah pelepasan hak tagih secara sukarela oleh kreditur kepada debitur.",
+      "Benar. Konfusio (percampuran utang) terjadi apabila kedudukan kreditur dan debitur menyatu dalam satu subjek hukum yang sama, misalnya akibat merger.",
+      "Salah. Syarat batal adalah peristiwa tertentu yang diperjanjikan sebelumnya sebagai pemicu berakhirnya perikatan."
+    ],
+    "answer_index": 2,
+    "explanation": "Percampuran utang (konfusio) menghapus perikatan demi hukum ketika kualitas kreditur dan debitur bersatu pada satu subjek hukum yang sama.",
+    "reference": "Bab 7.5 — Berakhirnya Perjanjian (Sepuluh Sebab Hapusnya Perikatan)"
+  },
+  {
+    "id": 67,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Sedang",
+    "question": "Penawaran pembayaran tunai yang sah oleh debitur namun ditolak kreditur tanpa alasan sah, lalu uang tersebut dititipkan ke Pengadilan Negeri (Pasal 1404 KUHPerdata) disebut ....",
+    "options": [
+      "Konsinyasi",
+      "Daluarsa",
+      "Kompensasi",
+      "Pembebasan utang"
+    ],
+    "option_explanations": [
+      "Benar. Konsinyasi adalah penawaran pembayaran diikuti penitipan uang/barang ke Pengadilan Negeri sesuai Pasal 1404 KUHPerdata.",
+      "Salah. Daluarsa (verjaring) adalah berakhirnya hak menuntut karena lampaunya tenggang waktu yang ditetapkan undang-undang.",
+      "Salah. Kompensasi adalah saling memperjumpakan utang-piutang sejenis antara dua pihak.",
+      "Salah. Pembebasan utang (kwijtschelding) adalah pelepasan sukarela hak tagih oleh kreditur."
+    ],
+    "answer_index": 0,
+    "explanation": "Penawaran pembayaran tunai diikuti penitipan (konsinyasi) ke Pengadilan Negeri menghapus kewajiban debitur apabila pembayaran sah ditolak kreditur.",
+    "reference": "Bab 7.5 — Berakhirnya Perjanjian (Sepuluh Sebab Hapusnya Perikatan)"
+  },
+  {
+    "id": 68,
+    "topic": "Bab 8: Pengelolaan Dokumen Legal Perbankan",
+    "difficulty": "Mudah",
+    "question": "Sesuai kaidah pengelolaan dokumen legal perbankan dalam modul, seluruh Dokumen Asli wajib disimpan di dalam ....",
+    "options": [
+      "Gudang logistik umum bersama perlengkapan alat tulis kantor",
+      "Map terbuka di ruang rapat cabang agar dapat dilihat seluruh pegawai",
+      "Laci meja kerja masing-masing PIC agar mudah diambil setiap saat",
+      "Strong Room untuk mencegah kehilangan dan kerusakan fisik"
+    ],
+    "option_explanations": [
+      "Salah. Gudang logistik alat tulis kantor tidak memenuhi standar keamanan penyimpanan dokumen legal asli.",
+      "Salah. Map terbuka di ruang rapat sangat rentan kehilangan, kerusakan, dan penyalahgunaan dokumen legal.",
+      "Salah. Laci meja kerja PIC tidak memiliki perlindungan keamanan tinggi dan hanya salinan/copy yang dikelola PIC di tempat aman.",
+      "Benar. Dokumen Asli wajib disimpan di dalam Strong Room (ruang penyimpanan berkeamanan tinggi) guna mencegah kehilangan dan kerusakan fisik."
+    ],
+    "answer_index": 3,
+    "explanation": "Kaidah pengelolaan dokumen legal menetapkan bahwa Dokumen Asli wajib disimpan di dalam Strong Room untuk mencegah kehilangan dan kerusakan.",
+    "reference": "Bab 8.1 — Kaidah Penyimpanan Dokumen Asli dan Scan/Copy"
+  },
+  {
+    "id": 69,
+    "topic": "Bab 8: Pengelolaan Dokumen Legal Perbankan",
+    "difficulty": "Mudah",
+    "question": "Ketentuan pengelolaan Dokumen Scan/Copy dalam operasional hukum perbankan adalah ....",
+    "options": [
+      "Dipegang oleh masing-masing PIC di tempat atau folder yang aman",
+      "Diserahkan seluruhnya kepada pihak ketiga tanpa pencatatan internal",
+      "Dipublikasikan secara terbuka pada situs web resmi bank setiap bulan",
+      "Dimusnahkan segera setelah dokumen asli masuk ke Strong Room"
+    ],
+    "option_explanations": [
+      "Benar. Dokumen Scan/Copy dipegang oleh masing-masing PIC (Person in Charge) di tempat atau folder yang aman untuk mendukung operasional harian.",
+      "Salah. Dokumen legal nasabah bersifat rahasia dan tidak boleh diserahkan kepada pihak ketiga tanpa dasar hukum.",
+      "Salah. Dokumen perjanjian legal nasabah bukan dokumen publikasi situs web bank.",
+      "Salah. Salinan scan/copy justru dibutuhkan sebagai referensi kerja harian agar dokumen asli tidak perlu berulang kali dikeluarkan dari Strong Room."
+    ],
+    "answer_index": 0,
+    "explanation": "Dokumen Scan/Copy dikelola oleh masing-masing PIC di tempat atau folder yang aman guna mendukung kelancaran operasional harian tanpa mengeluarkan dokumen asli.",
+    "reference": "Bab 8.1 — Kaidah Penyimpanan Dokumen Asli dan Scan/Copy"
+  },
+  {
+    "id": 70,
+    "topic": "Bab 8: Pengelolaan Dokumen Legal Perbankan",
+    "difficulty": "Sedang",
+    "question": "Tujuan utama pemisahan penyimpanan antara Dokumen Asli di Strong Room dan Dokumen Scan/Copy pada masing-masing PIC adalah ....",
+    "options": [
+      "Menjaga keutuhan alat bukti asli dari rusak/hilang sekaligus mendukung kelancaran operasional harian",
+      "Menghapus kebutuhan tanda tangan para pihak pada bagian penutup anatomi perjanjian",
+      "Memungkinkan dokumen asli dipinjam bebas oleh seluruh unit bisnis tanpa perlu persetujuan",
+      "Menggantikan kewajiban pembuatan akta otentik notariil pada perjanjian kredit bernilai besar"
+    ],
+    "option_explanations": [
+      "Benar. Pemisahan ini menjaga keutuhan dokumen asli dari risiko hilang/rusak di Strong Room sementara PIC tetap lancar bekerja memakai scan/copy.",
+      "Salah. Tanda tangan para pihak tetap wajib ada pada bagian penutup perjanjian sebagai esensi akta.",
+      "Salah. Dokumen asli di Strong Room justru tidak boleh keluar berulang kali secara bebas agar tetap aman.",
+      "Salah. Pemisahan penyimpanan arsip tidak menggantikan bentuk akta otentik pada perjanjian strategis."
+    ],
+    "answer_index": 0,
+    "explanation": "Menyimpan dokumen asli di Strong Room dan menyediakan scan/copy bagi PIC melindungi nilai pembuktian kontrak sekaligus menjaga efisiensi kerja harian.",
+    "reference": "Bab 8.1 — Kaidah Penyimpanan Dokumen Asli dan Scan/Copy"
+  },
+  {
+    "id": 71,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Unit kompetensi Mengelola Aspek Hukum (K.64GEB00.017.1) tersusun atas berapa elemen kompetensi dan Kriteria Unjuk Kerja (KUK)?",
+    "options": [
+      "2 elemen kompetensi dan 10 KUK",
+      "3 elemen kompetensi dan 12 KUK",
+      "2 elemen kompetensi dan 8 KUK",
+      "4 elemen kompetensi dan 10 KUK"
+    ],
+    "option_explanations": [
+      "Benar. Unit kompetensi K.64GEB00.017.1 terdiri atas 2 elemen kompetensi (Melakukan kajian hukum dan Memproses pengikatan) serta total 10 KUK.",
+      "Salah. Modul Mengelola Aspek Hukum tidak memiliki 3 elemen kompetensi maupun 12 KUK.",
+      "Salah. Jumlah keseluruhan KUK pada unit kompetensi ini adalah 10 (4 KUK elemen 1 dan 6 KUK elemen 2), bukan 8.",
+      "Salah. Struktur 4 elemen kompetensi dan 10 KUK bukan susunan unit kompetensi Mengelola Aspek Hukum."
+    ],
+    "answer_index": 0,
+    "explanation": "Unit kompetensi K.64GEB00.017.1 memiliki 2 elemen kompetensi (4 KUK pada kajian hukum dan 6 KUK pada pemrosesan pengikatan) sehingga berjumlah 10 KUK.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 72,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Sedang",
+    "question": "Urutan empat Kriteria Unjuk Kerja (KUK 1.1 hingga 1.4) pada elemen Melakukan kajian hukum adalah ....",
+    "options": [
+      "Identifikasi dalil hukum, review dokumen notariil, laksanakan pengikatan notaris, lalu susun kajian hukum",
+      "Identifikasi subjek dan objek hukum, susun opini hukum, identifikasi dalil hukum, lalu susun kajian hukum",
+      "Identifikasi subjek dan objek hukum, susun kajian hukum, identifikasi dalil hukum, lalu susun opini hukum",
+      "Susun opini hukum, identifikasi kelengkapan dokumen, susun draf bawah tangan, lalu simpan dokumen hukum"
+    ],
+    "option_explanations": [
+      "Salah. Review dokumen notariil dan pengikatan dengan notaris merupakan KUK 2.3 dan 2.4 pada elemen Memproses pengikatan.",
+      "Salah. Opini hukum disusun pada tahap terakhir (KUK 1.4) setelah kajian hukum dan identifikasi dalil-dalil hukum diselesaikan.",
+      "Benar. KUK 1.1–1.4 berurutan dari identifikasi subjek & objek hukum (1.1), penyusunan kajian hukum (1.2), identifikasi dalil hukum (1.3), hingga penyusunan opini hukum (1.4).",
+      "Salah. Penyusunan draf bawah tangan dan penyimpanan dokumen termasuk elemen kedua (Memproses pengikatan), bukan elemen pertama."
+    ],
+    "answer_index": 2,
+    "explanation": "Elemen Melakukan kajian hukum berjalan runtut dari identifikasi subjek/objek (1.1), penyusunan kajian (1.2), identifikasi dalil hukum (1.3), sampai penyusunan opini hukum (1.4).",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 73,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Sedang",
+    "question": "Di antara aktivitas berikut, manakah yang termasuk cakupan Kriteria Unjuk Kerja (KUK) pada elemen Memproses pengikatan?",
+    "options": [
+      "Mengidentifikasi subjek dan objek hukum, menyusun kajian hukum, dan mengidentifikasi dalil-dalil hukum",
+      "Menetapkan kebijakan umum koperasi, mengesahkan anggaran dasar, dan memilih pengurus badan hukum",
+      "Menyusun opini hukum permasalahan, meneliti kebenaran warkat, dan memvalidasi jurnal akuntansi",
+      "Mengidentifikasi kelengkapan dokumen, menyusun draf bawah tangan, dan me-review dokumen notariil"
+    ],
+    "option_explanations": [
+      "Salah. Ketiga aktivitas tersebut merupakan KUK 1.1, 1.2, dan 1.3 pada elemen Melakukan kajian hukum.",
+      "Salah. Pengesahan anggaran dasar dan pemilihan pengurus merupakan kewenangan organ badan hukum, bukan KUK pemrosesan pengikatan bank.",
+      "Salah. Menyusun opini hukum adalah KUK 1.4, sedangkan validasi warkat dan jurnal bukan bagian unit kompetensi ini.",
+      "Benar. KUK 2.1, 2.2, dan 2.3 pada elemen Memproses pengikatan mencakup identifikasi kelengkapan/keabsahan dokumen, penyusunan draf bawah tangan, dan review dokumen pengikatan notariil."
+    ],
+    "answer_index": 3,
+    "explanation": "Elemen Memproses pengikatan terdiri dari KUK 2.1–2.6 meliputi verifikasi dokumen, penyusunan draf bawah tangan, review notariil, pelaksanaan pengikatan notaris, administrasi, dan penyimpanan.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 74,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Sedang",
+    "question": "Perbedaan tugas pelaksana antara KUK 2.2 dan KUK 2.3 pada elemen Memproses pengikatan terletak pada ....",
+    "options": [
+      "KUK 2.2 menyusun draf pengikatan bawah tangan, sedangkan KUK 2.3 me-review dokumen pengikatan notariil",
+      "KUK 2.2 mengadministrasikan dokumen hukum, sedangkan KUK 2.3 menyusun opini hukum bagi manajemen",
+      "KUK 2.2 melaksanakan pengikatan dengan notaris, sedangkan KUK 2.3 menyimpan dokumen di ruang aman",
+      "KUK 2.2 me-review dokumen pengikatan notariil, sedangkan KUK 2.3 mengidentifikasi subjek dan objek hukum"
+    ],
+    "option_explanations": [
+      "Benar. Pada tabel KUK, 2.2 adalah menyusun draf pengikatan bawah tangan, sedangkan 2.3 adalah me-review dokumen pengikatan notariil.",
+      "Salah. Administrasi dokumen hukum adalah KUK 2.5 dan penyusunan opini hukum adalah KUK 1.4.",
+      "Salah. Pelaksanaan pengikatan notaris adalah KUK 2.4 dan penyimpanan dokumen adalah KUK 2.6.",
+      "Salah. Identifikasi subjek dan objek hukum adalah KUK 1.1 dan penugasan KUK 2.2 terbalik dengan KUK 2.3."
+    ],
+    "answer_index": 0,
+    "explanation": "KUK 2.2 menugaskan penyusunan draf pengikatan di bawah tangan secara mandiri, sementara KUK 2.3 menugaskan penelaahan (review) atas dokumen pengikatan notariil.",
+    "reference": "Bab 1.2 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 75,
+    "topic": "Bab 1: Unit Kompetensi & Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Kelima pilar pokok bahasan (main points) dalam modul Mengelola Aspek Hukum secara lengkap meliputi ....",
+    "options": [
+      "Unit Kompetensi, Tujuan Pembelajaran, Subjek Hukum, Perjanjian & Perikatan, serta Pengelolaan Dokumen",
+      "Unit Kompetensi, Pembukuan Transaksi, Subjek Hukum, Perjanjian & Perikatan, serta Pelaporan Regulator",
+      "Unit Kompetensi, Struktur Organisasi Bank, Perjanjian & Perikatan, Pengelolaan Arsip, serta Pemasaran",
+      "Tujuan Pembelajaran, Subjek Hukum, Penilaian Agunan, Perjanjian & Perikatan, serta Audit Keuangan"
+    ],
+    "option_explanations": [
+      "Benar. Bab 1.1 menetapkan lima pilar utama modul: Unit Kompetensi, Tujuan Pembelajaran, Subjek Hukum, Perjanjian & Perikatan, dan Pengelolaan Dokumen.",
+      "Salah. Pembukuan Transaksi dan Pelaporan Regulator bukan merupakan pokok bahasan pada modul Mengelola Aspek Hukum.",
+      "Salah. Struktur Organisasi Bank dan Pemasaran bukan bagian dari lima main points modul Mengelola Aspek Hukum.",
+      "Salah. Penilaian Agunan dan Audit Keuangan tidak termasuk lima pilar utama yang tercantum pada Bab 1.1 modul."
+    ],
+    "answer_index": 0,
+    "explanation": "Lima pokok bahasan modul ini mencakup Unit Kompetensi, Tujuan Pembelajaran, Subjek Hukum, Perjanjian & Perikatan, dan Pengelolaan Dokumen.",
+    "reference": "Bab 1.1 — Pokok Bahasan Modul (Main Points)"
+  },
+  {
+    "id": 76,
+    "topic": "Bab 2: Subjek Hukum & Nasabah Perorangan",
+    "difficulty": "Mudah",
+    "question": "Dalam definisi nasabah perbankan pada modul, pihak yang menggunakan jasa Bank secara umum disebut ....",
+    "options": [
+      "Nasabah",
+      "Nasabah Debitur",
+      "Penerima Kuasa",
+      "Nasabah Penyimpan"
+    ],
+    "option_explanations": [
+      "Benar. Modul mendefinisikan Nasabah secara umum sebagai pihak yang menggunakan jasa Bank.",
+      "Salah. Nasabah Debitur merujuk khusus pada nasabah yang memperoleh fasilitas kredit atau pembiayaan berdasarkan perjanjian.",
+      "Salah. Penerima Kuasa adalah pihak yang diberi kekuasaan oleh pemberi kuasa untuk melakukan tindakan hukum atas namanya.",
+      "Salah. Nasabah Penyimpan merujuk khusus pada nasabah yang menempatkan dananya dalam bentuk simpanan berdasarkan perjanjian."
+    ],
+    "answer_index": 0,
+    "explanation": "Modul membedakan tiga istilah: Nasabah (pihak pengguna jasa bank), Nasabah Penyimpan (penempat dana simpanan), dan Nasabah Debitur (penerima kredit/pembiayaan).",
+    "reference": "Bab 2.1 — Definisi Nasabah Perbankan"
+  },
+  {
+    "id": 77,
+    "topic": "Bab 2: Subjek Hukum & Nasabah Perorangan",
+    "difficulty": "Sedang",
+    "question": "Perbedaan hakikat terbentuknya subjek hukum Orang (Naturlijk Persoon) dibandingkan subjek hukum Badan (Rechtspersoon) adalah ....",
+    "options": [
+      "Orang dibentuk melalui pengesahan akta notaris, sedangkan Badan menyandang hak dan kewajiban secara kodrat",
+      "Orang menyandang hak & kewajiban secara alamiah; Badan dibentuk artifisial untuk bekerja sama",
+      "Orang hanya dapat memiliki hak tanpa kewajiban hukum, sedangkan Badan hanya memikul kewajiban tanpa hak",
+      "Orang selalu tergolong tidak cakap bertindak hukum, sedangkan Badan selalu memiliki pemisahan harta pribadi"
+    ],
+    "option_explanations": [
+      "Salah. Pernyataan tersebut terbalik karena Orang bersifat alamiah/kodrat sedangkan Badan bersifat artifisial buatan hukum.",
+      "Benar. Subjek hukum Orang menyandang hak dan kewajiban secara alamiah/kodrat, sedangkan Badan adalah subjek artifisial buatan hukum untuk bekerja sama menanggung hak dan kewajiban bersama.",
+      "Salah. Baik Orang maupun Badan sebagai subjek hukum sama-sama dapat menyandang hak sekaligus kewajiban secara hukum.",
+      "Salah. Orang dewasa yang memenuhi syarat berstatus cakap hukum, dan tidak semua Badan Usaha memiliki pemisahan harta (bukan badan hukum)."
+    ],
+    "answer_index": 1,
+    "explanation": "Naturlijk Persoon menyandang hak dan kewajiban secara kodrat/alamiah, sedangkan Rechtspersoon merupakan subjek buatan hukum bagi kerja sama manusia.",
+    "reference": "Bab 2.2 — Pengertian dan Klasifikasi Subjek Hukum"
+  },
+  {
+    "id": 78,
+    "topic": "Bab 2: Subjek Hukum & Nasabah Perorangan",
+    "difficulty": "Sedang",
+    "question": "Selain PT, Yayasan, dan Koperasi, manakah kelompok entitas yang dicontohkan dalam modul sebagai 'Badan Hukum Lain'?",
+    "options": [
+      "Persekutuan Perdata, Firma, Perseroan Komanditer (CV), dan usaha dagang perorangan",
+      "Kantor cabang bank asing, kantor konsultan hukum, firma akuntan, dan toko ritel",
+      "Kelompok tani lokal, paguyuban warga, komunitas hobi, dan persekutuan modal lisan",
+      "BUMN berbentuk Perum, Dana Pensiun, Partai Politik, dan Perkumpulan Berbadan Hukum"
+    ],
+    "option_explanations": [
+      "Salah. Persekutuan Perdata, Firma, dan CV merupakan Badan Usaha Bukan Badan Hukum.",
+      "Salah. Firma akuntan dan kantor konsultan berbentuk persekutuan perdata termasuk badan usaha bukan badan hukum.",
+      "Salah. Paguyuban warga atau persekutuan lisan tanpa pengesahan bukan contoh Badan Hukum Lain dalam klasifikasi modul.",
+      "Benar. Tabel klasifikasi Bab 2.2 mencontohkan Badan Hukum Lain berupa BUMN berbentuk Perum, Dana Pensiun, Partai Politik, dan Perkumpulan Berbadan Hukum."
+    ],
+    "answer_index": 3,
+    "explanation": "Dalam pemetaan subjek hukum modul, kategori Badan Hukum mencakup PT, Yayasan, Koperasi, serta Badan Hukum Lain seperti Perum, Dana Pensiun, Partai Politik, dan Perkumpulan Berbadan Hukum.",
+    "reference": "Bab 2.2 — Pengertian dan Klasifikasi Subjek Hukum"
+  },
+  {
+    "id": 79,
+    "topic": "Bab 2: Subjek Hukum & Nasabah Perorangan",
+    "difficulty": "Sedang",
+    "question": "Seorang calon nasabah berusia 19 tahun yang sudah menikah secara sah serta tidak berada di bawah pengampuan maupun pailit. Menurut kriteria modul, status kecakapan hukumnya adalah ....",
+    "options": [
+      "Tidak Cakap Hukum, sehingga seluruh transaksi perbankannya wajib diwakili oleh seorang Pengampu",
+      "Cakap Hukum, karena telah memenuhi syarat sudah pernah menikah dan tidak di bawah pengampuan/pailit",
+      "Tidak Cakap Hukum, karena usianya belum mencapai batas minimal 21 tahun meskipun sudah menikah",
+      "Setengah Cakap Hukum, sehingga hanya boleh menjadi Nasabah Penyimpan tanpa boleh menandatangani kontrak"
+    ],
+    "option_explanations": [
+      "Salah. Pengampu hanya diperuntukkan bagi orang dewasa yang ditetapkan pengadilan berada di bawah pengampuan karena sakit jiwa, dungu, mata gelap, atau boros.",
+      "Benar. Kriteria Cakap Hukum dalam modul bersifat alternatif antara berusia 21 tahun ATAU sudah pernah menikah, disertai tidak di bawah pengampuan atau pailit.",
+      "Salah. Syarat usia 21 tahun dan sudah pernah menikah dihubungkan dengan 'atau', sehingga sudah menikah memenuhi kriteria dewasa.",
+      "Salah. Modul hanya mengklasifikasikan subjek hukum orang menjadi Cakap Hukum dan Tidak Cakap Hukum, tanpa kategori setengah cakap."
+    ],
+    "answer_index": 1,
+    "explanation": "Sesuai Bab 2.3, seseorang dinyatakan Cakap Hukum apabila telah berusia 21 tahun atau sudah pernah menikah, serta tidak berada di bawah pengampuan atau dinyatakan pailit.",
+    "reference": "Bab 2.3 — Subjek Hukum Orang: Cakap Hukum, Tidak Cakap Hukum, Perwalian, dan Pengampuan"
+  },
+  {
+    "id": 80,
+    "topic": "Bab 2: Subjek Hukum & Nasabah Perorangan",
+    "difficulty": "Mudah",
+    "question": "Apabila subjek hukum orang dinyatakan Tidak Cakap Hukum karena ditetapkan pailit oleh pengadilan, pihak yang mewakilinya dalam pengurusan harta adalah ....",
+    "options": [
+      "Wali hakim",
+      "Kurator",
+      "Sekutu komanditer",
+      "Pengampu keluarga"
+    ],
+    "option_explanations": [
+      "Salah. Wali bertugas mewakili anak di bawah umur yang tidak berada di bawah kekuasaan orang tua.",
+      "Benar. Modul menyatakan pihak tidak cakap hukum harus diwakili oleh orang tua, wali, pengampu, atau kurator (khusus untuk pihak yang dinyatakan pailit).",
+      "Salah. Sekutu komanditer adalah pemodal pasif pada CV dan tidak berperan mewakili orang yang dinyatakan pailit.",
+      "Salah. Pengampu bertugas mewakili orang dewasa yang ditempatkan di bawah pengampuan karena sakit jiwa, dungu, mata gelap, atau boros."
+    ],
+    "answer_index": 1,
+    "explanation": "Subjek hukum tidak cakap tidak dapat bertindak sendiri atas hartanya; anak belum dewasa diwakili orang tua/wali, orang di bawah pengampuan diwakili pengampu, dan pihak pailit diwakili kurator.",
+    "reference": "Bab 2.3 — Subjek Hukum Orang: Cakap Hukum, Tidak Cakap Hukum, Perwalian, dan Pengampuan"
+  },
+  {
+    "id": 81,
+    "topic": "Bab 2: Subjek Hukum & Nasabah Perorangan",
+    "difficulty": "Sedang",
+    "question": "Penetapan wali dalam mekanisme Perwalian (Voogdij) menurut ketentuan dalam modul dapat berasal dari tiga sumber, yaitu ....",
+    "options": [
+      "Surat kuasa di bawah tangan, keputusan rapat keluarga besar, atau pengesahan kepala kelurahan",
+      "Penetapan Menteri Hukum dan HAM, keputusan direksi bank, atau persetujuan kantor urusan agama",
+      "Orang tua hidup terlama, penunjukan bapak/ibu via wasiat atau akta tersendiri, atau diangkat Hakim",
+      "Pemilihan langsung oleh anak belum dewasa, penunjukan tetangga terdekat, atau surat keterangan polisi"
+    ],
+    "option_explanations": [
+      "Salah. Surat kuasa bawah tangan maupun surat kelurahan tidak termasuk tiga sumber penetapan perwalian yang sah.",
+      "Salah. Menteri Hukum dan HAM maupun direksi bank tidak berwenang menetapkan wali bagi anak di bawah umur.",
+      "Benar. Modul merinci tiga sumber penetapan wali: orang tua hidup terlama, penunjukan bapak/ibu melalui surat wasiat atau akta tersendiri, atau pengangkatan oleh Hakim melalui penetapan pengadilan.",
+      "Salah. Anak belum dewasa maupun tetangga tidak berwenang menetapkan perwalian menurut ketentuan hukum dalam modul."
+    ],
+    "answer_index": 2,
+    "explanation": "Perwalian (Voogdij) bagi anak belum dewasa tanpa kekuasaan orang tua dapat ditetapkan oleh orang tua hidup terlama, wasiat/akta tersendiri orang tua, atau penetapan Hakim.",
+    "reference": "Bab 2.3 — Subjek Hukum Orang: Cakap Hukum, Tidak Cakap Hukum, Perwalian, dan Pengampuan"
+  },
+  {
+    "id": 82,
+    "topic": "Bab 2: Subjek Hukum & Nasabah Perorangan",
+    "difficulty": "Mudah",
+    "question": "Status seseorang dewasa berada di bawah Pengampuan (Curatele) baru berlaku secara sah apabila ditetapkan atas dasar ....",
+    "options": [
+      "Surat pernyataan keluarga inti",
+      "Akta di bawah tangan bermeterai",
+      "Surat keterangan pimpinan bank",
+      "Penetapan Pengadilan"
+    ],
+    "option_explanations": [
+      "Salah. Pernyataan keluarga saja tanpa Penetapan Pengadilan belum cukup mencabut kecakapan bertindak seseorang secara hukum.",
+      "Salah. Pengampuan menyangkut status hukum personal yang tidak dapat ditetapkan sekadar melalui akta di bawah tangan.",
+      "Salah. Pimpinan bank tidak memiliki kewenangan yudisial untuk menetapkan status pengampuan terhadap nasabah.",
+      "Benar. Modul menegaskan seseorang ditetapkan berada di bawah pengampuan atas dasar Penetapan Pengadilan."
+    ],
+    "answer_index": 3,
+    "explanation": "Pengampuan (Curatele) tidak terjadi otomatis; status tersebut harus dimohonkan pihak berhak dan ditetapkan melalui Penetapan Pengadilan.",
+    "reference": "Bab 2.3 — Subjek Hukum Orang: Cakap Hukum, Tidak Cakap Hukum, Perwalian, dan Pengampuan"
+  },
+  {
+    "id": 83,
+    "topic": "Bab 2: Subjek Hukum & Nasabah Perorangan",
+    "difficulty": "Sulit",
+    "question": "Seorang nasabah dewasa mengalami gangguan jiwa berat sehingga keluarganya hendak mengajukan permohonan Pengampuan ke Pengadilan. Pihak yang TIDAK berhak mengajukan permohonan tersebut sesuai modul adalah ....",
+    "options": [
+      "Suami atau istri yang terikat perkawinan sah dengan nasabah",
+      "Keluarga sedarah dalam garis lurus ke atas maupun ke bawah",
+      "Keluarga sedarah dalam garis samping sampai dengan derajat ke-4",
+      "Rekan bisnis atau keluarga sedarah garis samping derajat ke-5"
+    ],
+    "option_explanations": [
+      "Salah. Suami atau istri termasuk pihak yang secara tegas berhak mengajukan permohonan pengampuan ke Pengadilan.",
+      "Salah. Keluarga sedarah dalam garis lurus berhak mengajukan permohonan penetapan pengampuan.",
+      "Salah. Keluarga sedarah garis samping sampai dengan derajat ke-4 termasuk pihak pemohon yang sah menurut modul.",
+      "Benar. Sesuai ketentuan modul, pemohon pengampuan dibatasi pada keluarga sedarah garis lurus, garis samping sampai derajat ke-4, atau suami/istri; rekan bisnis dan derajat ke-5 tidak berhak."
+    ],
+    "answer_index": 3,
+    "explanation": "Permohonan pengampuan ke Pengadilan hanya dapat diajukan oleh keluarga sedarah (garis lurus atau garis samping maksimal derajat ke-4) atau oleh suami/istri.",
+    "reference": "Bab 2.3 — Subjek Hukum Orang: Cakap Hukum, Tidak Cakap Hukum, Perwalian, dan Pengampuan"
+  },
+  {
+    "id": 84,
+    "topic": "Bab 3: Badan Usaha Bukan Badan Hukum",
+    "difficulty": "Sedang",
+    "question": "Perbedaan prinsip pengurusan antara Badan Usaha Bukan Badan Hukum dan Badan Usaha Badan Hukum (PT) terletak pada ....",
+    "options": [
+      "Bukan Badan Hukum dijalankan oleh Pembina dan Pengawas; PT dijalankan langsung oleh Rapat Anggota",
+      "Bukan Badan Hukum wajib diawasi Kurator pengadilan; PT dikelola oleh sekutu komanditer secara pasif",
+      "Bukan Badan Hukum dikelola para sekutu/sekutu aktif; PT dikelola Direksi berbasis fiduciary duty",
+      "Bukan Badan Hukum dikelola Dewan Komisaris; PT dikelola langsung seluruh pemegang saham harian"
+    ],
+    "option_explanations": [
+      "Salah. Pembina adalah organ Yayasan dan Rapat Anggota adalah organ Koperasi, bukan struktur pengurusan Bukan Badan Hukum dan PT.",
+      "Salah. Kurator hanya bertugas dalam kepailitan dan sekutu komanditer merupakan pihak pasif pada CV, bukan pengurus PT.",
+      "Benar. Tabel Bab 3.1 menjelaskan Badan Usaha Bukan Badan Hukum dikelola langsung oleh para sekutu atau sekutu aktif, sedangkan Direksi PT bertindak berdasarkan asas fiduciary duty.",
+      "Salah. Dewan Komisaris adalah organ pengawas pada PT, bukan pengurus Badan Usaha Bukan Badan Hukum."
+    ],
+    "answer_index": 2,
+    "explanation": "Badan Usaha Bukan Badan Hukum dikelola langsung oleh para sekutu atau sekutu aktif, sedangkan pengurusan PT dijalankan Direksi berdasarkan asas fiduciary duty.",
+    "reference": "Bab 3.1 — Perbedaan Prinsip: Badan Hukum vs. Bukan Badan Hukum"
+  },
+  {
+    "id": 85,
+    "topic": "Bab 3: Badan Usaha Bukan Badan Hukum",
+    "difficulty": "Sedang",
+    "question": "Pada Badan Usaha Bukan Badan Hukum, tanggung jawab pemilik atau pengurus meluas hingga harta pribadi, KECUALI bagi ....",
+    "options": [
+      "Sekutu komplementer (sekutu aktif) pada Perseroan Komanditer (CV)",
+      "Seluruh pesero pengurus pada perusahaan berbentuk Firma (Fa)",
+      "Para sekutu yang bertindak tanggung renteng pada Persekutuan Perdata",
+      "Sekutu komanditer (sekutu pasif) pada Perseroan Komanditer (CV)"
+    ],
+    "option_explanations": [
+      "Salah. Sekutu komplementer (aktif) pada CV justru bertanggung jawab penuh sampai ke harta pribadi.",
+      "Salah. Pada Firma, seluruh pesero bertanggung jawab secara tanggung renteng hingga harta pribadinya.",
+      "Salah. Pada Persekutuan Perdata dalam modul, para sekutu tidak memperoleh pengecualian tanggung jawab terbatas sebagaimana sekutu komanditer CV.",
+      "Benar. Tabel Bab 3.1 dan Bab 3.2 menegaskan pengecualian tanggung jawab pribadi berlaku bagi sekutu komanditer pada CV yang tanggung jawabnya sebatas modal disetor."
+    ],
+    "answer_index": 3,
+    "explanation": "Berbeda dari pesero Firma dan sekutu aktif CV yang menanggung kewajiban hingga harta pribadi, sekutu komanditer pada CV hanya bertanggung jawab sebatas modal yang disetorkannya.",
+    "reference": "Bab 3.1 & Bab 3.2 — Badan Usaha Bukan Badan Hukum"
+  },
+  {
+    "id": 86,
+    "topic": "Bab 3: Badan Usaha Bukan Badan Hukum",
+    "difficulty": "Sedang",
+    "question": "Pasangan dasar hukum utama dalam KUHPerdata dan KUHD untuk Persekutuan Perdata (Maatschap), Firma, dan CV secara berturut-turut sesuai modul adalah ....",
+    "options": [
+      "Maatschap: Ps. 1320–1338 KUHPerdata; Firma: Ps. 1792–1816 KUHPerdata; CV: Ps. 1868–1877 KUHPerdata",
+      "Maatschap: Ps. 19–21 KUHD; Firma: Ps. 1618–1652 KUHPerdata; CV: Ps. 16–18 & 22–35 KUHD",
+      "Maatschap: Ps. 1618–1652 KUHPerdata; Firma: Ps. 16–18 & 22–35 KUHD; CV: Ps. 19–21 & 32 KUHD",
+      "Maatschap: Ps. 1381–1404 KUHPerdata; Firma: Ps. 1233–1313 KUHPerdata; CV: Ps. 1352–1365 KUHPerdata"
+    ],
+    "option_explanations": [
+      "Salah. Pasal 1320–1338 mengatur syarat & asas perjanjian, 1792–1816 mengatur pemberian kuasa, dan 1868–1877 mengatur pembuktian akta.",
+      "Salah. Pasangan pasalnya tertukar antar-entitas karena Pasal 19–21 KUHD mengatur CV dan Pasal 1618–1652 KUHPerdata mengatur Maatschap.",
+      "Benar. Modul merinci dasar hukum Maatschap di Pasal 1618–1652 KUHPerdata (serta Ps. 16 KUHD), Firma di Pasal 16–18 & 22–35 KUHD, dan CV di Pasal 19–21 & 32 KUHD.",
+      "Salah. Pasal 1381–1404 mengatur hapusnya perikatan dan Pasal 1233–1365 mengatur sumber timbulnya perikatan."
+    ],
+    "answer_index": 2,
+    "explanation": "KUHPerdata Pasal 1618–1652 mendasari Maatschap, KUHD Pasal 16–18 & 22–35 mendasari Firma, dan KUHD Pasal 19–21 & 32 mendasari CV (semuanya disertai Permenkumham 17/2018).",
+    "reference": "Bab 3.2 — Jenis Badan Usaha Bukan Badan Hukum (Maatschap, Firma, dan CV)"
+  },
+  {
+    "id": 87,
+    "topic": "Bab 3: Badan Usaha Bukan Badan Hukum",
+    "difficulty": "Sedang",
+    "question": "Dalam ketentuan keterikatan Persekutuan Perdata (Maatschap) yang diuraikan modul, para sekutu pada dasarnya ....",
+    "options": [
+      "Tidak dapat bertindak atas nama diri sendiri di hadapan pihak ketiga",
+      "Tidak terikat satu sama lain apabila tidak saling memberikan kuasa",
+      "Otomatis terikat atas segala utang pribadi sekutu tanpa perlu kuasa",
+      "Wajib memperoleh pengesahan RUPS sebelum menandatangani kontrak"
+    ],
+    "option_explanations": [
+      "Salah. Dalam Maatschap, masing-masing anggota justru dapat bertindak untuk diri sendiri dan mengikat kepada pihak ketiga.",
+      "Benar. Bab 3.2 menyatakan secara tegas bahwa dalam Persekutuan Perdata (Maatschap), para sekutu tidak terikat satu sama lain apabila tidak memberikan kuasa.",
+      "Salah. Tanpa adanya pemberian kuasa, para sekutu dalam Maatschap tidak otomatis saling terikat satu sama lain.",
+      "Salah. RUPS adalah organ Perseroan Terbatas (PT), bukan organ Persekutuan Perdata."
+    ],
+    "answer_index": 1,
+    "explanation": "Salah satu ciri khas keterikatan pada Maatschap adalah para sekutu tidak terikat satu sama lain apabila tidak memberikan kuasa.",
+    "reference": "Bab 3.2 — Jenis Badan Usaha Bukan Badan Hukum (Maatschap, Firma, dan CV)"
+  },
+  {
+    "id": 88,
+    "topic": "Bab 3: Badan Usaha Bukan Badan Hukum",
+    "difficulty": "Sulit",
+    "question": "Sebuah Persekutuan Perdata (Maatschap) telah berjalan lima tahun, lalu salah satu sekutunya dinyatakan pailit oleh pengadilan. Dampak hukum terhadap keberlangsungan Maatschap tersebut adalah ....",
+    "options": [
+      "Maatschap berakhir karena kepailitan salah satu sekutu merupakan sebab berakhirnya persekutuan",
+      "Maatschap dialihkan pengurusannya kepada Dewan Komisaris dan Rapat Umum Pemegang Saham",
+      "Maatschap tetap berjalan tanpa perubahan hingga diterbitkan pencabutan SKT oleh Pengadilan Negeri",
+      "Maatschap otomatis berubah status hukumnya menjadi Perseroan Perorangan yang berbadan hukum"
+    ],
+    "option_explanations": [
+      "Benar. Salah satu dari empat sebab berakhirnya Maatschap adalah apabila salah satu sekutu meninggal dunia, berada di bawah pengampuan, atau dinyatakan pailit.",
+      "Salah. Maatschap tidak memiliki organ Dewan Komisaris maupun RUPS karena keduanya adalah organ PT.",
+      "Salah. Kepailitan salah satu sekutu termasuk sebab hukum berakhirnya Maatschap, bukan menunggu pencabutan Pengadilan Negeri.",
+      "Salah. Kepailitan sekutu Maatschap tidak mengubah status badan usaha menjadi Perseroan Perorangan."
+    ],
+    "answer_index": 0,
+    "explanation": "Empat sebab berakhirnya Maatschap meliputi kesepakatan sekutu, berakhirnya jangka waktu, musnahnya barang objek persekutuan, atau sekutu meninggal/diampu/pailit.",
+    "reference": "Bab 3.2 — Jenis Badan Usaha Bukan Badan Hukum (Maatschap, Firma, dan CV)"
+  },
+  {
+    "id": 89,
+    "topic": "Bab 3: Badan Usaha Bukan Badan Hukum",
+    "difficulty": "Mudah",
+    "question": "Persamaan syarat pendirian antara Firma dan Perseroan Komanditer (CV) dalam modul adalah keduanya didirikan oleh ....",
+    "options": [
+      "Minimal 2 orang dan langsung memperoleh status badan hukum via SABU",
+      "Minimal 2 orang atau lebih dengan akta otentik (akta notaris)",
+      "Minimal 20 orang dengan akta di bawah tangan yang disimpan PIC",
+      "Minimal 1 orang cukup dengan pernyataan pendirian tanpa notaris"
+    ],
+    "option_explanations": [
+      "Salah. Pendaftaran melalui SABU menghasilkan SKT dan bukan merupakan pengesahan sebagai badan hukum.",
+      "Benar. Baik Firma maupun CV sama-sama didirikan oleh 2 orang atau lebih dengan akta otentik (akta notaris) dan didaftarkan melalui SABU.",
+      "Salah. Batas minimal 20 orang merupakan ketentuan pendirian Koperasi pada Bab 4.2, dan Firma/CV memerlukan akta otentik.",
+      "Salah. Pendirian oleh 1 orang tanpa akta notaris merupakan karakteristik Perseroan Perorangan, bukan Firma atau CV."
+    ],
+    "answer_index": 1,
+    "explanation": "Firma dan CV sama-sama didirikan oleh 2 orang atau lebih dengan akta otentik (akta notaris) serta didaftarkan melalui SABU untuk memperoleh SKT.",
+    "reference": "Bab 3.2 — Jenis Badan Usaha Bukan Badan Hukum (Maatschap, Firma, dan CV)"
+  },
+  {
+    "id": 90,
+    "topic": "Bab 3: Badan Usaha Bukan Badan Hukum",
+    "difficulty": "Sedang",
+    "question": "Permenkumham Nomor 17 Tahun 2018 tentang pendaftaran elektronik CV, Firma, dan Persekutuan Perdata melalui SABU diterbitkan sebagai pelaksanaan dari ....",
+    "options": [
+      "Permenkumham Nomor 21 Tahun 2021 tentang Pendaftaran Badan Hukum Perseroan Perorangan",
+      "PP Nomor 4 Tahun 1994 tentang Pengesahan Akta Pendirian dan Perubahan AD Koperasi",
+      "PP Nomor 24 Tahun 2018 tentang Pelayanan Perizinan Berusaha Secara Elektronik",
+      "UU Nomor 28 Tahun 2004 tentang Perubahan atas Undang-Undang mengenai Yayasan"
+    ],
+    "option_explanations": [
+      "Salah. Permenkumham Nomor 21 Tahun 2021 mengatur pendaftaran Perseroan Perorangan di SABH, bukan SABU untuk CV/Firma/Maatschap.",
+      "Salah. PP Nomor 4 Tahun 1994 mengatur tata cara pengesahan akta pendirian dan perubahan AD Koperasi.",
+      "Benar. Bab 3.3 menyatakan Permenkumham Nomor 17 Tahun 2018 (berlaku 1 Agustus 2018) merupakan pelaksanaan PP Nomor 24 Tahun 2018.",
+      "Salah. UU Nomor 28 Tahun 2004 merupakan dasar hukum perubahan badan hukum Yayasan, bukan pendaftaran CV/Firma/Maatschap."
+    ],
+    "answer_index": 2,
+    "explanation": "Permenkumham No. 17/2018 mulai berlaku 1 Agustus 2018 sebagai aturan pelaksana PP No. 24/2018 untuk mengalihkan pendaftaran CV, Firma, dan Maatschap ke SABU.",
+    "reference": "Bab 3.3 — Mekanisme Pendaftaran Persekutuan Perdata, Firma, dan CV (Permenkumham No. 17/2018)"
+  },
+  {
+    "id": 91,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Mudah",
+    "question": "Dasar hukum Perseroan Terbatas (PT) yang tercantum dalam modul mencakup UU Nomor 40 Tahun 2007 sebagaimana telah diubah melalui ....",
+    "options": [
+      "PP Nomor 4 Tahun 1994 yang ditetapkan menjadi UU Nomor 25 Tahun 1992 tentang Perkoperasian",
+      "UU Nomor 28 Tahun 2004 tentang Perubahan atas UU Nomor 16 Tahun 2001 mengenai Yayasan",
+      "Permenkumham Nomor 17 Tahun 2018 tentang Sistem Administrasi Badan Usaha (SABU)",
+      "Perppu No. 2 Tahun 2022 yang ditetapkan menjadi UU No. 6 Tahun 2023 tentang Cipta Kerja"
+    ],
+    "option_explanations": [
+      "Salah. UU No. 25/1992 dan PP No. 4/1994 adalah dasar hukum badan hukum Koperasi.",
+      "Salah. UU No. 16/2001 jo. UU No. 28/2004 adalah dasar hukum badan hukum Yayasan.",
+      "Salah. Permenkumham No. 17/2018 mengatur pendaftaran CV, Firma, dan Persekutuan Perdata melalui SABU.",
+      "Benar. Bab 4.1 menyebutkan dasar hukum PT adalah UU No. 40/2007 sebagaimana diubah melalui Perppu No. 2/2022 yang ditetapkan menjadi UU No. 6/2023 tentang Cipta Kerja."
+    ],
+    "answer_index": 3,
+    "explanation": "Pengaturan PT berpedoman pada UU No. 40 Tahun 2007 yang sebagian ketentuannya telah diubah melalui Perppu No. 2 Tahun 2022 jo. UU No. 6 Tahun 2023 tentang Cipta Kerja.",
+    "reference": "Bab 4.1 — Perseroan Terbatas (PT): Pendirian, Organ, Kewenangan Direksi, dan PT Belum Berbadan Hukum"
+  },
+  {
+    "id": 92,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Mudah",
+    "question": "Batasan kewenangan bertindak Direksi PT—misalnya kewajiban memperoleh persetujuan Dewan Komisaris atau RUPS saat meminjam dana atau menjaminkan aset—diatur secara rinci dalam ....",
+    "options": [
+      "Anggaran Dasar PT",
+      "Nomor Induk Berusaha",
+      "Surat Keterangan Terdaftar",
+      "Izin Lokasi usaha"
+    ],
+    "option_explanations": [
+      "Benar. Modul menjelaskan batasan kewenangan bertindak dan tata cara pengurusan Direksi diatur secara rinci di dalam Anggaran Dasar PT.",
+      "Salah. NIB adalah identitas perizinan berusaha dari OSS dan tidak mengatur pembatasan kewenangan internal Direksi PT.",
+      "Salah. SKT adalah bukti pendaftaran elektronik via SABU untuk badan usaha bukan badan hukum (CV, Firma, Maatschap).",
+      "Salah. Izin Lokasi berkaitan dengan kesesuaian rencana tata ruang wilayah (RTRW), bukan tata cara kewenangan Direksi."
+    ],
+    "answer_index": 0,
+    "explanation": "Sebelum memproses kredit PT, bank wajib menelaah Anggaran Dasar PT guna memastikan batasan kewenangan Direksi dan syarat persetujuan Dewan Komisaris atau RUPS.",
+    "reference": "Bab 4.1 — Perseroan Terbatas (PT): Pendirian, Organ, Kewenangan Direksi, dan PT Belum Berbadan Hukum"
+  },
+  {
+    "id": 93,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan Pasal 7 UU PT jo. UU Cipta Kerja, manakah kelompok entitas yang seluruhnya termasuk pengecualian sehingga BOLEH didirikan oleh 1 orang atau 1 pihak saja?",
+    "options": [
+      "Persero BUMN, Firma dagang, CV komanditer, yayasan sosial, dan koperasi konsumen",
+      "Perusahaan keluarga skala besar, BUMD, bank swasta asing, bursa efek, dan usaha menengah",
+      "Persero BUMN, BUMD, BUMDesa, perseroan pengelola pasar modal, dan perseroan kriteria UMK",
+      "BUMDesa, lembaga kliring, persekutuan perdata, koperasi simpan pinjam, dan firma hukum"
+    ],
+    "option_explanations": [
+      "Salah. Firma, CV, Yayasan, dan Koperasi bukan merupakan bentuk Perseroan Terbatas (PT) dalam Pasal 7 UU PT.",
+      "Salah. Perusahaan keluarga skala besar, bank swasta asing, dan usaha menengah tidak termasuk lima pengecualian tersebut.",
+      "Benar. Kelima pengecualian Pasal 7 UU PT jo. UU Cipta Kerja adalah Persero (saham penuh negara), BUMD, BUMDesa, perseroan pengelola pasar modal, dan perseroan kriteria UMK.",
+      "Salah. Persekutuan perdata, koperasi, dan firma hukum tidak termasuk lima entitas pengecualian pendirian PT."
+    ],
+    "answer_index": 2,
+    "explanation": "Lima entitas yang dikecualikan dari kewajiban minimal 2 pendiri PT adalah Persero BUMN, BUMD, BUMDesa, pengelola pasar modal, dan perseroan kriteria UMK.",
+    "reference": "Bab 4.1 — Perseroan Terbatas (PT): Pendirian, Organ, Kewenangan Direksi, dan PT Belum Berbadan Hukum"
+  },
+  {
+    "id": 94,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Sulit",
+    "question": "Tiga pendiri bersama Direksi dan Dewan Komisaris menandatangani kontrak atas nama PT sebelum PT resmi berstatus badan hukum. Agar kontrak mengikat PT setelah berstatus badan hukum, RUPS Pertama menurut Pasal 14 UU PT harus memenuhi syarat ....",
+    "options": [
+      "Dihadiri Dewan Komisaris dan Notaris saja, disetujui secara lisan, maksimal 90 hari setelah izin OSS terbit",
+      "Cukup dilaporkan melalui SABU tanpa perlu RUPS Pertama paling lambat 1 tahun sejak akta pendirian dibuat",
+      "Dihadiri seluruh pemegang saham, disetujui seluruh pemegang saham, maksimal 60 hari setelah berbadan hukum",
+      "Dihadiri separuh pemegang saham, disetujui Direksi saja, maksimal 30 hari setelah penandatanganan akta"
+    ],
+    "option_explanations": [
+      "Salah. Persetujuan harus berasal dari seluruh pemegang saham dalam RUPS Pertama dalam batas waktu 60 hari, bukan Dewan Komisaris dan Notaris dalam 90 hari.",
+      "Salah. PT didaftarkan melalui SABH (bukan SABU) dan pengalihan tanggung jawab wajib melalui persetujuan RUPS Pertama maksimal 60 hari.",
+      "Benar. Pasal 14 UU PT mensyaratkan persetujuan seluruh pemegang saham dalam RUPS Pertama yang dihadiri seluruh pemegang saham, paling lambat 60 hari setelah PT berstatus badan hukum.",
+      "Salah. Syarat kuorum kehadiran adalah seluruh pemegang saham (bukan separuh) dengan tenggang waktu 60 hari sejak berbadan hukum (bukan 30 hari)."
+    ],
+    "answer_index": 2,
+    "explanation": "Perbuatan hukum atas nama PT sebelum berbadan hukum bersifat tanggung renteng dan baru beralih mengikat PT bila disetujui seluruh pemegang saham pada RUPS Pertama (kuorum 100%) maksimal 60 hari sejak berbadan hukum.",
+    "reference": "Bab 4.1 — Perseroan Terbatas (PT): Pendirian, Organ, Kewenangan Direksi, dan PT Belum Berbadan Hukum"
+  },
+  {
+    "id": 95,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Sedang",
+    "question": "Menurut uraian Bab 4.2 modul tentang Badan Hukum Koperasi, dasar hukum yang berlaku beserta syarat pendiriannya adalah ....",
+    "options": [
+      "UU No. 40/2007 tentang PT; didirikan minimal 1 orang tanpa akta notaris melalui formulir elektronik di SABU",
+      "UU No. 25/1992 dan PP No. 4/1994; didirikan minimal 20 orang dengan akta notaris serta pengesahan Kemenkumham",
+      "UU No. 17/2012 saja; didirikan minimal 2 orang dengan akta di bawah tangan dan pendaftaran di Pengadilan Negeri",
+      "UU No. 16/2001 jo. UU No. 28/2004; didirikan dari pemisahan kekayaan 1 pendiri dengan organ Pembina"
+    ],
+    "option_explanations": [
+      "Salah. UU No. 40/2007 mengatur PT, bukan Koperasi, dan SABU adalah sistem pendaftaran CV/Firma/Maatschap.",
+      "Benar. Bab 4.2 mencatat dasar hukum Koperasi adalah UU No. 25/1992 dan PP No. 4/1994 (karena UU No. 17/2012 dibatalkan MK), didirikan 20 orang atau lebih dengan akta notaris dan pengesahan Kemenkumham.",
+      "Salah. Modul mencatat secara eksplisit bahwa UU No. 17 Tahun 2012 tentang Perkoperasian telah dibatalkan oleh Mahkamah Konstitusi.",
+      "Salah. UU No. 16/2001 jo. UU No. 28/2004 beserta organ Pembina merupakan pengaturan badan hukum Yayasan, bukan Koperasi."
+    ],
+    "answer_index": 1,
+    "explanation": "Bab 4.2 menjelaskan Koperasi berlandaskan UU No. 25/1992 & PP No. 4/1994 (UU No. 17/2012 dibatalkan MK), didirikan oleh 20 orang atau lebih melalui akta notaris dan pengesahan Kemenkumham.",
+    "reference": "Bab 4.2 — Badan Hukum Koperasi"
+  },
+  {
+    "id": 96,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Sedang",
+    "question": "Karakteristik pendirian dan susunan organ Badan Hukum Yayasan sesuai UU Nomor 16 Tahun 2001 jo. UU Nomor 28 Tahun 2004 adalah ....",
+    "options": [
+      "Didirikan minimal 20 orang dengan penyertaan simpanan pokok via akta notaris; organ terdiri atas Rapat Anggota, Pengurus, dan Pengawas",
+      "Didirikan 2 orang atau lebih dengan modal saham via akta notaris; organ terdiri atas RUPS, Direksi, dan Dewan Komisaris",
+      "Didirikan 1 orang atau lebih dari pemisahan harta/wasiat via akta notaris; organ terdiri atas Pembina, Pengurus, dan Pengawas",
+      "Didirikan 1 orang cukup melalui pernyataan pendirian tanpa akta notaris; organ terdiri atas Direktur dan Pemegang Saham tunggal"
+    ],
+    "option_explanations": [
+      "Salah. Ciri tersebut adalah milik Badan Hukum Koperasi, bukan Yayasan.",
+      "Salah. Ciri tersebut adalah milik Perseroan Terbatas (PT) persekutuan modal, bukan Yayasan.",
+      "Benar. Yayasan didirikan 1 orang atau lebih (dari pemisahan kekayaan atau surat wasiat) dengan akta notaris & pengesahan Kemenkumham, serta memiliki organ Pembina, Pengurus, dan Pengawas.",
+      "Salah. Ciri tersebut adalah milik Perseroan Perorangan, bukan Badan Hukum Yayasan."
+    ],
+    "answer_index": 2,
+    "explanation": "Yayasan berlandaskan UU No. 16/2001 jo. UU No. 28/2004, didirikan 1 orang atau lebih melalui akta notaris dan pengesahan Kemenkumham, dengan organ Pembina, Pengurus, dan Pengawas.",
+    "reference": "Bab 4.3 — Badan Hukum Yayasan"
+  },
+  {
+    "id": 97,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Sedang",
+    "question": "Perbandingan organ pemegang kekuasaan tertinggi pada tiga bentuk badan hukum—Perseroan Terbatas (PT), Koperasi, dan Yayasan—secara berturut-turut adalah ....",
+    "options": [
+      "Pemegang Saham, Kurator, dan Pendiri",
+      "Dewan Komisaris, Pengawas, dan Pengurus",
+      "RUPS, Rapat Anggota, dan Pembina",
+      "Direksi, Pengurus, dan Pengawas"
+    ],
+    "option_explanations": [
+      "Salah. Kurator adalah pengurus harta pailit, bukan organ tertinggi dalam struktur Koperasi.",
+      "Salah. Dewan Komisaris dan Pengawas adalah organ pengawas, bukan pemegang kekuasaan tertinggi badan hukum.",
+      "Benar. Organ pemegang kekuasaan tertinggi pada PT adalah RUPS, pada Koperasi adalah Rapat Anggota, dan pada Yayasan adalah Pembina.",
+      "Salah. Direksi dan Pengurus adalah organ pelaksana pengurusan, sedangkan Pengawas menjalankan fungsi pengawasan."
+    ],
+    "answer_index": 2,
+    "explanation": "Struktur organ tertinggi badan hukum berbeda pada tiap bentuk: RUPS pada PT, Rapat Anggota pada Koperasi, dan Pembina pada Yayasan.",
+    "reference": "Bab 4.1, Bab 4.2 & Bab 4.3 — Organ Badan Hukum (PT, Koperasi, dan Yayasan)"
+  },
+  {
+    "id": 98,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Sedang",
+    "question": "Apa perbedaan prosedur pendaftaran elektronik melalui SABH pada Perseroan Perorangan dibandingkan PT Non-Perorangan sesuai Bab 4.4 modul?",
+    "options": [
+      "Perseroan Perorangan wajib melampirkan akta notaris, Anggaran Dasar lengkap, dan SKT dari Pengadilan Negeri",
+      "Tidak wajib menyerahkan dokumen pendukung dan modal dasar ditentukan keputusan pendiri",
+      "Perseroan Perorangan didaftarkan melalui SABU dan hanya memperoleh SKT tanpa status badan hukum",
+      "Perseroan Perorangan harus memiliki minimal dua pemegang saham serta Dewan Komisaris sebelum mendaftar"
+    ],
+    "option_explanations": [
+      "Salah. Perseroan Perorangan justru tidak memerlukan Anggaran Dasar maupun akta notaris, cukup Pernyataan Pendirian via SABH.",
+      "Benar. Bab 4.4 menyatakan Perseroan Perorangan didaftarkan via formulir elektronik SABH tanpa kewajiban menyerahkan dokumen pendukung, dan modal dasar ditentukan keputusan pendiri.",
+      "Salah. Perseroan Perorangan didaftarkan melalui SABH (bukan SABU) dan sah berstatus badan hukum.",
+      "Salah. Perseroan Perorangan didirikan oleh 1 orang saja yang merangkap sebagai Direktur sekaligus Pemegang Saham tunggal."
+    ],
+    "answer_index": 1,
+    "explanation": "Perseroan Perorangan menggunakan formulir elektronik SABH tanpa kewajiban menyerahkan dokumen pendukung, tanpa akta notaris/AD, dan modal dasarnya ditentukan pendiri.",
+    "reference": "Bab 4.4 — Perseroan Perorangan (UU Cipta Kerja & Permenkumham No. 21/2021)"
+  },
+  {
+    "id": 99,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Sulit",
+    "question": "Bagaimana perbedaan mekanisme pembubaran sukarela dibandingkan pembubaran akibat kepailitan pada Perseroan Perorangan sesuai modul?",
+    "options": [
+      "Baik pembubaran sukarela maupun kepailitan tidak pernah menghapus status badan hukum Perseroan Perorangan sebelum lewat 10 tahun",
+      "Pembubaran sukarela harus melalui penetapan Pengadilan Negeri; pada kepailitan status hukum langsung terhapus otomatis melalui SABH",
+      "Pembubaran sukarela wajib disetujui Dewan Komisaris; pada kepailitan pembubaran cukup diajukan pendiri secara lisan kepada bank kreditur",
+      "Sukarela lewat pernyataan pembubaran di SABH; pada kepailitan setelah Kurator membereskan aset pailit"
+    ],
+    "option_explanations": [
+      "Salah. Status badan hukum Perseroan Perorangan segera dihentikan secara elektronik setelah pernyataan pembubaran sukarela via SABH atau setelah pemberesan Kurator.",
+      "Salah. Mekanisme keduanya terbalik; pernyataan elektronik SABH adalah untuk pembubaran sukarela, bukan pembubaran otomatis saat pailit.",
+      "Salah. Perseroan Perorangan tidak memiliki Dewan Komisaris dan kepailitan tidak bisa dibubarkan secara lisan kepada bank.",
+      "Benar. Bab 4.4 menjelaskan pembubaran sukarela dilakukan via pernyataan pembubaran melalui SABH (status segera dihentikan), sedangkan bila pailit baru dapat dibubarkan setelah Kurator menyelesaikan pemberesan aset pailit."
+    ],
+    "answer_index": 3,
+    "explanation": "Pembubaran sukarela Perseroan Perorangan diproses elektronik lewat pernyataan pembubaran di SABH, sementara pembubaran karena pailit menunggu selesainya pemberesan aset pailit oleh Kurator.",
+    "reference": "Bab 4.4 — Perseroan Perorangan (UU Cipta Kerja & Permenkumham No. 21/2021)"
+  },
+  {
+    "id": 100,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Mudah",
+    "question": "Dalam empat jenis perizinan berusaha secara umum pada modul, fungsi Izin Lokasi dan Izin Lingkungan secara berurutan adalah ....",
+    "options": [
+      "Mengatur batasan modal usaha mikro maksimal Rp5 miliar dan membuktikan pendaftaran CV pada sistem SABU",
+      "Kesesuaian lokasi dengan rencana tata ruang (RTRW) dan bagi usaha berdampak lingkungan hidup",
+      "Menggantikan kedudukan Anggaran Dasar perusahaan dan memberikan kewenangan kepada Direksi untuk meminjam dana",
+      "Memberikan nomor identitas tunggal pelaku usaha di sistem OSS dan mengesahkan akta pendirian perseroan terbatas"
+    ],
+    "option_explanations": [
+      "Salah. Batasan modal Rp5 miliar adalah kriteria Perseroan Perorangan dan pendaftaran CV melalui SABU menghasilkan SKT.",
+      "Benar. Bab 4.5 menjelaskan Izin Lokasi memastikan lokasi usaha sesuai RTRW, sedangkan Izin Lingkungan diperlukan bagi usaha berpotensi menimbulkan dampak terhadap lingkungan hidup.",
+      "Salah. Izin Lokasi dan Izin Lingkungan adalah perizinan berusaha, bukan pengganti Anggaran Dasar atau dasar kewenangan Direksi.",
+      "Salah. Identitas tunggal pelaku usaha di sistem OSS adalah NIB, dan pengesahan PT dilakukan melalui SABH."
+    ],
+    "answer_index": 1,
+    "explanation": "Empat jenis perizinan berusaha umum dalam modul meliputi NIB, Izin Usaha, Izin Lokasi (kesesuaian RTRW), dan Izin Lingkungan (dampak terhadap lingkungan hidup).",
+    "reference": "Bab 4.5 — Jenis Perizinan Berusaha Secara Umum"
+  },
+  {
+    "id": 101,
+    "topic": "Bab 4: Badan Hukum & Perizinan Berusaha",
+    "difficulty": "Mudah",
+    "question": "Dalam klasifikasi jenis perizinan berusaha secara umum pada Bab 4.5, salah satu contoh umum Izin Usaha yang ditujukan bagi pelaku usaha kecil adalah ....",
+    "options": [
+      "Izin Usaha Mikro dan Kecil (IUMK)",
+      "Surat Kuasa Substitusi (SKS)",
+      "Akta Pembubaran Perseroan (APP)",
+      "Surat Keterangan Terdaftar (SKT)"
+    ],
+    "option_explanations": [
+      "Benar. Modul secara khusus mencontohkan IUMK (Izin Usaha Mikro dan Kecil) sebagai contoh umum Izin Usaha bagi usaha kecil.",
+      "Salah. Surat Kuasa Substitusi berkaitan dengan pelimpahan kuasa hukum, bukan perizinan berusaha.",
+      "Salah. Akta Pembubaran berkaitan dengan pengakhiran badan usaha, bukan izin menjalankan kegiatan usaha.",
+      "Salah. SKT merupakan bukti pendaftaran badan usaha bukan badan hukum (CV, Firma, Maatschap) melalui SABU, bukan contoh Izin Usaha."
+    ],
+    "answer_index": 0,
+    "explanation": "Izin Usaha bersifat spesifik sesuai jenis usaha yang dijalankan, dengan contoh umum bagi usaha kecil berupa Izin Usaha Mikro dan Kecil (IUMK).",
+    "reference": "Bab 4.5 — Jenis Perizinan Berusaha Secara Umum"
+  },
+  {
+    "id": 102,
+    "topic": "Bab 5: Perjanjian & Perikatan",
+    "difficulty": "Mudah",
+    "question": "Tiga Tujuan Khusus pembelajaran pada bagian Perjanjian dan Perikatan dalam modul adalah agar peserta mampu ....",
+    "options": [
+      "Menghapus kewajiban bentuk tertulis di bank, membatalkan kontrak sepihak, dan menerbitkan NIB bagi nasabah",
+      "Memahami definisi, memahami aspek hukum perjanjian, dan menerapkannya pada area fungsional",
+      "Menyusun akta otentik menggantikan notaris, mengesahkan badan hukum PT, dan memutus sengketa perdata di pengadilan",
+      "Menyusun laporan keuangan konsolidasian, memvalidasi warkat cek, dan melakukan retensi arsip transaksi"
+    ],
+    "option_explanations": [
+      "Salah. Perbankan justru mewajibkan perjanjian tertulis dan melarang pembatalan sepihak yang bertentangan dengan Pacta Sunt Servanda.",
+      "Benar. Bab 5.1 menetapkan tiga tujuan khusus: memahami definisi perjanjian & perikatan, memahami aspek hukum perjanjian, dan mengaplikasikannya pada area fungsional masing-masing.",
+      "Salah. Pegawai bank tidak bertindak menggantikan peran Notaris, Menteri Hukum, maupun hakim pengadilan.",
+      "Salah. Validasi warkat dan laporan keuangan konsolidasian merupakan materi akuntansi, bukan tujuan khusus Bab Perjanjian & Perikatan."
+    ],
+    "answer_index": 1,
+    "explanation": "Bagian Perjanjian & Perikatan bertujuan membekali peserta memahami definisi, memahami aspek hukum perjanjian, dan mengaplikasikannya pada fungsi kerja masing-masing.",
+    "reference": "Bab 5.1 — Tujuan Khusus, Pengertian Perjanjian, dan Perikatan"
+  },
+  {
+    "id": 103,
+    "topic": "Bab 5: Perjanjian & Perikatan",
+    "difficulty": "Mudah",
+    "question": "Hubungan hukum antara dua pihak, di mana pihak yang satu wajib memenuhi suatu prestasi dan pihak lainnya berhak menerima prestasi tersebut, merupakan definisi dari ....",
+    "options": [
+      "Pengampuan (Curatele)",
+      "Perikatan (Verbintenis)",
+      "Perwalian (Voogdij)",
+      "Perjanjian (Overeenkomst)"
+    ],
+    "option_explanations": [
+      "Salah. Pengampuan (Curatele) adalah perwakilan hukum bagi orang dewasa tidak cakap berdasarkan penetapan pengadilan.",
+      "Benar. Modul mendefinisikan Perikatan (Verbintenis) sebagai hubungan hukum antara dua pihak berupa kewajiban memenuhi prestasi dan hak menerima prestasi.",
+      "Salah. Perwalian (Voogdij) adalah perwakilan hukum bagi anak belum dewasa yang tidak berada di bawah kekuasaan orang tua.",
+      "Salah. Perjanjian (Overeenkomst) adalah peristiwa hukum (kesepakatan berjanji) yang menjadi sumber lahirnya perikatan."
+    ],
+    "answer_index": 1,
+    "explanation": "Perikatan (Verbintenis) merupakan hubungan hukum abstrak namun mengikat antara dua pihak terkait hak dan kewajiban atas suatu prestasi.",
+    "reference": "Bab 5.1 — Tujuan Khusus, Pengertian Perjanjian, dan Perikatan"
+  },
+  {
+    "id": 104,
+    "topic": "Bab 5: Perjanjian & Perikatan",
+    "difficulty": "Sedang",
+    "question": "Dalam bagan dasar hukum timbulnya perikatan menurut KUHPerdata pada modul, pasangan pasal untuk Perjanjian, Undang-Undang, dan Perbuatan Manusia secara berturut-turut adalah ....",
+    "options": [
+      "Pasal 1792, Pasal 1803, dan Pasal 1813 KUHPerdata",
+      "Pasal 1320, Pasal 1338, dan Pasal 1381 KUHPerdata",
+      "Pasal 1868, Pasal 1870, dan Pasal 1875 KUHPerdata",
+      "Pasal 1313, Pasal 1352, dan Pasal 1353 KUHPerdata"
+    ],
+    "option_explanations": [
+      "Salah. Pasal 1792, 1803, dan 1813 KUHPerdata mengatur pemberian kuasa, hak substitusi, dan berakhirnya kuasa.",
+      "Salah. Pasal 1320 mengatur syarat sah perjanjian, Pasal 1338 mengatur Pacta Sunt Servanda, dan Pasal 1381 mengatur hapusnya perikatan.",
+      "Salah. Pasal 1868, 1870, dan 1875 KUHPerdata mengatur bentuk dan kekuatan pembuktian akta otentik serta akta di bawah tangan.",
+      "Benar. Bagan Bab 5.2 memetakan sumber perikatan di bawah Pasal 1233 menjadi Perjanjian (Pasal 1313), Undang-Undang (Pasal 1352), dan Perbuatan Manusia (Pasal 1353)."
+    ],
+    "answer_index": 3,
+    "explanation": "Di bawah payung Pasal 1233 KUHPerdata, perikatan lahir dari Perjanjian (Pasal 1313), Undang-Undang (Pasal 1352), dan Perbuatan Manusia (Pasal 1353).",
+    "reference": "Bab 5.2 — Dasar Hukum Timbulnya Perikatan"
+  },
+  {
+    "id": 105,
+    "topic": "Bab 5: Perjanjian & Perikatan",
+    "difficulty": "Sedang",
+    "question": "Konsekuensi operasional dari Asas Pacta Sunt Servanda (Pasal 1338 ayat 1 KUHPerdata) bagi para pihak yang telah menandatangani perjanjian sah adalah ....",
+    "options": [
+      "Hanya terikat pada isi perjanjian apabila perjanjian tersebut telah disahkan oleh Pengadilan Negeri setempat",
+      "Dapat membatalkan perjanjian secara otomatis setiap kali kondisi usaha salah satu pihak mengalami penurunan",
+      "Bebas mengubah suku bunga, jangka waktu, dan kewajiban kontrak kapan saja tanpa persetujuan pihak lawan",
+      "Wajib menaati perjanjian layaknya undang-undang dan dilarang menarik kembali atau mengubahnya secara sepihak"
+    ],
+    "option_explanations": [
+      "Salah. Perjanjian yang memenuhi syarat sah Pasal 1320 langsung berlaku mengikat tanpa harus disahkan Pengadilan Negeri.",
+      "Salah. Penurunan kondisi usaha tidak memberi hak membatalkan kontrak secara otomatis sepihak.",
+      "Salah. Perubahan sepihak tanpa kesepakatan bersama atau alasan yang dibenarkan UU justru melanggar asas Pacta Sunt Servanda.",
+      "Benar. Bab 5.3 menjelaskan Pacta Sunt Servanda mewajibkan para pihak menaati kontrak layaknya undang-undang dan melarang penarikan/perubahan sepihak tanpa kesepakatan bersama atau alasan sah UU."
+    ],
+    "answer_index": 3,
+    "explanation": "Asas Pacta Sunt Servanda memastikan kekuatan mengikat kontrak layaknya undang-undang sehingga tidak boleh diubah atau ditarik kembali secara sepihak.",
+    "reference": "Bab 5.3 — Asas-Asas Perjanjian"
+  },
+  {
+    "id": 106,
+    "topic": "Bab 5: Perjanjian & Perikatan",
+    "difficulty": "Sulit",
+    "question": "Salah satu dari lima aspek dalam Asas Kebebasan Berkontrak pada modul adalah kebebasan para pihak untuk mengadopsi atau tidak mengadopsi ketentuan undang-undang yang bersifat ....",
+    "options": [
+      "Memaksa dan mengikat ketertiban umum",
+      "Pidana atas pelanggaran hukum perbankan",
+      "Pelengkap (aanvullend recht)",
+      "Kesusilaan dan norma dasar masyarakat"
+    ],
+    "option_explanations": [
+      "Salah. Ketentuan undang-undang yang bersifat memaksa dan menyangkut ketertiban umum tidak boleh disimpangi dalam berkontrak.",
+      "Salah. Norma hukum pidana tidak dapat dikesampingkan oleh kesepakatan perdata para pihak.",
+      "Benar. Poin (e) lima aspek Kebebasan Berkontrak pada Bab 5.3 adalah kebebasan mengadopsi atau tidak ketentuan undang-undang yang bersifat pelengkap (aanvullend recht).",
+      "Salah. Asas Kebebasan Berkontrak secara tegas dibatasi agar tidak bertentangan dengan kesusilaan dan ketertiban umum."
+    ],
+    "answer_index": 2,
+    "explanation": "Kebebasan berkontrak membolehkan para pihak menyimpangi ketentuan UU yang bersifat pelengkap (aanvullend recht), tetapi tidak boleh melanggar UU memaksa, kesusilaan, dan ketertiban umum.",
+    "reference": "Bab 5.3 — Asas-Asas Perjanjian"
+  },
+  {
+    "id": 107,
+    "topic": "Bab 5: Perjanjian & Perikatan",
+    "difficulty": "Sedang",
+    "question": "Dalam Pasal 1320 KUHPerdata, pengelompokan empat syarat sah perjanjian menjadi Syarat Subjektif dan Syarat Objektif secara tepat adalah ....",
+    "options": [
+      "Subjektif: kesepakatan dan objek tertentu; Objektif: kecakapan hukum dan causa yang halal",
+      "Subjektif: kesepakatan dan kecakapan hukum; Objektif: objek perjanjian tertentu dan causa yang halal",
+      "Subjektif: bentuk tertulis dan tanda tangan; Objektif: akta otentik notaris dan pengesahan hakim",
+      "Subjektif: kecakapan hukum dan causa yang halal; Objektif: kesepakatan dan objek perjanjian tertentu"
+    ],
+    "option_explanations": [
+      "Salah. Objek perjanjian tertentu merupakan Syarat Objektif, sementara kecakapan hukum merupakan Syarat Subjektif.",
+      "Benar. Syarat Subjektif menyangkut subjek pembuat (kesepakatan dan kecakapan), sedangkan Syarat Objektif menyangkut objek dan tujuan (suatu hal tertentu dan causa yang halal).",
+      "Salah. Bentuk tertulis dan pengesahan hakim bukan pembagian empat syarat sah perjanjian dalam Pasal 1320 KUHPerdata.",
+      "Salah. Causa yang halal termasuk Syarat Objektif, sedangkan kesepakatan termasuk Syarat Subjektif."
+    ],
+    "answer_index": 1,
+    "explanation": "Pasal 1320 KUHPerdata membagi 4 syarat sah menjadi 2 syarat subjektif (kesepakatan, kecakapan) dan 2 syarat objektif (suatu hal tertentu, causa halal).",
+    "reference": "Bab 5.4 — Syarat Sah Perjanjian (Pasal 1320 KUHPerdata)"
+  },
+  {
+    "id": 108,
+    "topic": "Bab 5: Perjanjian & Perikatan",
+    "difficulty": "Sulit",
+    "question": "Dua pihak menandatangani perjanjian jual beli namun sama sekali TIDAK mencantumkan jenis, jumlah, maupun spesifikasi barang yang diperjualbelikan sehingga objeknya mustahil ditentukan. Akibat hukumnya adalah ....",
+    "options": [
+      "Tetap sah dan mengikat penuh selama kedua pihak sama-sama cakap hukum",
+      "Sah sementara sampai salah satu pihak menunjuk penerima kuasa substitusi",
+      "Batal Demi Hukum (Null and Void) karena tidak memenuhi syarat objektif",
+      "Dapat Dibatalkan (Voidable) karena melanggar syarat subjektif kesepakatan"
+    ],
+    "option_explanations": [
+      "Salah. Kecakapan hukum saja tidak cukup; keempat syarat Pasal 1320 wajib terpenuhi seluruhnya agar kontrak sah.",
+      "Salah. Penunjukan penerima kuasa substitusi tidak dapat menyembuhkan perjanjian yang cacat syarat objektif.",
+      "Benar. Ketiadaan objek perjanjian (suatu hal tertentu) melanggar Syarat Objektif Pasal 1320 KUHPerdata sehingga berakibat Batal Demi Hukum sejak semula.",
+      "Salah. Dapat Dibatalkan (Voidable) adalah akibat pelanggaran Syarat Subjektif (kesepakatan/kecakapan), bukan ketiadaan objek."
+    ],
+    "answer_index": 2,
+    "explanation": "Tidak adanya objek perjanjian tertentu melanggar syarat objektif Pasal 1320 KUHPerdata sehingga sejak semula perjanjian dianggap tidak pernah ada (Batal Demi Hukum).",
+    "reference": "Bab 5.4 — Syarat Sah Perjanjian (Pasal 1320 KUHPerdata)"
+  },
+  {
+    "id": 109,
+    "topic": "Bab 6: Surat Kuasa dalam Transaksi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Makna hukum dari unsur 'untuk dan atas nama pemberi kuasa' dalam empat unsur Surat Kuasa (Pasal 1792 KUHPerdata) adalah bahwa ....",
+    "options": [
+      "Segala risiko dan keuntungan transaksi sepenuhnya beralih menjadi milik penerima kuasa",
+      "Penerima kuasa bebas bertindak di luar batas kewenangan tanpa terikat syarat sah perjanjian",
+      "Pemberi kuasa otomatis terbebas dari seluruh hak dan kewajiban yang timbul atas transaksi",
+      "Akibat hukum dari tindakan penerima kuasa langsung melekat pada pemberi kuasa"
+    ],
+    "option_explanations": [
+      "Salah. Penerima kuasa hanya bertindak mewakili kepentingan pemberi kuasa, bukan mengambil alih hak/kewajiban untuk dirinya sendiri.",
+      "Salah. Surat kuasa merupakan perjanjian yang tetap tunduk pada Pasal 1320 KUHPerdata dan batas kewenangan yang diberikan.",
+      "Salah. Justru pemberi kuasalah yang menanggung akibat hukum hak dan kewajiban dari tindakan sah penerima kuasa.",
+      "Benar. Bab 6.1 menegaskan bahwa unsur 'untuk dan atas nama pemberi kuasa' berarti akibat hukum tindakan penerima kuasa langsung melekat pada pemberi kuasa."
+    ],
+    "answer_index": 3,
+    "explanation": "Karena penerima kuasa bertindak untuk dan atas nama pemberi kuasa, segala akibat hukum dari tindakan kuasa tersebut langsung mengikat pemberi kuasa.",
+    "reference": "Bab 6.1 — Definisi dan Empat Unsur Surat Kuasa"
+  },
+  {
+    "id": 110,
+    "topic": "Bab 6: Surat Kuasa dalam Transaksi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Dalam ketentuan macam-macam surat kuasa pada modul, bagaimana hubungan antara Hak Substitusi dengan Kuasa Umum dan Kuasa Khusus?",
+    "options": [
+      "Baik Kuasa Umum maupun Kuasa Khusus dapat diberikan dengan atau tanpa Hak Substitusi",
+      "Hak Substitusi otomatis melekat pada setiap surat kuasa meskipun dilarang pemberi kuasa",
+      "Hak Substitusi hanya boleh dicantumkan pada Kuasa Umum dan dilarang pada Kuasa Khusus",
+      "Hak Substitusi hanya berlaku apabila pemberi kuasa telah meninggal dunia atau pailit"
+    ],
+    "option_explanations": [
+      "Benar. Tabel Bab 6.2 menyatakan bahwa baik Kuasa Umum maupun Kuasa Khusus sama-sama dapat diberikan dengan atau tanpa Hak Substitusi.",
+      "Salah. Pemberian Hak Substitusi bergantung pada apakah hak tersebut dicantumkan/diberikan oleh pemberi kuasa.",
+      "Salah. Kuasa Khusus pun dapat diberikan dengan atau tanpa Hak Substitusi sesuai kehendak pemberi kuasa.",
+      "Salah. Meninggal dunia atau pailitnya pemberi kuasa justru mengakhiri pemberian kuasa, bukan mengaktifkan Hak Substitusi."
+    ],
+    "answer_index": 0,
+    "explanation": "Baik Kuasa Umum maupun Kuasa Khusus dapat dirancang dengan menyertakan atau tanpa menyertakan Hak Substitusi (Pasal 1803 KUHPerdata).",
+    "reference": "Bab 6.2 — Macam-Macam Surat Kuasa dan Hak Substitusi"
+  },
+  {
+    "id": 111,
+    "topic": "Bab 6: Surat Kuasa dalam Transaksi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Dalam skema alur pelimpahan kewenangan berdasarkan Hak Substitusi (Pasal 1803 KUHPerdata), pihak ketiga yang menerima pelimpahan kuasa dari Penerima Kuasa disebut ....",
+    "options": [
+      "Penerima Substitusi",
+      "Sekutu Komplementer",
+      "Pejabat Pengampu",
+      "Pemberi Kuasa Awal"
+    ],
+    "option_explanations": [
+      "Benar. Diagram Bab 6.2 memetakan alur Hak Substitusi: Pemberi Kuasa → Penerima Kuasa → Penerima Substitusi.",
+      "Salah. Sekutu Komplementer adalah pengurus aktif pada badan usaha CV, bukan istilah dalam rantai Hak Substitusi.",
+      "Salah. Pengampu adalah wakil hukum bagi orang dewasa tidak cakap berdasarkan penetapan pengadilan, bukan pihak substitusi kuasa.",
+      "Salah. Pemberi Kuasa Awal adalah pihak pertama yang memberikan kuasa beserta Hak Substitusi kepada Penerima Kuasa."
+    ],
+    "answer_index": 0,
+    "explanation": "Berdasarkan Hak Substitusi, Penerima Kuasa dapat melimpahkan kewenangannya kepada pihak lain sebagai penggantinya yang disebut Penerima Substitusi.",
+    "reference": "Bab 6.2 — Macam-Macam Surat Kuasa dan Hak Substitusi"
+  },
+  {
+    "id": 112,
+    "topic": "Bab 6: Surat Kuasa dalam Transaksi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Dalam sebab-sebab berakhirnya pemberian kuasa (Bab 6.3), perbedaan istilah hukum 'herroeping' dan 'opzegging' secara berurutan merujuk pada ....",
+    "options": [
+      "Penarikan kembali kuasa oleh pemberi kuasa dan pemberitahuan penghentian kuasa oleh penerima kuasa",
+      "Berakhirnya kuasa karena meninggalnya penerima kuasa dan berakhirnya kuasa karena pengampuan",
+      "Pemberian hak substitusi kepada pihak ketiga dan pencabutan hak substitusi oleh notaris berwenang",
+      "Penunjukan kuasa baru oleh pemberi kuasa dan berakhirnya kuasa karena pemberi kuasa dinyatakan pailit"
+    ],
+    "option_explanations": [
+      "Benar. Tabel Bab 6.3 mencatat penarikan kembali oleh pemberi kuasa disebut herroeping (sebab 01) dan penghentian/pelepasan oleh penerima kuasa disebut opzegging (sebab 02).",
+      "Salah. Meninggal dunia dan pengampuan merupakan sebab berakhirnya kuasa nomor 03, bukan istilah herroeping dan opzegging.",
+      "Salah. Hak substitusi diatur pada Pasal 1803 KUHPerdata dan tidak dinamakan herroeping maupun opzegging.",
+      "Salah. Penunjukan kuasa baru merujuk pada Pasal 1816 KUHPerdata (sebab 05) dan pailit termasuk sebab 03."
+    ],
+    "answer_index": 0,
+    "explanation": "Herroeping adalah pencabutan kuasa sepihak oleh pemberi kuasa, sedangkan opzegging adalah pemberitahuan penghentian atau pelepasan kuasa oleh penerima kuasa.",
+    "reference": "Bab 6.3 — Sebab Berakhirnya Pemberian Kuasa"
+  },
+  {
+    "id": 113,
+    "topic": "Bab 6: Surat Kuasa dalam Transaksi Perbankan",
+    "difficulty": "Sulit",
+    "question": "Seorang nasabah memberikan surat kuasa khusus kepada rekannya untuk mencairkan dana di bank. Sebelum pencairan dilakukan, pemberi kuasa meninggal dunia. Status surat kuasa tersebut secara hukum adalah ....",
+    "options": [
+      "Otomatis beralih kepada penerima substitusi tanpa memerlukan persetujuan ahli waris",
+      "Berakhir demi hukum karena meninggalnya pemberi kuasa menghentikan hubungan pemberian kuasa",
+      "Tetap berlaku penuh selama penerima kuasa masih memegang lembar asli surat kuasa tersebut",
+      "Tetap sah selama enam puluh hari kalender sejak tanggal kematian pemberi kuasa"
+    ],
+    "option_explanations": [
+      "Salah. Berakhirnya kuasa induk akibat meninggalnya pemberi kuasa turut mengakhiri kewenangan bertindak atas nama pemberi kuasa.",
+      "Benar. Sebab 03 pada Bab 6.3 menetapkan pemberian kuasa berakhir apabila pemberi kuasa atau penerima kuasa meninggal dunia, di bawah pengampuan, atau pailit karena sifatnya intuitu personae.",
+      "Salah. Memegang lembar fisik surat kuasa tidak mempertahankan keberlakuannya apabila pemberi kuasa telah meninggal dunia.",
+      "Salah. Tidak ada ketentuan masa berlaku tambahan 60 hari setelah meninggalnya pemberi kuasa; batas 60 hari berlaku untuk RUPS Pertama PT (Pasal 14 UU PT)."
+    ],
+    "answer_index": 1,
+    "explanation": "Hubungan pemberian kuasa berbasis kepercayaan personal (intuitu personae) sehingga otomatis berakhir bila pemberi atau penerima kuasa meninggal dunia, diampu, atau pailit.",
+    "reference": "Bab 6.3 — Sebab Berakhirnya Pemberian Kuasa"
+  },
+  {
+    "id": 114,
+    "topic": "Bab 6: Surat Kuasa dalam Transaksi Perbankan",
+    "difficulty": "Sulit",
+    "question": "Seorang nasabah memberikan surat kuasa kepada rekannya untuk mengurus administrasi rekening, lalu beberapa bulan kemudian keduanya menikah secara sah. Berdasarkan hukum Indonesia modern sesuai modul, status surat kuasa tersebut ....",
+    "options": [
+      "Tetap berlaku karena sebab berakhir akibat pernikahan pemberi dan penerima telah dicabut",
+      "Berubah otomatis dari Kuasa Khusus menjadi Kuasa Umum dengan Hak Substitusi",
+      "Otomatis berakhir demi hukum pada tanggal pencatatan pernikahan sesuai teks lama KUHPerdata",
+      "Batal demi hukum kecuali disahkan ulang melalui penetapan hakim di Pengadilan Negeri"
+    ],
+    "option_explanations": [
+      "Benar. Modul menegaskan sebab 04 (menikahnya pemberi dengan penerima kuasa) telah dicabut melalui SEMA No. 3/1963 jo. Pasal 31 UU Perkawinan sehingga kuasa tetap berlaku.",
+      "Salah. Pernikahan tidak mengubah jenis Kuasa Khusus menjadi Kuasa Umum maupun menambahkan Hak Substitusi.",
+      "Salah. Ketentuan lama tersebut sudah tidak berlaku lagi dalam hukum Indonesia modern.",
+      "Salah. Tidak diperlukan penetapan hakim agar surat kuasa tetap berlaku setelah pernikahan pemberi dan penerima kuasa."
+    ],
+    "answer_index": 0,
+    "explanation": "Karena ketentuan berakhirnya kuasa akibat menikahnya pemberi dengan penerima kuasa telah dicabut (SEMA No. 3/1963 jo. Pasal 31 UU Perkawinan), surat kuasa tersebut tetap berlaku.",
+    "reference": "Bab 6.3 — Sebab Berakhirnya Pemberian Kuasa"
+  },
+  {
+    "id": 115,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Sedang",
+    "question": "Bagaimana kedudukan hukum Perjanjian Lisan dalam hukum perdata dibandingkan penerapannya di industri perbankan sesuai modul?",
+    "options": [
+      "Diperbolehkan di perbankan untuk seluruh fasilitas kredit korporasi selama disetujui oleh PIC dokumen",
+      "Selalu batal demi hukum dalam semua transaksi perdata karena tidak dituangkan dalam akta otentik notaris",
+      "Memiliki kekuatan pembuktian sempurna setara akta otentik asalkan disaksikan minimal dua pegawai bank",
+      "Sah jika penuhi Pasal 1320 KUHPerdata namun lemah pembuktian, sehingga bank wajib tertulis"
+    ],
+    "option_explanations": [
+      "Salah. Prinsip wajib perbankan menetapkan setiap perjanjian antara bank dengan nasabah dan pihak mana pun wajib tertulis.",
+      "Salah. Hukum perdata mengakui keabsahan perjanjian lisan selama keempat syarat Pasal 1320 KUHPerdata terpenuhi.",
+      "Salah. Kekuatan pembuktian sempurna hanya dimiliki Akta Otentik (Pasal 1870 KUHPerdata), bukan perjanjian lisan.",
+      "Benar. Bab 7.1 menjelaskan perjanjian lisan tetap sah sepanjang memenuhi Pasal 1320 KUHPerdata tetapi sangat lemah dalam pembuktian, sehingga bank mewajibkan perjanjian tertulis."
+    ],
+    "answer_index": 3,
+    "explanation": "Perjanjian lisan sah secara perdata bila memenuhi Pasal 1320 KUHPerdata, tetapi lemah pembuktiannya sehingga perbankan mewajibkan seluruh perjanjian dibuat secara tertulis.",
+    "reference": "Bab 7.1 — Bentuk Perjanjian dan Prinsip Tertulis di Perbankan"
+  },
+  {
+    "id": 116,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Mudah",
+    "question": "Dua contoh pejabat umum berwenang yang disebutkan dalam modul dapat membuat Akta Otentik adalah ....",
+    "options": [
+      "PIC Dokumen dan Kepala Cabang",
+      "Kurator dan Pengampu",
+      "Notaris dan PPAT",
+      "Direksi dan Dewan Komisaris"
+    ],
+    "option_explanations": [
+      "Salah. PIC Dokumen dan Kepala Cabang adalah pegawai bank yang hanya dapat membuat dokumen/akta di bawah tangan, bukan Akta Otentik.",
+      "Salah. Kurator dan Pengampu berperan mewakili pihak tidak cakap hukum/pailit, bukan pejabat umum pembuat Akta Otentik.",
+      "Benar. Tabel Bab 7.2 menyebutkan Akta Otentik dibuat oleh atau di hadapan pejabat umum yang berwenang, antara lain Notaris dan PPAT.",
+      "Salah. Direksi dan Dewan Komisaris adalah organ korporasi PT, bukan pejabat umum pembuat Akta Otentik."
+    ],
+    "answer_index": 2,
+    "explanation": "Akta Otentik harus dibuat oleh atau di hadapan pejabat umum yang berwenang menurut undang-undang, antara lain Notaris dan Pejabat Pembuat Akta Tanah (PPAT).",
+    "reference": "Bab 7.2 — Akta: Pengertian, Esensi, serta Akta Otentik vs. Akta di Bawah Tangan"
+  },
+  {
+    "id": 117,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Sedang",
+    "question": "Dasar hukum mengenai bentuk Akta Otentik dan kekuatan pembuktiannya yang sempurna (volledig bewijskracht) dalam modul merujuk pada ....",
+    "options": [
+      "Pasal 1875–1877 KUHPerdata (bentuk), serta Pasal 1792 KUHPerdata & Pasal 1803 KUHPerdata (kekuatan pembuktian)",
+      "Pasal 1320 KUHPerdata & UU PT (bentuk), serta Pasal 1338 KUHPerdata & Pasal 1381 KUHPerdata (kekuatan pembuktian)",
+      "Pasal 1618 KUHPerdata & KUHD (bentuk), serta Pasal 1404 KUHPerdata & Pasal 1967 KUHPerdata (kekuatan pembuktian)",
+      "Pasal 1868 KUHPerdata & UUJN (bentuk), serta Pasal 1870 KUHPerdata & Pasal 165 HIR (kekuatan pembuktian)"
+    ],
+    "option_explanations": [
+      "Salah. Pasal 1875–1877 mengatur Akta di Bawah Tangan, sedangkan Pasal 1792 dan 1803 mengatur pemberian kuasa dan hak substitusi.",
+      "Salah. Pasal 1320, 1338, dan 1381 mengatur syarat sah, asas Pacta Sunt Servanda, dan hapusnya perikatan.",
+      "Salah. Pasal 1618 mengatur Maatschap, Pasal 1404 mengatur konsinyasi, dan Pasal 1967 mengatur daluarsa 30 tahun.",
+      "Benar. Bab 7.2 merujuk Pasal 1868 KUHPerdata & UUJN untuk bentuk dan tata cara Akta Otentik, serta Pasal 1870 KUHPerdata & Pasal 165 HIR untuk kekuatan pembuktian sempurna."
+    ],
+    "answer_index": 3,
+    "explanation": "Bentuk Akta Otentik diatur Pasal 1868 KUHPerdata & UUJN, sementara kekuatan pembuktian sempurnanya (volledig bewijskracht) diatur Pasal 1870 KUHPerdata & Pasal 165 HIR.",
+    "reference": "Bab 7.2 — Akta: Pengertian, Esensi, serta Akta Otentik vs. Akta di Bawah Tangan"
+  },
+  {
+    "id": 118,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Sedang",
+    "question": "Dalam sengketa kredit di pengadilan, debitur menyangkal kebenaran isi Perjanjian Kredit yang telah dibuat dalam bentuk Akta Otentik di hadapan Notaris. Pihak yang memikul beban pembuktian atas sangkalan tersebut adalah ....",
+    "options": [
+      "Debitur sebagai pihak penyangkal harus membuktikan bahwa isi Akta Otentik itu tidak benar",
+      "Hakim wajib langsung membatalkan Akta Otentik tanpa memeriksa bukti sangkalan apa pun",
+      "Bank sebagai pihak kreditur wajib membuktikan ulang keaslian isi dan tanda tangan akta",
+      "Notaris pembuat akta wajib mengganti seluruh nilai kredit sampai sengketa selesai diputus"
+    ],
+    "option_explanations": [
+      "Benar. Sesuai Bab 7.3, jika isi Akta Otentik disangkal, pihak penyangkal tersebutlah yang harus membuktikan ketidakbenarannya sehingga menguntungkan posisi hukum Bank.",
+      "Salah. Akta Otentik memiliki kekuatan pembuktian sempurna sehingga tidak dapat dibatalkan hakim tanpa pembuktian kuat dari penyangkal.",
+      "Salah. Beban pembuktian oleh pihak pemakai akta (Bank) berlaku pada Akta di Bawah Tangan yang disangkal, bukan Akta Otentik.",
+      "Salah. Sangkalan debitur tidak membebankan kewajiban ganti rugi otomatis kepada Notaris; penyangkal yang wajib membuktikan dalilnya."
+    ],
+    "answer_index": 0,
+    "explanation": "Keunggulan utama Akta Otentik bagi Bank adalah apabila pihak lawan menyangkal isinya di pengadilan, pihak penyangkallah yang memikul beban pembuktian.",
+    "reference": "Bab 7.3 — Beban Pembuktian Akta di Pengadilan"
+  },
+  {
+    "id": 119,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Sedang",
+    "question": "Apabila Bank mengajukan sebuah perjanjian berbentuk Akta di Bawah Tangan sebagai alat bukti di pengadilan lalu pihak lawan menyangkal kebenaran tanda tangannya, maka ....",
+    "options": [
+      "Pihak lawan selaku penyangkal wajib membuktikan ketidakbenaran isi akta di hadapan hakim",
+      "Akta di Bawah Tangan tetap memiliki kekuatan pembuktian sempurna meski disangkal para pihak",
+      "Perjanjian otomatis berubah menjadi Akta Otentik setelah diserahkan kepada panitera pengadilan",
+      "Bank selaku pihak pemakai akta wajib membuktikan bahwa isi dan tanda tangan akta tersebut betul"
+    ],
+    "option_explanations": [
+      "Salah. Pembalikan beban pembuktian kepada pihak penyangkal hanya berlaku pada Akta Otentik, bukan Akta di Bawah Tangan.",
+      "Salah. Akta di Bawah Tangan baru setara Akta Otentik apabila diakui kebenaran isi dan tanda tangannya oleh pihak-pihaknya (Pasal 1875–1877 KUHPerdata).",
+      "Salah. Penyerahan dokumen ke pengadilan tidak mengubah status Akta di Bawah Tangan menjadi Akta Otentik.",
+      "Benar. Bab 7.3 menegaskan jika Akta di Bawah Tangan disangkal, pihak yang memakai/mengajukan akta tersebut (misalnya Bank) wajib membuktikan kebenaran isi dan tanda tangannya."
+    ],
+    "answer_index": 3,
+    "explanation": "Ketika Akta di Bawah Tangan disangkal di pengadilan, beban pembuktian berada pada pihak yang mengajukan akta (Bank) untuk membuktikan keaslian isi dan tanda tangannya.",
+    "reference": "Bab 7.3 — Beban Pembuktian Akta di Pengadilan"
+  },
+  {
+    "id": 120,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Mudah",
+    "question": "Dalam tujuh bagian Anatomi Perjanjian, bagian yang memuat informasi waktu (hari, tanggal, bulan, tahun) serta tempat pembuatan kontrak adalah ....",
+    "options": [
+      "Premise (Recitals)",
+      "Pembukaan (Opening)",
+      "Penutup (Closing)",
+      "Judul (Heading)"
+    ],
+    "option_explanations": [
+      "Salah. Premise (Recitals) menjelaskan latar belakang atau alasan dibuatnya kontrak oleh para pihak.",
+      "Benar. Tabel Bab 7.4 menjelaskan bagian Pembukaan (Opening) berisi informasi waktu (hari, tanggal, bulan, tahun) dan tempat pembuatan kontrak.",
+      "Salah. Penutup (Closing) berisi pernyataan bahwa para pihak telah membaca, memahami, dan menyetujui kontrak beserta tanda tangan.",
+      "Salah. Judul (Heading) hanya mencerminkan isi dan jenis perjanjian secara ringkas dan akurat."
+    ],
+    "answer_index": 1,
+    "explanation": "Bagian kedua anatomi kontrak adalah Pembukaan (Opening) yang mencantumkan hari, tanggal, bulan, tahun, dan tempat penandatanganan kontrak.",
+    "reference": "Bab 7.4 — Anatomi Perjanjian (Tujuh Bagian Struktur Kontrak)"
+  },
+  {
+    "id": 121,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Mudah",
+    "question": "Pasangan bagian Anatomi Perjanjian yang memuat inti hak dan kewajiban para pihak serta bagian yang memuat pernyataan telah membaca, memahami, dan menyetujui kontrak secara berurutan adalah ....",
+    "options": [
+      "Komparisi (Parties) dan Premise (Recitals / Considérant)",
+      "Pembukaan (Opening) dan Komparisi (Parties)",
+      "Isi Perjanjian dan Penutup (Closing & Testimonium)",
+      "Judul (Heading) dan Except Clause (Klausula Pengecualian)"
+    ],
+    "option_explanations": [
+      "Salah. Komparisi memuat identitas dan kewenangan para pihak, sedangkan Premise memuat latar belakang dibuatnya kontrak.",
+      "Salah. Pembukaan memuat waktu dan tempat kontrak, sedangkan Komparisi memuat identitas lengkap para pihak.",
+      "Benar. Isi Perjanjian memuat secara rinci hak dan kewajiban para pihak, sedangkan Penutup memuat pernyataan membaca, memahami, menyetujui isi kontrak serta tanda tangan.",
+      "Salah. Judul mencerminkan jenis kontrak dan Except Clause memuat syarat pengecualian tanggung jawab dalam kondisi tertentu."
+    ],
+    "answer_index": 2,
+    "explanation": "Isi Perjanjian (bagian ke-5) merupakan inti kontrak berisi hak dan kewajiban rinci, sementara Penutup (bagian ke-7) memuat pernyataan persetujuan dan tanda tangan.",
+    "reference": "Bab 7.4 — Anatomi Perjanjian (Tujuh Bagian Struktur Kontrak)"
+  },
+  {
+    "id": 122,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Sedang",
+    "question": "Pernyataan sukarela dari kreditur untuk melepaskan hak tagihnya atas sebagian atau seluruh utang debitur—misalnya dalam kebijakan haircut atau penghapustagihan bank—disebut ....",
+    "options": [
+      "Perjumpaan utang (Kompensasi)",
+      "Percampuran utang (Konfusio)",
+      "Pembebasan utang (Kwijtschelding)",
+      "Pembaharuan utang (Novasi)"
+    ],
+    "option_explanations": [
+      "Salah. Kompensasi (set-off) adalah saling menghapuskan utang antara dua pihak yang sama-sama saling berutang sejenis.",
+      "Salah. Konfusio adalah menyatunya kedudukan kreditur dan debitur pada satu subjek hukum yang sama.",
+      "Benar. Tabel Bab 7.5 menjelaskan Pembebasan utang (kwijtschelding) adalah pernyataan sukarela kreditur melepaskan hak tagih atas sebagian/seluruh utang debitur.",
+      "Salah. Novasi adalah pembuatan perjanjian utang baru yang menggantikan dan menghapuskan perikatan utang lama."
+    ],
+    "answer_index": 2,
+    "explanation": "Pembebasan utang (kwijtschelding) merupakan salah satu dari 10 sebab hapusnya perikatan (Pasal 1381 KUHPerdata) berupa pelepasan hak tagih secara sukarela oleh kreditur.",
+    "reference": "Bab 7.5 — Berakhirnya Perjanjian (Sepuluh Sebab Hapusnya Perikatan)"
+  },
+  {
+    "id": 123,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Sulit",
+    "question": "Salah satu sebab berakhirnya perjanjian dalam Pasal 1381 KUHPerdata adalah 'musnahnya barang yang terutang'. Mengapa kewajiban membayar utang kredit berupa uang TIDAK dapat hapus dengan alasan tersebut?",
+    "options": [
+      "Karena uang hanya dapat dihapuskan melalui penawaran pembayaran tunai dan penitipan di Pengadilan Negeri",
+      "Karena utang uang tidak tunduk pada Pasal 1381 KUHPerdata melainkan hanya diatur dalam peraturan OJK",
+      "Karena uang bersifat generik sehingga tidak dapat dianggap musnah untuk menghapus kewajiban membayar utang",
+      "Karena setiap utang uang di bank otomatis terlindungi oleh klausula syarat batal dalam anatomi kontrak"
+    ],
+    "option_explanations": [
+      "Salah. Utang uang dapat berakhir melalui beberapa cara lain seperti pembayaran penuh, kompensasi, novasi, atau pembebasan utang, bukan hanya konsinyasi.",
+      "Salah. Perjanjian kredit uang di bank tetap tunduk pada ketentuan umum hapusnya perikatan dalam Pasal 1381 KUHPerdata.",
+      "Benar. Bab 7.5 secara eksplisit mencatat bahwa musnahnya barang hanya berlaku bagi barang tertentu, sedangkan uang bersifat generik sehingga tidak dapat 'musnah' untuk menghapus kewajiban bayar utang.",
+      "Salah. Syarat batal bukan alasan mengapa uang tidak dapat musnah secara hukum perdata."
+    ],
+    "answer_index": 2,
+    "explanation": "Sebab 'musnahnya barang yang terutang' hanya berlaku bagi barang spesifik tertentu; karena uang bersifat generik, kewajiban pelunasan utang uang tidak hapus meski uang fisik debitur hilang.",
+    "reference": "Bab 7.5 — Berakhirnya Perjanjian (Sepuluh Sebab Hapusnya Perikatan)"
+  },
+  {
+    "id": 124,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Sedang",
+    "question": "Dalam perjanjian kerja sama dicantumkan klausula bahwa kontrak berakhir secara otomatis apabila izin usaha mitra dicabut pemerintah. Mekanisme berakhirnya perikatan tersebut menurut Pasal 1381 KUHPerdata adalah ....",
+    "options": [
+      "Daluarsa tuntutan perdata (verjaring)",
+      "Pembaharuan utang subjektif (novasi)",
+      "Percampuran utang (konfusio)",
+      "Berlakunya syarat batal (ontbindende voorwaarde)"
+    ],
+    "option_explanations": [
+      "Salah. Daluarsa terjadi karena lampaunya tenggang waktu menuntut yang ditetapkan undang-undang.",
+      "Salah. Novasi terjadi ketika dibuat perjanjian utang baru yang menggantikan perikatan utang lama.",
+      "Salah. Konfusio terjadi ketika kedudukan kreditur dan debitur menyatu pada satu subjek hukum.",
+      "Benar. Bab 7.5 mencontohkan pengakhiran otomatis bila izin usaha dicabut sebagai wujud Berlakunya syarat batal (ontbindende voorwaarde)."
+    ],
+    "answer_index": 3,
+    "explanation": "Berlakunya syarat batal (ontbindende voorwaarde) mengakhiri perikatan apabila peristiwa tertentu yang sebelumnya telah diperjanjikan benar-benar terjadi.",
+    "reference": "Bab 7.5 — Berakhirnya Perjanjian (Sepuluh Sebab Hapusnya Perikatan)"
+  },
+  {
+    "id": 125,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Sedang",
+    "question": "Menurut ketentuan Pasal 1967 KUHPerdata yang tercantum pada Bab 7.5 modul, tenggang waktu umum daluarsa (verjaring) bagi tuntutan hukum perdata adalah ....",
+    "options": [
+      "5 tahun, dihitung sejak tanggal penandatanganan akta di bawah tangan",
+      "30 tahun, kecuali ditentukan lebih singkat oleh undang-undang khusus",
+      "60 hari, dihitung sejak pihak kreditur melayangkan surat peringatan",
+      "10 tahun, tanpa pengecualian untuk seluruh jenis sengketa kontrak"
+    ],
+    "option_explanations": [
+      "Salah. Batas 5 tahun bukan ketentuan umum daluarsa dalam Pasal 1967 KUHPerdata.",
+      "Benar. Tabel Bab 7.5 menjelaskan daluarsa (verjaring) umumnya 30 tahun untuk tuntutan hukum perdata menurut Pasal 1967 KUHPerdata, kecuali ditentukan lebih singkat oleh UU khusus.",
+      "Salah. Tenggang 60 hari adalah batas pelaksanaan RUPS Pertama PT pada Pasal 14 UU PT, bukan masa daluarsa.",
+      "Salah. Angka 10 tahun bukan batas umum daluarsa tuntutan hukum perdata menurut Pasal 1967 KUHPerdata."
+    ],
+    "answer_index": 1,
+    "explanation": "Daluarsa (verjaring) menghapus hak menuntut karena lewat waktu, dengan batas umum 30 tahun berdasarkan Pasal 1967 KUHPerdata kecuali diatur lebih singkat oleh UU khusus.",
+    "reference": "Bab 7.5 — Berakhirnya Perjanjian (Sepuluh Sebab Hapusnya Perikatan)"
+  },
+  {
+    "id": 126,
+    "topic": "Bab 7: Bentuk Perjanjian, Akta, Anatomi & Berakhirnya Perjanjian",
+    "difficulty": "Sulit",
+    "question": "Dalam mekanisme Pembaharuan Utang (Novasi) menurut Bab 7.5 modul, perbedaan antara Novasi Objektif dan Novasi Subjektif terletak pada ....",
+    "options": [
+      "Novasi Objektif mengubah objek perjanjian utang, sedangkan Novasi Subjektif mengganti pihak debitur atau kreditur",
+      "Novasi Objektif dilakukan melalui Pengadilan Negeri, sedangkan Novasi Subjektif cukup melalui perjanjian lisan",
+      "Novasi Objektif hanya berlaku untuk Akta Otentik, sedangkan Novasi Subjektif hanya untuk Akta di Bawah Tangan",
+      "Novasi Objektif menghapus utang karena lewat waktu 30 tahun, sedangkan Novasi Subjektif karena merger perusahaan"
+    ],
+    "option_explanations": [
+      "Benar. Bab 7.5 menjelaskan pembaharuan utang (novasi) dapat berupa novasi objektif (mengubah objek) atau novasi subjektif (mengganti debitur atau kreditur).",
+      "Salah. Baik novasi objektif maupun subjektif didasarkan pada kesepakatan membuat perikatan baru, bukan pembedaan pengadilan vs lisan.",
+      "Salah. Pembedaan objektif dan subjektif mengacu pada unsur yang diperbarui (objek vs subjek), bukan bentuk aktanya.",
+      "Salah. Hapusnya utang karena lewat waktu 30 tahun adalah daluarsa dan karena merger perusahaan adalah konfusio."
+    ],
+    "answer_index": 0,
+    "explanation": "Novasi menghapus perikatan lama dengan perikatan baru, baik dengan mengubah objek utangnya (novasi objektif) maupun mengganti debitur/krediturnya (novasi subjektif).",
+    "reference": "Bab 7.5 — Berakhirnya Perjanjian (Sepuluh Sebab Hapusnya Perikatan)"
+  },
+  {
+    "id": 127,
+    "topic": "Bab 8: Pengelolaan Dokumen Legal Perbankan",
+    "difficulty": "Mudah",
+    "question": "Penyimpanan seluruh Dokumen Asli di dalam Strong Room sesuai Bab 8.1 bertujuan mencegah kehilangan serta kerusakan fisik akibat risiko ....",
+    "options": [
+      "Fluktuasi suku bunga pasar, risiko nilai tukar, dan gagal bayar debitur",
+      "Perubahan struktur direksi nasabah, merger perusahaan, dan kepailitan",
+      "Ketidaksesuaian nomor akun buku besar, selisih kliring, dan salah posting",
+      "Kebakaran, banjir, kelembapan, pencurian, maupun pemalsuan dokumen"
+    ],
+    "option_explanations": [
+      "Salah. Suku bunga, nilai tukar, dan gagal bayar merupakan risiko finansial/kredit, bukan kerusakan fisik dokumen.",
+      "Salah. Perubahan direksi, merger, dan kepailitan adalah peristiwa korporasi subjek hukum, bukan risiko fisik arsip.",
+      "Salah. Selisih kliring dan salah posting merupakan risiko pencatatan akuntansi, bukan risiko kerusakan fisik dokumen legal.",
+      "Benar. Tabel Bab 8.1 merinci penyimpanan Dokumen Asli di Strong Room mencegah kehilangan dan kerusakan fisik akibat kebakaran, banjir, kelembapan, pencurian, maupun pemalsuan."
+    ],
+    "answer_index": 3,
+    "explanation": "Strong Room adalah ruang penyimpanan berkeamanan tinggi yang melindungi dokumen legal asli dari kebakaran, banjir, kelembapan, pencurian, dan pemalsuan.",
+    "reference": "Bab 8.1 — Kaidah Penyimpanan Dokumen Asli dan Scan/Copy"
+  },
+  {
+    "id": 128,
+    "topic": "Bab 8: Pengelolaan Dokumen Legal Perbankan",
+    "difficulty": "Mudah",
+    "question": "Mengapa pengelolaan arsip legal yang disiplin disebut sebagai garis pertahanan terakhir bank dalam Bab 8.1 modul?",
+    "options": [
+      "Untuk menjaga nilai pembuktian kontrak dan dokumen agunan milik bank",
+      "Untuk menggantikan fungsi Notaris dalam pembuatan akta pengikatan otentik",
+      "Untuk menghapus kewajiban bank menyusun perjanjian secara tertulis",
+      "Untuk mempercepat penerbitan Nomor Induk Berusaha bagi seluruh debitur"
+    ],
+    "option_explanations": [
+      "Benar. Bab 8.1 menegaskan bahwa pengelolaan arsip legal yang disiplin merupakan garis pertahanan terakhir bank guna menjaga nilai pembuktian kontrak dan agunan.",
+      "Salah. Pengarsipan tidak menggantikan kewenangan Notaris dalam membuat Akta Otentik.",
+      "Salah. Pengelolaan arsip justru menjaga perjanjian tertulis yang wajib dibuat bank agar tetap utuh sebagai alat bukti.",
+      "Salah. Penerbitan NIB dilakukan pelaku usaha melalui sistem OSS pemerintah, bukan fungsi arsip legal bank."
+    ],
+    "answer_index": 0,
+    "explanation": "Tanpa dokumen asli yang terjaga utuh, nilai pembuktian kontrak dan agunan bank di pengadilan akan lemah; itulah sebabnya pengarsipan legal menjadi garis pertahanan terakhir.",
+    "reference": "Bab 8.1 — Kaidah Penyimpanan Dokumen Asli dan Scan/Copy"
+  },
+  {
+    "id": 129,
+    "topic": "Bab 8: Pengelolaan Dokumen Legal Perbankan",
+    "difficulty": "Sedang",
+    "question": "Fungsi pengendalian dari ketentuan bahwa Dokumen Scan/Copy dipegang oleh masing-masing PIC (Person in Charge) di tempat atau folder aman adalah ....",
+    "options": [
+      "Mendukung kerja harian dan referensi tanpa berulang kali mengeluarkan asli dari Strong Room",
+      "Memudahkan pembagian dokumen kontrak nasabah secara bebas kepada seluruh unit pemasaran bank",
+      "Menjadikan dokumen salinan tersebut memiliki kekuatan pembuktian lebih tinggi daripada Akta Otentik",
+      "Menghilangkan kewajiban menyimpan dokumen asli di Strong Room karena salinan digital sudah cukup"
+    ],
+    "option_explanations": [
+      "Benar. Bab 8.1 menjelaskan salinan scan/copy pada PIC mendukung kelancaran operasional harian dan referensi kerja tanpa perlu berulang kali mengeluarkan dokumen asli dari Strong Room.",
+      "Salah. Salinan dokumen tetap wajib disimpan oleh PIC di tempat atau folder yang aman, bukan dibagikan secara bebas.",
+      "Salah. Salinan scan/copy adalah alat bantu referensi operasional dan tidak mengungguli kekuatan pembuktian Akta Otentik asli.",
+      "Salah. Keberadaan scan/copy tidak menghapus kewajiban mutlak menyimpan dokumen asli di dalam Strong Room."
+    ],
+    "answer_index": 0,
+    "explanation": "Pemanfaatan dokumen scan/copy oleh PIC di folder/tempat aman menjaga kelancaran kerja harian sekaligus meminimalkan risiko keluar-masuk dokumen asli dari Strong Room.",
+    "reference": "Bab 8.1 — Kaidah Penyimpanan Dokumen Asli dan Scan/Copy"
+  },
+  {
+    "id": 130,
+    "topic": "Bab 8: Pengelolaan Dokumen Legal Perbankan",
+    "difficulty": "Sedang",
+    "question": "Seorang pegawai menyimpan akta asli perjanjian kredit nasabah di laci meja kerjanya agar mudah dibaca sewaktu-waktu. Evaluasi yang tepat terhadap praktik tersebut sesuai Bab 8.1 adalah ....",
+    "options": [
+      "Diperbolehkan sepanjang laci meja pegawai tersebut dikunci setiap pulang kerja dan tidak dipinjamkan",
+      "Melanggar kaidah karena akta asli wajib di Strong Room, sedangkan PIC memegang scan/copy aman",
+      "Sudah sesuai prosedur karena PIC berwenang menyimpan dokumen asli maupun salinan di meja kerjanya sendiri",
+      "Hanya melanggar ketentuan apabila dokumen tersebut berbentuk Akta di Bawah Tangan, bukan Akta Otentik"
+    ],
+    "option_explanations": [
+      "Salah. Laci meja kerja tidak memenuhi standar pengamanan Strong Room terhadap risiko kebakaran, banjir, pencurian, atau kehilangan.",
+      "Benar. Kaidah Bab 8.1 mewajibkan seluruh Dokumen Asli disimpan di Strong Room untuk mencegah hilang/rusak, sementara kebutuhan kerja harian PIC menggunakan Dokumen Scan/Copy di tempat/folder aman.",
+      "Salah. Kewenangan PIC adalah memegang dokumen scan/copy di tempat atau folder aman, bukan menyimpan dokumen asli di meja kerja.",
+      "Salah. Seluruh Dokumen Asli (baik Akta Otentik maupun Akta di Bawah Tangan) wajib disimpan di Strong Room."
+    ],
+    "answer_index": 1,
+    "explanation": "Seluruh dokumen legal asli wajib diamankan di Strong Room; untuk referensi operasional harian, PIC wajib menggunakan dokumen scan/copy yang disimpan aman.",
+    "reference": "Bab 8.1 — Kaidah Penyimpanan Dokumen Asli dan Scan/Copy"
+  }
+]

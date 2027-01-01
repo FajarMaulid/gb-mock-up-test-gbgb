@@ -1,0 +1,2102 @@
+[
+  {
+    "id": 1,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Mudah",
+    "question": "Kode unit kompetensi SKKNI untuk modul Menangani Pengaduan Nasabah adalah...",
+    "options": [
+      "K.64GEB00.010.1",
+      "K.64GEB00.009.1",
+      "K.64GEB00.001.1",
+      "K.64GEB00.011.1"
+    ],
+    "option_explanations": [
+      "Benar. Kode unit kompetensi SKKNI untuk unit Menangani Pengaduan Nasabah adalah K.64GEB00.010.1.",
+      "Salah. Kode K.64GEB00.009.1 bukan merupakan kode unit kompetensi untuk modul Menangani Pengaduan Nasabah.",
+      "Salah. Kode K.64GEB00.001.1 bukan kode unit kompetensi yang tercantum pada modul Menangani Pengaduan Nasabah.",
+      "Salah. Kode K.64GEB00.011.1 tidak sesuai dengan kode resmi unit kompetensi Menangani Pengaduan Nasabah."
+    ],
+    "answer_index": 0,
+    "explanation": "Unit kompetensi Menangani Pengaduan Nasabah memiliki kode SKKNI K.64GEB00.010.1.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 2,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Mudah",
+    "question": "Berapa jumlah elemen kompetensi dan Kriteria Unjuk Kerja (KUK) pada unit kompetensi K.64GEB00.010.1?",
+    "options": [
+      "5 elemen kompetensi dan 12 Kriteria Unjuk Kerja",
+      "4 elemen kompetensi dan 10 Kriteria Unjuk Kerja",
+      "2 elemen kompetensi dan 5 Kriteria Unjuk Kerja",
+      "3 elemen kompetensi dan 8 Kriteria Unjuk Kerja"
+    ],
+    "option_explanations": [
+      "Salah. Modul menetapkan 4 elemen kompetensi (Menyiapkan, Melayani, Menindaklanjuti, Mengadministrasikan) dengan 10 KUK.",
+      "Benar. Unit kompetensi Menangani Pengaduan Nasabah terdiri atas 4 elemen kompetensi dan 10 Kriteria Unjuk Kerja (KUK).",
+      "Salah. Struktur 2 elemen dan 5 KUK bukan merupakan struktur unit kompetensi K.64GEB00.010.1.",
+      "Salah. Jumlah elemen kompetensi pada modul ini adalah 4 elemen dengan total 10 KUK, bukan 3 elemen dan 8 KUK."
+    ],
+    "answer_index": 1,
+    "explanation": "Unit kompetensi K.64GEB00.010.1 mencakup 4 elemen kompetensi dan 10 KUK dari persiapan hingga administrasi.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 3,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Pada Elemen Kompetensi 1 (Menyiapkan penanganan pengaduan nasabah), ketiga Kriteria Unjuk Kerja (KUK 1.1–1.3) mencakup identifikasi atas...",
+    "options": [
+      "Penyusunan rekapitulasi data pengaduan periodik dan penyampaian laporan ke unit terkait",
+      "Penjelasan mekanisme penyelesaian dan tindak lanjut pengaduan sesuai ketentuan",
+      "Ruang lingkup tugas & tanggung jawab, sistem & prosedur kasus, serta batasan kewenangan",
+      "Penerimaan pengaduan, identifikasi keluhan, dan registrasi pengaduan di sistem bank"
+    ],
+    "option_explanations": [
+      "Salah. Menyusun rekapitulasi data dan menyampaikan laporan merupakan cakupan Elemen Kompetensi 4 (KUK 4.1–4.2).",
+      "Salah. Menjelaskan mekanisme dan menindaklanjuti pengaduan merupakan cakupan Elemen Kompetensi 3 (KUK 3.1–3.2).",
+      "Benar. KUK 1.1–1.3 mencakup identifikasi ruang lingkup/tugas/tanggung jawab, sistem & prosedur sesuai kasus, serta batasan kewenangan.",
+      "Salah. Menerima, mengidentifikasi, dan melakukan registrasi pengaduan merupakan cakupan Elemen Kompetensi 2 (KUK 2.1–2.3)."
+    ],
+    "answer_index": 2,
+    "explanation": "Elemen 1 (Menyiapkan penanganan pengaduan) memastikan petugas memahami ruang lingkup/tugas, sistem & prosedur, dan batasan kewenangan.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 4,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Seorang petugas menyusun rekapitulasi data pengaduan berdasarkan jenis produk, kategori permasalahan, dan status penyelesaian secara periodik lalu mengirimkannya ke unit terkait. Aktivitas ini merupakan implementasi dari...",
+    "options": [
+      "Elemen Kompetensi 3 (KUK 3.1 dan KUK 3.2)",
+      "Elemen Kompetensi 2 (KUK 2.2 dan KUK 2.3)",
+      "Elemen Kompetensi 1 (KUK 1.1 dan KUK 1.2)",
+      "Elemen Kompetensi 4 (KUK 4.1 dan KUK 4.2)"
+    ],
+    "option_explanations": [
+      "Salah. Elemen Kompetensi 3 berfokus pada penjelasan mekanisme dan pelaksanaan tindak lanjut penyelesaian pengaduan.",
+      "Salah. Elemen Kompetensi 2 berfokus pada penerimaan, identifikasi, dan registrasi awal pengaduan nasabah.",
+      "Salah. Elemen Kompetensi 1 berfokus pada tahap persiapan penanganan pengaduan, bukan administrasi dan pelaporan periodik.",
+      "Benar. Menyusun rekapitulasi periodik (KUK 4.1) dan menyampaikan laporan penanganan keluhan ke unit terkait (KUK 4.2) adalah Elemen Kompetensi 4."
+    ],
+    "answer_index": 3,
+    "explanation": "Elemen 4 (Mengadministrasikan dokumen pelayanan dan penyelesaian pengaduan) terdiri atas penyusunan rekapitulasi periodik (KUK 4.1) dan pelaporan (KUK 4.2).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 5,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Urutan tiga Kriteria Unjuk Kerja pada Elemen Kompetensi 2 (Melayani pengaduan nasabah) adalah...",
+    "options": [
+      "Menindaklanjuti pengaduan -> Menerima pengaduan -> Menyusun rekapitulasi laporan",
+      "Mengidentifikasi batasan kewenangan -> Menerima pengaduan -> Menjelaskan mekanisme",
+      "Menerima pengaduan -> Mengidentifikasi pengaduan -> Melakukan registrasi pengaduan",
+      "Melakukan registrasi pengaduan -> Menerima pengaduan -> Mengidentifikasi pengaduan"
+    ],
+    "option_explanations": [
+      "Salah. Menindaklanjuti termasuk Elemen 3 dan menyusun rekapitulasi termasuk Elemen 4, bukan urutan KUK pada Elemen 2.",
+      "Salah. Mengidentifikasi batasan kewenangan termasuk Elemen 1 dan menjelaskan mekanisme termasuk Elemen 3.",
+      "Benar. Elemen 2 berjalan berurutan: KUK 2.1 menerima pengaduan, KUK 2.2 mengidentifikasi pengaduan, dan KUK 2.3 melakukan registrasi.",
+      "Salah. Pengaduan harus diterima dan diidentifikasi terlebih dahulu sebelum dilakukan registrasi pada sistem."
+    ],
+    "answer_index": 2,
+    "explanation": "Elemen 2 terdiri atas KUK 2.1 (menerima), KUK 2.2 (mengidentifikasi), dan KUK 2.3 (melakukan registrasi pengaduan).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 6,
+    "topic": "Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Berikut ini yang BUKAN termasuk empat Tujuan Pembelajaran Umum dalam modul Menangani Pengaduan Nasabah adalah...",
+    "options": [
+      "Menetapkan besaran denda administratif bagi nasabah yang terlambat melapor",
+      "Mengembangkan sikap yang tepat dan keterampilan menangani pengaduan secara profesional",
+      "Menyadari dampak positif penanganan pengaduan efektif terhadap kepuasan dan reputasi",
+      "Mengidentifikasi berbagai alasan yang menyebabkan nasabah mengajukan keluhan"
+    ],
+    "option_explanations": [
+      "Benar. Modul tidak menetapkan tujuan pembelajaran untuk mengenakan denda administratif kepada nasabah yang mengajukan keluhan.",
+      "Salah. Mengembangkan sikap tepat dan keterampilan penanganan pengaduan adalah tujuan pembelajaran umum ketiga.",
+      "Salah. Menyadari dampak positif penanganan pengaduan yang efektif merupakan tujuan pembelajaran umum kedua.",
+      "Salah. Mengidentifikasi berbagai alasan pengajuan keluhan merupakan tujuan pembelajaran umum pertama pada modul."
+    ],
+    "answer_index": 0,
+    "explanation": "Empat tujuan pembelajaran modul mencakup identifikasi alasan keluhan, kesadaran dampak positif, pengembangan sikap & keterampilan, serta pemahaman tahapan pengelolaan.",
+    "reference": "Bab 1.2 — Tujuan Pembelajaran Umum"
+  },
+  {
+    "id": 7,
+    "topic": "Definisi Pengaduan Nasabah",
+    "difficulty": "Mudah",
+    "question": "Menurut modul, Pengaduan Nasabah didefinisikan sebagai ungkapan ketidakpuasan nasabah (lisan atau tertulis) yang disebabkan oleh adanya...",
+    "options": [
+      "Saran nasabah agar desain warna seragam petugas kantor cabang diganti secara berkala",
+      "Kerugian atau potensi kerugian materiil akibat tidak terpenuhinya perjanjian",
+      "Rasa ingin tahu nasabah mengenai jadwal pembukaan kantor cabang baru di kota lain",
+      "Keinginan nasabah memperoleh potongan suku bunga khusus di luar ketentuan promo bank"
+    ],
+    "option_explanations": [
+      "Salah. Masukan estetika tersebut tidak berkaitan dengan kerugian materiil akibat tidak dipenuhinya dokumen transaksi keuangan.",
+      "Benar. Pengaduan timbul karena kerugian dan/atau potensi kerugian materiil, wajar, dan langsung akibat tidak dipenuhinya perjanjian/dokumen transaksi.",
+      "Salah. Pertanyaan informasi umum semacam itu tidak mengandung kerugian materiil maupun pelanggaran perjanjian transaksi.",
+      "Salah. Permintaan potongan suku bunga di luar ketentuan bukan merupakan kerugian materiil akibat tidak dipenuhinya perjanjian."
+    ],
+    "answer_index": 1,
+    "explanation": "Pengaduan memuat empat unsur: lisan/tertulis, ketidakpuasan, kerugian/potensi kerugian materiil wajar & langsung, dan tidak dipenuhinya perjanjian/dokumen transaksi.",
+    "reference": "Bab 2.1 — Pengertian Pengaduan Nasabah"
+  },
+  {
+    "id": 8,
+    "topic": "Definisi Pengaduan Nasabah",
+    "difficulty": "Sedang",
+    "question": "Manakah yang BUKAN merupakan salah satu dari empat unsur penentu dalam definisi Pengaduan Nasabah menurut modul?",
+    "options": [
+      "Harus selalu disampaikan secara tertulis disertai gugatan melalui pengadilan negeri",
+      "Berkaitan dengan tidak dipenuhinya perjanjian atau dokumen transaksi yang disepakati",
+      "Disampaikan oleh nasabah baik dalam bentuk lisan maupun dalam bentuk tertulis",
+      "Mengandung kerugian atau potensi kerugian materiil yang wajar dan secara langsung"
+    ],
+    "option_explanations": [
+      "Benar. Pengaduan nasabah dapat disampaikan secara lisan maupun tertulis kepada bank tanpa harus diawali gugatan pengadilan.",
+      "Salah. Ketidaksesuaian terhadap perjanjian atau dokumen transaksi keuangan yang disepakati adalah unsur penentu keempat.",
+      "Salah. Bentuk penyampaian lisan atau tertulis merupakan unsur penentu pertama dalam definisi pengaduan nasabah.",
+      "Salah. Adanya kerugian atau potensi kerugian materiil yang wajar dan langsung merupakan unsur penentu ketiga."
+    ],
+    "answer_index": 0,
+    "explanation": "Pengaduan dapat disampaikan secara lisan maupun tertulis oleh nasabah atas kerugian/potensi kerugian materiil dari perjanjian transaksi.",
+    "reference": "Bab 2.1 — Pengertian Pengaduan Nasabah"
+  },
+  {
+    "id": 9,
+    "topic": "Sumber Pengaduan",
+    "difficulty": "Mudah",
+    "question": "Empat sumber utama pengaduan nasabah yang tercantum dalam modul adalah...",
+    "options": [
+      "Kelalaian Nasabah, Penipuan/Fraud, Ketidakpuasan Produk/Layanan, dan Kelalaian Bank",
+      "Persaingan antarbank, rotasi pegawai cabang, renovasi gedung, dan pembaruan logo bank",
+      "Keterlambatan pelaporan, audit eksternal, mediasi perbankan, dan eskalasi unit penyelesai",
+      "Kenaikan inflasi nasional, perubahan kurs valuta asing, kebijakan pajak, dan bencana alam"
+    ],
+    "option_explanations": [
+      "Benar. Modul menetapkan empat sumber pengaduan: kesalahan/kelalaian nasabah, penipuan/fraud, ketidakpuasan produk/layanan, dan kesalahan/kelalaian bank.",
+      "Salah. Keempat hal operasional/bisnis tersebut bukan kategori empat sumber pengaduan nasabah pada modul.",
+      "Salah. Keempat hal tersebut merupakan bagian dari tahapan monitoring dan penyelesaian, bukan sumber pengaduan.",
+      "Salah. Faktor makroekonomi dan bencana alam tersebut bukan empat sumber pengaduan yang dirumuskan dalam modul."
+    ],
+    "answer_index": 0,
+    "explanation": "Pengaduan nasabah bersumber dari kesalahan/kelalaian nasabah, penipuan/fraud, ketidakpuasan produk/layanan, serta kesalahan/kelalaian bank.",
+    "reference": "Bab 2.2 — Empat Sumber Pengaduan"
+  },
+  {
+    "id": 10,
+    "topic": "Sumber Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Seorang nasabah mengajukan pengaduan karena mengalami kegagalan sistem internal bank dan miskomunikasi informasi produk oleh petugas. Kasus ini termasuk dalam sumber pengaduan...",
+    "options": [
+      "Kesalahan atau kelalaian Bank",
+      "Ketidakpuasan atas Produk dan/atau Layanan",
+      "Penipuan atau Fraud",
+      "Kesalahan atau kelalaian Nasabah"
+    ],
+    "option_explanations": [
+      "Benar. Kegagalan sistem, kesalahan human error petugas, miskomunikasi informasi produk, atau keterlambatan proses internal termasuk kesalahan/kelalaian bank.",
+      "Salah. Ketidakpuasan produk/layanan berakar pada kesenjangan ekspektasi atas fitur, biaya, atau kenyamanan layanan.",
+      "Salah. Penipuan/fraud merujuk pada tindakan kecurangan pihak eksternal maupun penyimpangan internal yang disengaja.",
+      "Salah. Kesalahan/kelalaian nasabah merujuk pada kekeliruan operasional atau kurangnya ketelitian dari pihak nasabah sendiri."
+    ],
+    "answer_index": 0,
+    "explanation": "Kesalahan atau kelalaian bank mencakup kegagalan sistem, human error petugas, miskomunikasi informasi, atau keterlambatan proses internal.",
+    "reference": "Bab 2.2 — Empat Sumber Pengaduan"
+  },
+  {
+    "id": 11,
+    "topic": "Sumber Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Pengaduan yang timbul akibat kekeliruan operasional nasabah saat bertransaksi atau kurangnya ketelitian nasabah menjaga kredensial diklasifikasikan ke dalam sumber pengaduan...",
+    "options": [
+      "Ketidakpuasan atas Produk dan/atau Layanan",
+      "Kesalahan atau kelalaian Nasabah",
+      "Kesalahan atau kelalaian Bank",
+      "Penipuan atau Fraud"
+    ],
+    "option_explanations": [
+      "Salah. Ketidakpuasan produk/layanan bersumber dari kesenjangan ekspektasi nasabah dengan kualitas layanan atau fitur produk.",
+      "Benar. Kekeliruan operasional atau kurangnya ketelitian nasabah saat bertransaksi maupun menjaga kredensial merupakan kesalahan/kelalaian nasabah.",
+      "Salah. Kesalahan/kelalaian bank bersumber dari kegagalan sistem, human error petugas, atau keterlambatan proses internal bank.",
+      "Salah. Penipuan/fraud bersumber dari tindakan kecurangan oleh pelaku eksternal atau penyimpangan internal yang merugikan nasabah."
+    ],
+    "answer_index": 1,
+    "explanation": "Kesalahan atau kelalaian nasabah terjadi akibat kekeliruan operasional atau kurangnya ketelitian dari pihak nasabah sendiri.",
+    "reference": "Bab 2.2 — Empat Sumber Pengaduan"
+  },
+  {
+    "id": 12,
+    "topic": "Sumber Pengaduan",
+    "difficulty": "Sulit",
+    "question": "Seorang nasabah mengeluhkan adanya kesenjangan antara ekspektasinya terhadap kenyamanan pengalaman bertransaksi dan fitur produk dibandingkan realitas layanan yang diterima, tanpa adanya indikasi kecurangan maupun gagal sistem. Sumber pengaduan ini adalah...",
+    "options": [
+      "Kesalahan atau kelalaian Nasabah",
+      "Kesalahan atau kelalaian Bank",
+      "Ketidakpuasan atas Produk dan/atau Layanan",
+      "Penipuan atau Fraud"
+    ],
+    "option_explanations": [
+      "Salah. Tidak terdapat kekeliruan operasional atau kelalaian transaksi dari pihak nasabah pada skenario tersebut.",
+      "Salah. Skenario menyatakan tidak ada gagal sistem atau kesalahan proses, melainkan kesenjangan ekspektasi terhadap fitur dan kenyamanan.",
+      "Benar. Kesenjangan antara ekspektasi nasabah dengan kualitas layanan, fitur produk, biaya, atau kenyamanan pengalaman bertransaksi adalah ketidakpuasan produk/layanan.",
+      "Salah. Kasus secara tegas menyatakan tidak ada indikasi kecurangan, sehingga bukan bersumber dari penipuan/fraud."
+    ],
+    "answer_index": 2,
+    "explanation": "Ketidakpuasan atas produk dan/atau layanan muncul dari kesenjangan ekspektasi nasabah terhadap fitur produk, biaya, kualitas, atau kenyamanan layanan.",
+    "reference": "Bab 2.2 — Empat Sumber Pengaduan"
+  },
+  {
+    "id": 13,
+    "topic": "Risiko Kegagalan Penanganan",
+    "difficulty": "Mudah",
+    "question": "Prinsip kunci operasional bank dalam menangani setiap pengaduan nasabah menurut modul adalah...",
+    "options": [
+      "Diprioritaskan hanya bagi pengaduan yang sudah tersebar luas di media massa",
+      "Ditindaklanjuti segera pada kesempatan pertama dengan tepat dan akurat",
+      "Diserahkan seluruhnya kepada nasabah untuk mencari bukti penyelesaian sendiri",
+      "Ditunda hingga akhir bulan agar dapat dikumpulkan dan diproses sekaligus"
+    ],
+    "option_explanations": [
+      "Salah. Menunggu pengaduan viral sebelum bertindak akan memicu risiko reputasi, finansial, dan hukum bagi bank.",
+      "Benar. Modul menegaskan setiap pengaduan nasabah perlu ditindaklanjuti segera pada kesempatan pertama dengan tepat dan akurat.",
+      "Salah. Bank bertanggung jawab menindaklanjuti pengaduan secara cepat, tepat, dan akurat pada kesempatan pertama.",
+      "Salah. Menunda tindak lanjut justru menjadi penyebab kegagalan penanganan pengaduan dan memicu ketidakpuasan nasabah."
+    ],
+    "answer_index": 1,
+    "explanation": "Prinsip kunci penanganan pengaduan adalah menindaklanjuti segera pada kesempatan pertama dengan tepat dan akurat.",
+    "reference": "Bab 3.1 — Risiko Kegagalan Penanganan Pengaduan"
+  },
+  {
+    "id": 14,
+    "topic": "Risiko Kegagalan Penanganan",
+    "difficulty": "Sedang",
+    "question": "Apabila pengaduan gagal ditangani dan nasabah menjadi tidak puas, tiga tindakan eskalasi yang dapat ditempuh nasabah menurut modul adalah...",
+    "options": [
+      "Menutup buku tabungan, memindahkan alamat domisili, dan mengganti nomor telepon",
+      "Menghubungi petugas keamanan, mengajukan kredit baru, dan mengubah kartu debit",
+      "Mengisi survei kepuasan, menghadiri rapat cabang, dan meminta brosur produk baru",
+      "Menceritakan di medsos/media massa, melapor ke Regulator (OJK/BI), dan jalur hukum"
+    ],
+    "option_explanations": [
+      "Salah. Tindakan pribadi tersebut bukan tiga tindakan eskalasi eksternal yang dipetakan dalam rantai risiko modul.",
+      "Salah. Tiga tindakan eskalasi nasabah pada modul adalah media sosial/massa, Regulator (OJK/BI), dan jalur hukum.",
+      "Salah. Aktivitas tersebut bukan merupakan tiga bentuk eskalasi nasabah tidak puas sebagaimana tercantum di modul.",
+      "Benar. Nasabah yang tidak puas dapat menceritakan di media sosial & media massa, mengadukan ke Regulator (OJK/BI), atau menempuh jalur hukum."
+    ],
+    "answer_index": 3,
+    "explanation": "Ketidakpuasan nasabah dapat memicu tiga eskalasi: publikasi di media sosial/massa, pengaduan ke Regulator (OJK/BI), dan jalur hukum.",
+    "reference": "Bab 3.1 — Risiko Kegagalan Penanganan Pengaduan"
+  },
+  {
+    "id": 15,
+    "topic": "Risiko Kegagalan Penanganan",
+    "difficulty": "Mudah",
+    "question": "Tiga risiko utama bagi bank yang timbul sebagai muara dari kegagalan penanganan pengaduan nasabah menurut modul adalah...",
+    "options": [
+      "Risiko Kredit, Risiko Valuta Asing, dan Risiko Investasi",
+      "Risiko Reputasi, Risiko Finansial, dan Risiko Hukum",
+      "Risiko Strategik, Risiko Kepatuhan Pajak, dan Risiko Aset Tetap",
+      "Risiko Pasar, Risiko Likuiditas, dan Risiko Suku Bunga"
+    ],
+    "option_explanations": [
+      "Salah. Rantai eskalasi kegagalan penanganan pengaduan pada modul bermuara pada Risiko Reputasi, Finansial, dan Hukum.",
+      "Benar. Modul memetakan tiga risiko utama bagi bank akibat kegagalan penanganan pengaduan: Risiko Reputasi, Risiko Finansial, dan Risiko Hukum.",
+      "Salah. Modul secara eksplisit menyebutkan tiga risiko utama yaitu Risiko Reputasi, Risiko Finansial, dan Risiko Hukum.",
+      "Salah. Ketiga jenis risiko tersebut tidak termasuk dalam tiga risiko utama kegagalan penanganan pengaduan pada modul."
+    ],
+    "answer_index": 1,
+    "explanation": "Kegagalan penanganan pengaduan dan eskalasi nasabah menimbulkan Risiko Reputasi, Risiko Finansial, dan Risiko Hukum bagi bank.",
+    "reference": "Bab 3.1 — Risiko Kegagalan Penanganan Pengaduan"
+  },
+  {
+    "id": 16,
+    "topic": "Risiko Kegagalan Penanganan",
+    "difficulty": "Sedang",
+    "question": "Berikut ini yang BUKAN termasuk lima penyebab kegagalan penanganan pengaduan yang diidentifikasi dalam modul adalah...",
+    "options": [
+      "Pengaduan langsung dituntaskan pada kontak pertama melalui First Contact Resolution",
+      "Pengaduan tidak ditindaklanjuti sama sekali atau tidak segera pada kesempatan pertama",
+      "Durasi penanganan pengaduan berjalan terlalu lama dan terasa berbelit-belit",
+      "Solusi pengaduan yang diberikan tidak tepat atau penanganannya tidak tuntas"
+    ],
+    "option_explanations": [
+      "Benar. Penuntasan pada kontak pertama (FCR) justru merupakan keberhasilan penanganan, bukan penyebab kegagalan.",
+      "Salah. Tidak ditindaklanjuti sama sekali dan tidak segera pada kesempatan pertama merupakan dua penyebab kegagalan pada modul.",
+      "Salah. Durasi penanganan yang lama dan berbelit-belit merupakan penyebab kegagalan ketiga yang tercantum di modul.",
+      "Salah. Solusi yang tidak tepat dan penanganan yang tidak tuntas merupakan penyebab kegagalan keempat dan kelima."
+    ],
+    "answer_index": 0,
+    "explanation": "Lima penyebab kegagalan: tidak ditindaklanjuti, tidak segera pada kesempatan pertama, lama & berbelit-belit, solusi tidak tepat, dan penanganan tidak tuntas.",
+    "reference": "Bab 3.1 — Risiko Kegagalan Penanganan Pengaduan"
+  },
+  {
+    "id": 17,
+    "topic": "Multiplier Effect Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Pada perbandingan Multiplier Effect pengaduan 'Dulu' (era word of mouth konvensional), berapa estimasi jangkauan dampak yang digambarkan modul?",
+    "options": [
+      "1 nasabah hanya bercerita kepada keluarga inti sehingga dampaknya tidak pernah meluas ke masyarakat",
+      "1 nasabah bercerita ke 100 orang secara langsung sehingga 1 komplain menjangkau tepat 500 calon nasabah",
+      "1 nasabah bercerita ke 2–3 orang saja sehingga 10 komplain hanya menjangkau sekitar 50 calon nasabah",
+      "1 nasabah bercerita ke 8–16 orang (+20 orang), sehingga 3 komplain menjangkau > 1.000 orang"
+    ],
+    "option_explanations": [
+      "Salah. Modul justru menekankan efek berlipat ganda berantai hingga lebih dari 1.000 calon nasabah potensial hanya dari 3 komplain.",
+      "Salah. Pola pada modul adalah 1 nasabah ke 8–16 orang lalu diteruskan ke +20 orang lainnya, bukan langsung ke 100 orang.",
+      "Salah. Angka pada modul jauh lebih besar: 1 nasabah bercerita ke 8–16 orang dan 3 komplain menjangkau > 1.000 calon nasabah.",
+      "Benar. Pada era dulu, 1 nasabah bercerita ke 8–16 orang dan masing-masing meneruskan ke +20 orang, sehingga 3 komplain menjangkau lebih dari 1.000 calon nasabah."
+    ],
+    "answer_index": 3,
+    "explanation": "Pada era word of mouth, 1 nasabah bercerita ke 8–16 orang (+20 orang lanjutan), sehingga 3 komplain cukup menjangkau > 1.000 calon nasabah.",
+    "reference": "Bab 3.2 — Multiplier Effect Pengaduan: Dulu vs. Sekarang"
+  },
+  {
+    "id": 18,
+    "topic": "Multiplier Effect Pengaduan",
+    "difficulty": "Mudah",
+    "question": "Pada era media sosial digital 'Sekarang', bagaimana pola penyebaran dan jangkauan dampak dari satu orang nasabah yang tidak puas menurut modul?",
+    "options": [
+      "Memerlukan waktu beberapa bulan agar cerita ketidakpuasan dapat diketahui oleh seratus orang",
+      "Membagikan lewat Instagram, TikTok, Facebook, X/Twitter, dan YouTube ke seluruh dunia seketika",
+      "Hanya dapat dibaca oleh petugas bank internal dan tidak terlihat oleh calon nasabah potensial",
+      "Hanya terbatas pada percakapan lisan di lingkungan tempat tinggal dalam radius beberapa kilometer"
+    ],
+    "option_explanations": [
+      "Salah. Pada era digital sekarang, penyebaran berlangsung seketika (real-time), permanen, dan berpotensi viral global.",
+      "Benar. Satu nasabah tidak puas dapat membagikan pengalamannya serentak di berbagai media sosial sehingga menjangkau seluruh dunia secara real-time.",
+      "Salah. Unggahan di platform media sosial terbuka dapat diakses publik luas di seluruh dunia secara seketika.",
+      "Salah. Penyebaran terbatas secara lisan adalah pola konvensional dulu, bukan pola era media sosial digital sekarang."
+    ],
+    "answer_index": 1,
+    "explanation": "Di era digital, 1 nasabah tidak puas dapat menyebarkan keluhan lewat Instagram, TikTok, Facebook, X/Twitter, dan YouTube hingga menjangkau seluruh dunia seketika.",
+    "reference": "Bab 3.2 — Multiplier Effect Pengaduan: Dulu vs. Sekarang"
+  },
+  {
+    "id": 19,
+    "topic": "Dampak Positif Penanganan Pengaduan",
+    "difficulty": "Mudah",
+    "question": "Empat dampak positif utama dari penanganan pengaduan yang cepat, tepat, dan akurat menurut modul adalah...",
+    "options": [
+      "Pengurangan jumlah karyawan, penghapusan kanal digital, kenaikan biaya admin, dan penutupan cabang",
+      "Peningkatan jumlah sengketa hukum, penambahan formulir fisik, pembatasan transaksi, dan kenaikan denda",
+      "Kepuasan nasabah, loyalitas nasabah, reputasi positif perusahaan, dan perbaikan produk/layanan",
+      "Penghapusan kewajiban pelaporan, pembebasan dari audit eksternal, penurunan bunga, dan penghapusan SLA"
+    ],
+    "option_explanations": [
+      "Salah. Keempat hal tersebut bukan merupakan dampak positif penanganan pengaduan yang efektif pada modul.",
+      "Salah. Penanganan pengaduan yang efektif justru mencegah sengketa hukum dan meningkatkan kepuasan serta loyalitas nasabah.",
+      "Benar. Keempat hasil utama tersebut adalah peningkatan kepuasan nasabah, peningkatan loyalitas, reputasi positif perusahaan, dan perbaikan produk & layanan.",
+      "Salah. Penanganan pengaduan yang baik tidak menghapus kewajiban pelaporan, audit eksternal, ataupun SLA bank."
+    ],
+    "answer_index": 2,
+    "explanation": "Penanganan pengaduan yang efektif menghasilkan kepuasan nasabah, loyalitas, reputasi positif, dan perbaikan produk & layanan.",
+    "reference": "Bab 3.3 — Dampak Positif Penanganan Pengaduan yang Efektif"
+  },
+  {
+    "id": 20,
+    "topic": "Dampak Positif Penanganan Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Muara strategis dari sinergi keempat dampak positif penanganan pengaduan nasabah yang efektif menurut modul adalah...",
+    "options": [
+      "Mengurangi frekuensi pengawasan dan audit dari regulator perbankan nasional",
+      "Menghilangkan seluruh potensi kesalahan transaksi di masa depan secara mutlak",
+      "Meningkatkan bisnis perusahaan secara berkelanjutan",
+      "Menggantikan peran unit pemasaran dalam mencari nasabah korporasi baru"
+    ],
+    "option_explanations": [
+      "Salah. Pengawasan dan audit dari BI dan OJK tetap berjalan sesuai ketentuan dan bukan muara strategis yang dimaksud modul.",
+      "Salah. Meskipun membantu perbaikan produk dan layanan, muara strategis yang ditegaskan modul adalah meningkatkan bisnis perusahaan.",
+      "Benar. Modul menegaskan keempat dampak positif (kepuasan, loyalitas, reputasi positif, perbaikan produk/layanan) bermuara pada peningkatan bisnis perusahaan.",
+      "Salah. Penanganan pengaduan mendukung pertumbuhan bisnis secara menyeluruh, bukan menggantikan fungsi unit pemasaran."
+    ],
+    "answer_index": 2,
+    "explanation": "Sinergi kepuasan, loyalitas, reputasi positif, dan perbaikan produk/layanan bermuara langsung pada peningkatan bisnis perusahaan.",
+    "reference": "Bab 3.3 — Dampak Positif Penanganan Pengaduan yang Efektif"
+  },
+  {
+    "id": 21,
+    "topic": "Ruang Lingkup Penanganan Pengaduan",
+    "difficulty": "Mudah",
+    "question": "Tiga tahap utama dalam ruang lingkup penanganan pengaduan nasabah secara berurutan adalah...",
+    "options": [
+      "Registrasi Sistem -> Penutupan Kasus -> Verifikasi Data Nasabah",
+      "Penerimaan -> Penanganan -> Penyelesaian Pengaduan Nasabah",
+      "Pelaporan Regulator -> Verifikasi Dokumen -> Mediasi Perbankan",
+      "Investigasi Kasus -> Audit Eksternal -> Penerimaan Pengaduan"
+    ],
+    "option_explanations": [
+      "Salah. Verifikasi data nasabah merupakan aktivitas pertama pada tahap Penerimaan, bukan dilakukan setelah penutupan kasus.",
+      "Benar. Ruang lingkup pengelolaan pengaduan terdiri atas tiga tahap berurutan: Penerimaan, Penanganan, dan Penyelesaian Pengaduan Nasabah.",
+      "Salah. Verifikasi dokumen berada di tahap penerimaan, sedangkan mediasi dan pelaporan berada di tahap lanjutan/pendamping.",
+      "Salah. Penerimaan pengaduan harus dilakukan pada tahap paling awal, sebelum penanganan, investigasi, dan penyelesaian."
+    ],
+    "answer_index": 1,
+    "explanation": "Ruang lingkup penanganan pengaduan terdiri atas tiga tahap saling berkesinambungan: Penerimaan, Penanganan, dan Penyelesaian.",
+    "reference": "Bab 4.1 — Tiga Tahap Ruang Lingkup Penanganan Pengaduan"
+  },
+  {
+    "id": 22,
+    "topic": "Ruang Lingkup Penanganan Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Manakah kelompok aktivitas berikut yang seluruhnya berada pada Tahap 1 (Penerimaan Pengaduan Nasabah)?",
+    "options": [
+      "Melakukan investigasi mendalam, menerbitkan putusan pengadilan, dan menyusun laporan audit eksternal",
+      "Verifikasi data nasabah, periksa kelengkapan dokumen, isi & tanda tangan form, dan input ke sistem",
+      "Analisis pengaduan obyektif, lakukan FCR, teruskan ke Unit Penyelesai, dan beri tanda terima",
+      "Menyelesaikan pengaduan, memberikan tanggapan resmi, dan mengadministrasikan seluruh dokumen"
+    ],
+    "option_explanations": [
+      "Salah. Aktivitas tersebut bukan bagian dari lima aktivitas wajib pada Tahap 1 Penerimaan Pengaduan Nasabah.",
+      "Benar. Tahap Penerimaan meliputi verifikasi data, identifikasi/gali info awal, periksa kelengkapan dokumen, isi & tanda tangan form, dan input ke sistem pencatatan.",
+      "Salah. Keempat aktivitas tersebut merupakan cakupan Tahap 2 (Penanganan Pengaduan Nasabah), bukan Tahap 1.",
+      "Salah. Menyelesaikan, memberi tanggapan, dan mengadministrasikan dokumen merupakan cakupan Tahap 3 (Penyelesaian Pengaduan)."
+    ],
+    "answer_index": 1,
+    "explanation": "Tahap 1 Penerimaan mencakup verifikasi data, gali info awal, cek dokumen, pengisian/tanda tangan form, dan input ke sistem.",
+    "reference": "Bab 4.1 — Tiga Tahap Ruang Lingkup Penanganan Pengaduan"
+  },
+  {
+    "id": 23,
+    "topic": "Ruang Lingkup Penanganan Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Pada Tahap 2 (Penanganan Pengaduan Nasabah), petugas wajib menganalisis pengaduan nasabah secara...",
+    "options": [
+      "Persuasif, fleksibel, dan sementara",
+      "Kompeten, benar, dan obyektif",
+      "Subyektif, cepat, dan tertutup",
+      "Singkat, informal, dan sepihak"
+    ],
+    "option_explanations": [
+      "Salah. Tiga kata kunci standar analisis pengaduan pada Tahap 2 dalam modul adalah kompeten, benar, dan obyektif.",
+      "Benar. Modul menetapkan pada Tahap 2 petugas menganalisis pengaduan nasabah secara kompeten, benar, dan obyektif.",
+      "Salah. Analisis yang subyektif dan tertutup bertentangan dengan standar kompeten, benar, dan obyektif pada Tahap 2.",
+      "Salah. Analisis pengaduan tidak boleh dilakukan secara sepihak melainkan harus kompeten, benar, dan obyektif."
+    ],
+    "answer_index": 1,
+    "explanation": "Tahap 2 Penanganan menuntut analisis secara kompeten, benar, dan obyektif, FCR bila memungkinkan, eskalasi bila di luar kewenangan, penjelasan prosedur, dan tanda terima.",
+    "reference": "Bab 4.1 — Tiga Tahap Ruang Lingkup Penanganan Pengaduan"
+  },
+  {
+    "id": 24,
+    "topic": "Ruang Lingkup Penanganan Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Dua aktivitas utama yang menjadi fokus pada Tahap 3 (Penyelesaian Pengaduan Nasabah) adalah...",
+    "options": [
+      "Memverifikasi identitas e-KTP nasabah dan meminta tanda tangan formulir pengaduan",
+      "Melakukan wawancara awal kronologi dan menginput tiket pengaduan ke sistem pencatatan",
+      "Menyelesaikan serta memberi tanggapan dan mengadministrasikan seluruh dokumen",
+      "Menyampaikan bukti tanda terima pengaduan dan menjelaskan prosedur singkat penanganan"
+    ],
+    "option_explanations": [
+      "Salah. Verifikasi identitas dan penandatanganan formulir merupakan bagian dari Tahap 1 (Penerimaan Pengaduan).",
+      "Salah. Menggali informasi awal dan menginput ke sistem pencatatan termasuk dalam Tahap 1 (Penerimaan Pengaduan).",
+      "Benar. Tahap 3 berfokus menyelesaikan dan memberikan tanggapan atas pengaduan serta mengadministrasikan seluruh dokumen terkait secara tertib.",
+      "Salah. Penyampaian tanda terima dan penjelasan prosedur singkat termasuk dalam Tahap 2 (Penanganan Pengaduan)."
+    ],
+    "answer_index": 2,
+    "explanation": "Tahap 3 Penyelesaian terdiri atas penyelesaian dan pemberian tanggapan serta pengadministrasian seluruh dokumen proses penanganan.",
+    "reference": "Bab 4.1 — Tiga Tahap Ruang Lingkup Penanganan Pengaduan"
+  },
+  {
+    "id": 25,
+    "topic": "Prosedur dan Eskalasi Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Dalam alur prosedur penanganan pengaduan, kapan petugas langsung melakukan First Contact Resolution (FCR) dan kapan harus meneruskannya ke Unit Penyelesai?",
+    "options": [
+      "FCR dilakukan hanya melalui kantor cabang, sedangkan Unit Penyelesai hanya untuk kanal media sosial",
+      "FCR dilakukan hanya untuk nasabah prioritas, sedangkan Unit Penyelesai hanya untuk nasabah reguler",
+      "FCR dilakukan setelah kasus melewati pengadilan, sedangkan Unit Penyelesai dilakukan sebelum registrasi",
+      "FCR bila tidak perlu eskalasi (dalam kewenangan), Unit Penyelesai bila perlu eskalasi"
+    ],
+    "option_explanations": [
+      "Salah. FCR maupun eskalasi ke Unit Penyelesai berlaku lintas seluruh touch point sesuai kewenangan penanganan kasus.",
+      "Salah. Keputusan FCR atau eskalasi didasarkan pada kebutuhan eskalasi dan batas kewenangan kasus, bukan segmen nasabah.",
+      "Salah. Registrasi dilakukan sebelum keputusan eskalasi, dan FCR dilakukan pada kontak pertama tanpa melalui pengadilan.",
+      "Benar. Jika tidak perlu eskalasi dan masih dalam kewenangan, petugas melakukan FCR; jika di luar kewenangan/perlu eskalasi, diteruskan ke Unit Penyelesai."
+    ],
+    "answer_index": 3,
+    "explanation": "FCR diterapkan apabila kasus dapat dituntaskan langsung tanpa eskalasi, sedangkan kasus di luar kewenangan dieskalasikan ke Unit Penyelesai.",
+    "reference": "Bab 4.2 — Prosedur Penanganan, Eskalasi, dan Monitoring Pengaduan"
+  },
+  {
+    "id": 26,
+    "topic": "Prosedur dan Eskalasi Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Dua tugas utama yang dijalankan oleh Unit Penyelesai setelah menerima eskalasi pengaduan dari petugas penerima awal adalah...",
+    "options": [
+      "Melakukan investigasi menyeluruh atas kasus dan membuat keputusan penyelesaian",
+      "Menghapus catatan pengaduan dari sistem dan mengarahkan nasabah langsung ke pengadilan",
+      "Meminta nasabah mengisi ulang formulir pengaduan dan memverifikasi e-KTP di cabang",
+      "Melakukan promosi produk kredit baru dan menyusun laporan audit eksternal regulator"
+    ],
+    "option_explanations": [
+      "Benar. Unit Penyelesai bertugas melakukan investigasi menyeluruh terhadap transaksi/kasus dan membuat keputusan penyelesaian berdasarkan hasil investigasi.",
+      "Salah. Setiap pengaduan wajib diinvestigasi dan diputuskan penyelesaiannya secara resmi, bukan dihapus dari sistem.",
+      "Salah. Verifikasi identitas dan pengisian formulir dilakukan pada tahap penerimaan awal, bukan tugas utama Unit Penyelesai.",
+      "Salah. Unit Penyelesai berfokus pada investigasi transaksi/kasus dan pembuatan keputusan penyelesaian pengaduan."
+    ],
+    "answer_index": 0,
+    "explanation": "Pada jalur eskalasi, Unit Penyelesai melaksanakan investigasi menyeluruh dan menetapkan keputusan penyelesaian.",
+    "reference": "Bab 4.2 — Prosedur Penanganan, Eskalasi, dan Monitoring Pengaduan"
+  },
+  {
+    "id": 27,
+    "topic": "Prosedur dan Eskalasi Pengaduan",
+    "difficulty": "Sulit",
+    "question": "Setelah bank menyampaikan keputusan penyelesaian pengaduan, ternyata nasabah menyatakan belum puas atau tidak sepakat dengan hasil tersebut. Sesuai alur prosedur pada modul, langkah lanjutan yang dapat ditempuh adalah...",
+    "options": [
+      "Mengulang proses registrasi dari awal sebagai pengaduan baru di kantor cabang yang berbeda",
+      "Penyelesaian sengketa lewat mediasi perbankan, pengadilan, dan sebagainya",
+      "Menutup kasus secara sepihak tanpa memberi opsi lanjutan karena keputusan bank bersifat final mutlak",
+      "Meminta nasabah menandatangani surat pernyataan tidak akan menyampaikan keluhan di media sosial"
+    ],
+    "option_explanations": [
+      "Salah. Mengulang registrasi dari awal tidak menyelesaikan ketidaksepakatan atas keputusan investigasi Unit Penyelesai.",
+      "Benar. Jika nasabah belum puas/tidak sepakat, alur modul mengarahkan ke jalur penyelesaian sengketa lanjutan seperti mediasi perbankan atau pengadilan hingga kasus selesai.",
+      "Salah. Alur modul secara eksplisit menyediakan jalur penyelesaian sengketa lanjutan apabila nasabah tidak puas.",
+      "Salah. Modul menetapkan mekanisme formal melalui mediasi perbankan, pengadilan, dan sebagainya, bukan pembungkaman nasabah."
+    ],
+    "answer_index": 1,
+    "explanation": "Pada evaluasi kepuasan, bila nasabah puas maka kasus selesai; bila tidak puas, nasabah dapat menempuh mediasi perbankan, pengadilan, dan sebagainya.",
+    "reference": "Bab 4.2 — Prosedur Penanganan, Eskalasi, dan Monitoring Pengaduan"
+  },
+  {
+    "id": 28,
+    "topic": "Monitoring dan Audit Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Tiga aktivitas utama yang tercakup dalam fungsi pendamping Monitoring Penanganan Pengaduan menurut modul adalah...",
+    "options": [
+      "Verifikasi identitas nasabah, penandatanganan formulir, dan pemberian tanda terima pengaduan",
+      "Monitoring penyelesaian, penyusunan laporan & capaian SLA, serta pengawasan/audit",
+      "Pemasaran produk digital, pelatihan sales cabang, dan penentuan target penghimpunan dana",
+      "Pemblokiran rekening otomatis, penggantian kartu debit, dan pencetakan mutasi rekening"
+    ],
+    "option_explanations": [
+      "Salah. Ketiga aktivitas tersebut merupakan bagian dari tahap Penerimaan dan Penanganan awal, bukan fungsi pendamping monitoring.",
+      "Benar. Fungsi monitoring mencakup monitoring penyelesaian pengaduan, penyusunan laporan pengaduan & capaian SLA, serta pengawasan dan audit.",
+      "Salah. Aktivitas komersial tersebut tidak termasuk dalam fungsi pendamping monitoring penanganan pengaduan.",
+      "Salah. Tindakan transaksional tersebut bukan tiga komponen fungsi pendamping monitoring penanganan pengaduan."
+    ],
+    "answer_index": 1,
+    "explanation": "Fungsi monitoring meliputi pemantauan penyelesaian, penyusunan laporan & capaian SLA, serta pengawasan dan audit internal/eksternal.",
+    "reference": "Bab 4.2 — Prosedur Penanganan, Eskalasi, dan Monitoring Pengaduan"
+  },
+  {
+    "id": 29,
+    "topic": "Monitoring dan Audit Pengaduan",
+    "difficulty": "Sulit",
+    "question": "Dalam fungsi Pengawasan dan Audit penanganan pengaduan pada modul, audit eksternal dilakukan oleh dua pihak, yaitu...",
+    "options": [
+      "Lembaga independen serta Regulator (Bank Indonesia dan Otoritas Jasa Keuangan)",
+      "Satuan Kerja Audit Intern bank dan unit kepatuhan cabang setempat",
+      "Unit Penyelesai internal bank dan agen Contact Center layanan 24/7",
+      "Komunitas media sosial nasabah dan lembaga survei pemasaran komersial"
+    ],
+    "option_explanations": [
+      "Benar. Modul merinci audit eksternal dilakukan oleh (a) lembaga independen dan (b) Regulator yaitu Bank Indonesia dan Otoritas Jasa Keuangan.",
+      "Salah. Satuan Kerja Audit Intern dan fungsi kepatuhan bank merupakan bagian dari pengawasan/audit Internal, bukan Eksternal.",
+      "Salah. Unit Penyelesai dan Contact Center adalah pelaksana operasional internal, bukan auditor eksternal.",
+      "Salah. Media sosial dan lembaga survei pemasaran bukan dua pihak pelaksana audit eksternal sebagaimana ditetapkan modul."
+    ],
+    "answer_index": 0,
+    "explanation": "Pengawasan dan audit terbagi menjadi Internal dan Eksternal, di mana Eksternal terdiri dari lembaga independen serta Regulator (BI dan OJK).",
+    "reference": "Bab 4.2 — Prosedur Penanganan, Eskalasi, dan Monitoring Pengaduan"
+  },
+  {
+    "id": 30,
+    "topic": "Touch Point Pengaduan",
+    "difficulty": "Mudah",
+    "question": "Tiga kelompok touch point (kanal) penyampaian pengaduan nasabah yang disediakan bank menurut modul adalah...",
+    "options": [
+      "Unit Penyelesai, Satuan Kerja Audit Intern, dan Regulator OJK",
+      "Surat Kabar, Siaran Televisi, dan Media Massa Daring Nasional",
+      "Kantor Pusat, Pengadilan Negeri, dan Lembaga Mediasi Perbankan",
+      "Branch, Contact Center (Layanan 24/7), dan Self Service"
+    ],
+    "option_explanations": [
+      "Salah. Ketiganya adalah fungsi penyelesaian dan pengawasan, bukan kelompok touch point penyampaian pengaduan nasabah.",
+      "Salah. Media massa merupakan jalur eskalasi publik jika pengaduan gagal ditangani, bukan touch point resmi bank.",
+      "Salah. Pengadilan dan mediasi perbankan merupakan jalur sengketa lanjutan, bukan tiga kelompok touch point penerimaan pengaduan.",
+      "Benar. Bank menyediakan pengaduan lintas kanal dalam 3 kelompok touch point: Branch, Contact Center (Layanan 24/7), dan Self Service."
+    ],
+    "answer_index": 3,
+    "explanation": "Tiga kelompok touch point pengaduan nasabah adalah Branch (Kantor Cabang), Contact Center (Layanan 24/7), dan Self Service.",
+    "reference": "Bab 5.1 — Touch Point (Kanal) Pengaduan Nasabah"
+  },
+  {
+    "id": 31,
+    "topic": "Touch Point Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Saluran spesifik yang tergabung dalam kelompok touch point 'Contact Center (Layanan 24/7)' menurut modul adalah...",
+    "options": [
+      "Corporate Website Contact Us, Kantor Cabang, dan Telepon Cabang",
+      "Surat Pos Tercatat, Mesin ATM Tunai, dan Kotak Saran Cabang",
+      "Kantor Cabang Bank, Corporate Website Contact Us, dan Mobile Banking",
+      "Telepon, E-mail, Social Media, dan Live Chat Agent"
+    ],
+    "option_explanations": [
+      "Salah. Corporate Website termasuk Self Service dan Kantor Cabang termasuk kelompok Branch.",
+      "Salah. Keempat saluran resmi Contact Center 24/7 pada modul adalah Telepon, E-mail, Social Media, dan Live Chat Agent.",
+      "Salah. Kantor Cabang termasuk kelompok Branch, sedangkan Corporate Website Contact Us dan Mobile Banking termasuk Self Service.",
+      "Benar. Kelompok Contact Center (Layanan 24/7) mencakup Telepon, E-mail, Social Media (IG, FB, X/Twitter, TikTok), dan Live Chat Agent."
+    ],
+    "answer_index": 3,
+    "explanation": "Contact Center (Layanan 24/7) melayani interaksi langsung bersama agen melalui Telepon, E-mail, Social Media, dan Live Chat Agent.",
+    "reference": "Bab 5.1 — Touch Point (Kanal) Pengaduan Nasabah"
+  },
+  {
+    "id": 32,
+    "topic": "Touch Point Pengaduan",
+    "difficulty": "Mudah",
+    "question": "Dua saluran digital yang termasuk dalam kelompok touch point 'Self Service' pada modul adalah...",
+    "options": [
+      "Kantor Cabang Bank dan layanan tatap muka Customer Service",
+      "Social Media resmi dan surat elektronik (E-mail) pengaduan",
+      "Telepon 24 jam dan Live Chat Agent WhatsApp",
+      "Corporate Website (Menu Contact Us) dan Mobile Banking"
+    ],
+    "option_explanations": [
+      "Salah. Kantor Cabang dan layanan tatap muka Customer Service termasuk dalam kelompok touch point Branch.",
+      "Salah. Social Media dan E-mail dikelompokkan dalam touch point Contact Center (Layanan 24/7) pada modul.",
+      "Salah. Telepon dan Live Chat Agent termasuk dalam kelompok Contact Center (Layanan 24/7), bukan Self Service.",
+      "Benar. Kelompok Self Service mencakup Corporate Website menu Contact Us dan aplikasi Mobile Banking untuk pengajuan mandiri kapan saja."
+    ],
+    "answer_index": 3,
+    "explanation": "Self Service memungkinkan nasabah mengajukan dan memantau pengaduan secara mandiri melalui Corporate Website (Contact Us) dan Mobile Banking.",
+    "reference": "Bab 5.1 — Touch Point (Kanal) Pengaduan Nasabah"
+  },
+  {
+    "id": 33,
+    "topic": "Dokumen Syarat Pengaduan",
+    "difficulty": "Mudah",
+    "question": "Dokumen identitas diri resmi nasabah yang disebutkan dalam kategori 1 Dokumen Syarat Pengaduan adalah...",
+    "options": [
+      "Kartu pelajar, kartu anggota klub, atau kartu nama perusahaan",
+      "Buku nikah, ijazah pendidikan terakhir, atau akta kelahiran",
+      "e-KTP, SIM, atau passport",
+      "Struk belanja, tangkapan layar media sosial, atau brosur produk"
+    ],
+    "option_explanations": [
+      "Salah. Dokumen non-resmi tersebut tidak tercantum sebagai pengganti dokumen identitas diri resmi dalam syarat pengaduan.",
+      "Salah. Dokumen identitas diri yang diminta pada kategori 1 syarat pengaduan adalah e-KTP, SIM, atau passport.",
+      "Benar. Modul mencantumkan e-KTP, SIM, atau passport sebagai dokumen identitas diri nasabah pada syarat pengaduan.",
+      "Salah. Bukti transaksi termasuk kategori 2 (Informasi & Kronologi), bukan dokumen identitas diri nasabah."
+    ],
+    "answer_index": 2,
+    "explanation": "Kategori 1 mencakup data diri nasabah (nama, alamat, nomor telepon, email) dan dokumen identitas resmi (e-KTP / SIM / passport).",
+    "reference": "Bab 5.2 — Dokumen Syarat Pengaduan"
+  },
+  {
+    "id": 34,
+    "topic": "Dokumen Syarat Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Dalam kategori 2 Dokumen Syarat Pengaduan (Informasi & Kronologi Pengaduan), rincian informasi yang dibutuhkan meliputi...",
+    "options": [
+      "Jenis transaksi, nominal, waktu transaksi, bukti-bukti transaksi, dan kronologi lengkap",
+      "Laporan keuangan tahunan bank, berita acara audit internal, dan salinan perjanjian kredit",
+      "Nama lengkap, alamat tempat tinggal, nomor telepon rumah/kantor/HP, dan alamat email",
+      "Surat kehilangan kepolisian, surat keterangan ahli waris, dan surat kuasa perwakilan"
+    ],
+    "option_explanations": [
+      "Benar. Kategori 2 memuat jenis transaksi, nominal, waktu transaksi, bukti-bukti transaksi (struk/tangkapan layar), serta kronologi lengkap kejadian.",
+      "Salah. Dokumen internal bank tersebut bukan rincian informasi dan kronologi pengaduan yang diminta dari nasabah.",
+      "Salah. Data tersebut merupakan rincian Data Diri Nasabah yang termasuk dalam kategori 1, bukan kategori 2.",
+      "Salah. Surat-surat tersebut termasuk dalam kategori 3 (Surat Keterangan dari Pihak Ketiga), bukan kategori 2."
+    ],
+    "answer_index": 0,
+    "explanation": "Kategori 2 meminta informasi pengaduan (jenis, nominal, waktu, bukti transaksi) beserta kronologi lengkap permasalahan.",
+    "reference": "Bab 5.2 — Dokumen Syarat Pengaduan"
+  },
+  {
+    "id": 35,
+    "topic": "Dokumen Syarat Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Seorang ahli waris datang ke kantor cabang untuk mengajukan pengaduan transaksi atas nama nasabah yang telah meninggal dunia, dan nasabah lain datang mewakili orang tuanya yang sedang sakit. Dokumen kategori 3 (Surat Keterangan dari Pihak Ketiga) yang relevan bagi kedua kasus tersebut adalah...",
+    "options": [
+      "Surat keterangan ahli waris dan surat kuasa",
+      "Formulir survei kepuasan dan bukti tanda terima pengaduan",
+      "Struk ATM/EDC dan tangkapan layar mutasi rekening",
+      "Nomor telepon kantor dan alamat email aktif nasabah"
+    ],
+    "option_explanations": [
+      "Benar. Kategori 3 mencakup surat keterangan pihak ketiga sesuai kebutuhan, antara lain surat keterangan ahli waris dan surat kuasa apabila diwakilkan.",
+      "Salah. Kedua dokumen tersebut bukan merupakan surat keterangan dari pihak ketiga untuk keperluan ahli waris atau perwakilan.",
+      "Salah. Struk ATM/EDC dan tangkapan layar mutasi merupakan bukti transaksi pada kategori 2, bukan surat keterangan pihak ketiga.",
+      "Salah. Nomor telepon dan alamat email merupakan data diri nasabah pada kategori 1, bukan surat keterangan pihak ketiga."
+    ],
+    "answer_index": 0,
+    "explanation": "Kategori 3 (Surat Keterangan Pihak Ketiga) meliputi surat kehilangan kepolisian, surat keterangan ahli waris, surat kuasa bila diwakilkan, dan lainnya sesuai kebutuhan.",
+    "reference": "Bab 5.2 — Dokumen Syarat Pengaduan"
+  },
+  {
+    "id": 36,
+    "topic": "Dokumen Syarat Pengaduan",
+    "difficulty": "Sulit",
+    "question": "Mengapa modul memberikan catatan penting bahwa persyaratan dokumen pengaduan bersifat proporsional dan disesuaikan dengan jenis pengaduan yang diajukan?",
+    "options": [
+      "Agar nasabah selalu wajib melampirkan seluruh empat kategori dokumen untuk keluhan sekecil apa pun",
+      "Agar bank tidak perlu menyimpan dokumen pendukung pada sistem pencatatan pengaduan",
+      "Agar petugas dapat menolak pengaduan lisan yang tidak disertai surat kehilangan kepolisian",
+      "Agar kelengkapan dokumen tetap relevan dengan spesifikasi kasus tanpa menyulitkan nasabah secara tidak perlu"
+    ],
+    "option_explanations": [
+      "Salah. Mewajibkan semua kategori dokumen untuk setiap keluhan justru bertentangan dengan prinsip proporsionalitas.",
+      "Salah. Setiap pengaduan tetap wajib dicatat dan dilengkapi dokumen pendukung yang memadai sesuai jenis kasusnya.",
+      "Salah. Surat kehilangan kepolisian hanya diminta jika relevan dengan jenis pengaduan (misalnya kehilangan kartu/buku), bukan untuk semua kasus.",
+      "Benar. Sifat proporsional memastikan dokumen yang diminta benar-benar sesuai jenis kasus sehingga tidak menyulitkan nasabah secara tidak perlu."
+    ],
+    "answer_index": 3,
+    "explanation": "Persyaratan dokumen bersifat proporsional dan disesuaikan dengan jenis pengaduan agar tidak menyulitkan nasabah secara tidak perlu.",
+    "reference": "Bab 5.2 — Dokumen Syarat Pengaduan"
+  },
+  {
+    "id": 37,
+    "topic": "Standar Sikap Penerimaan Pengaduan",
+    "difficulty": "Mudah",
+    "question": "Dalam lima standar sikap penerimaan pengaduan, sikap 'Take Ownership' berarti petugas...",
+    "options": [
+      "Memotong pembicaraan nasabah agar proses pencatatan keluhan dapat segera diselesaikan",
+      "Menjelaskan kepada nasabah bahwa kesalahan berasal dari sistem TI atau unit kerja lain",
+      "Mengambil tanggung jawab penuh secara rendah hati tanpa melimpahkan kesalahan",
+      "Meminta maaf sambil menyalahkan ketidaktelitian nasabah sebagai pemicu utama masalah"
+    ],
+    "option_explanations": [
+      "Salah. Memotong pembicaraan nasabah melanggar standar sikap active listening pada penerimaan pengaduan.",
+      "Salah. Melimpahkan kesalahan kepada unit lain, sistem, atau pihak ketiga justru bertentangan langsung dengan sikap take ownership.",
+      "Benar. Take ownership berarti mengambil tanggung jawab penuh atas penyelesaian keluhan, bersikap rendah hati, dan tidak melimpahkan kesalahan ke siapa pun.",
+      "Salah. Menyalahkan nasabah melanggar standar sikap 'menunjukkan keinginan untuk membantu' dan sikap profesionalisme."
+    ],
+    "answer_index": 2,
+    "explanation": "Take ownership menuntut petugas mengambil tanggung jawab penuh, bersikap rendah hati, dan tidak melimpahkan kesalahan kepada pihak mana pun.",
+    "reference": "Bab 6.1 — Standar Sikap Penerimaan Pengaduan"
+  },
+  {
+    "id": 38,
+    "topic": "Standar Sikap Penerimaan Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Tiga larangan perilaku saat menerapkan sikap 'Active Listening' dalam menerima pengaduan nasabah menurut modul adalah...",
+    "options": [
+      "Tidak mengucapkan terima kasih, tidak melihat profil nasabah, dan tidak menginformasikan SLA",
+      "Tidak memverifikasi identitas, tidak menghubungi unit penyelesai, dan tidak melakukan follow up",
+      "Tidak meminta maaf, tidak mencatat kronologi, dan tidak memberikan tanda terima pengaduan",
+      "Tidak memotong pembicaraan, tidak bertanya ulang atas hal yang sudah dijelaskan, dan tidak berasumsi"
+    ],
+    "option_explanations": [
+      "Salah. Mengucapkan terima kasih adalah standar sikap kelima, sedangkan profil dan SLA bagian dari standar skill.",
+      "Salah. Ketiga hal tersebut merupakan pelanggaran prosedur penerimaan dan tindak lanjut, bukan tiga larangan active listening.",
+      "Salah. Meminta maaf adalah bagian dari empati, sedangkan mencatat dan memberi tanda terima adalah kewajiban prosedur.",
+      "Benar. Active listening menuntut fokus penuh dengan tidak memotong pembicaraan, tidak bertanya ulang atas hal yang sudah dijelaskan, dan tidak berasumsi."
+    ],
+    "answer_index": 3,
+    "explanation": "Active listening dilakukan dengan fokus penuh: tidak memotong pembicaraan, tidak bertanya ulang hal yang sudah dijelaskan, dan tidak berasumsi.",
+    "reference": "Bab 6.1 — Standar Sikap Penerimaan Pengaduan"
+  },
+  {
+    "id": 39,
+    "topic": "Standar Sikap Penerimaan Pengaduan",
+    "difficulty": "Mudah",
+    "question": "Dalam standar sikap 'Memperlihatkan Empati', empat tindakan konkret yang disebutkan modul untuk memahami perasaan dan sudut pandang nasabah adalah...",
+    "options": [
+      "Membela diri, menyangkal keluhan, menguji nasabah, dan menunda tanggapan",
+      "Menawarkan kredit, mengirim brosur, mencatat nomor tiket, dan menutup percakapan",
+      "Meminta bukti fisik, mengecek saldo, memindahkan antrean, dan mencetak formulir",
+      "Meminta maaf, memahami, menghargai, dan meyakinkan nasabah"
+    ],
+    "option_explanations": [
+      "Salah. Sikap defensif dan menyangkal keluhan justru memperburuk emosi nasabah dan bertentangan dengan empati.",
+      "Salah. Aktivitas transaksional dan penjualan tersebut bukan empat wujud sikap empati sebagaimana dijelaskan modul.",
+      "Salah. Tindakan administratif tersebut merupakan langkah prosedural, bukan empat unsur sikap memperlihatkan empati.",
+      "Benar. Modul merinci sikap empati ditunjukkan antara lain dengan meminta maaf, memahami, menghargai, dan meyakinkan nasabah."
+    ],
+    "answer_index": 3,
+    "explanation": "Memperlihatkan empati diwujudkan melalui meminta maaf, memahami, menghargai, dan meyakinkan nasabah.",
+    "reference": "Bab 6.1 — Standar Sikap Penerimaan Pengaduan"
+  },
+  {
+    "id": 40,
+    "topic": "Standar Keterampilan (Skill)",
+    "difficulty": "Sedang",
+    "question": "Manakah yang BUKAN termasuk dalam lima standar keterampilan (skill) penerimaan pengaduan pada modul?",
+    "options": [
+      "Menolak pengaduan nasabah yang bernada tinggi tanpa melakukan pencatatan di sistem",
+      "Merespons pengaduan nasabah secara cepat, informatif, dan akurat",
+      "Memberikan solusi terbaik, menginformasikan SLA tindak lanjut, serta melakukan edukasi relevan",
+      "Mahir mengoperasikan sistem pencatatan pengaduan nasabah dengan tepat"
+    ],
+    "option_explanations": [
+      "Benar. Menolak pengaduan tanpa pencatatan melanggar prosedur; lima skill mencakup respons unggul, identifikasi tepat, penguasaan sistem, solusi & SLA, serta edukasi & cross selling.",
+      "Salah. Merespons dengan unggul (cepat, informatif, akurat) merupakan standar skill pertama pada modul.",
+      "Salah. Solusi & komunikasi SLA (skill keempat) serta edukasi & cross selling sesuai kebutuhan (skill kelima) tercantum di modul.",
+      "Salah. Penguasaan sistem pencatatan pengaduan nasabah merupakan standar skill ketiga pada modul."
+    ],
+    "answer_index": 0,
+    "explanation": "Lima standar skill: respons unggul, identifikasi masalah & profil tepat, mahir sistem pencatatan, solusi & info SLA, serta edukasi & cross selling.",
+    "reference": "Bab 6.2 — Standar Keterampilan (Skill) Penerimaan Pengaduan"
+  },
+  {
+    "id": 41,
+    "topic": "Pelindungan Data Pribadi",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan peringatan kepatuhan Pelindungan Data Pribadi pada modul, apabila terdapat pemrosesan data pribadi nasabah dalam penanganan pengaduan, maka pemrosesannya wajib merujuk pada...",
+    "options": [
+      "Persetujuan lisan rekan kerja di unit yang sama tanpa perlu acuan regulasi formal",
+      "Permintaan pihak ketiga di luar bank yang mengaku mengenal nasabah secara dekat",
+      "Ketentuan peraturan perundang-undangan dan ketentuan internal terkait Pelindungan Data Pribadi",
+      "Kebijakan pribadi masing-masing petugas penerima pengaduan di kantor cabang"
+    ],
+    "option_explanations": [
+      "Salah. Pemrosesan data pribadi wajib tunduk pada peraturan perundang-undangan dan ketentuan internal Pelindungan Data Pribadi.",
+      "Salah. Memberikan atau memproses data pribadi atas permintaan pihak ketiga tanpa dasar sah melanggar ketentuan Pelindungan Data Pribadi.",
+      "Benar. Modul menegaskan setiap pemrosesan data pribadi dalam penanganan pengaduan wajib merujuk pada peraturan perundang-undangan dan ketentuan internal terkait Pelindungan Data Pribadi.",
+      "Salah. Pemrosesan data pribadi tidak boleh berdasarkan kebijakan pribadi petugas, melainkan regulasi dan ketentuan internal PDP."
+    ],
+    "answer_index": 2,
+    "explanation": "Pemrosesan data pribadi nasabah dalam penanganan pengaduan wajib mematuhi peraturan perundang-undangan dan ketentuan internal terkait Pelindungan Data Pribadi.",
+    "reference": "Bab 6.3 — Kewajiban Pelindungan Data Pribadi dalam Penanganan Pengaduan"
+  },
+  {
+    "id": 42,
+    "topic": "Do & Don't Penanganan Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Untuk mencegah persepsi 'Nasabah merasa dioper / dipingpong' pada matriks Do & Don't modul, tiga tindakan konkret (Do) yang wajib dilakukan petugas adalah...",
+    "options": [
+      "Jangan abaikan telepon/email, beri update berkala, dan minta persetujuan saat follow up",
+      "Tidak memandang rendah, tidak menilai sepihak, dan menerapkan kesantunan setiap saat",
+      "Pahami apa yang menurut nasabah sulit dan pahami proses bisnis agar solusi tidak berbelit",
+      "Pahami tim/infrastruktur, siapkan nasabah, dan siapkan PIC terkait (warm handover)"
+    ],
+    "option_explanations": [
+      "Salah. Tindakan tersebut merupakan langkah Do untuk mencegah persepsi 'Nasabah merasa diabaikan & ditinggalkan'.",
+      "Salah. Tindakan tersebut merupakan langkah Do untuk mencegah persepsi 'Nasabah merasa tidak dihormati'.",
+      "Salah. Tindakan tersebut merupakan langkah Do untuk mencegah persepsi 'Nasabah merasa direpotkan / dipersulit'.",
+      "Benar. Agar nasabah tidak merasa dipingpong, petugas memahami tim/infrastruktur, mempersiapkan nasabah saat transfer, dan mempersiapkan PIC terkait (warm handover)."
+    ],
+    "answer_index": 3,
+    "explanation": "Pencegahan kesan dipingpong dilakukan dengan memahami tim/infrastruktur, menyiapkan nasabah saat transfer, dan menyiapkan PIC terkait (warm handover).",
+    "reference": "Bab 6.4 — Do & Don't Penanganan Pengaduan Nasabah"
+  },
+  {
+    "id": 43,
+    "topic": "Do & Don't Penanganan Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Seorang petugas memberikan perhatian lebih, berkomunikasi secara lebih aktif, dan memastikan nasabah tidak merasa sendirian selama proses penanganan keluhan berlangsung. Tindakan ini secara spesifik mencegah persepsi...",
+    "options": [
+      "Nasabah merasa direpotkan atau dipersulit",
+      "Nasabah merasa tidak berdaya",
+      "Nasabah merasa tidak dihormati",
+      "Nasabah merasa dihadapkan pada ketidakmampuan"
+    ],
+    "option_explanations": [
+      "Salah. Persepsi direpotkan dicegah dengan memahami apa yang dianggap sulit oleh nasabah dan memahami proses bisnis dengan baik.",
+      "Benar. Pada matriks Do & Don't, memberi perhatian lebih, berkomunikasi lebih aktif, dan memastikan nasabah tidak merasa sendirian mencegah rasa tidak berdaya.",
+      "Salah. Persepsi tidak dihormati dicegah dengan tidak memandang rendah, tidak menilai sepihak, serta menerapkan kesantunan dan profesionalisme.",
+      "Salah. Persepsi ketidakmampuan dicegah dengan memahami tugas secara maksimal dan menghubungkan nasabah ke unit/orang yang tepat."
+    ],
+    "answer_index": 1,
+    "explanation": "Perhatian lebih, komunikasi aktif, dan memastikan nasabah tidak sendirian mencegah persepsi 'Nasabah merasa tidak berdaya'.",
+    "reference": "Bab 6.4 — Do & Don't Penanganan Pengaduan Nasabah"
+  },
+  {
+    "id": 44,
+    "topic": "Do & Don't Penanganan Pengaduan",
+    "difficulty": "Sulit",
+    "question": "Seorang nasabah datang ke cabang dengan wajah kesal karena kartu ATM tertelan. Petugas langsung menyapa dengan ramah, tidak menilai sepihak penampilannya yang sederhana, serta menjaga kesantunan dan profesionalisme penuh. Persepsi negatif yang berhasil dicegah petugas adalah...",
+    "options": [
+      "Nasabah merasa diabaikan dan ditinggalkan",
+      "Nasabah merasa dioper atau dipingpong",
+      "Nasabah merasa tidak dihormati",
+      "Nasabah merasa dihadapkan pada ketidakmampuan"
+    ],
+    "option_explanations": [
+      "Salah. Persepsi diabaikan/ditinggalkan dicegah melalui respons atas telp/email/chat, update berkala, dan persetujuan follow up.",
+      "Salah. Persepsi dipingpong berkaitan dengan proses transfer antarunit dan persiapan PIC terkait (warm handover).",
+      "Benar. Tidak memandang rendah, tidak membuat penilaian sepihak, serta menerapkan kesantunan dan profesionalisme setiap saat mencegah persepsi tidak dihormati.",
+      "Salah. Persepsi ketidakmampuan berkaitan dengan penguasaan tugas petugas dan ketepatan menghubungkan ke unit terkait."
+    ],
+    "answer_index": 2,
+    "explanation": "Menerapkan kesantunan, profesionalisme, dan tidak membuat penilaian sepihak mencegah persepsi 'Nasabah merasa tidak dihormati'.",
+    "reference": "Bab 6.4 — Do & Don't Penanganan Pengaduan Nasabah"
+  },
+  {
+    "id": 45,
+    "topic": "Do & Don't Penanganan Pengaduan",
+    "difficulty": "Sulit",
+    "question": "Petugas Contact Center menerima email pengaduan namun lupa memberi kabar perkembangan selama beberapa hari, lalu tiba-tiba menelepon tanpa meminta persetujuan waktu follow up terlebih dahulu. Persepsi negatif yang berisiko muncul pada nasabah menurut matriks Do & Don't adalah...",
+    "options": [
+      "Nasabah merasa diabaikan dan merasa ditinggalkan",
+      "Nasabah merasa dihadapkan pada ketidakmampuan",
+      "Nasabah merasa direpotkan atau dipersulit",
+      "Nasabah merasa tidak dihormati"
+    ],
+    "option_explanations": [
+      "Benar. Mengabaikan email, tidak memberi update berkala, dan tidak meminta persetujuan saat follow up memicu persepsi nasabah merasa diabaikan & ditinggalkan.",
+      "Salah. Persepsi ketidakmampuan muncul ketika petugas tidak memahami tugasnya dan salah menghubungkan ke unit/orang.",
+      "Salah. Persepsi direpotkan muncul ketika petugas tidak memahami proses bisnis sehingga prosedur terasa berbelit.",
+      "Salah. Persepsi tidak dihormati muncul apabila petugas memandang rendah, menilai sepihak, atau bersikap tidak santun."
+    ],
+    "answer_index": 0,
+    "explanation": "Untuk mencegah nasabah merasa diabaikan & ditinggalkan, petugas wajib merespons kanal masuk, memberi update berkala, peka kehadiran nasabah, dan meminta persetujuan follow up.",
+    "reference": "Bab 6.4 — Do & Don't Penanganan Pengaduan Nasabah"
+  },
+  {
+    "id": 46,
+    "topic": "Dokumentasi dan Administrasi",
+    "difficulty": "Mudah",
+    "question": "Dua kaidah utama tata kelola administrasi pengaduan nasabah yang ditetapkan modul adalah...",
+    "options": [
+      "Pengiriman seluruh berkas asli identitas nasabah melalui media sosial agar cepat diverifikasi",
+      "Pencatatan terpadu dilengkapi dokumen pendukung memadai serta pengamanan data dan dokumen rahasia",
+      "Penyimpanan dokumen secara terbuka di ruang tunggu cabang serta penghapusan tiket tiap minggu",
+      "Pencatatan hanya untuk pengaduan tertulis di cabang serta pengabaian bukti transaksi nasabah"
+    ],
+    "option_explanations": [
+      "Salah. Mengirim data identitas nasabah lewat media sosial melanggar keamanan dan kerahasiaan dokumen pengaduan.",
+      "Benar. Setiap pengaduan wajib dicatat di sistem dengan dokumen pendukung memadai serta dijaga pengamanan data dan dokumen rahasianya.",
+      "Salah. Penyimpanan terbuka memicu kebocoran informasi, dan penghapusan tiket menghilangkan jejak audit (audit trail).",
+      "Salah. Seluruh pengaduan wajib dicatat secara terpadu dan dilengkapi dokumen pendukung yang memadai."
+    ],
+    "answer_index": 1,
+    "explanation": "Tata kelola administrasi pengaduan bertumpu pada pencatatan terpadu dengan dokumen pendukung memadai dan pengamanan data rahasia.",
+    "reference": "Bab 7.1 — Pencatatan, Kelengkapan Dokumen, dan Pengamanan Data Rahasia"
+  },
+  {
+    "id": 47,
+    "topic": "Dokumentasi dan Administrasi",
+    "difficulty": "Mudah",
+    "question": "Seluruh data dan dokumen rahasia terkait pengelolaan pengaduan nasabah wajib dijaga pengamanannya dari tiga ancaman utama, yaitu...",
+    "options": [
+      "Keterlambatan pengiriman, perubahan format huruf, dan perbedaan bahasa dokumen",
+      "Kenaikan biaya cetak, keterbatasan ruang arsip, dan pergantian petugas cabang",
+      "Pengulangan pertanyaan, antrean panjang, dan perpindahan nasabah ke bank lain",
+      "Kehilangan, kerusakan, dan kebocoran informasi kepada pihak yang tidak berkepentingan"
+    ],
+    "option_explanations": [
+      "Salah. Ketiga hal teknis tersebut bukan tiga ancaman keamanan dokumen rahasia yang ditetapkan dalam modul.",
+      "Salah. Kendala administratif tersebut bukan tiga ancaman utama pengamanan data dan dokumen rahasia pada modul.",
+      "Salah. Ketiga hal tersebut berkaitan dengan kualitas layanan, bukan tiga ancaman pengamanan dokumen rahasia.",
+      "Benar. Modul secara eksplisit menyebut tiga ancaman utama yang harus dicegah: kehilangan (loss), kerusakan (damage), dan kebocoran informasi."
+    ],
+    "answer_index": 3,
+    "explanation": "Pengamanan data dan dokumen rahasia pengaduan wajib melindungi arsip dari kehilangan, kerusakan, dan kebocoran informasi.",
+    "reference": "Bab 7.1 — Pencatatan, Kelengkapan Dokumen, dan Pengamanan Data Rahasia"
+  },
+  {
+    "id": 48,
+    "topic": "Pelaporan Pengelolaan Pengaduan",
+    "difficulty": "Mudah",
+    "question": "Dua tujuan pelaporan informasi pengelolaan pengaduan nasabah menurut modul adalah...",
+    "options": [
+      "Penyampaian ke seluruh nasabah penabung dan pengiriman salinan ke kantor kepolisian setempat",
+      "Publikasi terbuka di media sosial resmi dan pemasangan pengumuman di papan reklame kota",
+      "Eksternal kepada Regulator (OJK dan BI) serta Internal kepada manajemen/unit kerja terkait",
+      "Pengiriman kepada perusahaan kompetitor dan asosiasi pemasaran periklanan nasional"
+    ],
+    "option_explanations": [
+      "Salah. Laporan pengelolaan pengaduan ditujukan kepada Regulator (OJK & BI) dan manajemen/unit kerja internal bank.",
+      "Salah. Laporan pengelolaan pengaduan tidak dipublikasikan di reklame atau media sosial, melainkan disampaikan ke Regulator dan Internal.",
+      "Benar. Pelaporan ditujukan ke pihak Eksternal (Regulator: OJK dan BI) dan Internal bank (manajemen/unit kerja terkait).",
+      "Salah. Data pengelolaan pengaduan bersifat rahasia dan hanya dilaporkan kepada Regulator (OJK & BI) serta Internal bank."
+    ],
+    "answer_index": 2,
+    "explanation": "Pelaporan informasi pengelolaan pengaduan ditujukan kepada Eksternal (OJK dan BI) dan Internal bank sebagai bahan evaluasi.",
+    "reference": "Bab 7.2 — Pelaporan Informasi Pengelolaan Pengaduan Nasabah"
+  },
+  {
+    "id": 49,
+    "topic": "Pelaporan Pengelolaan Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Periode pelaporan informasi pengelolaan pengaduan nasabah yang tercantum pada tabel ketentuan modul meliputi...",
+    "options": [
+      "Tahunan, semesteran, triwulan, atau secara periodik sesuai kebutuhan dan ketentuan",
+      "Dilakukan setiap jam secara otomatis ke seluruh akun media sosial resmi milik bank",
+      "Hanya dilakukan apabila terdapat gugatan hukum nasabah yang masuk ke pengadilan",
+      "Hanya dilakukan satu kali dalam lima tahun saat perpanjangan izin operasional bank"
+    ],
+    "option_explanations": [
+      "Benar. Modul menyatakan periode pelaporan dilakukan secara tahunan, semesteran, triwulan, atau secara periodik sesuai kebutuhan dan ketentuan penerima laporan.",
+      "Salah. Laporan pengelolaan pengaduan disampaikan secara periodik kepada regulator dan internal, bukan setiap jam ke media sosial.",
+      "Salah. Pelaporan tetap wajib disampaikan secara berkala sesuai periode ketentuan, tidak menunggu adanya gugatan hukum.",
+      "Salah. Pelaporan pengelolaan pengaduan dilakukan secara rutin (tahunan/semesteran/triwulan/periodik), bukan lima tahun sekali."
+    ],
+    "answer_index": 0,
+    "explanation": "Periode pelaporan pengelolaan pengaduan mencakup tahunan, semesteran, triwulan, atau secara periodik sesuai ketentuan masing-masing penerima.",
+    "reference": "Bab 7.2 — Pelaporan Informasi Pengelolaan Pengaduan Nasabah"
+  },
+  {
+    "id": 50,
+    "topic": "Pelaporan Pengelolaan Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Dua jenis sarana pelaporan informasi pengelolaan pengaduan nasabah yang tercantum dalam modul adalah...",
+    "options": [
+      "Formulir tanda terima pengaduan fisik dan struk bukti transaksi mesin ATM",
+      "Menu Contact Us pada situs web bank dan kolom komentar aplikasi mobile banking",
+      "Sarana pelaporan yang disediakan Regulator serta Surat/Nota atau sarana penyampaian lainnya",
+      "Panggilan telepon pribadi petugas dan pesan singkat melalui grup percakapan tidak resmi"
+    ],
+    "option_explanations": [
+      "Salah. Tanda terima dan struk ATM adalah dokumen operasional pengaduan, bukan sarana penyampaian laporan pengelolaan pengaduan.",
+      "Salah. Menu Contact Us dan mobile banking adalah touch point Self Service untuk nasabah, bukan sarana pelaporan manajemen/regulator.",
+      "Benar. Sarana pelaporan meliputi sarana pelaporan yang disediakan oleh Regulator (OJK & BI) serta Surat/Nota/sarana penyampaian lainnya sesuai kebutuhan.",
+      "Salah. Pelaporan resmi pengelolaan pengaduan tidak dilakukan melalui telepon pribadi atau grup percakapan tidak resmi."
+    ],
+    "answer_index": 2,
+    "explanation": "Pelaporan pengelolaan pengaduan disampaikan melalui sarana pelaporan resmi Regulator serta Surat/Nota atau sarana penyampaian lainnya sesuai kebutuhan.",
+    "reference": "Bab 7.2 — Pelaporan Informasi Pengelolaan Pengaduan Nasabah"
+  },
+  {
+    "id": 51,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Saat menerima keluhan klaim transaksi bernilai besar, petugas lini depan menyadari keputusan pengembalian dana berada di luar wewenangnya sehingga menyiapkan eskalasi sesuai SOP. Tindakan ini mencerminkan...",
+    "options": [
+      "KUK 1.3 tentang identifikasi batasan kewenangan penanganan pengaduan nasabah",
+      "KUK 2.3 tentang pelaksanaan registrasi pengaduan nasabah di sistem pencatatan",
+      "KUK 4.2 tentang penyampaian laporan keluhan nasabah kepada unit kerja terkait",
+      "KUK 3.1 tentang penjelasan mekanisme pelayanan dan penyelesaian pengaduan"
+    ],
+    "option_explanations": [
+      "Benar. Mengenali batas wewenang sebelum memutuskan tindakan merupakan penerapan langsung KUK 1.3 pada Elemen Kompetensi 1.",
+      "Salah. KUK 2.3 berkaitan dengan pencatatan registrasi pengaduan ke sistem, bukan identifikasi batasan kewenangan petugas.",
+      "Salah. KUK 4.2 merupakan tahap pelaporan berkala pada Elemen Kompetensi 4, bukan identifikasi batasan kewenangan.",
+      "Salah. KUK 3.1 berkaitan dengan penjelasan mekanisme penyelesaian kepada nasabah, bukan penentuan batas wewenang internal."
+    ],
+    "answer_index": 0,
+    "explanation": "KUK 1.3 memastikan petugas mengidentifikasi batasan kewenangan dalam penanganan pengaduan sesuai prosedur yang berlaku.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 52,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Sebelum melayani pengaduan nasabah terkait kegagalan penarikan tunai di ATM, petugas memeriksa terlebih dahulu alur SOP khusus kartu serta menu sistem pencatatan yang tepat. Aktivitas ini merupakan wujud dari...",
+    "options": [
+      "KUK 4.1 tentang penyusunan rekapitulasi data pengaduan secara periodik",
+      "KUK 1.2 tentang identifikasi sistem dan prosedur sesuai kasus ditangani",
+      "KUK 3.2 tentang pelaksanaan tindak lanjut penyelesaian pengaduan nasabah",
+      "KUK 1.1 tentang identifikasi ruang lingkup tugas dan tanggung jawab umum"
+    ],
+    "option_explanations": [
+      "Salah. KUK 4.1 adalah penyusunan rekapitulasi data periodik di tahap administrasi, bukan identifikasi prosedur sesuai kasus.",
+      "Benar. KUK 1.2 mencakup identifikasi sistem dan prosedur yang berlaku dalam penanganan pengaduan sesuai jenis kasus yang ditangani.",
+      "Salah. KUK 3.2 merupakan tahap pelaksanaan tindak lanjut pengaduan, bukan persiapan mengenali sistem dan SOP kasus.",
+      "Salah. KUK 1.1 berfokus pada identifikasi ruang lingkup, tugas, dan tanggung jawab penanganan pengaduan secara umum."
+    ],
+    "answer_index": 1,
+    "explanation": "KUK 1.2 mewajibkan petugas mengidentifikasi sistem dan prosedur penanganan pengaduan yang sesuai dengan kasus yang ditangani.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 53,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Mudah",
+    "question": "Pada Elemen Kompetensi 3 (Menindaklanjuti pengaduan nasabah), dua Kriteria Unjuk Kerja (KUK 3.1 dan KUK 3.2) secara berurutan mencakup...",
+    "options": [
+      "Mengidentifikasi batasan kewenangan lalu memeriksa ruang lingkup tanggung jawab",
+      "Menyusun rekapitulasi data periodik lalu mengirim laporan ke unit terkait",
+      "Menjelaskan mekanisme pelayanan/penyelesaian lalu menindaklanjuti pengaduan",
+      "Menerima pengaduan nasabah lalu melakukan registrasi ke sistem pencatatan"
+    ],
+    "option_explanations": [
+      "Salah. Identifikasi batasan kewenangan dan ruang lingkup tugas merupakan cakupan Elemen Kompetensi 1 (KUK 1.1 dan KUK 1.3).",
+      "Salah. Menyusun rekapitulasi dan menyampaikan laporan merupakan cakupan Elemen Kompetensi 4 (KUK 4.1 dan KUK 4.2).",
+      "Benar. Elemen 3 terdiri atas KUK 3.1 (menjelaskan mekanisme pelayanan dan penyelesaian) serta KUK 3.2 (menindaklanjuti pengaduan sesuai prosedur).",
+      "Salah. Menerima dan meregistrasi pengaduan merupakan cakupan Elemen Kompetensi 2 (KUK 2.1 dan KUK 2.3), bukan Elemen 3."
+    ],
+    "answer_index": 2,
+    "explanation": "Elemen 3 terdiri dari KUK 3.1 (menjelaskan mekanisme pelayanan dan penyelesaian) dan KUK 3.2 (menindaklanjuti pengaduan sesuai ketentuan).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 54,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan rumusan KUK 4.1 pada modul, penyusunan rekapitulasi data pengaduan nasabah secara periodik dikelompokkan berdasarkan tiga dasar utama, yaitu...",
+    "options": [
+      "Nilai denda hukum, biaya iklan cabang, dan peringkat ulasan media sosial",
+      "Nama petugas penerima, jam antrean loket, dan jumlah formulir tercetak",
+      "Usia nasabah, domisili tempat tinggal, dan besarnya saldo simpanan akhir",
+      "Jenis produk, kategori permasalahan, dan status atau hasil penyelesaian"
+    ],
+    "option_explanations": [
+      "Salah. Biaya iklan dan peringkat media sosial bukan dasar penyusunan rekapitulasi data pengaduan dalam KUK 4.1.",
+      "Salah. KUK 4.1 tidak mengelompokkan rekapitulasi periodik berdasarkan jam antrean loket dan jumlah formulir tercetak.",
+      "Salah. Usia, domisili, dan saldo simpanan bukan tiga dasar pengelompokan rekapitulasi pengaduan pada KUK 4.1.",
+      "Benar. KUK 4.1 menetapkan rekapitulasi data pengaduan periodik disusun berdasarkan jenis produk, kategori permasalahan, dan status/hasil penyelesaian."
+    ],
+    "answer_index": 3,
+    "explanation": "KUK 4.1 mensyaratkan rekapitulasi periodik data pengaduan berdasarkan jenis produk, kategori permasalahan, dan status/hasil penyelesaian.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 55,
+    "topic": "Unit Kompetensi dan KUK",
+    "difficulty": "Sulit",
+    "question": "Petugas menyapa nasabah yang melapor di loket, memilah inti persoalan transaksi serta kelengkapan buktinya, lalu menginput tiket pengaduan ke aplikasi internal. Rangkaian KUK yang dijalankan petugas adalah...",
+    "options": [
+      "KUK 3.1 (menjelaskan mekanisme), KUK 3.2 (tindak lanjut), lalu KUK 4.1 (rekapitulasi)",
+      "KUK 2.3 (registrasi awal), KUK 2.1 (penerimaan), lalu KUK 4.2 (penyampaian laporan)",
+      "KUK 1.1 (ruang lingkup), KUK 1.2 (prosedur), lalu KUK 1.3 (batasan kewenangan)",
+      "KUK 2.1 (menerima), KUK 2.2 (mengidentifikasi), lalu KUK 2.3 (melakukan registrasi)"
+    ],
+    "option_explanations": [
+      "Salah. Skenario baru sampai pada tahap pencatatan tiket awal, belum mencakup tindak lanjut penyelesaian maupun rekapitulasi periodik.",
+      "Salah. Registrasi (KUK 2.3) tidak mendahului penerimaan (KUK 2.1) dan skenario tidak melibatkan pelaporan ke unit terkait.",
+      "Salah. Ketiga aktivitas pada skenario berlangsung saat melayani nasabah secara langsung (Elemen 2), bukan tahap persiapan (Elemen 1).",
+      "Benar. Menyapa dan menerima keluhan (KUK 2.1), memilah inti persoalan (KUK 2.2), lalu menginput tiket ke sistem (KUK 2.3) adalah urutan Elemen 2."
+    ],
+    "answer_index": 3,
+    "explanation": "Pelayanan pengaduan pada Elemen 2 berjalan berurutan: menerima (KUK 2.1), mengidentifikasi (KUK 2.2), dan melakukan registrasi (KUK 2.3).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 56,
+    "topic": "Tujuan Pembelajaran",
+    "difficulty": "Mudah",
+    "question": "Selain mengidentifikasi alasan keluhan, menyadari dampak positif, dan mengembangkan sikap serta keterampilan, Tujuan Pembelajaran Umum keempat modul ini menuntut peserta mampu...",
+    "options": [
+      "Memahami tahapan dalam pengelolaan pengaduan nasabah secara utuh",
+      "Merancang ulang arsitektur jaringan teknologi informasi kantor pusat bank",
+      "Mewakili manajemen bank dalam sidang sengketa perdata di pengadilan negeri",
+      "Menyusun anggaran promosi media sosial untuk mengurangi komplain publik"
+    ],
+    "option_explanations": [
+      "Benar. Tujuan pembelajaran umum keempat modul adalah memahami tahapan dalam pengelolaan pengaduan nasabah.",
+      "Salah. Perancangan ulang jaringan TI kantor pusat berada di luar empat tujuan pembelajaran modul Menangani Pengaduan Nasabah.",
+      "Salah. Beracara di pengadilan negeri bukan merupakan tujuan pembelajaran umum pelatihan General Banking ini.",
+      "Salah. Penyusunan anggaran promosi media sosial tidak termasuk dalam empat tujuan pembelajaran umum modul ini."
+    ],
+    "answer_index": 0,
+    "explanation": "Tujuan pembelajaran umum keempat berfokus pada pemahaman menyeluruh mengenai tahapan pengelolaan pengaduan nasabah.",
+    "reference": "Bab 1.2 — Tujuan Pembelajaran Umum"
+  },
+  {
+    "id": 57,
+    "topic": "Definisi Pengaduan Nasabah",
+    "difficulty": "Sulit",
+    "question": "Manakah situasi berikut yang paling tepat diklasifikasikan sebagai 'Pengaduan Nasabah' berdasarkan keempat unsur penentu dalam definisi modul?",
+    "options": [
+      "Nasabah meminta informasi kurs jual beli mata uang asing sebelum melakukan perjalanan dinas",
+      "Nasabah melapor secara lisan saldo terpotong saat transaksi gagal padahal struk tidak keluar",
+      "Nasabah memberi saran agar ruang tunggu kantor cabang ditambahkan kursi dan pendingin udara",
+      "Calon nasabah menanyakan syarat pembukaan tabungan dan jam layanan kantor cabang akhir pekan"
+    ],
+    "option_explanations": [
+      "Salah. Permintaan informasi kurs valuta asing adalah layanan informasi produk, bukan pengaduan atas kerugian transaksi.",
+      "Benar. Kasus ini memenuhi seluruh empat unsur: disampaikan lisan, berisi ketidakpuasan, mengandung kerugian materiil langsung, dan terkait ketidaksesuaian transaksi.",
+      "Salah. Saran kenyamanan ruang tunggu tidak memuat kerugian atau potensi kerugian materiil atas dokumen transaksi keuangan.",
+      "Salah. Pertanyaan syarat pembukaan tabungan dan jam buka cabang tidak mengandung kerugian materiil atau ketidaksesuaian perjanjian."
+    ],
+    "answer_index": 1,
+    "explanation": "Pengaduan mengandung unsur ketidakpuasan (lisan/tertulis), kerugian/potensi kerugian materiil wajar & langsung, dan tidak dipenuhinya perjanjian transaksi.",
+    "reference": "Bab 2.1 — Pengertian Pengaduan Nasabah"
+  },
+  {
+    "id": 58,
+    "topic": "Definisi Pengaduan Nasabah",
+    "difficulty": "Sedang",
+    "question": "Dalam definisi Pengaduan Nasabah pada modul, kerugian yang melatarbelakangi ketidakpuasan nasabah disyaratkan memiliki karakteristik...",
+    "options": [
+      "Kerugian atau potensi kerugian materiil, wajar, dan langsung pada nasabah",
+      "Kerugian spekulatif atas penurunan harga aset yang belum pernah dibeli nasabah",
+      "Kerugian emosional semata tanpa keterkaitan apa pun dengan dokumen transaksi bank",
+      "Kerugian tidak langsung yang dialami pihak lain di luar hubungan perjanjian bank"
+    ],
+    "option_explanations": [
+      "Benar. Modul merumuskan kerugian tersebut sebagai kerugian dan/atau potensi kerugian materiil, wajar, dan secara langsung pada nasabah.",
+      "Salah. Kerugian spekulatif tanpa dokumen transaksi yang disepakati tidak memenuhi unsur definisi pengaduan nasabah.",
+      "Salah. Definisi modul secara tegas mensyaratkan kerugian/potensi kerugian materiil yang berkaitan dengan perjanjian atau dokumen transaksi.",
+      "Salah. Kerugian dalam definisi pengaduan harus bersifat wajar dan secara langsung pada nasabah, bukan pihak luar tanpa perjanjian."
+    ],
+    "answer_index": 0,
+    "explanation": "Definisi pengaduan mensyaratkan adanya kerugian dan/atau potensi kerugian materiil, wajar, dan secara langsung pada nasabah.",
+    "reference": "Bab 2.1 — Pengertian Pengaduan Nasabah"
+  },
+  {
+    "id": 59,
+    "topic": "Sumber Pengaduan",
+    "difficulty": "Mudah",
+    "question": "Menurut tabel empat sumber pengaduan dalam modul, ruang lingkup sumber pengaduan 'Penipuan / Fraud' mencakup tindakan kecurangan yang berasal dari...",
+    "options": [
+      "Pihak eksternal (kejahatan siber/penipuan) maupun penyimpangan internal",
+      "Antrean ruang tunggu yang terlalu padat pada jam sibuk akhir bulan di cabang",
+      "Gangguan listrik gedung kantor cabang yang menunda proses pencetakan buku",
+      "Kekeliruan nasabah mengetik nominal transfer tanpa campur tangan pihak lain"
+    ],
+    "option_explanations": [
+      "Benar. Modul menjelaskan sumber Penipuan/Fraud mencakup tindakan kecurangan yang merugikan nasabah, baik oleh pihak eksternal maupun penyimpangan internal.",
+      "Salah. Keluhan atas antrean panjang termasuk sumber Ketidakpuasan atas Produk dan/atau Layanan.",
+      "Salah. Gangguan operasional/sistem internal bank termasuk sumber Kesalahan atau kelalaian Bank.",
+      "Salah. Kekeliruan mengetik nominal oleh nasabah sendiri termasuk sumber Kesalahan atau kelalaian Nasabah."
+    ],
+    "answer_index": 0,
+    "explanation": "Sumber pengaduan Penipuan/Fraud meliputi kecurangan merugikan nasabah baik oleh pihak eksternal maupun penyimpangan internal.",
+    "reference": "Bab 2.2 — Empat Sumber Pengaduan"
+  },
+  {
+    "id": 60,
+    "topic": "Sumber Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Seorang nasabah mengeluh karena proses penerbitan kartu pengganti terlambat akibat kekeliruan input petugas, sementara nasabah lain mengadu karena ia sendiri salah memasukkan rekening tujuan. Kedua kasus ini secara berurutan bersumber dari...",
+    "options": [
+      "Kesalahan/kelalaian Bank dan Kesalahan/kelalaian Nasabah",
+      "Penipuan atau Fraud dan Ketidakpuasan Produk/Layanan",
+      "Ketidakpuasan Produk/Layanan dan Kesalahan/kelalaian Bank",
+      "Kesalahan/kelalaian Nasabah dan Penipuan atau Fraud"
+    ],
+    "option_explanations": [
+      "Benar. Kekeliruan petugas/keterlambatan proses internal adalah kesalahan/kelalaian Bank, sedangkan salah input rekening tujuan adalah kesalahan/kelalaian Nasabah.",
+      "Salah. Kedua kasus tidak melibatkan unsur kecurangan (Fraud) melainkan kekeliruan operasional masing-masing pihak.",
+      "Salah. Urutan dan jenis sumbernya tidak tepat; kasus pertama disebabkan human error petugas dan kasus kedua disebabkan kekeliruan nasabah sendiri.",
+      "Salah. Kasus pertama bersumber dari kesalahan internal petugas (kelalaian Bank), sedangkan kasus kedua bukan tindakan kecurangan (Fraud)."
+    ],
+    "answer_index": 0,
+    "explanation": "Human error petugas dan keterlambatan proses termasuk kelalaian Bank, sedangkan kekeliruan operasional nasabah termasuk kelalaian Nasabah.",
+    "reference": "Bab 2.2 — Empat Sumber Pengaduan"
+  },
+  {
+    "id": 61,
+    "topic": "Sumber Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Empat bentuk inti permasalahan yang tercantum pada sumber pengaduan 'Kesalahan atau kelalaian Bank' dalam tabel modul adalah...",
+    "options": [
+      "Kecurangan eksternal, kejahatan siber, penipuan terencana, dan penyimpangan pihak luar",
+      "Kegagalan sistem, human error petugas, miskomunikasi info produk, dan keterlambatan proses",
+      "Kurangnya ketelitian nasabah, salah simpan kredensial, lupa PIN, dan salah ketik nominal",
+      "Kenaikan suku bunga pasar, perubahan kurs harian, kebijakan pajak, dan persaingan usaha"
+    ],
+    "option_explanations": [
+      "Salah. Tindakan kecurangan siber dan penipuan pihak luar termasuk sumber Penipuan/Fraud, bukan kesalahan/kelalaian bank.",
+      "Benar. Modul merinci kesalahan/kelalaian bank meliputi kegagalan sistem, kesalahan human error petugas, miskomunikasi informasi produk, atau keterlambatan proses internal.",
+      "Salah. Keempat hal tersebut merupakan bentuk kekeliruan atau kelalaian dari pihak nasabah sendiri, bukan kelalaian bank.",
+      "Salah. Faktor eksternal pasar dan pajak tersebut bukan inti permasalahan pada tabel sumber pengaduan kelalaian bank."
+    ],
+    "answer_index": 1,
+    "explanation": "Kesalahan atau kelalaian bank mencakup kegagalan sistem, human error petugas, miskomunikasi informasi produk, dan keterlambatan proses internal.",
+    "reference": "Bab 2.2 — Empat Sumber Pengaduan"
+  },
+  {
+    "id": 62,
+    "topic": "Risiko Kegagalan Penanganan",
+    "difficulty": "Mudah",
+    "question": "Urutan empat tahap rantai eskalasi risiko akibat kegagalan penanganan pengaduan nasabah yang dipetakan dalam modul adalah...",
+    "options": [
+      "Nasabah tidak puas -> Penyebab kegagalan -> Risiko bagi bank -> Tindakan eskalasi nasabah",
+      "Tindakan eskalasi nasabah -> Nasabah tidak puas -> Penyebab kegagalan -> Risiko bagi bank",
+      "Penyebab kegagalan -> Nasabah tidak puas -> Tindakan eskalasi nasabah -> Risiko bagi bank",
+      "Risiko bagi bank -> Penyebab kegagalan -> Tindakan eskalasi nasabah -> Nasabah tidak puas"
+    ],
+    "option_explanations": [
+      "Salah. Penyebab kegagalan penanganan mendahului timbulnya reaksi ketidakpuasan nasabah dan eskalasi.",
+      "Salah. Tindakan eskalasi nasabah terjadi setelah nasabah tidak puas akibat kegagalan penanganan pengaduan.",
+      "Benar. Rantai eskalasi berjalan berurutan: 5 penyebab kegagalan -> reaksi langsung Nasabah Tidak Puas -> 3 tindakan eskalasi nasabah -> 3 risiko utama bagi bank.",
+      "Salah. Tiga risiko utama bagi bank merupakan dampak akhir pada tahap keempat, bukan pemicu awal rantai eskalasi."
+    ],
+    "answer_index": 2,
+    "explanation": "Kegagalan penanganan memicu ketidakpuasan nasabah, berlanjut pada tindakan eskalasi eksternal, dan bermuara pada risiko bagi bank.",
+    "reference": "Bab 3.1 — Risiko Kegagalan Penanganan Pengaduan"
+  },
+  {
+    "id": 63,
+    "topic": "Risiko Kegagalan Penanganan",
+    "difficulty": "Sulit",
+    "question": "Seorang nasabah yang keluhannya berbelit-belit akhirnya mengunggah pengalamannya secara luas di media massa sekaligus mengajukan gugatan perdata. Dua risiko utama bank yang paling langsung terpicu menurut modul adalah...",
+    "options": [
+      "Risiko Strategik dari ekspansi cabang dan Risiko Suku Bunga dari simpanan giro",
+      "Risiko Reputasi dari publikasi media massa dan Risiko Hukum dari gugatan perdata",
+      "Risiko Kredit dari kelalaian debitur dan Risiko Investasi dari penurunan saham",
+      "Risiko Likuiditas dari antrean cabang dan Risiko Pasar dari fluktuasi nilai tukar"
+    ],
+    "option_explanations": [
+      "Salah. Tiga risiko utama pada modul adalah Risiko Reputasi, Risiko Finansial, dan Risiko Hukum.",
+      "Benar. Publikasi di media sosial/massa memicu Risiko Reputasi, sedangkan gugatan perdata/jalur hukum memicu Risiko Hukum (di samping potensi Risiko Finansial).",
+      "Salah. Risiko Kredit dan Risiko Investasi tidak tercantum sebagai tiga risiko utama pada rantai eskalasi pengaduan modul.",
+      "Salah. Risiko Likuiditas dan Risiko Pasar bukan bagian dari tiga risiko utama kegagalan penanganan pengaduan pada modul."
+    ],
+    "answer_index": 1,
+    "explanation": "Eskalasi nasabah ke media sosial/massa, regulator, dan jalur hukum memicu Risiko Reputasi, Risiko Finansial, dan Risiko Hukum bagi bank.",
+    "reference": "Bab 3.1 — Risiko Kegagalan Penanganan Pengaduan"
+  },
+  {
+    "id": 64,
+    "topic": "Risiko Kegagalan Penanganan",
+    "difficulty": "Sedang",
+    "question": "Petugas segera merespons pengaduan nasabah pada hari pertama, namun hanya memberi jawaban sementara lalu tidak pernah menuntaskan akar masalah hingga akhir. Penyebab kegagalan penanganan yang paling tepat pada kasus ini adalah...",
+    "options": [
+      "Pengaduan sama sekali tidak pernah direspons sejak awal masuk",
+      "Pengaduan diselesaikan melalui First Contact Resolution secara penuh",
+      "Pengaduan tidak diterima karena nasabah datang lewat kanal resmi",
+      "Penanganan pengaduan tidak tuntas hingga penyelesaian akhir"
+    ],
+    "option_explanations": [
+      "Salah. Pada skenario ini petugas sudah merespons pada hari pertama, sehingga bukan kasus 'tidak ditindaklanjuti sama sekali'.",
+      "Salah. First Contact Resolution justru berarti penyelesaian tuntas pada kontak pertama, berkebalikan dengan kasus ini.",
+      "Salah. Kasus tidak menunjukkan penolakan penerimaan pengaduan, melainkan penanganan yang berhenti setengah jalan.",
+      "Benar. Meski ada respons awal, kegagalan menuntaskan masalah hingga akhir termasuk penyebab kegagalan kelima yaitu penanganan pengaduan tidak tuntas."
+    ],
+    "answer_index": 3,
+    "explanation": "Lima penyebab kegagalan mencakup tidak ditindaklanjuti, tidak segera, lama/berbelit, solusi tidak tepat, dan penanganan tidak tuntas.",
+    "reference": "Bab 3.1 — Risiko Kegagalan Penanganan Pengaduan"
+  },
+  {
+    "id": 65,
+    "topic": "Multiplier Effect Pengaduan",
+    "difficulty": "Mudah",
+    "question": "Lima platform digital yang secara eksplisit disebut modul sebagai sarana penyebaran komplain nasabah pada era 'Sekarang' adalah...",
+    "options": [
+      "Surat pos, faksimile, koran cetak, radio, dan majalah",
+      "Instagram, TikTok, Facebook, X/Twitter, dan YouTube",
+      "Website cabang, papan pengumuman, brosur, dan SMS",
+      "Telegram, Pinterest, LinkedIn, Reddit, dan Snapchat"
+    ],
+    "option_explanations": [
+      "Salah. Media konvensional tersebut bukan platform digital era media sosial sekarang sebagaimana tercantum di modul.",
+      "Benar. Tabel perbandingan Multiplier Effect era Sekarang secara eksplisit mencantumkan Instagram, TikTok, Facebook, X/Twitter, dan YouTube.",
+      "Salah. Media internal dan SMS tersebut bukan lima platform media sosial yang disebut dalam perbandingan Multiplier Effect.",
+      "Salah. Kelima platform tersebut bukan lima platform media sosial yang secara eksplisit disebut pada tabel modul."
+    ],
+    "answer_index": 1,
+    "explanation": "Di era digital sekarang, satu nasabah dapat membagikan ketidakpuasannya lewat Instagram, TikTok, Facebook, X/Twitter, dan YouTube.",
+    "reference": "Bab 3.2 — Multiplier Effect Pengaduan: Dulu vs. Sekarang"
+  },
+  {
+    "id": 66,
+    "topic": "Multiplier Effect Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Tiga karakteristik jangkauan dampak dari satu pengalaman buruk nasabah yang dibagikan pada era media sosial digital 'Sekarang' menurut modul adalah...",
+    "options": [
+      "Menjangkau seluruh dunia secara seketika (real-time), permanen, dan berpotensi viral",
+      "Terbatas di satu kota saja, hilang dalam sehari, dan hanya terbaca oleh keluarga inti",
+      "Menunggu persetujuan bank sebelum terbit, mudah dihapus sepihak, dan bersifat lokal",
+      "Berjalan berantai perlahan dari mulut ke mulut selama berbulan-bulan di lingkungan sekitar"
+    ],
+    "option_explanations": [
+      "Benar. Modul menegaskan satu pengalaman buruk di era digital dapat menjangkau seluruh dunia secara seketika (real-time), permanen (jejak digital), dan berpotensi viral.",
+      "Salah. Dampak media sosial tidak terbatas lokal maupun hilang dalam sehari karena meninggalkan jejak digital permanen.",
+      "Salah. Unggahan nasabah di media sosial tidak menunggu persetujuan bank dan tidak dapat dihapus sepihak oleh bank.",
+      "Salah. Penyebaran perlahan dari mulut ke mulut merupakan pola komplain nasabah pada era 'Dulu', bukan era 'Sekarang'."
+    ],
+    "answer_index": 0,
+    "explanation": "Keluhan di media sosial menjangkau seluruh dunia secara real-time, meninggalkan jejak digital permanen, dan berpotensi viral.",
+    "reference": "Bab 3.2 — Multiplier Effect Pengaduan: Dulu vs. Sekarang"
+  },
+  {
+    "id": 67,
+    "topic": "Dampak Positif Penanganan Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Bagaimana keluhan nasabah berkontribusi pada dampak positif keempat, yakni 'Perbaikan produk & layanan', sebagaimana dijelaskan dalam modul?",
+    "options": [
+      "Menjadi bukti hukum agar bank dapat membatasi hak transaksi nasabah yang mengeluh",
+      "Menjadi dasar penghapusan layanan kantor cabang dan seluruh kanal pengaduan lisan",
+      "Menjadi alasan bagi bank untuk menghentikan seluruh inovasi produk digital baru",
+      "Masukan gratis (voice of customer) untuk membenahi proses, sistem, dan fitur"
+    ],
+    "option_explanations": [
+      "Salah. Penanganan pengaduan berorientasi perbaikan mutu layanan, bukan membatasi hak transaksi nasabah.",
+      "Salah. Masukan dari pengaduan tidak bertujuan menghapus kantor cabang atau kanal pengaduan lisan.",
+      "Salah. Keluhan nasabah justru mendorong penyempurnaan fitur dan inovasi, bukan menghentikan pengembangan produk.",
+      "Benar. Modul menjelaskan keluhan nasabah menjadi masukan gratis (voice of customer) untuk membenahi kelemahan proses, sistem, maupun fitur produk."
+    ],
+    "answer_index": 3,
+    "explanation": "Keluhan nasabah berperan sebagai masukan gratis (voice of customer) bagi bank untuk membenahi kelemahan proses, sistem, dan fitur produk.",
+    "reference": "Bab 3.3 — Dampak Positif Penanganan Pengaduan yang Efektif"
+  },
+  {
+    "id": 68,
+    "topic": "Dampak Positif Penanganan Pengaduan",
+    "difficulty": "Sulit",
+    "question": "Pada rincian empat dampak positif penanganan pengaduan yang efektif dalam modul, bagaimana perbedaan makna antara 'Meningkatkan kepuasan nasabah' dan 'Meningkatkan loyalitas nasabah'?",
+    "options": [
+      "Kepuasan hanya terjadi di kantor cabang; loyalitas hanya terukur lewat aplikasi mobile",
+      "Kepuasan berarti masalah selesai adil/profesional; loyalitas berarti nasabah tetap bertahan",
+      "Kepuasan berarti biaya transaksi dihapus; loyalitas berarti nasabah wajib membeli produk baru",
+      "Kepuasan berarti nasabah promosi di medsos; loyalitas berarti nasabah tidak pernah bertanya"
+    ],
+    "option_explanations": [
+      "Salah. Kepuasan dan loyalitas berlaku pada seluruh saluran layanan bank, tidak dibatasi hanya cabang atau aplikasi mobile.",
+      "Benar. Modul menguraikan kepuasan tercapai saat masalah terselesaikan adil & profesional, sedangkan loyalitas terwujud saat nasabah bertahan dan tetap mempercayakan transaksinya ke bank.",
+      "Salah. Kepuasan dan loyalitas tidak dimaknai sebagai penghapusan biaya transaksi maupun paksaan membeli produk baru.",
+      "Salah. Promosi di media sosial berkaitan dengan reputasi, dan loyalitas bukan berarti nasabah tidak pernah mengajukan pertanyaan."
+    ],
+    "answer_index": 1,
+    "explanation": "Kepuasan tercermin dari penyelesaian masalah secara adil dan profesional, sedangkan loyalitas tercermin dari bertahannya nasabah bertransaksi di bank.",
+    "reference": "Bab 3.3 — Dampak Positif Penanganan Pengaduan yang Efektif"
+  },
+  {
+    "id": 69,
+    "topic": "Ruang Lingkup Penanganan Pengaduan",
+    "difficulty": "Sulit",
+    "question": "Urutan lima aktivitas wajib petugas pada Tahap 1 (Penerimaan Pengaduan Nasabah) yang tercantum pada tabel modul adalah...",
+    "options": [
+      "Input sistem -> Verifikasi data -> Cek dokumen -> Isi & tanda tangan form -> Gali info awal",
+      "Gali info awal -> Input sistem -> Verifikasi data -> Isi & tanda tangan form -> Cek dokumen",
+      "Verifikasi data -> Gali info awal -> Cek dokumen -> Isi & tanda tangan form -> Input sistem",
+      "Cek dokumen -> Isi & tanda tangan form -> Verifikasi data -> Input sistem -> Gali info awal"
+    ],
+    "option_explanations": [
+      "Salah. Input ke sistem pencatatan merupakan aktivitas kelima (terakhir) pada Tahap 1, bukan dilakukan sebelum verifikasi data nasabah.",
+      "Salah. Verifikasi data nasabah selalu menjadi langkah pertama pada Tahap 1 sebelum penggalian informasi dan input sistem.",
+      "Benar. Tahap 1 berjalan berurutan: (1) verifikasi data nasabah, (2) identifikasi & gali informasi awal, (3) periksa kelengkapan dokumen, (4) isi & tanda tangan form, dan (5) input ke sistem.",
+      "Salah. Verifikasi data nasabah dan penggalian informasi awal harus mendahului pemeriksaan dokumen dan pengisian formulir."
+    ],
+    "answer_index": 2,
+    "explanation": "Lima aktivitas Tahap 1 Penerimaan berjalan berurutan dari verifikasi data, gali info awal, cek kelengkapan dokumen, isi/tanda tangan form, hingga input sistem.",
+    "reference": "Bab 4.1 — Tiga Tahap Ruang Lingkup Penanganan Pengaduan"
+  },
+  {
+    "id": 70,
+    "topic": "Ruang Lingkup Penanganan Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Selain menganalisis pengaduan, melakukan FCR, dan meneruskan ke Unit Penyelesai, dua aktivitas komunikasi kepada nasabah yang termasuk dalam Tahap 2 (Penanganan Pengaduan) adalah...",
+    "options": [
+      "Mengadministrasikan arsip akhir kasus dan menutup buku tabungan milik nasabah",
+      "Meminta tanda tangan formulir awal dan memverifikasi kartu identitas e-KTP nasabah",
+      "Menjelaskan prosedur singkat dan menyampaikan bukti tanda terima pengaduan",
+      "Menyusun rekapitulasi laporan tahunan dan mengirimkan berkas ke auditor independen"
+    ],
+    "option_explanations": [
+      "Salah. Pengadministrasian seluruh dokumen proses penanganan merupakan bagian dari Tahap 3 (Penyelesaian Pengaduan).",
+      "Salah. Verifikasi identitas dan pengisian/tanda tangan form awal merupakan aktivitas Tahap 1 (Penerimaan Pengaduan).",
+      "Benar. Aktivitas ke-4 dan ke-5 pada Tahap 2 adalah menjelaskan prosedur singkat penanganan pengaduan serta menyampaikan bukti tanda terima pengaduan kepada nasabah.",
+      "Salah. Rekapitulasi dan audit merupakan fungsi monitoring/pelaporan, bukan dua aktivitas komunikasi Tahap 2."
+    ],
+    "answer_index": 2,
+    "explanation": "Pada Tahap 2 Penanganan, petugas juga wajib menjelaskan prosedur singkat penanganan dan menyampaikan bukti tanda terima pengaduan.",
+    "reference": "Bab 4.1 — Tiga Tahap Ruang Lingkup Penanganan Pengaduan"
+  },
+  {
+    "id": 71,
+    "topic": "Ruang Lingkup Penanganan Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Seorang petugas menganalisis keluhan secara obyektif, menyadari kasus tersebut memerlukan investigasi lintas unit, lalu meneruskannya ke Unit Penyelesai sambil menjelaskan alur singkat dan menyerahkan tanda terima. Tahap ruang lingkup yang sedang dijalankan adalah...",
+    "options": [
+      "Tahap 4: Pelaporan Audit Eksternal Bank",
+      "Tahap 2: Penanganan Pengaduan Nasabah",
+      "Tahap 3: Penyelesaian Pengaduan Nasabah",
+      "Tahap 1: Penerimaan Pengaduan Nasabah"
+    ],
+    "option_explanations": [
+      "Salah. Ruang lingkup penanganan pengaduan pada modul terdiri dari 3 tahap, bukan 4 tahap dengan pelaporan audit eksternal.",
+      "Benar. Analisis obyektif, eskalasi ke Unit Penyelesai, penjelasan prosedur singkat, dan penyampaian tanda terima seluruhnya merupakan cakupan Tahap 2.",
+      "Salah. Tahap 3 berfokus pada penyelesaian/tanggapan akhir dan pengadministrasian seluruh dokumen penanganan.",
+      "Salah. Tahap 1 berfokus pada verifikasi data, penggalian info awal, cek dokumen, tanda tangan form, dan input ke sistem."
+    ],
+    "answer_index": 1,
+    "explanation": "Analisis obyektif, FCR/eskalasi ke Unit Penyelesai, penjelasan prosedur singkat, dan pemberian tanda terima adalah isi Tahap 2.",
+    "reference": "Bab 4.1 — Tiga Tahap Ruang Lingkup Penanganan Pengaduan"
+  },
+  {
+    "id": 72,
+    "topic": "Prosedur dan Eskalasi Pengaduan",
+    "difficulty": "Mudah",
+    "question": "Urutan empat langkah utama dalam alur operasional prosedur penanganan pengaduan dari awal hingga penutupan kasus menurut modul adalah...",
+    "options": [
+      "Evaluasi kepuasan -> Keputusan eskalasi -> Penerimaan & pencatatan -> Pengajuan nasabah",
+      "Penerimaan & pencatatan -> Evaluasi kepuasan -> Pengajuan nasabah -> Keputusan eskalasi",
+      "Pengajuan -> Penerimaan & pencatatan -> Keputusan eskalasi -> Evaluasi kepuasan nasabah",
+      "Keputusan eskalasi -> Pengajuan nasabah -> Penerimaan & pencatatan -> Evaluasi kepuasan"
+    ],
+    "option_explanations": [
+      "Salah. Evaluasi kepuasan adalah tahap keempat (terakhir), bukan langkah pembuka prosedur penanganan pengaduan.",
+      "Salah. Pengajuan oleh nasabah selalu menjadi langkah pertama dan evaluasi kepuasan dilakukan setelah proses penyelesaian.",
+      "Benar. Alur operasional modul berjalan berurutan: (1) Pengajuan nasabah, (2) Penerimaan & pencatatan, (3) Keputusan eskalasi (FCR atau Unit Penyelesai), dan (4) Evaluasi kepuasan nasabah.",
+      "Salah. Keputusan eskalasi hanya dapat diambil setelah pengaduan diajukan, diterima, dan dicatat pada sistem registrasi."
+    ],
+    "answer_index": 2,
+    "explanation": "Alur prosedur penanganan pengaduan meliputi Pengajuan, Penerimaan & Pencatatan, Keputusan Eskalasi (FCR/Unit Penyelesai), dan Evaluasi Kepuasan.",
+    "reference": "Bab 4.2 — Prosedur Penanganan, Eskalasi, dan Monitoring Pengaduan"
+  },
+  {
+    "id": 73,
+    "topic": "Prosedur dan Eskalasi Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan alur Evaluasi Kepuasan Nasabah pada prosedur penanganan pengaduan di modul, status 'Kasus Selesai (closed)' tercapai apabila...",
+    "options": [
+      "Nasabah tidak datang kembali ke kantor cabang selama dua hari setelah melapor",
+      "Nasabah menyatakan puas, atau tercapai putusan/kesepakatan akhir lewat jalur sengketa",
+      "Petugas selesai menginput nomor tiket pengaduan ke sistem registrasi pada hari pertama",
+      "Unit Penyelesai telah menerima berkas eskalasi meskipun investigasi belum dijalankan"
+    ],
+    "option_explanations": [
+      "Salah. Ketidakhadiran nasabah di cabang tidak menandai status kasus selesai tanpa adanya penyelesaian dan evaluasi kepuasan.",
+      "Benar. Kasus selesai ketika nasabah puas atas penyelesaian bank, atau bila belum puas, setelah mencapai putusan/kesepakatan akhir melalui mediasi perbankan/pengadilan.",
+      "Salah. Penginputan nomor tiket baru berada pada tahap Penerimaan & Pencatatan awal, bukan penutupan kasus.",
+      "Salah. Penerimaan berkas oleh Unit Penyelesai masih harus dilanjutkan dengan investigasi dan keputusan penyelesaian."
+    ],
+    "answer_index": 1,
+    "explanation": "Kasus ditutup (closed) saat nasabah puas atas tanggapan bank atau setelah adanya putusan/kesepakatan akhir melalui jalur sengketa lanjutan.",
+    "reference": "Bab 4.2 — Prosedur Penanganan, Eskalasi, dan Monitoring Pengaduan"
+  },
+  {
+    "id": 74,
+    "topic": "Monitoring dan Audit Pengaduan",
+    "difficulty": "Mudah",
+    "question": "Tujuan utama dari aktivitas 'Monitoring penyelesaian pengaduan secara aktif' dalam fungsi pendamping monitoring pada modul adalah...",
+    "options": [
+      "Menggantikan tugas Unit Penyelesai dalam melakukan investigasi bukti transaksi",
+      "Membatasi jumlah pengaduan yang boleh masuk melalui kanal layanan mandiri digital",
+      "Memastikan penyelesaian pengaduan tidak melampaui batas waktu yang ditetapkan",
+      "Menghapus catatan keluhan nasabah yang belum sempat ditangani oleh petugas"
+    ],
+    "option_explanations": [
+      "Salah. Monitoring mengawasi ketepatan waktu dan capaian SLA, bukan mengambil alih tugas investigasi Unit Penyelesai.",
+      "Salah. Monitoring bertujuan menjaga ketepatan waktu penyelesaian, bukan membatasi akses nasabah mengajukan pengaduan.",
+      "Benar. Modul menegaskan monitoring penyelesaian pengaduan dilakukan secara aktif agar tidak melampaui batas waktu (SLA).",
+      "Salah. Catatan keluhan tidak boleh dihapus melainkan dipantau sampai terselesaikan dan terdokumentasi tertib."
+    ],
+    "answer_index": 2,
+    "explanation": "Monitoring penyelesaian pengaduan secara aktif memastikan setiap kasus tertangani tepat waktu tanpa melampaui SLA.",
+    "reference": "Bab 4.2 — Prosedur Penanganan, Eskalasi, dan Monitoring Pengaduan"
+  },
+  {
+    "id": 75,
+    "topic": "Monitoring dan Audit Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Dalam fungsi pendamping Pengawasan dan Audit penanganan pengaduan pada modul, pihak yang melaksanakan pengawasan dan audit INTERNAL adalah...",
+    "options": [
+      "Agen Contact Center 24/7 dan petugas keamanan yang bertugas di kantor cabang",
+      "Bank Indonesia dan Otoritas Jasa Keuangan selaku regulator sektor perbankan",
+      "Akuntan publik independen dan lembaga sertifikasi mutu dari luar perusahaan",
+      "Satuan Kerja Audit Intern serta fungsi kepatuhan dan pengendalian internal bank"
+    ],
+    "option_explanations": [
+      "Salah. Agen Contact Center adalah pelaksana operasional penerimaan pengaduan, bukan fungsi audit internal bank.",
+      "Salah. Bank Indonesia dan Otoritas Jasa Keuangan merupakan pihak pelaksana audit Eksternal (Regulator), bukan Internal.",
+      "Salah. Akuntan publik dan lembaga sertifikasi mutu termasuk kategori Lembaga Independen pada audit Eksternal.",
+      "Benar. Modul menyebutkan pengawasan dan audit internal dijalankan oleh Satuan Kerja Audit Intern / fungsi kepatuhan dan pengendalian internal bank."
+    ],
+    "answer_index": 3,
+    "explanation": "Pengawasan dan audit internal dijalankan oleh Satuan Kerja Audit Intern serta fungsi kepatuhan dan pengendalian internal bank.",
+    "reference": "Bab 4.2 — Prosedur Penanganan, Eskalasi, dan Monitoring Pengaduan"
+  },
+  {
+    "id": 76,
+    "topic": "Monitoring dan Audit Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Selain regulator (BI dan OJK), audit eksternal penanganan pengaduan dapat dilakukan oleh lembaga independen. Contoh lembaga independen yang disebutkan dalam modul adalah...",
+    "options": [
+      "Akuntan publik/auditor independen atau lembaga sertifikasi mutu",
+      "Unit Penyelesai operasional atau tim pengelola sistem pencatatan",
+      "Satuan Kerja Audit Intern atau unit kepatuhan kantor pusat bank",
+      "Pengelola media sosial resmi atau penyedia layanan telepon cabang"
+    ],
+    "option_explanations": [
+      "Benar. Modul mencontohkan lembaga independen pada audit eksternal antara lain akuntan publik/auditor independen atau lembaga sertifikasi mutu.",
+      "Salah. Unit Penyelesai adalah pelaksana investigasi internal, bukan lembaga independen auditor eksternal.",
+      "Salah. Satuan Kerja Audit Intern dan unit kepatuhan merupakan unsur pengawasan dan audit Internal bank.",
+      "Salah. Pengelola media sosial dan layanan telepon merupakan bagian dari operasional kanal komunikasi, bukan auditor independen."
+    ],
+    "answer_index": 0,
+    "explanation": "Lembaga independen dalam audit eksternal pengaduan meliputi akuntan publik/auditor independen maupun lembaga sertifikasi mutu.",
+    "reference": "Bab 4.2 — Prosedur Penanganan, Eskalasi, dan Monitoring Pengaduan"
+  },
+  {
+    "id": 77,
+    "topic": "Touch Point Pengaduan",
+    "difficulty": "Mudah",
+    "question": "Keunggulan karakteristik layanan pada kelompok touch point 'Branch (Kantor Cabang)' dibandingkan dua kelompok touch point lainnya menurut modul adalah...",
+    "options": [
+      "Pengajuan dan pemantauan tiket mandiri sepenuhnya lewat menu situs web perusahaan",
+      "Layanan tatap muka langsung untuk verifikasi dokumen fisik dan pendampingan intensif",
+      "Akses bantuan jarak jauh selama 24 jam sehari tanpa pernah bertemu petugas cabang",
+      "Interaksi tertulis publik melalui unggahan komentar pada empat platform media sosial"
+    ],
+    "option_explanations": [
+      "Salah. Pengajuan dan pemantauan tiket secara mandiri lewat situs web adalah karakteristik kelompok Self Service.",
+      "Benar. Kelompok Branch menyediakan layanan tatap muka langsung bersama Customer Service/petugas cabang untuk verifikasi dokumen fisik dan pendampingan intensif.",
+      "Salah. Akses bantuan jarak jauh 24/7 tanpa datang ke cabang adalah karakteristik Contact Center (Layanan 24/7).",
+      "Salah. Interaksi melalui platform media sosial termasuk dalam kelompok Contact Center (Layanan 24/7), bukan Branch."
+    ],
+    "answer_index": 1,
+    "explanation": "Touch point Branch unggul untuk konsultasi tatap muka langsung, verifikasi dokumen fisik, dan pendampingan intensif bersama petugas cabang.",
+    "reference": "Bab 5.1 — Touch Point (Kanal) Pengaduan Nasabah"
+  },
+  {
+    "id": 78,
+    "topic": "Touch Point Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Empat platform media sosial yang secara eksplisit tercantum pada saluran Social Media di bawah kelompok touch point Contact Center (Layanan 24/7) adalah...",
+    "options": [
+      "YouTube, LinkedIn, Telegram, dan Pinterest",
+      "Instagram, Facebook, X/Twitter, dan TikTok",
+      "Instagram, YouTube, WhatsApp, dan Mobile Banking",
+      "Facebook, Corporate Website, Email, dan Telepon"
+    ],
+    "option_explanations": [
+      "Salah. LinkedIn, Telegram, dan Pinterest tidak tercantum dalam rincian Social Media pada tabel touch point modul.",
+      "Benar. Tabel touch point modul mencantumkan empat platform pada saluran Social Media Contact Center 24/7: Instagram, Facebook, X/Twitter, dan TikTok.",
+      "Salah. WhatsApp masuk saluran Live Chat Agent, sedangkan Mobile Banking masuk kelompok Self Service.",
+      "Salah. Corporate Website masuk Self Service, sedangkan Email dan Telepon merupakan saluran tersendiri di luar Social Media."
+    ],
+    "answer_index": 1,
+    "explanation": "Saluran Social Media dalam kelompok Contact Center (Layanan 24/7) mencakup Instagram, Facebook, X/Twitter, dan TikTok.",
+    "reference": "Bab 5.1 — Touch Point (Kanal) Pengaduan Nasabah"
+  },
+  {
+    "id": 79,
+    "topic": "Touch Point Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Seorang nasabah ingin berinteraksi langsung dengan agen layanan lewat WhatsApp resmi pada tengah malam tanpa ke cabang, sedangkan nasabah lain ingin memantau status tiketnya mandiri di aplikasi. Kelompok touch point yang digunakan keduanya adalah...",
+    "options": [
+      "Contact Center (Layanan 24/7) dan Self Service",
+      "Self Service dan Branch (Kantor Cabang)",
+      "Self Service dan Unit Penyelesai Internal",
+      "Branch (Kantor Cabang) dan Contact Center (Layanan 24/7)"
+    ],
+    "option_explanations": [
+      "Benar. Live Chat Agent (WhatsApp/chat resmi) dengan interaksi agen 24/7 termasuk Contact Center, sedangkan pemantauan mandiri via Mobile Banking termasuk Self Service.",
+      "Salah. Interaksi langsung bersama agen lewat WhatsApp resmi adalah Contact Center 24/7, dan aplikasi bukan Branch.",
+      "Salah. Interaksi agen WhatsApp adalah Contact Center, dan Unit Penyelesai bukan kelompok touch point pengajuan nasabah.",
+      "Salah. Kedua skenario dilakukan secara jarak jauh di luar kantor cabang, sehingga tidak menggunakan kelompok Branch."
+    ],
+    "answer_index": 0,
+    "explanation": "Contact Center 24/7 melayani interaksi langsung bersama agen (termasuk Live Chat Agent WhatsApp), sedangkan Self Service melayani pengajuan dan pemantauan mandiri.",
+    "reference": "Bab 5.1 — Touch Point (Kanal) Pengaduan Nasabah"
+  },
+  {
+    "id": 80,
+    "topic": "Dokumen Syarat Pengaduan",
+    "difficulty": "Mudah",
+    "question": "Empat kategori besar kelengkapan informasi dan dokumen syarat pengaduan yang tercantum dalam modul adalah...",
+    "options": [
+      "Laporan audit internal, berita acara eskalasi, laporan OJK, dan catatan capaian SLA",
+      "Buku tabungan lama, kartu nama kantor, slip gaji bulanan, dan akta pendirian usaha",
+      "Formulir survei, rating kepuasan, tangkapan layar media sosial, dan brosur produk",
+      "Data diri/identitas, info & kronologi, surat pihak ketiga, dan dokumen pendukung lain"
+    ],
+    "option_explanations": [
+      "Salah. Laporan audit dan capaian SLA merupakan dokumen internal/monitoring bank, bukan syarat yang diminta dari nasabah.",
+      "Salah. Daftar dokumen tersebut tidak mencerminkan empat kategori besar persyaratan dokumen pengaduan pada modul.",
+      "Salah. Survei, rating, dan brosur produk bukan merupakan empat kategori dokumen syarat pengajuan pengaduan.",
+      "Benar. Empat kategori syarat pengaduan adalah: (1) Data Diri & Identitas, (2) Informasi & Kronologi, (3) Surat Keterangan Pihak Ketiga, dan (4) Dokumen Pendukung Lainnya."
+    ],
+    "answer_index": 3,
+    "explanation": "Dokumen syarat pengaduan terdiri dari 4 kategori: Data Diri & Identitas, Informasi & Kronologi, Surat Keterangan Pihak Ketiga, dan Dokumen Pendukung Lainnya.",
+    "reference": "Bab 5.2 — Dokumen Syarat Pengaduan"
+  },
+  {
+    "id": 81,
+    "topic": "Dokumen Syarat Pengaduan",
+    "difficulty": "Mudah",
+    "question": "Selain dokumen identitas resmi (e-KTP/SIM/passport), rincian 'Data Diri Nasabah' yang diminta pada kategori 1 syarat pengaduan meliputi...",
+    "options": [
+      "Nama lengkap, nama seluruh kerabat dekat, akun media sosial, dan hobi pribadi nasabah",
+      "Nama lengkap, kode PIN ATM, nomor kartu debit, dan tiga digit kode keamanan kartu",
+      "Nama lengkap, nama atasan langsung, penghasilan bulanan, dan riwayat pendidikan akhir",
+      "Nama lengkap, alamat tempat tinggal, nomor telepon rumah/kantor/HP, dan alamat email"
+    ],
+    "option_explanations": [
+      "Salah. Daftar kerabat dekat, akun media sosial, dan hobi bukan bagian dari rincian data diri pada kategori 1 modul.",
+      "Salah. Kode PIN dan kode keamanan kartu adalah data rahasia yang tidak pernah diminta sebagai syarat pengaduan.",
+      "Salah. Nama atasan, penghasilan bulanan, dan riwayat pendidikan bukan rincian data diri syarat pengaduan pada kategori 1.",
+      "Benar. Kategori 1 merinci data diri nasabah meliputi nama lengkap, alamat tempat tinggal, nomor telepon (rumah/kantor/HP), dan alamat e-mail."
+    ],
+    "answer_index": 3,
+    "explanation": "Data diri nasabah pada kategori 1 mencakup nama lengkap, alamat tempat tinggal, nomor telepon (rumah/kantor/HP), dan alamat e-mail.",
+    "reference": "Bab 5.2 — Dokumen Syarat Pengaduan"
+  },
+  {
+    "id": 82,
+    "topic": "Dokumen Syarat Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Seorang nasabah melaporkan kehilangan kartu debit disertai dugaan transaksi tidak dikenal dan diminta melampirkan surat kehilangan kepolisian serta dokumen tambahan khusus sesuai spesifikasi kasusnya. Kedua dokumen tersebut masing-masing termasuk...",
+    "options": [
+      "Kategori 2 (Informasi & Kronologi) dan Kategori 3 (Surat Keterangan Pihak Ketiga)",
+      "Kategori 1 (Data Diri & Identitas) dan Kategori 4 (Dokumen Pendukung Lainnya)",
+      "Kategori 1 (Data Diri & Identitas) dan Kategori 2 (Informasi & Kronologi Pengaduan)",
+      "Kategori 3 (Surat Keterangan Pihak Ketiga) dan Kategori 4 (Dokumen Pendukung Lainnya)"
+    ],
+    "option_explanations": [
+      "Salah. Surat kehilangan kepolisian adalah Kategori 3 (bukan Kategori 2), sedangkan dokumen tambahan khusus adalah Kategori 4.",
+      "Salah. Kategori 1 hanya memuat data diri nasabah dan e-KTP/SIM/passport, bukan surat kehilangan dari kepolisian.",
+      "Salah. Surat kehilangan kepolisian bukan identitas diri (Kategori 1) dan bukan kronologi transaksi (Kategori 2).",
+      "Benar. Surat kehilangan kepolisian termasuk Kategori 3 (Surat Keterangan Pihak Ketiga) dan dokumen tambahan sesuai spesifikasi kasus termasuk Kategori 4 (Dokumen Pendukung Lainnya)."
+    ],
+    "answer_index": 3,
+    "explanation": "Surat kehilangan kepolisian masuk Kategori 3 (Surat Keterangan Pihak Ketiga) dan dokumen tambahan khusus kasus masuk Kategori 4.",
+    "reference": "Bab 5.2 — Dokumen Syarat Pengaduan"
+  },
+  {
+    "id": 83,
+    "topic": "Standar Sikap Penerimaan Pengaduan",
+    "difficulty": "Mudah",
+    "question": "Dalam lima standar sikap penerimaan pengaduan pada modul, sikap 'Menunjukkan keinginan untuk membantu' diwujudkan oleh petugas dengan cara...",
+    "options": [
+      "Memotong penjelasan nasabah agar inti masalah cepat disimpulkan",
+      "Mengingatkan nasabah bahwa keluhan serupa sering akibat kelalaian sendiri",
+      "Tulus membantu mencari jalan keluar dan tidak menyalahkan nasabah",
+      "Menunda pencarian solusi sampai nasabah mereda emosinya terlebih dahulu"
+    ],
+    "option_explanations": [
+      "Salah. Memotong penjelasan nasabah melanggar standar sikap active listening pada penerimaan pengaduan.",
+      "Salah. Menyalahkan nasabah bertentangan langsung dengan prinsip 'tidak menyalahkan nasabah' pada sikap kedua.",
+      "Benar. Modul merumuskan sikap kedua yaitu tulus membantu mencari jalan keluar dan tidak menyalahkan nasabah.",
+      "Salah. Menunda pencarian jalan keluar tidak mencerminkan ketulusan keinginan untuk membantu nasabah."
+    ],
+    "answer_index": 2,
+    "explanation": "Sikap menunjukkan keinginan untuk membantu menuntut petugas tulus mencari jalan keluar dan tidak menyalahkan nasabah.",
+    "reference": "Bab 6.1 — Standar Sikap Penerimaan Pengaduan"
+  },
+  {
+    "id": 84,
+    "topic": "Standar Sikap Penerimaan Pengaduan",
+    "difficulty": "Mudah",
+    "question": "Apa tujuan utama dari standar sikap kelima 'Menyampaikan ucapan terima kasih' saat petugas menerima pengaduan nasabah?",
+    "options": [
+      "Menggantikan kewajiban petugas memberikan bukti tanda terima pengaduan resmi",
+      "Mengapresiasi masukan nasabah dan kesempatan bagi bank memperbaiki layanan",
+      "Menutup percakapan secepat mungkin agar nasabah segera meninggalkan loket",
+      "Mengalihkan perhatian nasabah dari kesalahan sistem internal yang sedang terjadi"
+    ],
+    "option_explanations": [
+      "Salah. Pemberian tanda terima pengaduan tetap wajib dijalankan sesuai prosedur Tahap 2 dan tidak tergantikan oleh ucapan lisan.",
+      "Benar. Ucapan terima kasih bertujuan mengapresiasi nasabah karena telah menyampaikan masukan dan memberi kesempatan kepada bank untuk memperbaiki layanan.",
+      "Salah. Ucapan terima kasih bukan taktik memutus percakapan, melainkan wujud apresiasi tulus terhadap masukan nasabah.",
+      "Salah. Apresiasi kepada nasabah tidak dimaksudkan untuk menutupi atau mengalihkan perhatian dari masalah yang harus diselesaikan."
+    ],
+    "answer_index": 1,
+    "explanation": "Ucapan terima kasih mengapresiasi kesediaan nasabah menyampaikan masukan yang memberi peluang bagi bank memperbaiki layanannya.",
+    "reference": "Bab 6.1 — Standar Sikap Penerimaan Pengaduan"
+  },
+  {
+    "id": 85,
+    "topic": "Standar Sikap Penerimaan Pengaduan",
+    "difficulty": "Sulit",
+    "question": "Saat nasabah baru menjelaskan kronologi gagal transfer, petugas langsung menyela pembicaraan lalu mengatakan kendala tersebut murni kesalahan tim TI kantor pusat. Dua standar sikap penerimaan pengaduan yang dilanggar petugas adalah...",
+    "options": [
+      "Active Listening (menyela pembicaraan) dan Take Ownership (melimpahkan kesalahan)",
+      "Memperlihatkan empati (lupa menyapa) dan Administrasi dokumen (tidak mengarsipkan)",
+      "Menyampaikan terima kasih (lupa apresiasi) dan Penguasaan sistem (salah input tiket)",
+      "Edukasi & cross selling (tidak menawarkan produk) dan Komunikasi SLA tindak lanjut"
+    ],
+    "option_explanations": [
+      "Benar. Menyela pembicaraan melanggar Active Listening (tidak memotong pembicaraan), sedangkan menyalahkan tim TI melanggar Take Ownership (tidak melimpahkan kesalahan ke siapa pun).",
+      "Salah. Administrasi dokumen adalah tahap penyelesaian, sedangkan pelanggaran utama dalam kasus ini adalah menyela (Active Listening) dan melempar salah (Take Ownership).",
+      "Salah. Penguasaan sistem termasuk standar keterampilan (skill), bukan standar sikap, dan kasus ini secara spesifik menyoroti penyelaan serta pelimpahan kesalahan.",
+      "Salah. Edukasi, cross selling, dan komunikasi SLA merupakan bagian dari standar keterampilan (skill), bukan dua standar sikap yang dilanggar."
+    ],
+    "answer_index": 0,
+    "explanation": "Menyela nasabah melanggar Active Listening, sedangkan menyalahkan unit/sistem lain melanggar sikap Take Ownership.",
+    "reference": "Bab 6.1 — Standar Sikap Penerimaan Pengaduan"
+  },
+  {
+    "id": 86,
+    "topic": "Standar Keterampilan (Skill)",
+    "difficulty": "Sedang",
+    "question": "Dalam lima standar keterampilan (skill) penerimaan pengaduan pada modul, cakupan dari keterampilan kedua 'Identifikasi tepat' adalah kemampuan petugas untuk...",
+    "options": [
+      "Menghafalkan seluruh nomor rekening nasabah prioritas tanpa memakai sistem bank",
+      "Memutuskan sendiri seluruh klaim pengembalian dana meskipun di luar kewenangan",
+      "Menawarkan produk investasi baru sebelum mengetahui pokok permasalahan nasabah",
+      "Mengidentifikasi permasalahan dan profil nasabah agar penanganan cepat dan tepat"
+    ],
+    "option_explanations": [
+      "Salah. Identifikasi tepat berfokus pada pemetaan permasalahan dan profil nasabah secara akurat, bukan menghafal nomor rekening.",
+      "Salah. Petugas tetap harus mematuhi batasan kewenangan dan meneruskan kasus di luar kewenangan ke Unit Penyelesai.",
+      "Salah. Penawaran produk (cross selling) baru dilakukan pada skill kelima secara relevan sesuai kebutuhan, bukan sebelum mengidentifikasi masalah.",
+      "Benar. Keterampilan kedua mengharuskan petugas mampu mengidentifikasi permasalahan dan profil nasabah sehingga pengaduan dapat ditangani secara cepat dan tepat."
+    ],
+    "answer_index": 3,
+    "explanation": "Keterampilan identifikasi tepat memungkinkan petugas memahami permasalahan sekaligus profil nasabah agar penanganannya cepat dan tepat.",
+    "reference": "Bab 6.2 — Standar Keterampilan (Skill) Penerimaan Pengaduan"
+  },
+  {
+    "id": 87,
+    "topic": "Standar Keterampilan (Skill)",
+    "difficulty": "Sedang",
+    "question": "Pada standar keterampilan keempat (Solusi & komunikasi SLA), selain memberikan solusi terbaik dan menginformasikan SLA tindak lanjut secara jelas, petugas juga wajib...",
+    "options": [
+      "Menolak memberikan perkiraan batas waktu agar bank tidak terikat komitmen SLA",
+      "Meminta nasabah menghapus seluruh riwayat transaksi di aplikasi mobile banking",
+      "Memastikan nasabah menerima dan merasa puas atas solusi yang disampaikan",
+      "Menyarankan nasabah langsung mendaftarkan gugatan sengketa ke pengadilan"
+    ],
+    "option_explanations": [
+      "Salah. Menginformasikan SLA tindak lanjut secara jelas justru merupakan bagian eksplisit dari standar skill keempat.",
+      "Salah. Riwayat transaksi adalah bukti penting yang tidak boleh diminta untuk dihapus oleh nasabah.",
+      "Benar. Standar skill keempat menuntut petugas memberi solusi terbaik disertai informasi SLA yang jelas serta memastikan nasabah menerima dan puas atas solusi tersebut.",
+      "Salah. Jalur pengadilan adalah opsi terakhir apabila penyelesaian internal tidak disepakati, bukan anjuran awal petugas."
+    ],
+    "answer_index": 2,
+    "explanation": "Skill keempat mencakup pemberian solusi terbaik, penyampaian informasi SLA secara jelas, dan pemastian nasabah menerima serta puas atas solusi.",
+    "reference": "Bab 6.2 — Standar Keterampilan (Skill) Penerimaan Pengaduan"
+  },
+  {
+    "id": 88,
+    "topic": "Standar Keterampilan (Skill)",
+    "difficulty": "Sedang",
+    "question": "Bagaimana prinsip pelaksanaan standar keterampilan kelima (Edukasi & cross selling) dalam penerimaan pengaduan nasabah menurut modul?",
+    "options": [
+      "Mempromosikan seluruh daftar produk bank secara acak tanpa melihat profil nasabah",
+      "Mengganti penyelesaian keluhan transaksi dengan pemberian brosur produk kredit",
+      "Mewajibkan nasabah membeli produk asuransi baru sebagai syarat pencatatan tiket",
+      "Menawarkan edukasi dan cross selling produk/layanan lain sesuai kebutuhan nasabah"
+    ],
+    "option_explanations": [
+      "Salah. Edukasi dan cross selling harus relevan dengan kebutuhan riil nasabah, bukan promosi acak tanpa memperhatikan profil.",
+      "Salah. Cross selling merupakan nilai tambah yang relevan, bukan pengganti kewajiban menuntaskan keluhan transaksi nasabah.",
+      "Salah. Pencatatan dan penanganan pengaduan tidak boleh disyaratkan dengan pembelian produk baru oleh nasabah.",
+      "Benar. Modul merumuskan skill kelima sebagai kemampuan melakukan edukasi dan cross selling produk/layanan lain yang benar-benar dapat digunakan nasabah sesuai kebutuhannya."
+    ],
+    "answer_index": 3,
+    "explanation": "Edukasi dan cross selling dilakukan secara relevan terhadap produk/layanan lain yang benar-benar berguna sesuai kebutuhan nasabah.",
+    "reference": "Bab 6.2 — Standar Keterampilan (Skill) Penerimaan Pengaduan"
+  },
+  {
+    "id": 89,
+    "topic": "Standar Keterampilan (Skill)",
+    "difficulty": "Mudah",
+    "question": "Mengapa standar keterampilan ketiga menekankan bahwa petugas harus mahir mengoperasikan sistem pencatatan pengaduan nasabah?",
+    "options": [
+      "Agar petugas dapat mengubah sendiri keputusan investigasi milik Unit Penyelesai",
+      "Agar petugas dapat menghapus laporan pengaduan sebelum diaudit pihak eksternal",
+      "Agar seluruh proses verifikasi dokumen fisik dapat ditiadakan di kantor cabang",
+      "Agar tidak terjadi kesalahan input data maupun keterlambatan eskalasi pengaduan"
+    ],
+    "option_explanations": [
+      "Salah. Keputusan investigasi pada kasus eskalasi tetap menjadi kewenangan Unit Penyelesai, bukan diubah oleh petugas penerima.",
+      "Salah. Seluruh riwayat pengaduan wajib diarsipkan tertib sebagai jejak audit, bukan dihapus sebelum audit.",
+      "Salah. Penguasaan sistem pencatatan tidak meniadakan kewajiban verifikasi identitas dan kelengkapan dokumen nasabah.",
+      "Benar. Modul menegaskan kemahiran mengoperasikan sistem pencatatan pengaduan diperlukan agar tidak terjadi kesalahan input maupun keterlambatan eskalasi."
+    ],
+    "answer_index": 3,
+    "explanation": "Penguasaan sistem pencatatan pengaduan mencegah terjadinya kesalahan input data maupun keterlambatan proses eskalasi.",
+    "reference": "Bab 6.2 — Standar Keterampilan (Skill) Penerimaan Pengaduan"
+  },
+  {
+    "id": 90,
+    "topic": "Do & Don't Penanganan Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Seorang nasabah mengeluh bahwa syarat dan alur penyelesaian klaim transaksi terasa terlalu berbelit. Agar nasabah tidak merasa direpotkan atau dipersulit sesuai matriks Do & Don't modul, dua langkah tepat petugas adalah...",
+    "options": [
+      "Pahami hal yang dianggap sulit nasabah dan kuasai proses bisnis agar lancar",
+      "Pahami tugas secara maksimal dan hubungkan nasabah ke unit atau orang yang tepat",
+      "Pahami struktur tim internal, siapkan nasabah, dan siapkan PIC terkait saat transfer",
+      "Beri perhatian lebih, berkomunikasi lebih aktif, dan pastikan nasabah tidak sendirian"
+    ],
+    "option_explanations": [
+      "Benar. Untuk mencegah nasabah merasa direpotkan/dipersulit, petugas harus memahami apa yang menurut nasabah sulit dan memahami proses bisnis agar solusi tidak berbelit.",
+      "Salah. Kedua tindakan tersebut adalah langkah Do untuk mencegah persepsi 'Nasabah merasa dihadapkan pada ketidakmampuan'.",
+      "Salah. Tindakan tersebut merupakan langkah Do untuk mencegah persepsi 'Nasabah merasa dioper / dipingpong'.",
+      "Salah. Kedua tindakan tersebut adalah langkah Do untuk mencegah persepsi 'Nasabah merasa tidak berdaya'."
+    ],
+    "answer_index": 0,
+    "explanation": "Persepsi direpotkan atau dipersulit dicegah dengan memahami kesulitan dari sudut pandang nasabah dan menguasai proses bisnis agar solusi tidak berbelit.",
+    "reference": "Bab 6.4 — Do & Don't Penanganan Pengaduan Nasabah"
+  },
+  {
+    "id": 91,
+    "topic": "Do & Don't Penanganan Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Seorang petugas tidak memahami tugasnya sendiri sehingga kebingungan menjawab pertanyaan dasar dan keliru mengarahkan nasabah ke unit yang salah. Persepsi negatif yang muncul menurut matriks Do & Don't adalah...",
+    "options": [
+      "Nasabah merasa tidak dihormati oleh petugas",
+      "Nasabah merasa tidak berdaya menghadapi masalah",
+      "Nasabah merasa dihadapkan pada ketidakmampuan",
+      "Nasabah merasa diabaikan dan merasa ditinggalkan"
+    ],
+    "option_explanations": [
+      "Salah. Persepsi tidak dihormati muncul bila petugas memandang rendah, menilai sepihak, atau bersikap tidak santun.",
+      "Salah. Persepsi tidak berdaya muncul bila petugas kurang memberi perhatian, pasif berkomunikasi, dan membiarkan nasabah merasa sendirian.",
+      "Benar. Pada matriks Do & Don't, memahami pekerjaan secara maksimal dan menghubungkan nasabah ke unit/orang yang tepat mencegah persepsi 'Nasabah merasa dihadapkan pada ketidakmampuan'.",
+      "Salah. Persepsi diabaikan/ditinggalkan muncul bila petugas mengabaikan kanal masuk, tidak memberi update berkala, atau lupa meminta persetujuan follow up."
+    ],
+    "answer_index": 2,
+    "explanation": "Penguasaan pekerjaan secara maksimal dan ketepatan menghubungkan ke unit/orang yang tepat mencegah persepsi ketidakmampuan.",
+    "reference": "Bab 6.4 — Do & Don't Penanganan Pengaduan Nasabah"
+  },
+  {
+    "id": 92,
+    "topic": "Do & Don't Penanganan Pengaduan",
+    "difficulty": "Sulit",
+    "question": "Petugas Customer Service harus mengalihkan penanganan pengaduan kartu kredit nasabah ke spesialis terkait. Agar menerapkan konsep warm handover dan mencegah kesan dipingpong, tindakan terbaik petugas adalah...",
+    "options": [
+      "Menyerahkan nomor telepon unit lain dan meminta nasabah menjelaskan ulang dari awal",
+      "Memindahkan sambungan telepon secara langsung tanpa memperkenalkan nasabah ke PIC",
+      "Meminta nasabah datang kembali esok hari untuk mengantre ulang di meja petugas lain",
+      "Menjelaskan transfer ke nasabah serta menyiapkan PIC terkait terlebih dahulu"
+    ],
+    "option_explanations": [
+      "Salah. Meminta nasabah menghubungi sendiri dan mengulang kronologi dari awal justru menimbulkan kesan dioper/dipingpong.",
+      "Salah. Memindahkan sambungan tanpa menyiapkan PIC terkait bukan warm handover dan berisiko membuat nasabah merasa dipingpong.",
+      "Salah. Meminta nasabah mengantre ulang di hari berikutnya membuat nasabah merasa direpotkan sekaligus dioper tanpa kejelasan.",
+      "Benar. Warm handover pada matriks Do & Don't menuntut petugas memahami tim, mempersiapkan nasabah saat transfer, dan mempersiapkan PIC terkait agar tidak terkesan dipingpong."
+    ],
+    "answer_index": 3,
+    "explanation": "Warm handover dilakukan dengan mempersiapkan nasabah dan PIC terkait sebelum proses transfer agar nasabah tidak merasa dioper/dipingpong.",
+    "reference": "Bab 6.4 — Do & Don't Penanganan Pengaduan Nasabah"
+  },
+  {
+    "id": 93,
+    "topic": "Dokumentasi dan Administrasi",
+    "difficulty": "Mudah",
+    "question": "Apa tujuan utama kaidah 'Pencatatan Terpadu & Bukti Lengkap' dalam tata kelola administrasi pengaduan nasabah menurut modul?",
+    "options": [
+      "Agar bank dapat membebankan biaya administrasi tambahan atas setiap dokumen cetak",
+      "Agar seluruh data pribadi nasabah dapat dipublikasikan secara terbuka di situs web",
+      "Agar seluruh riwayat penanganan pengaduan dapat ditelusuri sebagai audit trail",
+      "Agar petugas tidak perlu lagi menjelaskan prosedur penyelesaian kepada nasabah"
+    ],
+    "option_explanations": [
+      "Salah. Pencatatan terpadu bertujuan membangun audit trail yang tertib, bukan membebankan biaya cetak kepada nasabah.",
+      "Salah. Data dan dokumen pengaduan bersifat rahasia sehingga dilarang dipublikasikan secara terbuka di situs web.",
+      "Benar. Modul menyatakan pencatatan ke sistem dan kelengkapan dokumen pendukung yang memadai bertujuan agar seluruh riwayat penanganan dapat ditelusuri (audit trail).",
+      "Salah. Penjelasan prosedur singkat kepada nasabah tetap menjadi kewajiban petugas pada Tahap 2 Penanganan."
+    ],
+    "answer_index": 2,
+    "explanation": "Pencatatan terpadu di sistem disertai dokumen pendukung memadai menjamin seluruh riwayat penanganan pengaduan dapat ditelusuri (audit trail).",
+    "reference": "Bab 7.1 — Pencatatan, Kelengkapan Dokumen, dan Pengamanan Data Rahasia"
+  },
+  {
+    "id": 94,
+    "topic": "Pelaporan Pengelolaan Pengaduan",
+    "difficulty": "Sedang",
+    "question": "Selain dilaporkan ke regulator eksternal, laporan pengelolaan pengaduan disampaikan kepada pihak internal bank (manajemen/unit kerja terkait) dengan tiga tujuan utama, yaitu sebagai bahan...",
+    "options": [
+      "Penentuan target promosi harian, pembagian bonus cabang, dan rekrutmen",
+      "Publikasi iklan korporasi, penentuan desain seragam, dan renovasi gedung",
+      "Evaluasi mutu layanan, root cause analysis, dan pengendalian risiko",
+      "Penggantian sistem operasi perangkat, audit pajak, dan penutupan rekening"
+    ],
+    "option_explanations": [
+      "Salah. Penentuan target promosi harian dan rekrutmen bukan tiga tujuan pelaporan internal pengaduan pada modul.",
+      "Salah. Publikasi iklan dan renovasi gedung tidak terkait dengan tiga tujuan pelaporan internal pengelolaan pengaduan.",
+      "Benar. Tabel pelaporan modul menyebutkan pelaporan internal kepada manajemen/unit kerja terkait berfungsi sebagai bahan evaluasi mutu layanan, root cause analysis, dan pengendalian risiko.",
+      "Salah. Audit pajak dan penutupan rekening bukan tujuan pelaporan pengelolaan pengaduan kepada manajemen/unit kerja internal."
+    ],
+    "answer_index": 2,
+    "explanation": "Pelaporan pengelolaan pengaduan ke internal bank menjadi bahan evaluasi mutu layanan, root cause analysis, dan pengendalian risiko.",
+    "reference": "Bab 7.2 — Pelaporan Informasi Pengelolaan Pengaduan Nasabah"
+  },
+  {
+    "id": 95,
+    "topic": "Dokumentasi dan Administrasi",
+    "difficulty": "Sedang",
+    "question": "Seorang petugas meninggalkan berkas formulir pengaduan berisi salinan e-KTP dan bukti mutasi rekening nasabah secara terbuka di meja layanan yang mudah dibaca pengunjung lain. Ancaman keamanan dokumen yang paling langsung terjadi adalah...",
+    "options": [
+      "Kebocoran informasi ke pihak tidak berkepentingan (unauthorized disclosure)",
+      "Kehilangan data digital akibat gangguan koneksi internet di kantor cabang",
+      "Kerusakan fisik berkas akibat penyimpanan di ruang arsip yang terlalu lembap",
+      "Keterlambatan pengiriman laporan triwulanan kepada manajemen kantor pusat"
+    ],
+    "option_explanations": [
+      "Benar. Membiarkan dokumen rahasia terbuka dan mudah dibaca pengunjung lain secara langsung menimbulkan ancaman kebocoran informasi (unauthorized disclosure).",
+      "Salah. Kasus tersebut menyangkut berkas fisik yang terekspos di meja layanan, bukan kehilangan data digital akibat jaringan.",
+      "Salah. Kasus tersebut tidak melibatkan kerusakan fisik berkas karena kelembapan, melainkan terbukanya informasi ke pihak tidak berhak.",
+      "Salah. Kasus ini merupakan pelanggaran pengamanan kerahasiaan dokumen (Bab 7.1), bukan keterlambatan pelaporan (Bab 7.2)."
+    ],
+    "answer_index": 0,
+    "explanation": "Dokumen pengaduan rahasia wajib dijaga dari kehilangan, kerusakan, dan kebocoran informasi kepada pihak yang tidak berkepentingan.",
+    "reference": "Bab 7.1 — Pencatatan, Kelengkapan Dokumen, dan Pengamanan Data Rahasia"
+  },
+  {
+    "id": 96,
+    "topic": "Glosarium Istilah Teknis",
+    "difficulty": "Mudah",
+    "question": "Menurut Glosarium modul, apa yang dimaksud dengan First Contact Resolution (FCR) dalam penanganan pengaduan nasabah?",
+    "options": [
+      "Penyelesaian sengketa nasabah dan bank di luar pengadilan dengan bantuan mediator netral",
+      "Kemampuan menyelesaikan pengaduan tuntas pada kontak pertama tanpa perlu eskalasi",
+      "Proses meneruskan pengaduan dari petugas awal ke Unit Penyelesai berkewenangan tinggi",
+      "Batas waktu maksimal penyelesaian pengaduan yang ditetapkan manajemen maupun regulator"
+    ],
+    "option_explanations": [
+      "Salah. Penyelesaian sengketa di luar pengadilan dengan mediator netral merupakan definisi Mediasi Perbankan.",
+      "Benar. FCR adalah kemampuan petugas menyelesaikan pengaduan nasabah secara tuntas pada kontak pertama tanpa perlu eskalasi, penundaan, atau kontak ulang.",
+      "Salah. Meneruskan pengaduan ke Unit Penyelesai merupakan definisi Eskalasi Pengaduan, bukan FCR.",
+      "Salah. Batas waktu maksimal penyelesaian pengaduan merupakan pengertian Service Level Agreement (SLA), bukan FCR."
+    ],
+    "answer_index": 1,
+    "explanation": "First Contact Resolution (FCR) adalah kemampuan petugas menuntaskan pengaduan nasabah pada kontak pertama tanpa eskalasi atau penundaan.",
+    "reference": "Bab 9 — Glosarium Istilah Teknis"
+  },
+  {
+    "id": 97,
+    "topic": "Glosarium Istilah Teknis",
+    "difficulty": "Mudah",
+    "question": "Dalam Glosarium modul, peran utama dari PIC (Person in Charge) dalam pengelolaan pengaduan nasabah adalah...",
+    "options": [
+      "Lembaga pemeriksa eksternal yang melakukan sertifikasi mutu operasional kantor cabang",
+      "Nasabah perwakilan yang membawa surat kuasa resmi untuk mengajukan keluhan di loket",
+      "Sistem layanan mandiri digital yang dipakai nasabah mengajukan tiket lewat situs web",
+      "Petugas yang ditunjuk menerima tindak lanjut pengaduan saat transfer antarunit"
+    ],
+    "option_explanations": [
+      "Salah. Lembaga pemeriksa eksternal merupakan bagian dari auditor eksternal (lembaga independen), bukan definisi PIC.",
+      "Salah. Nasabah perwakilan dengan surat kuasa adalah pihak pengadu yang mewakili nasabah, bukan PIC internal bank.",
+      "Salah. Sistem layanan mandiri digital melalui situs web dan mobile banking merupakan definisi Self Service, bukan PIC.",
+      "Benar. PIC adalah petugas atau pejabat tertentu yang ditunjuk bertanggung jawab menangani atau menerima tindak lanjut pengaduan, terutama saat transfer antarunit agar nasabah tidak dipingpong."
+    ],
+    "answer_index": 3,
+    "explanation": "PIC (Person in Charge) adalah petugas/pejabat penanggung jawab tindak lanjut pengaduan, khususnya saat proses transfer antarunit.",
+    "reference": "Bab 9 — Glosarium Istilah Teknis"
+  },
+  {
+    "id": 98,
+    "topic": "Glosarium Istilah Teknis",
+    "difficulty": "Sedang",
+    "question": "Istilah 'Unit Penyelesai' dalam Glosarium modul merujuk pada...",
+    "options": [
+      "Instansi pengadilan negeri yang memeriksa gugatan perdata antara nasabah dengan bank",
+      "Petugas penerima awal di kantor cabang yang bertugas menyapa dan memverifikasi e-KTP",
+      "Unit spesialis internal bank yang berwenang menginvestigasi dan memutus pengaduan eskalasi",
+      "Kantor regulator perbankan yang menerima rekapitulasi laporan pengaduan secara periodik"
+    ],
+    "option_explanations": [
+      "Salah. Pengadilan negeri adalah jalur penyelesaian sengketa eksternal apabila nasabah tidak puas dengan keputusan internal bank.",
+      "Salah. Petugas penerima awal bertugas pada tahap penerimaan dan FCR, bukan unit spesialis penerima eskalasi.",
+      "Benar. Unit Penyelesai adalah unit kerja spesialis internal bank (misalnya operasional, TI, kartu/pembayaran, atau investigasi fraud) yang berwenang melakukan investigasi dan menetapkan keputusan eskalasi.",
+      "Salah. Regulator (OJK dan BI) adalah pihak eksternal penerima laporan dan auditor, bukan Unit Penyelesai internal bank."
+    ],
+    "answer_index": 2,
+    "explanation": "Unit Penyelesai adalah unit kerja spesialis internal bank yang berwenang menginvestigasi dan menetapkan keputusan atas pengaduan eskalasi.",
+    "reference": "Bab 9 — Glosarium Istilah Teknis"
+  },
+  {
+    "id": 99,
+    "topic": "Glosarium Istilah Teknis",
+    "difficulty": "Mudah",
+    "question": "Menurut Glosarium modul, istilah 'Eskalasi Pengaduan' didefinisikan sebagai...",
+    "options": [
+      "Proses meneruskan pengaduan dari petugas awal ke Unit Penyelesai berkewenangan lebih tinggi",
+      "Penawaran produk atau layanan lain yang relevan setelah keluhan nasabah tertangani baik",
+      "Sikap mengambil tanggung jawab penuh atas keluhan nasabah tanpa menyalahkan pihak lain",
+      "Efek berlipat ganda penyebaran ketidakpuasan nasabah secara cepat di berbagai media sosial"
+    ],
+    "option_explanations": [
+      "Benar. Eskalasi Pengaduan adalah proses meneruskan penanganan pengaduan dari petugas penerima awal kepada Unit Penyelesai yang memiliki kewenangan, keahlian investigasi, atau akses sistem lebih tinggi.",
+      "Salah. Penawaran produk/layanan lain yang relevan pasca penanganan keluhan merupakan definisi Cross Selling.",
+      "Salah. Sikap mengambil tanggung jawab penuh tanpa menyalahkan pihak lain merupakan definisi Take Ownership.",
+      "Salah. Efek berlipat ganda penyebaran ketidakpuasan nasabah merupakan definisi Multiplier Effect Pengaduan."
+    ],
+    "answer_index": 0,
+    "explanation": "Eskalasi pengaduan adalah penerusan penanganan dari petugas penerima awal ke Unit Penyelesai dengan kewenangan atau keahlian investigasi lebih tinggi.",
+    "reference": "Bab 9 — Glosarium Istilah Teknis"
+  },
+  {
+    "id": 100,
+    "topic": "Glosarium Istilah Teknis",
+    "difficulty": "Mudah",
+    "question": "Istilah 'Touch Point Pengaduan' dalam Glosarium modul diartikan sebagai...",
+    "options": [
+      "Kegiatan penyusunan rekapitulasi berkala berdasarkan produk dan status penyelesaian kasus",
+      "Komitmen batas waktu penyelesaian pengaduan yang harus dipantau oleh fungsi monitoring",
+      "Seluruh titik kontak atau kanal resmi bank agar nasabah mudah menyampaikan pengaduan",
+      "Dokumen kelengkapan identitas diri resmi yang wajib ditunjukkan nasabah di kantor cabang"
+    ],
+    "option_explanations": [
+      "Salah. Penyusunan rekapitulasi berkala merupakan cakupan KUK 4.1 dan pelaporan administrasi, bukan definisi Touch Point.",
+      "Salah. Komitmen batas waktu penyelesaian pengaduan merupakan pengertian Service Level Agreement (SLA), bukan Touch Point.",
+      "Benar. Touch Point Pengaduan adalah seluruh titik kontak atau kanal resmi yang disediakan bank agar nasabah dapat menyampaikan pengaduan dengan mudah (Branch, Contact Center 24/7, dan Self Service).",
+      "Salah. Dokumen identitas resmi (e-KTP/SIM/passport) merupakan syarat dokumen pengaduan, bukan pengertian Touch Point."
+    ],
+    "answer_index": 2,
+    "explanation": "Touch Point Pengaduan adalah seluruh titik kontak atau kanal resmi bank (Branch, Contact Center 24/7, Self Service) bagi nasabah untuk mengadu.",
+    "reference": "Bab 9 — Glosarium Istilah Teknis"
+  }
+]

@@ -1,0 +1,2522 @@
+[
+  {
+    "id": 1,
+    "topic": "Unit Kompetensi & Pengertian Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Kode unit kompetensi SKKNI serta jumlah elemen kompetensi dan KUK pada modul 'Mengelola Administrasi Perbankan' adalah...",
+    "options": [
+      "K.64GEB00.015.2 dengan 4 elemen kompetensi dan 16 KUK",
+      "K.64GEB00.014.2 dengan 3 elemen kompetensi dan 18 KUK",
+      "K.64GEB00.016.1 dengan 6 elemen kompetensi dan 12 KUK",
+      "K.64GEB00.015.1 dengan 5 elemen kompetensi dan 14 KUK"
+    ],
+    "option_explanations": [
+      "Salah. Versi kode dan jumlah elemen kompetensi serta KUK tersebut tidak sesuai dengan tabel unit kompetensi pada modul ini.",
+      "Salah. Kode K.64GEB00.014.2 dengan 3 elemen kompetensi dan 18 KUK bukan kode maupun struktur unit Mengelola Administrasi Perbankan.",
+      "Salah. Kode K.64GEB00.016.1 dengan 6 elemen kompetensi tidak sesuai dengan unit kompetensi Mengelola Administrasi Perbankan.",
+      "Benar. Unit kompetensi Mengelola Administrasi Perbankan berkode K.64GEB00.015.1 yang terdiri dari 5 elemen kompetensi dan 14 Kriteria Unjuk Kerja (KUK)."
+    ],
+    "answer_index": 3,
+    "explanation": "Unit kompetensi Mengelola Administrasi Perbankan berkode K.64GEB00.015.1 dengan 5 elemen kompetensi dan 14 Kriteria Unjuk Kerja (KUK).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 2,
+    "topic": "Unit Kompetensi & Pengertian Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Manakah yang BUKAN merupakan bagian dari 5 elemen kompetensi pada unit K.64GEB00.015.1?",
+    "options": [
+      "Memproses penerbitan Letter of Credit dan bank garansi",
+      "Menilai kualitas aset dan menghitung cadangan kerugian aset",
+      "Mengelola dokumen dan mengelola administrasi pembayaran",
+      "Menyusun laporan administrasi perbankan sesuai prosedur"
+    ],
+    "option_explanations": [
+      "Benar. Memproses penerbitan LC dan bank garansi bukan merupakan elemen kompetensi pada unit Mengelola Administrasi Perbankan.",
+      "Salah. Menilai kualitas aset (Elemen 3) dan menghitung cadangan kerugian aset (Elemen 4) termasuk dalam 5 elemen kompetensi modul ini.",
+      "Salah. Mengelola dokumen (Elemen 1) dan mengelola administrasi pembayaran (Elemen 2) termasuk dalam 5 elemen kompetensi modul ini.",
+      "Salah. Menyusun laporan administrasi perbankan adalah Elemen Kompetensi 5 pada unit K.64GEB00.015.1."
+    ],
+    "answer_index": 0,
+    "explanation": "Lima elemen kompetensi K.64GEB00.015.1 mencakup mengelola dokumen, administrasi pembayaran, menilai kualitas aset, menghitung cadangan kerugian aset, dan menyusun laporan administrasi.",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 3,
+    "topic": "Unit Kompetensi & Pengertian Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Dalam Elemen Kompetensi 2 (Mengelola administrasi pembayaran), dua Kriteria Unjuk Kerja (KUK 2.1 dan KUK 2.2) secara berurutan mencakup...",
+    "options": [
+      "Menerbitkan kewajiban pembayaran kepada pihak ketiga dan membukukan pembayaran kewajiban nasabah",
+      "Mencatat dokumen masuk bank dan melakukan administrasi keluar masuk dokumen perbankan",
+      "Memverifikasi data pendukung kualitas aset dan menganalisis kualitas aset sesuai peraturan",
+      "Mengidentifikasi jenis laporan perbankan dan melaksanakan penyampaian laporan ke regulator"
+    ],
+    "option_explanations": [
+      "Benar. KUK 2.1 adalah menerbitkan kewajiban pembayaran kepada pihak ketiga dan KUK 2.2 adalah membukukan pembayaran kewajiban nasabah sesuai prosedur.",
+      "Salah. Pencatatan dan administrasi keluar masuk dokumen merupakan KUK pada Elemen Kompetensi 1 (Mengelola dokumen).",
+      "Salah. Verifikasi dan analisis kualitas aset merupakan KUK pada Elemen Kompetensi 3 (Menilai kualitas aset).",
+      "Salah. Identifikasi jenis laporan dan penyampaiannya merupakan KUK pada Elemen Kompetensi 5 (Menyusun laporan)."
+    ],
+    "answer_index": 0,
+    "explanation": "Elemen Kompetensi 2 terdiri atas KUK 2.1 (menerbitkan kewajiban pembayaran ke pihak ketiga) dan KUK 2.2 (membukukan pembayaran kewajiban nasabah).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 4,
+    "topic": "Unit Kompetensi & Pengertian Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Menurut definisi dalam modul, Administrasi Perbankan adalah serangkaian kegiatan...",
+    "options": [
+      "Pemeriksaan independen oleh auditor eksternal terhadap laporan keuangan tahunan bank sebelum publikasi",
+      "Pencatatan, pengelompokan, dan penyajian informasi operasional mencakup perencanaan dan pengawasan",
+      "Pemasaran produk investasi pasar modal kepada nasabah prioritas melalui jaringan cabang perbankan",
+      "Penghimpunan dana masyarakat dalam bentuk simpanan dan penyalurannya dalam bentuk kredit konsumtif"
+    ],
+    "option_explanations": [
+      "Salah. Pemeriksaan independen oleh auditor eksternal adalah definisi audit eksternal, bukan administrasi perbankan.",
+      "Benar. Modul mendefinisikan Administrasi Perbankan sebagai serangkaian kegiatan pencatatan, pengelompokan, dan penyajian informasi operasional bank mencakup perencanaan, pengaturan, dan pengawasan.",
+      "Salah. Pemasaran produk investasi hanyalah salah satu aktivitas bisnis, bukan definisi menyeluruh administrasi perbankan.",
+      "Salah. Penghimpunan dan penyaluran dana adalah fungsi intermediasi bank secara umum, bukan definisi khusus administrasi perbankan."
+    ],
+    "answer_index": 1,
+    "explanation": "Administrasi Perbankan mencakup kegiatan pencatatan, pengelompokan, dan penyajian informasi operasional bank yang meliputi perencanaan, pengaturan, dan pengawasan.",
+    "reference": "Bab 1.3 — Pengertian dan Enam Aspek Administrasi Perbankan"
+  },
+  {
+    "id": 5,
+    "topic": "Unit Kompetensi & Pengertian Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Cakupan operasional administrasi perbankan meliputi 6 aspek utama. Manakah pasangan aspek yang SELURUHNYA benar menurut modul?",
+    "options": [
+      "Perencanaan Strategis, Hubungan Masyarakat, Pengadaan Aset, Pengelolaan Cabang, Perpajakan, serta Hukum Korporasi",
+      "Pengelolaan Keuangan, Pelayanan Nasabah, Manajemen Risiko, Kepatuhan dan Regulasi, Inovasi dan Teknologi, serta SDM",
+      "Akuntansi Biaya, Pembiayaan Sindikasi, Manajemen Agunan, Sistem Kliring, Asuransi Jiwa, serta Pasar Modal",
+      "Pengelolaan Kas, Pemasaran Produk, Audit Eksternal, Ekspor Impor, Transaksi Valas, serta Penagihan Kredit"
+    ],
+    "option_explanations": [
+      "Salah. Daftar tersebut tidak sesuai dengan 6 aspek utama administrasi perbankan pada Bab 1.3 modul.",
+      "Benar. Enam aspek utama administrasi perbankan pada modul adalah Pengelolaan Keuangan, Pelayanan Nasabah, Manajemen Risiko, Kepatuhan dan Regulasi, Inovasi dan Teknologi, dan Sumber Daya Manusia.",
+      "Salah. Daftar tersebut mencampurkan fungsi spesifik bisnis dan tidak sesuai dengan 6 aspek utama administrasi perbankan.",
+      "Salah. Daftar tersebut bukan merupakan 6 aspek utama operasional administrasi perbankan yang ditetapkan dalam modul."
+    ],
+    "answer_index": 1,
+    "explanation": "Enam aspek operasional administrasi perbankan meliputi Pengelolaan Keuangan, Pelayanan Nasabah, Manajemen Risiko, Kepatuhan & Regulasi, Inovasi & Teknologi, dan SDM.",
+    "reference": "Bab 1.3 — Pengertian dan Enam Aspek Administrasi Perbankan"
+  },
+  {
+    "id": 6,
+    "topic": "Unit Kompetensi & Pengertian Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Manakah urutan 5 pokok bahasan (Main Points) yang dipelajari dalam modul Mengelola Administrasi Perbankan?",
+    "options": [
+      "Mengelola Dokumen, Pembayaran, Menyusun Laporan, Menilai Kualitas Aset, dan Menghitung CKPN",
+      "Perencanaan Anggaran, Rekonsiliasi Kas, Penerbitan Giro, Pelaporan Pajak, dan Penghapusan Aset Non Produktif",
+      "Menilai Kualitas Aset, Menghitung CKPN, Mengelola Dokumen, Menyusun Laporan, dan Pemasaran Produk Perbankan",
+      "Pengelolaan Keuangan, Administrasi Kredit, Administrasi SDM, Administrasi TI, dan Audit Internal Perbankan"
+    ],
+    "option_explanations": [
+      "Benar. Lima pokok bahasan modul mengikuti urutan: (1) Mengelola Dokumen, (2) Mengelola Administrasi Pembayaran, (3) Menyusun Laporan, (4) Menilai Kualitas Aset, dan (5) Menghitung Cadangan Kerugian Aset.",
+      "Salah. Daftar tersebut tidak sesuai dengan 5 pokok bahasan (Main Points) pada Bab 1.2 modul.",
+      "Salah. Pemasaran produk perbankan bukan merupakan salah satu dari 5 pokok bahasan modul ini.",
+      "Salah. Daftar tersebut adalah sebagian dari 10 bidang tata kelola dokumen (Bab 2.1), bukan 5 pokok bahasan utama modul."
+    ],
+    "answer_index": 0,
+    "explanation": "Lima pokok bahasan modul adalah Mengelola Dokumen, Mengelola Administrasi Pembayaran, Menyusun Laporan Administrasi Perbankan, Menilai Kualitas Aset, dan Menghitung Cadangan Kerugian Aset.",
+    "reference": "Bab 1.2 — Tujuan Pembelajaran Umum dan Peta Bahasan"
+  },
+  {
+    "id": 7,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Pada 10 bidang tata kelola dokumen administrasi perbankan, bidang yang berfokus pada Asset & Liability Management (ALMA) dan pengelolaan kas adalah...",
+    "options": [
+      "Administrasi Investasi",
+      "Administrasi Keuangan",
+      "Administrasi Operasional",
+      "Administrasi Kredit"
+    ],
+    "option_explanations": [
+      "Salah. Administrasi Investasi berfokus pada pengelolaan portofolio investasi bank dan produk investasi nasabah (deposito, obligasi, saham).",
+      "Benar. Administrasi Keuangan berfokus pada Asset & Liability Management (ALMA) dan pengelolaan kas, dijalankan oleh tim keuangan (manajer keuangan, treasury, akuntan, analis).",
+      "Salah. Administrasi Operasional berfokus pada transaksi harian dan proses bisnis berdasarkan SOP.",
+      "Salah. Administrasi Kredit berfokus pada pinjaman dan risiko kredit (aplikasi pinjaman, analisis risiko, penilaian kelayakan)."
+    ],
+    "answer_index": 1,
+    "explanation": "Administrasi Keuangan mengelola ALMA, pengelolaan kas, anggaran, laporan keuangan, dan analisis biaya dengan mematuhi standar akuntansi.",
+    "reference": "Bab 2.1 — Tata Kelola Dokumen pada Sepuluh Bidang Administrasi Perbankan"
+  },
+  {
+    "id": 8,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Pengelolaan interaksi dan hubungan pelanggan guna meningkatkan kepuasan serta loyalitas nasabah (CRM) merupakan fokus utama dari bidang...",
+    "options": [
+      "Administrasi Layanan Nasabah",
+      "Administrasi Operasional",
+      "Administrasi SDM",
+      "Administrasi Pemasaran Produk"
+    ],
+    "option_explanations": [
+      "Benar. Administrasi Layanan Nasabah berfokus pada layanan pelanggan dan Customer Relationship Management (CRM) untuk meningkatkan kepuasan dan loyalitas nasabah.",
+      "Salah. Administrasi Operasional berfokus pada pengelolaan transaksi harian dan pelaporan operasional berbasis SOP.",
+      "Salah. Administrasi SDM berfokus pada rekrutmen, pelatihan, pengembangan karyawan, dan manajemen kinerja.",
+      "Salah. Administrasi Pemasaran berfokus pada strategi pemasaran produk dan analisis/riset pasar untuk memahami preferensi nasabah."
+    ],
+    "answer_index": 0,
+    "explanation": "Administrasi Layanan Nasabah dijalankan Pusat Layanan Pelanggan & pengelola hubungan nasabah dengan fokus layanan pelanggan dan CRM.",
+    "reference": "Bab 2.1 — Tata Kelola Dokumen pada Sepuluh Bidang Administrasi Perbankan"
+  },
+  {
+    "id": 9,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Perbedaan fokus antara Administrasi Risiko dan Administrasi Audit & Pengawasan dalam 10 bidang administrasi perbankan adalah...",
+    "options": [
+      "Administrasi Risiko fokus pada sistem perangkat lunak TI, sedangkan Audit & Pengawasan fokus pada rekrutmen dan pelatihan pegawai",
+      "Risiko fokus pada risiko keuangan & kepatuhan, sedangkan Audit & Pengawasan fokus pada audit internal & mutu",
+      "Administrasi Risiko fokus pada aplikasi pinjaman debitur, sedangkan Audit & Pengawasan fokus pada pengelolaan portofolio obligasi",
+      "Administrasi Risiko fokus pada transaksi kas harian cabang, sedangkan Audit & Pengawasan fokus pada riset pasar dan promosi produk"
+    ],
+    "option_explanations": [
+      "Salah. Sistem perangkat lunak merupakan fokus Administrasi TI, sedangkan rekrutmen dan pelatihan adalah fokus Administrasi SDM.",
+      "Benar. Administrasi Risiko berfokus pada risiko keuangan dan kepatuhan regulasi (Fungsi Manajemen Risiko & Kepatuhan), sedangkan Administrasi Audit & Pengawasan berfokus pada audit internal dan pengawasan kualitas layanan/produk.",
+      "Salah. Aplikasi pinjaman debitur merupakan fokus Administrasi Kredit, dan portofolio obligasi adalah fokus Administrasi Investasi.",
+      "Salah. Transaksi harian adalah fokus Administrasi Operasional, dan riset pasar adalah fokus Administrasi Pemasaran."
+    ],
+    "answer_index": 1,
+    "explanation": "Administrasi Risiko menangani risiko keuangan & kepatuhan regulasi, sedangkan Administrasi Audit & Pengawasan menangani audit internal & pengawasan mutu layanan/produk.",
+    "reference": "Bab 2.1 — Tata Kelola Dokumen pada Sepuluh Bidang Administrasi Perbankan"
+  },
+  {
+    "id": 10,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Bidang administrasi perbankan yang mengelola produk deposito, obligasi, dan saham serta memberikan nasihat investasi kepada nasabah adalah...",
+    "options": [
+      "Administrasi Keuangan",
+      "Administrasi Investasi",
+      "Administrasi Kredit",
+      "Administrasi Pemasaran"
+    ],
+    "option_explanations": [
+      "Salah. Administrasi Keuangan berfokus pada ALMA, kas, anggaran, laporan keuangan, dan analisis biaya.",
+      "Benar. Administrasi Investasi berfokus pada pengelolaan portofolio bank, pemberian nasihat investasi, serta penawaran produk deposito, obligasi, dan saham kepada nasabah.",
+      "Salah. Administrasi Kredit berfokus pada aplikasi pinjaman, analisis risiko kredit, dan penilaian kelayakan debitur.",
+      "Salah. Administrasi Pemasaran berfokus pada strategi pemasaran produk dan penelitian/analisis pasar."
+    ],
+    "answer_index": 1,
+    "explanation": "Administrasi Investasi dijalankan oleh unit pengelola dan penasihat investasi dengan fokus pengelolaan portofolio serta produk investasi (deposito, obligasi, saham).",
+    "reference": "Bab 2.1 — Tata Kelola Dokumen pada Sepuluh Bidang Administrasi Perbankan"
+  },
+  {
+    "id": 11,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Fokus utama dari Administrasi Teknologi Informasi (TI) dalam 10 bidang tata kelola dokumen administrasi perbankan adalah...",
+    "options": [
+      "Penyusunan laporan laba rugi bulanan dan pengelolaan anggaran biaya operasional cabang",
+      "Sistem perbankan pendukung operasional dan kebijakan keamanan informasi data sensitif",
+      "Evaluasi kinerja tahunan karyawan dan penyusunan program pengembangan karier pegawai",
+      "Penilaian kelayakan kredit korporasi dan pemantauan hari tunggakan debitur bermasalah"
+    ],
+    "option_explanations": [
+      "Salah. Laporan laba rugi dan pengelolaan anggaran merupakan proses dalam Administrasi Keuangan.",
+      "Benar. Administrasi TI berfokus pada sistem perbankan (perangkat lunak pendukung operasional) dan keamanan informasi (kebijakan pelindungan data sensitif).",
+      "Salah. Evaluasi kinerja dan pengembangan karier pegawai merupakan ruang lingkup Administrasi SDM.",
+      "Salah. Penilaian kelayakan kredit adalah ruang lingkup Administrasi Kredit."
+    ],
+    "answer_index": 1,
+    "explanation": "Administrasi TI dikelola Divisi TI & Keamanan Informasi untuk mengelola sistem perbankan pendukung operasional serta kebijakan pelindungan data sensitif.",
+    "reference": "Bab 2.1 — Tata Kelola Dokumen pada Sepuluh Bidang Administrasi Perbankan"
+  },
+  {
+    "id": 12,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Dalam 10 tahapan siklus hidup pengadministrasian dokumen, tahap yang dilakukan tepat SETELAH 'Pencatatan & Entri Data' (Tahap 3) adalah...",
+    "options": [
+      "Distribusi Dokumen untuk mengirimkan berkas kepada pihak-pihak yang berkepentingan",
+      "Evaluasi & Peningkatan Proses untuk menilai efektivitas administrasi dokumen",
+      "Verifikasi & Validasi untuk memeriksa kelengkapan, keabsahan, dan kesesuaian data",
+      "Penyimpanan & Arsip untuk pengarsipan jangka panjang serta pemusnahan terjadwal"
+    ],
+    "option_explanations": [
+      "Salah. Distribusi Dokumen adalah Tahap 6 yang dilakukan setelah Pengolahan Dokumen (Tahap 5).",
+      "Salah. Evaluasi & Peningkatan Proses adalah Tahap 10 (tahap paling akhir) dalam siklus pengadministrasian dokumen.",
+      "Benar. Tahap ke-4 setelah Pencatatan & Entri Data (Tahap 3) adalah Verifikasi & Validasi untuk memeriksa kelengkapan, keabsahan, dan kesesuaian data dokumen.",
+      "Salah. Penyimpanan & Arsip jangka panjang adalah Tahap 8 setelah Pemantauan & Pengawasan (Tahap 7)."
+    ],
+    "answer_index": 2,
+    "explanation": "Urutan awal pengadministrasian dokumen: (1) Pengumpulan, (2) Penyimpanan, (3) Pencatatan & Entri Data, (4) Verifikasi & Validasi, (5) Pengolahan Dokumen.",
+    "reference": "Bab 2.2 — Sepuluh Tahapan Pengadministrasian Dokumen"
+  },
+  {
+    "id": 13,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Pada 10 tahapan pengadministrasian dokumen, aktivitas penyimpanan jangka panjang (archiving) serta pemusnahan saat masa retensi berakhir berada pada...",
+    "options": [
+      "Tahap 9: Keamanan Dokumen",
+      "Tahap 2: Penyimpanan Dokumen",
+      "Tahap 6: Distribusi Dokumen",
+      "Tahap 8: Penyimpanan & Arsip"
+    ],
+    "option_explanations": [
+      "Salah. Tahap 9 (Keamanan Dokumen) berfokus pada pengamanan fisik/elektronik dan pengendalian hak akses.",
+      "Salah. Tahap 2 (Penyimpanan Dokumen) merupakan klasifikasi dan penyimpanan awal secara fisik maupun digital.",
+      "Salah. Tahap 6 (Distribusi Dokumen) adalah pengiriman dokumen dan pemberitahuan kepada pihak berkepentingan.",
+      "Benar. Tahap 8 (Penyimpanan & Arsip) mencakup penyimpanan jangka panjang (archiving) serta pemusnahan dokumen saat masa retensi berakhir."
+    ],
+    "answer_index": 3,
+    "explanation": "Tahap 8 dalam siklus pengadministrasian dokumen adalah Penyimpanan & Arsip yang mencakup penyimpanan jangka panjang dan pemusnahan saat retensi berakhir.",
+    "reference": "Bab 2.2 — Sepuluh Tahapan Pengadministrasian Dokumen"
+  },
+  {
+    "id": 14,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Dalam 10 tahapan proses penyimpanan dokumen, urutan 5 tahap pertama yang tepat agar dokumen terorganisir, aman, dan mudah diakses adalah...",
+    "options": [
+      "Pengumpulan → Keamanan Dokumen → Penyimpanan Fisik → Pemeliharaan → Penghapusan Dokumen",
+      "Klasifikasi → Pengumpulan → Entri Data dan Metadata → Penyimpanan Digital → Penyimpanan Fisik",
+      "Pengumpulan → Klasifikasi → Penyimpanan Fisik → Penyimpanan Digital → Entri Data dan Metadata",
+      "Entri Data dan Metadata → Pengumpulan → Klasifikasi → Penyimpanan Jangka Panjang → Evaluasi"
+    ],
+    "option_explanations": [
+      "Salah. Keamanan Dokumen (Tahap 6), Pemeliharaan (Tahap 7), dan Penghapusan (Tahap 9) merupakan tahap-tahap lanjutan.",
+      "Salah. Pengumpulan harus mendahului Klasifikasi, dan Entri Data dan Metadata berada di Tahap 5 setelah penyimpanan fisik dan digital.",
+      "Benar. Lima tahap pertama proses penyimpanan dokumen adalah: (1) Pengumpulan, (2) Klasifikasi, (3) Penyimpanan Fisik, (4) Penyimpanan Digital, dan (5) Entri Data dan Metadata.",
+      "Salah. Entri Data dan Metadata tidak dilakukan sebelum dokumen dikumpulkan dan diklasifikasikan terlebih dahulu."
+    ],
+    "answer_index": 2,
+    "explanation": "Sepuluh tahapan penyimpanan dokumen dimulai dari Pengumpulan, Klasifikasi, Penyimpanan Fisik, Penyimpanan Digital, hingga Entri Data dan Metadata (Tahap 1–5).",
+    "reference": "Bab 2.3 — Sepuluh Tahapan Proses Penyimpanan Dokumen"
+  },
+  {
+    "id": 15,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Tahap ke-9 dan ke-10 (dua tahap terakhir) dalam 10 tahapan proses penyimpanan dokumen perbankan adalah...",
+    "options": [
+      "Penghapusan Dokumen dan Evaluasi Proses Penyimpanan",
+      "Klasifikasi Dokumen dan Penyimpanan Jangka Panjang serta Arsip",
+      "Penyimpanan Digital dan Entri Data serta Metadata Dokumen",
+      "Keamanan Dokumen dan Pemeliharaan serta Pemantauan Dokumen"
+    ],
+    "option_explanations": [
+      "Benar. Tahap 9 adalah Penghapusan Dokumen (pemusnahan terjadwal) dan Tahap 10 adalah Evaluasi Proses Penyimpanan.",
+      "Salah. Klasifikasi adalah Tahap 2 dan Penyimpanan Jangka Panjang & Arsip adalah Tahap 8.",
+      "Salah. Penyimpanan Digital (Tahap 4) dan Entri Data & Metadata (Tahap 5) berada di pertengahan proses.",
+      "Salah. Keamanan Dokumen adalah Tahap 6 dan Pemeliharaan & Pemantauan adalah Tahap 7."
+    ],
+    "answer_index": 0,
+    "explanation": "Proses penyimpanan dokumen diakhiri dengan Tahap 8 (Penyimpanan Jangka Panjang & Arsip), Tahap 9 (Penghapusan Dokumen), dan Tahap 10 (Evaluasi Proses Penyimpanan).",
+    "reference": "Bab 2.3 — Sepuluh Tahapan Proses Penyimpanan Dokumen"
+  },
+  {
+    "id": 16,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Dalam 5 pilar prosedur Administrasi Keluar dan Masuk Dokumen, urutan 3 langkah pelaksanaan pada pilar 'Pengelolaan Dokumen Masuk' adalah...",
+    "options": [
+      "Indeksasi kode metadata → Pengorganisasian berkas → Pemusnahan salinan fisik lama",
+      "Penerimaan dokumen → Pencatatan awal → Verifikasi kelengkapan dan keabsahan",
+      "Pengamanan fisik tahan api → Pengaturan hak akses → Pelaporan mutasi periodik",
+      "Persetujuan pejabat berwenang → Pencatatan dokumen keluar → Penyimpanan salinan/arsip"
+    ],
+    "option_explanations": [
+      "Salah. Indeksasi dan pengorganisasian berkas merupakan langkah pada Pilar 3 (Sistem Indeksasi & Pengorganisasian).",
+      "Benar. Pilar 1 (Pengelolaan Dokumen Masuk) terdiri atas: (a) Penerimaan dokumen, (b) Pencatatan awal/register dokumen masuk, dan (c) Verifikasi kelengkapan dan keabsahan.",
+      "Salah. Pengamanan dan pengaturan hak akses adalah Pilar 4, sedangkan pelaporan mutasi adalah Pilar 5.",
+      "Salah. Persetujuan pejabat, pencatatan keluar, dan penyimpanan salinan/arsip merupakan langkah pada Pilar 2 (Pengelolaan Dokumen Keluar)."
+    ],
+    "answer_index": 1,
+    "explanation": "Pengelolaan Dokumen Masuk meliputi penerimaan dokumen, pencatatan awal pada register masuk, dan verifikasi kelengkapan serta keabsahan.",
+    "reference": "Bab 2.4 — Administrasi Keluar dan Masuk Dokumen"
+  },
+  {
+    "id": 17,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Sebelum suatu dokumen resmi dikeluarkan dari unit kerja bank, 3 langkah wajib pada pilar 'Pengelolaan Dokumen Keluar' adalah...",
+    "options": [
+      "Enkripsi dokumen digital, pemusnahan berkas asli, dan pengiriman tanpa menyimpan salinan",
+      "Penerimaan dokumen, pencatatan register masuk, dan verifikasi tanda tangan pihak eksternal",
+      "Persetujuan pejabat berwenang, pencatatan dokumen keluar, dan penyimpanan salinan/arsip (file copy)",
+      "Audit berkala dokumen, evaluasi proses penyimpanan, dan perubahan klasifikasi kerahasiaan"
+    ],
+    "option_explanations": [
+      "Salah. Dokumen keluar justru wajib disimpan salinannya (file copy), bukan dimusnahkan tanpa salinan.",
+      "Salah. Langkah tersebut merupakan prosedur Pengelolaan Dokumen Masuk (Pilar 1), bukan dokumen keluar.",
+      "Benar. Pilar 2 (Pengelolaan Dokumen Keluar) mengharuskan (a) persetujuan pejabat berwenang, (b) pencatatan dokumen keluar, dan (c) penyimpanan salinan/arsip (file copy).",
+      "Salah. Audit berkala merupakan bagian dari Pilar 5 (Pelaporan & Audit), bukan langkah pengeluaran dokumen."
+    ],
+    "answer_index": 2,
+    "explanation": "Pengelolaan Dokumen Keluar mewajibkan persetujuan pejabat berwenang, pencatatan dokumen keluar, dan penyimpanan file copy sebagai arsip.",
+    "reference": "Bab 2.4 — Administrasi Keluar dan Masuk Dokumen"
+  },
+  {
+    "id": 18,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Tujuan utama dari Pilar 3 (Sistem Indeksasi & Pengorganisasian) dalam administrasi keluar dan masuk dokumen adalah...",
+    "options": [
+      "Membatasi jumlah dokumen yang boleh diterima dari nasabah setiap akhir periode pelaporan",
+      "Memastikan seluruh dokumen keluar telah ditandatangani oleh direktur utama bank sebelum dikirim",
+      "Melakukan pemusnahan langsung seluruh dokumen fisik setelah selesai dipindai ke dalam sistem",
+      "Memberikan kode/metadata dan mengorganisasi berkas secara sistematis agar cepat ditemukan kembali"
+    ],
+    "option_explanations": [
+      "Salah. Sistem indeksasi bertujuan mempermudah pencarian dan keteraturan arsip, bukan membatasi penerimaan dokumen nasabah.",
+      "Salah. Persetujuan pejabat berwenang merupakan langkah pada Pilar 2 (Pengelolaan Dokumen Keluar), bukan fungsi indeksasi.",
+      "Salah. Sistem indeksasi tidak bertujuan memusnahkan dokumen fisik secara langsung setelah pemindaian.",
+      "Benar. Pilar 3 mencakup indeksasi dokumen (pemberian kode/metadata) dan pengorganisasian berkas secara sistematis agar dokumen cepat ditemukan kembali saat dibutuhkan."
+    ],
+    "answer_index": 3,
+    "explanation": "Sistem Indeksasi & Pengorganisasian memberi kode/metadata dan menata berkas secara sistematis guna menjamin kecepatan temu kembali dokumen.",
+    "reference": "Bab 2.4 — Administrasi Keluar dan Masuk Dokumen"
+  },
+  {
+    "id": 19,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Dalam 5 pilar prosedur Administrasi Keluar dan Masuk Dokumen, langkah pengamanan fisik (tahan api/lembap), enkripsi digital, dan pengaturan hak akses berbasis kewenangan termasuk dalam...",
+    "options": [
+      "Pilar 4: Keamanan & Akses",
+      "Pilar 5: Pelaporan & Audit",
+      "Pilar 3: Sistem Indeksasi & Pengorganisasian",
+      "Pilar 1: Pengelolaan Dokumen Masuk"
+    ],
+    "option_explanations": [
+      "Benar. Pilar 4 (Keamanan & Akses) meliputi pengamanan dokumen (fisik tahan api/lembap & enkripsi digital) serta pengaturan hak akses berbasis kewenangan.",
+      "Salah. Pilar 5 menangani pelaporan posisi/mutasi dokumen secara periodik serta audit berkala.",
+      "Salah. Pilar 3 menangani pemberian kode/metadata dan pengorganisasian berkas.",
+      "Salah. Pilar 1 menangani penerimaan, registrasi awal, dan verifikasi dokumen masuk."
+    ],
+    "answer_index": 0,
+    "explanation": "Pilar 4 (Keamanan & Akses) menjaga keamanan fisik maupun digital dokumen serta membatasi hak akses sesuai kewenangan.",
+    "reference": "Bab 2.4 — Administrasi Keluar dan Masuk Dokumen"
+  },
+  {
+    "id": 20,
+    "topic": "Mengelola Administrasi Pembayaran",
+    "difficulty": "Mudah",
+    "question": "Tiga metode pembayaran utama yang dikelola pada Tahap 3 (Pengelolaan Metode Pembayaran) dalam kerangka umum administrasi pembayaran adalah...",
+    "options": [
+      "Transfer bank, cek, dan pembayaran elektronik (platform digital / e-wallet)",
+      "Pembayaran tunai loket, barter barang dagangan, dan wesel pos tradisional",
+      "Letter of Credit, Bank Garansi, dan Documentary Collection antarnegara",
+      "Obligasi korporasi, saham pasar modal, dan sertifikat deposito berjangka"
+    ],
+    "option_explanations": [
+      "Benar. Modul menetapkan 3 metode utama pada pengelolaan metode pembayaran yaitu transfer bank, cek (penerbitan & pengiriman), dan pembayaran elektronik (platform digital/e-wallet).",
+      "Salah. Barter barang dan wesel pos bukan merupakan metode pembayaran yang dikelola pada Bab 3.1.",
+      "Salah. LC, Bank Garansi, dan Documentary Collection adalah instrumen perdagangan internasional, bukan 3 metode pada Bab 3.1 modul ini.",
+      "Salah. Obligasi, saham, dan deposito adalah produk investasi (Administrasi Investasi), bukan metode pembayaran operasional."
+    ],
+    "answer_index": 0,
+    "explanation": "Tahap Pengelolaan Metode Pembayaran mencakup pengelolaan transfer bank, cek, dan pembayaran elektronik disertai rekonsiliasi pembayaran rutin.",
+    "reference": "Bab 3.1 — Kerangka Umum Pengelolaan Administrasi Pembayaran (7 Tahap)"
+  },
+  {
+    "id": 21,
+    "topic": "Mengelola Administrasi Pembayaran",
+    "difficulty": "Sedang",
+    "question": "Dalam Kerangka Umum Pengelolaan Administrasi Pembayaran (7 Tahap), 3 informasi pokok yang wajib dimuat dalam 'Laporan Berkala' pada Tahap 5 (Pelaporan Pembayaran) adalah...",
+    "options": [
+      "Total pembayaran per periode, rincian per kategori, dan analisis pembayaran terlambat/tidak sesuai",
+      "Daftar kolektibilitas kredit debitur, proyeksi pertumbuhan PDB, dan nilai wajar agunan properti",
+      "Jumlah dokumen masuk harian, jadwal pemusnahan arsip, dan daftar hak akses pengguna sistem",
+      "Rasio kecukupan modal bank, tingkat suku bunga deposito, dan volume transaksi pasar modal"
+    ],
+    "option_explanations": [
+      "Benar. Tahap 5 (Pelaporan Pembayaran) menetapkan laporan berkala memuat (a) total pembayaran per periode, (b) rincian per kategori, dan (c) analisis pembayaran terlambat atau tidak sesuai.",
+      "Salah. Kolektibilitas kredit dan nilai wajar agunan berkaitan dengan penilaian kualitas aset dan CKPN, bukan laporan pembayaran.",
+      "Salah. Jumlah dokumen masuk dan jadwal pemusnahan arsip adalah laporan tata kelola dokumen.",
+      "Salah. Rasio kecukupan modal dan volume pasar modal bukan isi laporan berkala administrasi pembayaran."
+    ],
+    "answer_index": 0,
+    "explanation": "Laporan berkala pembayaran menyajikan total pembayaran per periode, rincian per kategori (vendor, karyawan, dll.), dan analisis pembayaran yang terlambat atau tidak sesuai.",
+    "reference": "Bab 3.1 — Kerangka Umum Pengelolaan Administrasi Pembayaran (7 Tahap)"
+  },
+  {
+    "id": 22,
+    "topic": "Mengelola Administrasi Pembayaran",
+    "difficulty": "Mudah",
+    "question": "Tujuan utama dilakukannya 'Pengawasan Pembayaran' dan 'Audit Internal' pada Tahap 4 kerangka umum administrasi pembayaran adalah...",
+    "options": [
+      "Menentukan besaran tarif bunga simpanan nasabah dan menyusun strategi pemasaran produk digital",
+      "Menghitung nilai cadangan kerugian penurunan nilai kolektif berdasarkan probabilitas gagal bayar",
+      "Mendeteksi kesalahan atau indikasi fraud serta menilai kepatuhan prosedur dan dokumentasi",
+      "Mengklasifikasikan arsip aktif dan inaktif sebelum dilakukan pemindahan ke ruang arsip pusat"
+    ],
+    "option_explanations": [
+      "Salah. Penetapan bunga simpanan dan strategi pemasaran bukan fungsi pengawasan maupun audit administrasi pembayaran.",
+      "Salah. Perhitungan CKPN kolektif merupakan ruang lingkup Bab 6, bukan pengawasan administrasi pembayaran.",
+      "Benar. Pengawasan pembayaran memantau laporan transaksi untuk mendeteksi kesalahan/indikasi fraud, sedangkan audit internal berkala menilai kepatuhan prosedur dan kecukupan dokumentasi.",
+      "Salah. Klasifikasi arsip merupakan ruang lingkup pengelolaan dokumen (Bab 2)."
+    ],
+    "answer_index": 2,
+    "explanation": "Tahap Pengawasan dan Audit bertujuan mendeteksi kesalahan atau indikasi fraud serta mengevaluasi kepatuhan prosedur dan kecukupan dokumentasi pembayaran.",
+    "reference": "Bab 3.1 — Kerangka Umum Pengelolaan Administrasi Pembayaran (7 Tahap)"
+  },
+  {
+    "id": 23,
+    "topic": "Mengelola Administrasi Pembayaran",
+    "difficulty": "Mudah",
+    "question": "Fokus dari Tahap 7 (Pelatihan & Pengembangan Karyawan) dalam kerangka umum administrasi pembayaran adalah...",
+    "options": [
+      "Menyelenggarakan proses rekrutmen calon pegawai baru dan merancang struktur remunerasi direksi",
+      "Memberikan sertifikasi penilaian agunan properti bagi tim analis kredit di seluruh kantor cabang",
+      "Melatih akurasi prosedur pembayaran dan meningkatkan kesadaran risiko fraud serta kerahasiaan",
+      "Melatih tenaga pemasaran dalam menjual produk obligasi serta reksa dana kepada nasabah korporasi"
+    ],
+    "option_explanations": [
+      "Salah. Rekrutmen pegawai dan struktur remunerasi merupakan fungsi umum Administrasi SDM, bukan Tahap 7 administrasi pembayaran.",
+      "Salah. Sertifikasi penilaian agunan properti berkaitan dengan perkreditan, bukan Tahap 7 administrasi pembayaran.",
+      "Benar. Tahap 7 mencakup pelatihan prosedur (akurasi & kepatuhan administrasi pembayaran) dan kesadaran keamanan (kewaspadaan risiko fraud dan kerahasiaan informasi keuangan).",
+      "Salah. Pelatihan pemasaran obligasi tidak berkaitan dengan prosedur administrasi pembayaran."
+    ],
+    "answer_index": 2,
+    "explanation": "Pelatihan & Pengembangan Karyawan pada administrasi pembayaran menekankan akurasi/kepatuhan prosedur serta kesadaran keamanan terhadap risiko fraud dan kerahasiaan informasi keuangan.",
+    "reference": "Bab 3.1 — Kerangka Umum Pengelolaan Administrasi Pembayaran (7 Tahap)"
+  },
+  {
+    "id": 24,
+    "topic": "Pembayaran Pihak Ketiga vs. Nasabah",
+    "difficulty": "Mudah",
+    "question": "Contoh objek kewajiban pembayaran kepada PIHAK KETIGA (KUK 2.1) menurut modul meliputi...",
+    "options": [
+      "Pembayaran kepada vendor, penyedia layanan, pajak, dan biaya operasional lainnya",
+      "Pembayaran dividen kepada pemegang saham, bonus direksi, dan dana pensiun karyawan",
+      "Pencairan fasilitas kredit modal kerja, penempatan antarbank, dan pembelian surat berharga",
+      "Pengembalian dana (refund), pembayaran bunga simpanan, hasil investasi, dan klaim asuransi"
+    ],
+    "option_explanations": [
+      "Benar. Kewajiban pembayaran kepada pihak ketiga (KUK 2.1) mencakup pembayaran kepada vendor, penyedia layanan, pajak, dan biaya operasional lainnya.",
+      "Salah. Dividen dan dana pensiun bukan contoh objek utama KUK 2.1 yang dirinci dalam modul.",
+      "Salah. Pencairan kredit, penempatan antarbank, dan surat berharga adalah penanaman Aset Produktif bank.",
+      "Salah. Refund, pembayaran bunga, hasil investasi, dan klaim asuransi/jaminan merupakan objek kewajiban pembayaran kepada NASABAH (KUK 2.2)."
+    ],
+    "answer_index": 0,
+    "explanation": "Kewajiban pembayaran kepada pihak ketiga (KUK 2.1) meliputi pembayaran kepada vendor, penyedia layanan, pajak, dan biaya operasional lainnya.",
+    "reference": "Bab 3.2 — Penerbitan Kewajiban Pembayaran kepada Pihak Ketiga (8 Tahap)"
+  },
+  {
+    "id": 25,
+    "topic": "Pembayaran Pihak Ketiga vs. Nasabah",
+    "difficulty": "Sedang",
+    "question": "Pada Tahap 2 penerbitan kewajiban pembayaran kepada pihak ketiga (Dokumen Pendukung), tiga elemen kunci yang wajib diverifikasi keakuratannya adalah...",
+    "options": [
+      "Nomor indeks arsip, jadwal retensi dokumen, dan lokasi ruang penyimpanan fisik",
+      "Nama nasabah pemilik tabungan, riwayat transaksi sebelumnya, dan jenis produk investasi",
+      "Status kolektibilitas kredit, nilai wajar agunan, dan suku bunga efektif pinjaman",
+      "Nominal pembayaran, tanggal jatuh tempo, dan detail rekening/identitas pihak ketiga"
+    ],
+    "option_explanations": [
+      "Salah. Indeks arsip dan jadwal retensi adalah elemen pengelolaan penyimpanan dokumen.",
+      "Salah. Nama nasabah dan riwayat transaksi sebelumnya merupakan dokumen pendukung pada pembayaran kewajiban kepada nasabah (KUK 2.2).",
+      "Salah. Kolektibilitas, nilai agunan, dan EIR adalah elemen penilaian kualitas aset dan CKPN.",
+      "Benar. Pada Tahap 2 pembayaran ke pihak ketiga, petugas memverifikasi keakuratan dokumen pendukung meliputi nominal pembayaran, tanggal jatuh tempo, dan detail rekening/identitas pihak ketiga."
+    ],
+    "answer_index": 3,
+    "explanation": "Verifikasi dokumen pendukung pada pembayaran pihak ketiga menitikberatkan pada nominal pembayaran, tanggal jatuh tempo, dan detail rekening/identitas pihak ketiga.",
+    "reference": "Bab 3.2 — Penerbitan Kewajiban Pembayaran kepada Pihak Ketiga (8 Tahap)"
+  },
+  {
+    "id": 26,
+    "topic": "Pembayaran Pihak Ketiga vs. Nasabah",
+    "difficulty": "Mudah",
+    "question": "Mengapa pada Tahap 4 (Pemrosesan Pembayaran) kewajiban kepada pihak ketiga bank wajib menetapkan jadwal pembayaran yang tepat waktu?",
+    "options": [
+      "Untuk menurunkan rasio cadangan kerugian penurunan nilai pada portofolio kredit",
+      "Untuk menggantikan kebutuhan tanda tangan persetujuan pejabat berwenang",
+      "Untuk menghindari timbulnya denda keterlambatan, penalti kontrak, atau sanksi pajak",
+      "Untuk mempercepat proses klasifikasi dokumen ke dalam arsip inaktif jangka panjang"
+    ],
+    "option_explanations": [
+      "Salah. Jadwal pembayaran vendor tidak memengaruhi perhitungan CKPN portofolio kredit.",
+      "Salah. Penjadwalan tepat waktu tidak pernah menggantikan prosedur otorisasi pejabat berwenang (Tahap 3).",
+      "Benar. Penjadwalan pembayaran tepat waktu pada kewajiban pihak ketiga bertujuan menghindari denda keterlambatan/penalti kontrak, sanksi pajak, serta gangguan pasokan operasional.",
+      "Salah. Ketepatan jadwal pembayaran tidak bertujuan mempercepat klasifikasi arsip inaktif."
+    ],
+    "answer_index": 2,
+    "explanation": "Penjadwalan pembayaran tepat waktu ke pihak ketiga mencegah denda keterlambatan, penalti kontrak, sanksi pajak, dan terganggunya pasokan operasional.",
+    "reference": "Bab 3.2 — Penerbitan Kewajiban Pembayaran kepada Pihak Ketiga (8 Tahap)"
+  },
+  {
+    "id": 27,
+    "topic": "Pembayaran Pihak Ketiga vs. Nasabah",
+    "difficulty": "Mudah",
+    "question": "Jenis kewajiban bank kepada NASABAH yang dikelola melalui KUK 2.2 (Pembukuan dan Pembayaran Kewajiban kepada Nasabah) mencakup...",
+    "options": [
+      "Pembayaran pajak penghasilan perusahaan, iuran regulator, dan biaya cetak formulir operasional",
+      "Pembayaran tagihan listrik kantor cabang, sewa gedung, pengadaan perangkat TI, dan jasa konsultan",
+      "Pengembalian dana (refund), pembayaran bunga, pembayaran hasil investasi, dan klaim asuransi atau jaminan",
+      "Pembayaran gaji pegawai kontrak, biaya pelatihan karyawan, dan jasa keamanan pihak eksternal"
+    ],
+    "option_explanations": [
+      "Salah. Pajak perusahaan dan biaya operasional adalah kewajiban pembayaran kepada pihak ketiga (KUK 2.1).",
+      "Salah. Listrik, sewa gedung, perangkat TI, dan konsultan merupakan kewajiban pembayaran kepada pihak ketiga/vendor (KUK 2.1).",
+      "Benar. Kewajiban pembayaran kepada nasabah (KUK 2.2) meliputi pengembalian dana (refund), pembayaran bunga, pembayaran hasil investasi, serta pembayaran klaim asuransi atau jaminan.",
+      "Salah. Biaya pelatihan dan jasa keamanan pihak eksternal bukan merupakan kewajiban pembayaran kepada nasabah."
+    ],
+    "answer_index": 2,
+    "explanation": "Kewajiban bank kepada nasabah (KUK 2.2) meliputi refund, pembayaran bunga, hasil investasi, dan pembayaran klaim asuransi atau jaminan.",
+    "reference": "Bab 3.3 — Pembukuan dan Pembayaran Kewajiban kepada Nasabah (8 Tahap)"
+  },
+  {
+    "id": 28,
+    "topic": "Pembayaran Pihak Ketiga vs. Nasabah",
+    "difficulty": "Sedang",
+    "question": "Dokumen pendukung khas yang wajib dikumpulkan dan diverifikasi pada Tahap 2 pembukuan dan pembayaran kewajiban kepada NASABAH adalah...",
+    "options": [
+      "Laporan laba rugi bulanan, daftar aset non produktif, dan proyeksi skenario makroekonomi",
+      "Surat permohonan nasabah, bukti transaksi sebelumnya, perjanjian produk/polis, serta faktur relevan",
+      "Kontrak pengadaan barang, berita acara serah terima vendor, dan nota pembelian alat tulis kantor",
+      "Surat ketetapan pajak korporasi, daftar hadir karyawan, dan laporan audit operasional cabang"
+    ],
+    "option_explanations": [
+      "Salah. Laporan laba rugi dan skenario makroekonomi bukan dokumen pendukung verifikasi pembayaran nasabah.",
+      "Benar. Pembayaran kewajiban kepada nasabah didukung dokumen khas berupa surat permohonan nasabah, bukti transaksi sebelumnya, perjanjian produk/polis, dan faktur relevan.",
+      "Salah. Kontrak pengadaan, berita acara serah terima, dan nota pembelian merupakan dokumen pendukung khas pembayaran ke pihak ketiga (KUK 2.1).",
+      "Salah. Surat ketetapan pajak dan daftar hadir karyawan bukan dokumen pendukung pembayaran kewajiban kepada nasabah."
+    ],
+    "answer_index": 1,
+    "explanation": "Dokumen pendukung pembayaran kewajiban kepada nasabah meliputi surat permohonan nasabah, bukti transaksi sebelumnya, perjanjian produk/polis, dan faktur relevan.",
+    "reference": "Bab 3.3 — Pembukuan dan Pembayaran Kewajiban kepada Nasabah (8 Tahap)"
+  },
+  {
+    "id": 29,
+    "topic": "Pembayaran Pihak Ketiga vs. Nasabah",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan perbandingan elemen wajib pencatatan di buku besar (general ledger), informasi tambahan yang secara spesifik dicatat pada pembayaran ke NASABAH dibanding pihak ketiga adalah...",
+    "options": [
+      "Nama pejabat pembuat laporan dan tanggal audit internal berikutnya",
+      "Nomor kontrak pengadaan dan besaran denda keterlambatan vendor",
+      "Nama nasabah dan metode pembayaran (selain tanggal dan jumlah dibayarkan)",
+      "Nilai wajar agunan dan tingkat suku bunga efektif fasilitas kredit"
+    ],
+    "option_explanations": [
+      "Salah. Tanggal audit internal berikutnya tidak dicatat dalam jurnal buku besar pembayaran.",
+      "Salah. Nomor kontrak pengadaan dan denda vendor berkaitan dengan pihak ketiga, bukan elemen buku besar nasabah.",
+      "Benar. Pada tabel perbandingan Bab 3.4, pencatatan buku besar pembayaran ke nasabah wajib mencakup tanggal pembayaran, jumlah dibayarkan, nama nasabah, dan metode pembayaran.",
+      "Salah. Nilai wajar agunan dan suku bunga efektif bukan elemen pencatatan buku besar pembayaran kewajiban nasabah."
+    ],
+    "answer_index": 2,
+    "explanation": "Pembukuan ke buku besar untuk pembayaran nasabah wajib memuat tanggal pembayaran, jumlah yang dibayarkan, nama nasabah, dan metode pembayaran.",
+    "reference": "Bab 3.4 — Perbandingan Ringkas: Pembayaran ke Pihak Ketiga vs. Pembayaran ke Nasabah"
+  },
+  {
+    "id": 30,
+    "topic": "Pembayaran Pihak Ketiga vs. Nasabah",
+    "difficulty": "Sedang",
+    "question": "Risiko utama yang dihadapi bank apabila terlambat melaksanakan kewajiban pembayaran kepada NASABAH (dibandingkan keterlambatan ke pihak ketiga) adalah...",
+    "options": [
+      "Terganggunya pasokan barang operasional kantor cabang dan penalti kontrak vendor",
+      "Penurunan kualitas properti terbengkalai dan meningkatnya saldo rekening antar kantor",
+      "Pelanggaran perjanjian, pengaduan nasabah, risiko hukum, dan risiko reputasi",
+      "Keterlambatan penyetoran pajak badan dan denda administrasi perpajakan"
+    ],
+    "option_explanations": [
+      "Salah. Gangguan pasokan operasional dan penalti kontrak vendor adalah risiko utama keterlambatan pembayaran ke pihak ketiga (KUK 2.1).",
+      "Salah. Properti terbengkalai dan rekening antar kantor berkaitan dengan klasifikasi Aset Non Produktif (Bab 5).",
+      "Benar. Sesuai tabel perbandingan Bab 3.4, keterlambatan pembayaran ke nasabah menimbulkan risiko pelanggaran perjanjian nasabah, pengaduan nasabah, risiko hukum, dan risiko reputasi bank.",
+      "Salah. Sanksi pajak merupakan risiko keterlambatan pembayaran kewajiban pajak ke pihak ketiga (KUK 2.1)."
+    ],
+    "answer_index": 2,
+    "explanation": "Keterlambatan pembayaran kepada nasabah berdampak langsung pada pelanggaran perjanjian, pengaduan nasabah, risiko hukum, dan risiko reputasi bank.",
+    "reference": "Bab 3.4 — Perbandingan Ringkas: Pembayaran ke Pihak Ketiga vs. Pembayaran ke Nasabah"
+  },
+  {
+    "id": 31,
+    "topic": "Pembayaran Pihak Ketiga vs. Nasabah",
+    "difficulty": "Mudah",
+    "question": "Pada tahap prosedur persetujuan (Tahap 3) baik untuk pembayaran ke pihak ketiga maupun kepada nasabah, dua aktivitas utama yang dilakukan adalah...",
+    "options": [
+      "Memperoleh otorisasi/tanda tangan pejabat berwenang dan mencatat kewajiban ke sistem akuntansi",
+      "Melakukan rekonsiliasi buku besar akhir bulan dan menyusun laporan audit internal berkala",
+      "Memilih metode pembayaran elektronik dan memusnahkan seluruh berkas permohonan asli",
+      "Menghitung tarif pajak vendor dan menyampaikan laporan posisi keuangan kepada investor"
+    ],
+    "option_explanations": [
+      "Benar. Pada Tahap 3 (Prosedur Persetujuan), bank memperoleh otorisasi/tanda tangan manajer atau pejabat berwenang sesuai matriks kewenangan lalu mencatat kewajiban ke sistem akuntansi/keuangan.",
+      "Salah. Rekonsiliasi dan pelaporan berada di Tahap 6, sedangkan audit internal berada di Tahap 7.",
+      "Salah. Pemilihan metode pembayaran berada di Tahap 4, dan berkas asli tidak dimusnahkan melainkan diarsipkan.",
+      "Salah. Penyampaian laporan posisi keuangan kepada investor merupakan ruang lingkup pelaporan keuangan (Bab 4)."
+    ],
+    "answer_index": 0,
+    "explanation": "Tahap Prosedur Persetujuan memastikan setiap kewajiban pembayaran mendapat otorisasi pejabat berwenang sebelum dicatat ke dalam sistem akuntansi/keuangan.",
+    "reference": "Bab 3.2 & 3.3 — Penerbitan & Pembukuan Kewajiban Pembayaran"
+  },
+  {
+    "id": 32,
+    "topic": "Laporan Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Laporan Administrasi Perbankan berperan strategis sebagai instrumen vital untuk menjamin tiga hal utama di sektor perbankan, yaitu...",
+    "options": [
+      "Transparansi, akuntabilitas, dan kepatuhan terhadap regulasi",
+      "Ekspansi kredit, promosi produk, dan penghimpunan dana murah",
+      "Peningkatan bunga pinjaman, akuisisi vendor, dan perdagangan saham",
+      "Efisiensi biaya pajak, penghapusan arsip, dan pengurangan cabang"
+    ],
+    "option_explanations": [
+      "Benar. Modul menegaskan Laporan Administrasi Perbankan merupakan instrumen vital untuk menjamin transparansi, akuntabilitas, dan kepatuhan terhadap regulasi bagi seluruh pemangku kepentingan.",
+      "Salah. Ekspansi kredit, promosi produk, dan penghimpunan dana adalah target bisnis, bukan 3 fungsi strategis laporan administrasi.",
+      "Salah. Peningkatan bunga dan akuisisi vendor tidak sesuai dengan peran strategis laporan administrasi pada modul.",
+      "Salah. Efisiensi pajak dan pengurangan cabang bukan tujuan strategis penyusunan laporan administrasi perbankan."
+    ],
+    "answer_index": 0,
+    "explanation": "Laporan Administrasi Perbankan menjamin transparansi, akuntabilitas, dan kepatuhan terhadap regulasi sekaligus memberi informasi strategis bagi pemangku kepentingan.",
+    "reference": "Bab 4.1 — Peran Strategis Laporan Administrasi Perbankan"
+  },
+  {
+    "id": 33,
+    "topic": "Laporan Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Tiga jenis laporan spesifik yang termasuk dalam kategori 'Laporan Keuangan' pada 7 jenis laporan administrasi perbankan dalam modul adalah...",
+    "options": [
+      "Laporan Risiko Kredit, Laporan Risiko Pasar, dan Laporan Risiko Operasional",
+      "Laporan Laba Rugi, Neraca (Laporan Posisi Keuangan), dan Laporan Arus Kas",
+      "Laporan Kinerja Investasi, Laporan CKPN, dan Laporan Kegiatan Pencucian Uang",
+      "Laporan Volume Transaksi, Laporan Kualitas Layanan, dan Laporan Audit Internal"
+    ],
+    "option_explanations": [
+      "Salah. Risiko Kredit, Risiko Pasar, dan Risiko Operasional termasuk dalam kategori Laporan Manajemen Risiko.",
+      "Benar. Kategori Laporan Keuangan pada tabel Bab 4.2 terdiri atas Laporan Laba Rugi, Neraca (Laporan Posisi Keuangan), dan Laporan Arus Kas.",
+      "Salah. Kinerja Investasi (Pasar Modal), CKPN (Cadangan Kerugian), dan APU (Kepatuhan) berada pada kategori terpisah.",
+      "Salah. Volume Transaksi dan Kualitas Layanan termasuk Laporan Kinerja Operasional, sedangkan Audit Internal termasuk Laporan Kepatuhan."
+    ],
+    "answer_index": 1,
+    "explanation": "Kategori Laporan Keuangan mencakup Laporan Laba Rugi, Neraca, dan Laporan Arus Kas yang diperuntukkan bagi manajemen, investor, dan regulator.",
+    "reference": "Bab 4.2 — Tujuh Jenis Laporan Administrasi Perbankan dan Peruntukannya"
+  },
+  {
+    "id": 34,
+    "topic": "Laporan Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Tiga jenis risiko yang dilaporkan dalam kategori 'Laporan Manajemen Risiko' menurut tabel 7 jenis laporan administrasi perbankan di modul adalah...",
+    "options": [
+      "Risiko Hukum, Risiko Reputasi, dan Risiko Stratejik",
+      "Risiko Politik, Risiko Negara, dan Risiko Bencana Alam",
+      "Risiko Likuiditas, Risiko Kepatuhan, dan Risiko Siber",
+      "Risiko Kredit, Risiko Pasar, dan Risiko Operasional"
+    ],
+    "option_explanations": [
+      "Salah. Ketiga risiko tersebut tidak tercantum sebagai 3 komponen Laporan Manajemen Risiko pada tabel inti Bab 4.2.",
+      "Salah. Risiko politik dan bencana alam bukan klasifikasi Laporan Manajemen Risiko pada modul.",
+      "Salah. Risiko Likuiditas, Kepatuhan, dan Siber bukan 3 jenis risiko yang tercantum dalam tabel inti Bab 4.2.",
+      "Benar. Pada tabel Bab 4.2 modul, Laporan Manajemen Risiko mencakup Risiko Kredit (gagal bayar debitur), Risiko Pasar (suku bunga & nilai tukar), dan Risiko Operasional (proses operasional internal)."
+    ],
+    "answer_index": 3,
+    "explanation": "Laporan Manajemen Risiko pada modul meliputi Risiko Kredit, Risiko Pasar, dan Risiko Operasional bagi manajemen serta regulator (OJK & BI).",
+    "reference": "Bab 4.2 — Tujuh Jenis Laporan Administrasi Perbankan dan Peruntukannya"
+  },
+  {
+    "id": 35,
+    "topic": "Laporan Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Laporan Kegiatan Pencucian Uang (APU) dan Laporan Audit Internal termasuk dalam kategori laporan apa dan diperuntukkan bagi siapa?",
+    "options": [
+      "Laporan Kinerja Operasional; diperuntukkan bagi Dewan Direksi (evaluasi layanan) dan Investor (dividen)",
+      "Laporan Analisis Segmen; diperuntukkan bagi Manajemen (kontribusi segmen) dan Auditor (verifikasi PSAK)",
+      "Laporan Pasar Modal; diperuntukkan bagi Investor (portofolio) dan Regulator (kepatuhan pasar modal)",
+      "Laporan Kepatuhan; diperuntukkan bagi Regulator (kepatuhan hukum) dan Manajemen (peningkatan kontrol internal)"
+    ],
+    "option_explanations": [
+      "Salah. Laporan Kinerja Operasional berisi Laporan Volume Transaksi dan Laporan Kualitas Layanan.",
+      "Salah. Laporan Analisis Segmen berisi Laporan Kinerja Segmen (Retail Banking, Corporate Banking, Treasury).",
+      "Salah. Laporan Pasar Modal berisi Laporan Kinerja Investasi, bukan laporan APU maupun Audit Internal.",
+      "Benar. Laporan Kegiatan Pencucian Uang (APU) dan Laporan Audit Internal tergolong Laporan Kepatuhan yang diperuntukkan bagi Regulator dan Manajemen (peningkatan kontrol internal)."
+    ],
+    "answer_index": 3,
+    "explanation": "Laporan Kepatuhan mencakup Laporan Kegiatan Pencucian Uang (APU) dan Laporan Audit Internal untuk Regulator dan Manajemen.",
+    "reference": "Bab 4.2 — Tujuh Jenis Laporan Administrasi Perbankan dan Peruntukannya"
+  },
+  {
+    "id": 36,
+    "topic": "Laporan Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Laporan yang digunakan manajemen untuk mengevaluasi kontribusi Retail Banking, Corporate Banking, dan Treasury terhadap kinerja keseluruhan bank adalah...",
+    "options": [
+      "Laporan Cadangan Kerugian (Laporan CKPN)",
+      "Laporan Pasar Modal (Laporan Kinerja Investasi)",
+      "Laporan Analisis Segmen (Laporan Kinerja Segmen)",
+      "Laporan Kinerja Operasional (Volume Transaksi)"
+    ],
+    "option_explanations": [
+      "Salah. Laporan Cadangan Kerugian (CKPN) digunakan manajemen dan auditor untuk mengevaluasi kecukupan cadangan pinjaman.",
+      "Salah. Laporan Pasar Modal berfokus pada hasil investasi dan proyeksi portofolio investasi.",
+      "Benar. Laporan Analisis Segmen (Laporan Kinerja Segmen) mengevaluasi kontribusi segmen Retail Banking, Corporate Banking, dan Treasury bagi manajemen sebagai dasar keputusan strategis.",
+      "Salah. Laporan Kinerja Operasional berfokus pada volume transaksi dan kualitas layanan/kepuasan nasabah."
+    ],
+    "answer_index": 2,
+    "explanation": "Laporan Analisis Segmen menyajikan kinerja segmen seperti Retail Banking, Corporate Banking, dan Treasury untuk dasar keputusan strategis manajemen.",
+    "reference": "Bab 4.2 — Tujuh Jenis Laporan Administrasi Perbankan dan Peruntukannya"
+  },
+  {
+    "id": 37,
+    "topic": "Laporan Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Siapakah dua pemangku kepentingan utama yang menjadi peruntukan 'Laporan Cadangan Kerugian (CKPN)' menurut tabel 7 jenis laporan pada modul?",
+    "options": [
+      "Manajemen (kecukupan cadangan) dan Auditor (verifikasi kepatuhan standar akuntansi)",
+      "Regulator Pasar Modal (proyeksi obligasi) dan Divisi Pemasaran (riset pasar)",
+      "Dewan Direksi (kepuasan layanan) dan Vendor (status pembayaran faktur)",
+      "Investor (evaluasi harga saham) dan Nasabah (pemantauan saldo simpanan)"
+    ],
+    "option_explanations": [
+      "Benar. Laporan Cadangan Kerugian Pinjaman (CKPN) diperuntukkan bagi Manajemen untuk mengevaluasi kecukupan tingkat cadangan dan bagi Auditor untuk memverifikasi kepatuhan terhadap standar akuntansi.",
+      "Salah. Regulator pasar modal dan divisi pemasaran bukan peruntukan Laporan Cadangan Kerugian.",
+      "Salah. Vendor dan evaluasi kepuasan layanan bukan peruntukan Laporan CKPN.",
+      "Salah. Nasabah bukan pemangku kepentingan peruntukan Laporan Cadangan Kerugian (CKPN) dalam tabel Bab 4.2."
+    ],
+    "answer_index": 0,
+    "explanation": "Laporan Cadangan Kerugian (CKPN) ditujukan bagi Manajemen (menilai kecukupan cadangan) dan Auditor (memverifikasi kepatuhan standar akuntansi).",
+    "reference": "Bab 4.2 — Tujuh Jenis Laporan Administrasi Perbankan dan Peruntukannya"
+  },
+  {
+    "id": 38,
+    "topic": "Proses Penyusunan Laporan",
+    "difficulty": "Sedang",
+    "question": "Pada Tahap 2 (Pengumpulan Data) dalam 9 tahap penyusunan laporan sesuai manual bank, tiga sumber data utama yang dihimpun dan di-cross-check adalah...",
+    "options": [
+      "Daftar lelang properti pengadilan, surat izin impor nasabah, dan katalog produk investasi",
+      "Catatan keluhan nasabah di media sosial, profil karyawan baru, dan jadwal pemeliharaan gedung",
+      "Berita media massa, survei kepuasan vendor eksternal, dan laporan tahunan bank pesaing",
+      "Core Banking System, laporan keuangan sebelumnya, dan dokumen internal (kebijakan & prosedur)"
+    ],
+    "option_explanations": [
+      "Salah. Daftar lelang pengadilan dan izin impor bukan sumber data standar pada Tahap 2 penyusunan laporan.",
+      "Salah. Profil karyawan baru dan jadwal pemeliharaan gedung bukan tiga sumber data utama pada Tahap 2 manual bank.",
+      "Salah. Berita media massa dan laporan bank pesaing bukan sumber data utama penyusunan laporan sesuai manual bank.",
+      "Benar. Tahap 2 (Pengumpulan Data) menghimpun data dari Core Banking System, laporan keuangan sebelumnya, serta dokumen internal (kebijakan & prosedur), diikuti verifikasi melalui cross-check."
+    ],
+    "answer_index": 3,
+    "explanation": "Pengumpulan data penyusunan laporan bersumber dari Core Banking System, laporan keuangan sebelumnya, dan dokumen internal disertai cross-check.",
+    "reference": "Bab 4.3 — Proses Penyusunan Laporan Sesuai Manual Bank (9 Tahap)"
+  },
+  {
+    "id": 39,
+    "topic": "Proses Penyusunan Laporan",
+    "difficulty": "Sedang",
+    "question": "Dalam 9 tahap penyusunan laporan sesuai manual bank, urutan langkah yang benar setelah 'Penyusunan Laporan' (Tahap 4) hingga 'Distribusi' (Tahap 7) adalah...",
+    "options": [
+      "Tindak Lanjut & Monitoring (Tahap 5) → Persetujuan (Tahap 6) → Distribusi (Tahap 7)",
+      "Dokumentasi Arsip (Tahap 5) → Review dan Validasi (Tahap 6) → Distribusi (Tahap 7)",
+      "Review dan Validasi → Persetujuan & Penandatanganan → Distribusi",
+      "Persetujuan Manajemen (Tahap 5) → Analisis Data (Tahap 6) → Distribusi (Tahap 7)"
+    ],
+    "option_explanations": [
+      "Salah. Tindak Lanjut & Monitoring adalah Tahap 8 yang dilakukan setelah laporan didistribusikan.",
+      "Salah. Dokumentasi adalah tahap paling akhir (Tahap 9), bukan sebelum review dan distribusi.",
+      "Benar. Setelah Penyusunan Laporan (Tahap 4), urutan yang benar adalah Tahap 5 Review dan Validasi, Tahap 6 Persetujuan (termasuk penandatanganan pejabat berwenang), lalu Tahap 7 Distribusi.",
+      "Salah. Analisis Data dilakukan pada Tahap 3 (sebelum penyusunan laporan), bukan sesudah persetujuan."
+    ],
+    "answer_index": 2,
+    "explanation": "Urutan Tahap 4–9 penyusunan laporan manual bank adalah Penyusunan Laporan → Review & Validasi → Persetujuan → Distribusi → Tindak Lanjut & Monitoring → Dokumentasi.",
+    "reference": "Bab 4.3 — Proses Penyusunan Laporan Sesuai Manual Bank (9 Tahap)"
+  },
+  {
+    "id": 40,
+    "topic": "Proses Penyusunan Laporan",
+    "difficulty": "Mudah",
+    "question": "Tiga hal yang disajikan pada Tahap 4 (Penyusunan Laporan) sesuai manual bank agar laporan mudah dipahami dan informatif adalah...",
+    "options": [
+      "Salinan lengkap seluruh peraturan undang-undang tanpa ringkasan maupun tabel analisis",
+      "Daftar nama seluruh nasabah tabungan, kode sandi sistem internal, dan rincian gaji pegawai",
+      "Format standar bank, visualisasi grafik/tabel, dan rincian rasio serta mitigasi",
+      "Catatan tulis tangan staf, lampiran seluruh faktur fisik asli, dan transkrip rapat harian"
+    ],
+    "option_explanations": [
+      "Salah. Laporan harus ringkas, jelas, dan didukung analisis serta visualisasi, bukan sekadar salinan peraturan.",
+      "Salah. Daftar seluruh nasabah dan kode sandi sistem tidak disajikan dalam laporan karena melanggar kerahasiaan data.",
+      "Benar. Tahap 4 menekankan penggunaan format standar bank, penyertaan visualisasi (grafik, tabel, diagram), dan penyajian rincian informasi penting (rasio keuangan, tingkat risiko, langkah mitigasi).",
+      "Salah. Catatan tulis tangan dan lampiran faktur fisik asli bukan standar penyajian laporan administrasi perbankan."
+    ],
+    "answer_index": 2,
+    "explanation": "Penyusunan laporan menggunakan format standar bank, dilengkapi visualisasi (grafik/tabel/diagram) dan rincian informasi penting (rasio, risiko, mitigasi).",
+    "reference": "Bab 4.3 — Proses Penyusunan Laporan Sesuai Manual Bank (9 Tahap)"
+  },
+  {
+    "id": 41,
+    "topic": "Prosedur & Regulasi Penyusunan Laporan",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan 8 tahap prosedur dan regulasi penyusunan laporan (Bab 4.4), 4 komponen struktur format resmi laporan yang wajib dipenuhi pada Tahap 3 adalah...",
+    "options": [
+      "Sampul laporan, halaman judul, daftar isi, dan rincian laporan lengkap",
+      "Surat pengantar direksi, lampiran bukti transfer, daftar hadir rapat, dan berita acara pemusnahan",
+      "Nomor registrasi dokumen masuk, kode indeks arsip, jadwal retensi, dan tanda terima kurir",
+      "Ringkasan eksekutif, profil seluruh pegawai, katalog produk bank, dan daftar alamat kantor cabang"
+    ],
+    "option_explanations": [
+      "Benar. Tahap 3 prosedur dan regulasi penyusunan laporan menetapkan struktur format resmi terdiri dari (a) sampul laporan, (b) halaman judul, (c) daftar isi, dan (d) rincian laporan (pendahuluan, analisis, kesimpulan, rekomendasi).",
+      "Salah. Lampiran bukti transfer dan berita acara pemusnahan bukan 4 komponen struktur format resmi laporan.",
+      "Salah. Nomor registrasi masuk dan jadwal retensi adalah atribut kearsipan dokumen, bukan struktur laporan.",
+      "Salah. Profil seluruh pegawai dan katalog produk bukan struktur resmi laporan administrasi perbankan."
+    ],
+    "answer_index": 0,
+    "explanation": "Format resmi laporan sesuai prosedur dan regulasi mencakup sampul laporan, halaman judul, daftar isi, dan rincian laporan (pendahuluan, analisis, kesimpulan, rekomendasi).",
+    "reference": "Bab 4.4 — Prosedur dan Regulasi Penyusunan Laporan (8 Tahap)"
+  },
+  {
+    "id": 42,
+    "topic": "Prosedur & Regulasi Penyusunan Laporan",
+    "difficulty": "Sedang",
+    "question": "Pada Tahap 5 (Review dan Validasi) dalam prosedur dan regulasi penyusunan laporan, selain tinjauan internal oleh tim/auditor, kegiatan tambahan yang dilakukan untuk memastikan laporan memenuhi tujuan dan ekspektasi pemangku kepentingan adalah...",
+    "options": [
+      "Pemusnahan dokumen pendukung",
+      "Penundaan distribusi ke regulator",
+      "Pengubahan standar akuntansi",
+      "Uji kelayakan laporan"
+    ],
+    "option_explanations": [
+      "Salah. Dokumen pendukung justru wajib diarsipkan untuk kebutuhan audit (Tahap 7), bukan dimusnahkan.",
+      "Salah. Laporan wajib didistribusikan tepat waktu sesuai ketentuan regulasi, bukan ditunda.",
+      "Salah. Bank wajib mematuhi standar akuntansi yang berlaku (PSAK), bukan mengubahnya sendiri.",
+      "Benar. Tahap 5 Bab 4.4 mencakup tinjauan internal (keakuratan/konsistensi/kepatuhan) ditambah uji kelayakan untuk memastikan laporan memenuhi tujuan dan ekspektasi pemangku kepentingan."
+    ],
+    "answer_index": 3,
+    "explanation": "Tahap Review dan Validasi dalam regulasi pelaporan memadukan tinjauan internal (akurasi, konsistensi, kepatuhan) dengan uji kelayakan terhadap tujuan pemangku kepentingan.",
+    "reference": "Bab 4.4 — Prosedur dan Regulasi Penyusunan Laporan (8 Tahap)"
+  },
+  {
+    "id": 43,
+    "topic": "Prosedur & Regulasi Penyusunan Laporan",
+    "difficulty": "Mudah",
+    "question": "Tiga acuan utama yang wajib dipahami pada Tahap 1 (Pemahaman Prosedur & Kebijakan) sebelum menyusun laporan sesuai regulasi adalah...",
+    "options": [
+      "Anggaran dasar perusahaan vendor, kontrak sewa kantor cabang, dan panduan layanan nasabah",
+      "Pedoman rekrutmen pegawai, standar evaluasi kinerja SDM, dan rencana promosi produk tahunan",
+      "Kebijakan internal, panduan regulator (BI & OJK), dan standar akuntansi (PSAK)",
+      "Peraturan perdagangan internasional ICC, kode HS kepabeanan, dan perjanjian jual beli ekspor"
+    ],
+    "option_explanations": [
+      "Salah. Anggaran dasar vendor dan kontrak sewa bukan acuan regulasi penyusunan laporan administrasi perbankan.",
+      "Salah. Pedoman rekrutmen dan rencana promosi produk bukan acuan kepatuhan penyusunan laporan perbankan.",
+      "Benar. Tahap 1 prosedur dan regulasi penyusunan laporan mewajibkan pemahaman kebijakan internal bank, panduan regulator (BI & OJK), serta standar akuntansi yang berlaku di Indonesia (PSAK).",
+      "Salah. Peraturan ICC dan kode HS merupakan ketentuan perdagangan internasional, bukan acuan Bab 4.4 modul ini."
+    ],
+    "answer_index": 2,
+    "explanation": "Penyusunan laporan secara patuh dimulai dari pemahaman kebijakan internal bank, panduan regulator (BI & OJK), dan Pernyataan Standar Akuntansi Keuangan (PSAK).",
+    "reference": "Bab 4.4 — Prosedur dan Regulasi Penyusunan Laporan (8 Tahap)"
+  },
+  {
+    "id": 44,
+    "topic": "Menilai Kualitas Aset Perbankan",
+    "difficulty": "Mudah",
+    "question": "Merujuk PBI No. 7/2/PBI/2005 dalam modul, pengertian 'Kualitas Aset Bank' adalah...",
+    "options": [
+      "Jumlah dana pihak ketiga yang berhasil dihimpun bank dalam satu periode tahun buku",
+      "Kemampuan aset bank untuk menghasilkan pendapatan dan/atau mengembalikan nilai aset tersebut",
+      "Perbandingan antara biaya operasional yang dikeluarkan dengan total pendapatan bunga bersih",
+      "Total nilai pasar seluruh gedung kantor cabang dan inventaris operasional yang dimiliki bank"
+    ],
+    "option_explanations": [
+      "Salah. Dana pihak ketiga adalah sisi liabilitas bank, bukan definisi kualitas aset.",
+      "Benar. Sesuai PBI No. 7/2/PBI/2005 pada modul, Kualitas Aset Bank adalah kemampuan aset bank untuk menghasilkan pendapatan dan/atau mengembalikan nilai aset tersebut.",
+      "Salah. Perbandingan biaya operasional terhadap pendapatan adalah rasio efisiensi (BOPO), bukan definisi kualitas aset.",
+      "Salah. Nilai pasar gedung dan inventaris adalah nilai aset tetap, bukan definisi kualitas aset bank."
+    ],
+    "answer_index": 1,
+    "explanation": "Menurut PBI No. 7/2/PBI/2005, Kualitas Aset Bank adalah kemampuan aset bank untuk menghasilkan pendapatan dan/atau mengembalikan nilai aset tersebut.",
+    "reference": "Bab 5.1 — Pengertian dan Tujuan Penilaian Kualitas Aset"
+  },
+  {
+    "id": 45,
+    "topic": "Menilai Kualitas Aset Perbankan",
+    "difficulty": "Sedang",
+    "question": "Empat faktor dasar yang digunakan dalam proses penilaian kualitas aset menurut PBI No. 7/2/PBI/2005 pada modul adalah...",
+    "options": [
+      "Besarnya modal disetor, tarif pajak penghasilan, biaya promosi, dan nilai tukar valas",
+      "Lokasi tempat tinggal debitur, lama menjadi nasabah, jenis tabungan, dan usia perusahaan",
+      "Jumlah cabang bank, tingkat inflasi, jumlah karyawan, dan volume transaksi ATM",
+      "Kemampuan debitur, jangka waktu pengembalian, risiko kredit, dan kualitas agunan"
+    ],
+    "option_explanations": [
+      "Salah. Modal disetor dan biaya promosi bukan 4 faktor penilaian kualitas aset menurut PBI No. 7/2/PBI/2005.",
+      "Salah. Lokasi tempat tinggal dan jenis tabungan bukan 4 faktor dasar penilaian kualitas aset pada Bab 5.1.",
+      "Salah. Jumlah cabang, jumlah karyawan, dan volume transaksi ATM bukan faktor penilaian kualitas aset dalam modul.",
+      "Benar. Proses menilai kualitas aset didasarkan pada 4 faktor: kemampuan debitur, jangka waktu pengembalian, risiko kredit, dan kualitas agunan."
+    ],
+    "answer_index": 3,
+    "explanation": "Penilaian kualitas aset dilakukan berdasarkan kemampuan debitur, jangka waktu pengembalian, risiko kredit, dan kualitas agunan.",
+    "reference": "Bab 5.1 — Pengertian dan Tujuan Penilaian Kualitas Aset"
+  },
+  {
+    "id": 46,
+    "topic": "Menilai Kualitas Aset Perbankan",
+    "difficulty": "Mudah",
+    "question": "Manakah yang BUKAN termasuk dalam 4 tujuan penilaian kualitas aset perbankan menurut modul?",
+    "options": [
+      "Mengukur kemampuan aset bank untuk menghasilkan pendapatan secara optimal",
+      "Mengidentifikasi aset-aset bank yang memiliki tingkat risiko tinggi",
+      "Menghapus seluruh kewajiban pembentukan cadangan kerugian pada laporan keuangan",
+      "Mengoptimalkan penggunaan aset dan meningkatkan kualitas portofolio aset"
+    ],
+    "option_explanations": [
+      "Salah. Mengukur kemampuan aset untuk menghasilkan pendapatan adalah tujuan kedua penilaian kualitas aset.",
+      "Salah. Mengidentifikasi aset yang berisiko tinggi adalah tujuan pertama dari 4 tujuan penilaian kualitas aset.",
+      "Benar. Penilaian kualitas aset tidak bertujuan menghapus kewajiban pembentukan cadangan kerugian; justru hasilnya menjadi dasar pengelolaan risiko dan pencadangan.",
+      "Salah. Mengoptimalkan penggunaan aset (tujuan ke-3) dan meningkatkan kualitas portofolio aset (tujuan ke-4) termasuk dalam 4 tujuan pada modul."
+    ],
+    "answer_index": 2,
+    "explanation": "Empat tujuan penilaian kualitas aset adalah mengidentifikasi aset berisiko tinggi, mengukur kemampuan menghasilkan pendapatan, mengoptimalkan penggunaan aset, dan meningkatkan kualitas portofolio.",
+    "reference": "Bab 5.1 — Pengertian dan Tujuan Penilaian Kualitas Aset"
+  },
+  {
+    "id": 47,
+    "topic": "Klasifikasi Aset Bank",
+    "difficulty": "Mudah",
+    "question": "Berdasarkan PBI No. 14/15/PBI/2012 pada modul, perbedaan mendasar definisi Aset Produktif dan Aset Non Produktif adalah...",
+    "options": [
+      "Aset Produktif adalah simpanan giro dan deposito nasabah, sedangkan Aset Non Produktif adalah modal disetor dari pemegang saham bank",
+      "Aset Produktif hanya mencakup kredit korporasi berjangka panjang, sedangkan Aset Non Produktif hanya mencakup kredit ritel yang lancar",
+      "Aset Produktif adalah seluruh gedung dan mesin ATM milik bank, sedangkan Aset Non Produktif adalah seluruh pinjaman kredit yang belum jatuh tempo",
+      "Aset Produktif adalah penyediaan dana untuk penghasilan, sedangkan Non Produktif adalah aset lain berpotensi rugi"
+    ],
+    "option_explanations": [
+      "Salah. Simpanan nasabah adalah liabilitas dan modal disetor adalah ekuitas, bukan klasifikasi Aset Produktif vs Non Produktif.",
+      "Salah. Kredit ritel yang lancar tetap merupakan Aset Produktif, bukan Aset Non Produktif.",
+      "Salah. Gedung dan ATM adalah aset tetap (bukan Aset Produktif), sedangkan pinjaman kredit justru merupakan komponen utama Aset Produktif.",
+      "Benar. PBI No. 14/15/PBI/2012 mendefinisikan Aset Produktif sebagai penyediaan dana bank untuk memperoleh penghasilan, sedangkan Aset Non Produktif adalah aset selain Aset Produktif yang memiliki potensi kerugian."
+    ],
+    "answer_index": 3,
+    "explanation": "PBI No. 14/15/PBI/2012 membagi aset bank menjadi Aset Produktif (penyediaan dana untuk memperoleh penghasilan) dan Aset Non Produktif (selain aset produktif yang berpotensi rugi).",
+    "reference": "Bab 5.2 — Klasifikasi Aset Bank: Aset Produktif vs. Aset Non Produktif"
+  },
+  {
+    "id": 48,
+    "topic": "Klasifikasi Aset Bank",
+    "difficulty": "Sedang",
+    "question": "Manakah kelompok yang SELURUHNYA merupakan komponen Aset Non Produktif berdasarkan PBI No. 14/15/PBI/2012 dalam modul?",
+    "options": [
+      "Kredit, surat berharga, penempatan dana antarbank, dan tagihan akseptasi",
+      "AYDA, properti terbengkalai, rekening antar kantor, dan suspense account",
+      "Tagihan derivatif, penyertaan, reverse repurchase agreement, dan transaksi rekening administratif",
+      "AYDA, kredit bermasalah, tagihan akseptasi, dan surat berharga jatuh tempo"
+    ],
+    "option_explanations": [
+      "Salah. Kredit, surat berharga, penempatan antarbank, dan tagihan akseptasi seluruhnya adalah komponen Aset Produktif.",
+      "Benar. Empat komponen Aset Non Produktif menurut PBI No. 14/15/PBI/2012 adalah AYDA, properti terbengkalai (abandoned property), rekening antar kantor (RAK), dan suspense account.",
+      "Salah. Tagihan derivatif, penyertaan, reverse repo, dan transaksi rekening administratif seluruhnya adalah komponen Aset Produktif.",
+      "Salah. Kredit, tagihan akseptasi, dan surat berharga termasuk Aset Produktif, sehingga kelompok tersebut tercampur."
+    ],
+    "answer_index": 1,
+    "explanation": "Empat bentuk Aset Non Produktif meliputi Agunan yang Diambil Alih (AYDA), properti terbengkalai (abandoned property), rekening antar kantor (RAK), dan suspense account.",
+    "reference": "Bab 5.2 — Klasifikasi Aset Bank: Aset Produktif vs. Aset Non Produktif"
+  },
+  {
+    "id": 49,
+    "topic": "Klasifikasi Aset Bank",
+    "difficulty": "Sedang",
+    "question": "Transaksi pembelian surat berharga oleh bank disertai janji dijual kembali (reverse repurchase agreement / reverse repo) serta transaksi rekening administratif (off-balance sheet seperti bank garansi/LC) digolongkan sebagai...",
+    "options": [
+      "Rekening tunda (suspense account)",
+      "Aset Produktif bank",
+      "Aset Non Produktif bank",
+      "Liabilitas jangka pendek bank"
+    ],
+    "option_explanations": [
+      "Salah. Suspense account adalah rekening tunda sementara yang termasuk Aset Non Produktif, berbeda dari reverse repo.",
+      "Benar. Dalam PBI No. 14/15/PBI/2012 pada Bab 5.2, tagihan reverse repo (poin 5) dan transaksi rekening administratif seperti bank garansi/LC (poin 8) termasuk dalam 9 komponen Aset Produktif.",
+      "Salah. Aset Non Produktif hanya meliputi AYDA, properti terbengkalai, rekening antar kantor, dan suspense account.",
+      "Salah. Reverse repo dan transaksi rekening administratif diklasifikasikan sebagai Aset Produktif dalam penilaian kualitas aset."
+    ],
+    "answer_index": 1,
+    "explanation": "Tagihan reverse repo dan transaksi rekening administratif (off-balance sheet) termasuk dalam 9 komponen Aset Produktif berdasarkan PBI No. 14/15/PBI/2012.",
+    "reference": "Bab 5.2 — Klasifikasi Aset Bank: Aset Produktif vs. Aset Non Produktif"
+  },
+  {
+    "id": 50,
+    "topic": "Klasifikasi Aset Bank",
+    "difficulty": "Mudah",
+    "question": "Rekening penampung sementara untuk transaksi yang belum dapat dibukukan ke rekening definitif dan termasuk dalam kategori Aset Non Produktif disebut...",
+    "options": [
+      "Reverse repo account",
+      "Suspense account",
+      "Transaksi rekening administratif",
+      "Tagihan akseptasi"
+    ],
+    "option_explanations": [
+      "Salah. Reverse repo adalah pembelian surat berharga dengan janji dijual kembali yang termasuk Aset Produktif.",
+      "Benar. Suspense account (rekening tunda/sementara yang belum terselesaikan) adalah salah satu dari 4 komponen Aset Non Produktif karena memiliki potensi kerugian.",
+      "Salah. Transaksi rekening administratif (komitmen/kontinjensi) termasuk kategori Aset Produktif.",
+      "Salah. Tagihan akseptasi termasuk dalam kategori Aset Produktif bank."
+    ],
+    "answer_index": 1,
+    "explanation": "Suspense account adalah rekening tunda/sementara untuk transaksi yang belum terselesaikan dan digolongkan sebagai Aset Non Produktif.",
+    "reference": "Bab 5.2 — Klasifikasi Aset Bank: Aset Produktif vs. Aset Non Produktif"
+  },
+  {
+    "id": 51,
+    "topic": "Lima Kategori Kualitas Aset Kredit",
+    "difficulty": "Mudah",
+    "question": "Urutan 5 kategori kualitas aset kredit (kolektibilitas 1 hingga 5) dari yang paling sehat hingga paling bermasalah adalah...",
+    "options": [
+      "Dalam Perhatian Khusus (DPK) → Lancar → Kurang Lancar → Macet → Diragukan",
+      "Lancar → Kurang Lancar → Dalam Perhatian Khusus (DPK) → Diragukan → Macet",
+      "Lancar → Dalam Perhatian Khusus (DPK) → Diragukan → Kurang Lancar → Macet",
+      "Lancar → DPK → Kurang Lancar → Diragukan → Macet"
+    ],
+    "option_explanations": [
+      "Salah. Lancar adalah Kol. 1 (paling sehat) dan Macet adalah Kol. 5 (paling bermasalah).",
+      "Salah. Posisi Dalam Perhatian Khusus (Kol. 2) dan Kurang Lancar (Kol. 3) tertukar.",
+      "Salah. Posisi Kurang Lancar (Kol. 3) dan Diragukan (Kol. 4) tertukar.",
+      "Benar. Lima kategori kolektibilitas kredit secara berurutan adalah: (1) Lancar, (2) Dalam Perhatian Khusus/DPK, (3) Kurang Lancar, (4) Diragukan, dan (5) Macet."
+    ],
+    "answer_index": 3,
+    "explanation": "Lima tingkat kolektibilitas kredit secara berurutan adalah Lancar (1), Dalam Perhatian Khusus/DPK (2), Kurang Lancar (3), Diragukan (4), dan Macet (5).",
+    "reference": "Bab 5.3 — Lima Kategori Kualitas Aset Kredit (Kolektibilitas)"
+  },
+  {
+    "id": 52,
+    "topic": "Lima Kategori Kualitas Aset Kredit",
+    "difficulty": "Mudah",
+    "question": "Aset kredit yang mulai menunjukkan tanda awal masalah namun masih dapat dikelola termasuk dalam kategori kolektibilitas...",
+    "options": [
+      "Kolektibilitas 4: Diragukan",
+      "Kolektibilitas 2: Dalam Perhatian Khusus",
+      "Kolektibilitas 3: Kurang Lancar",
+      "Kolektibilitas 1: Lancar tanpa tunggakan"
+    ],
+    "option_explanations": [
+      "Salah. Diragukan (Kol. 4) adalah aset yang mengalami masalah pembayaran signifikan dengan kemungkinan pemulihan rendah.",
+      "Benar. Dalam Perhatian Khusus (DPK / Kol. 2) adalah aset kredit yang menunjukkan tanda awal masalah namun masih dapat dikelola.",
+      "Salah. Kurang Lancar (Kol. 3) adalah aset yang sudah berisiko dengan potensi gagal bayar.",
+      "Salah. Lancar (Kol. 1) adalah aset dengan risiko rendah dan debitur mampu membayar tepat waktu tanpa tanda awal masalah."
+    ],
+    "answer_index": 1,
+    "explanation": "Kolektibilitas 2 (Dalam Perhatian Khusus / DPK) menggambarkan aset yang menunjukkan tanda awal masalah namun masih dapat dikelola.",
+    "reference": "Bab 5.3 — Lima Kategori Kualitas Aset Kredit (Kolektibilitas)"
+  },
+  {
+    "id": 53,
+    "topic": "Lima Kategori Kualitas Aset Kredit",
+    "difficulty": "Sedang",
+    "question": "Perbedaan karakteristik antara Kolektibilitas 4 (Diragukan) dan Kolektibilitas 5 (Macet) menurut penjelasan modul adalah...",
+    "options": [
+      "Diragukan tidak memerlukan pembentukan cadangan kerugian, sedangkan Macet wajib langsung dihapuskan tanpa melalui penilaian kualitas aset",
+      "Diragukan memiliki risiko rendah dan dibayar tepat waktu, sedangkan Macet baru menunjukkan tanda awal masalah yang masih dapat dikelola",
+      "Diragukan mengalami masalah pembayaran signifikan dengan kemungkinan pemulihan rendah, sedangkan Macet tidak dapat dipulihkan dan berpotensi rugi",
+      "Diragukan hanya berlaku untuk aset non produktif seperti AYDA, sedangkan Macet hanya berlaku untuk surat berharga dan penempatan antarbank"
+    ],
+    "option_explanations": [
+      "Salah. Baik Diragukan maupun Macet sama-sama melalui proses penilaian kualitas aset dan pencadangan kerugian.",
+      "Salah. Risiko rendah dan bayar tepat waktu adalah Lancar (Kol. 1), sedangkan tanda awal masalah yang masih dapat dikelola adalah DPK (Kol. 2).",
+      "Benar. Sesuai tabel Bab 5.3, Diragukan (Kol. 4) mengalami masalah pembayaran signifikan dengan kemungkinan pemulihan rendah, sedangkan Macet (Kol. 5 / Tak Tertagih) tidak dapat dipulihkan dan berpotensi mengalami kerugian.",
+      "Salah. Kedua kolektibilitas tersebut merupakan klasifikasi kualitas aset kredit (Aset Produktif)."
+    ],
+    "answer_index": 2,
+    "explanation": "Kol. 4 (Diragukan) memiliki masalah pembayaran signifikan dengan pemulihan rendah, sedangkan Kol. 5 (Macet) tidak dapat dipulihkan dan berpotensi menimbulkan kerugian.",
+    "reference": "Bab 5.3 — Lima Kategori Kualitas Aset Kredit (Kolektibilitas)"
+  },
+  {
+    "id": 54,
+    "topic": "Cadangan Kerugian Penurunan Nilai (CKPN)",
+    "difficulty": "Mudah",
+    "question": "Menurut definisi dalam modul, Cadangan Kerugian Penurunan Nilai (CKPN) adalah...",
+    "options": [
+      "Penyisihan yang dibentuk apabila nilai tercatat aset keuangan setelah penurunan nilai kurang dari nilai tercatat awal",
+      "Biaya administrasi yang dipotong di muka dari nasabah debitur pada saat penandatanganan perjanjian kredit",
+      "Dana cadangan likuiditas harian yang wajib disimpan bank di kas cabang untuk melayani penarikan tunai nasabah",
+      "Keuntungan bersih tahun berjalan yang ditahan bank sebagai tambahan modal inti pada neraca akhir tahun"
+    ],
+    "option_explanations": [
+      "Benar. Modul mendefinisikan CKPN sebagai penyisihan yang dibentuk apabila nilai tercatat aset keuangan setelah penurunan nilai kurang dari nilai tercatat awal.",
+      "Salah. Biaya administrasi kredit di muka adalah pendapatan provisi/fee bank, bukan CKPN.",
+      "Salah. Dana likuiditas harian di kas cabang bukan merupakan definisi CKPN.",
+      "Salah. Laba ditahan adalah komponen ekuitas/modal, bukan penyisihan penurunan nilai aset keuangan."
+    ],
+    "answer_index": 0,
+    "explanation": "CKPN adalah penyisihan yang dibentuk apabila nilai tercatat aset keuangan setelah penurunan nilai lebih rendah daripada nilai tercatat awalnya.",
+    "reference": "Bab 6.1 — Pengertian dan Tujuan Pembentukan CKPN"
+  },
+  {
+    "id": 55,
+    "topic": "Cadangan Kerugian Penurunan Nilai (CKPN)",
+    "difficulty": "Sedang",
+    "question": "Perbedaan sasaran dan pendekatan teknis antara Metode Pendekatan Kolektif dan Pendekatan Individual dalam perhitungan CKPN adalah...",
+    "options": [
+      "Kolektif hanya berlaku untuk aset non produktif seperti AYDA, sedangkan Individual hanya berlaku untuk seluruh kredit lancar di cabang",
+      "Kolektif pakai model ECL (PD × LGD × EAD) untuk portofolio homogen; Individual pakai Cash Shortfall (DCF/agunan/Mix)",
+      "Kolektif hanya dilakukan oleh pengelola account dengan menilai agunan, sedangkan Individual menggunakan rumus statistik PD × LGD × EAD",
+      "Kolektif tidak menggunakan data historis maupun statistik, sedangkan Individual mengabaikan nilai waktu uang dan arus kas masa depan"
+    ],
+    "option_explanations": [
+      "Salah. Kedua pendekatan diterapkan pada aset keuangan (seperti kredit/portofolio pinjaman), bukan khusus AYDA.",
+      "Benar. Pendekatan Kolektif menyasar portofolio homogen dengan model ECL (PD × LGD × EAD), sedangkan Pendekatan Individual menyasar aset signifikan secara individual oleh pengelola account dengan proyeksi Cash Shortfall (DCF, Fair Value of Collateral, atau Mix).",
+      "Salah. Pendekatan teknis keduanya tertukar; PD × LGD × EAD untuk Kolektif dan penilaian oleh pengelola account untuk Individual.",
+      "Salah. Kolektif justru berbasis model statistik/historis, sedangkan Individual menerapkan time value of money melalui DCF."
+    ],
+    "answer_index": 1,
+    "explanation": "CKPN Kolektif menghitung kerugian portofolio homogen melalui ECL (PD × LGD × EAD), sedangkan CKPN Individual mengevaluasi aset signifikan via Cash Shortfall (DCF, Fair Value of Collateral, atau Mix).",
+    "reference": "Bab 6.2 — Dua Metode Perhitungan CKPN"
+  },
+  {
+    "id": 56,
+    "topic": "Perhitungan CKPN Kolektif (Model ECL)",
+    "difficulty": "Mudah",
+    "question": "Rumus dasar perhitungan Expected Credit Loss (ECL) pada pendekatan kolektif beserta rumus komponen LGD dan EAD yang tepat adalah...",
+    "options": [
+      "ECL = PD × Recovery Rate × EAD; dengan LGD = 1 − PD dan EAD = Nilai Agunan + Baki Debet",
+      "ECL = (PD × EAD) ÷ LGD; dengan LGD = Recovery Rate dan EAD = Baki Debet × Suku Bunga",
+      "ECL = PD + LGD + EAD; dengan LGD = 1 + Recovery Rate dan EAD = Baki Debet − Accrual Bunga",
+      "ECL = PD × LGD × EAD; dengan LGD = 1 − Recovery Rate dan EAD = Baki Debet + Accrual Bunga"
+    ],
+    "option_explanations": [
+      "Salah. ECL mengalikan PD dengan LGD (bukan Recovery Rate langsung), dan EAD adalah Baki Debet + Accrual Bunga.",
+      "Salah. ECL tidak dibagi LGD, dan LGD merupakan kebalikan Recovery Rate (1 − Recovery Rate).",
+      "Salah. Komponen ECL dikalikan (bukan dijumlahkan), LGD adalah 1 − Recovery Rate (bukan 1 +), dan EAD menjumlahkan Accrual Bunga.",
+      "Benar. Rumus ECL kolektif adalah PD × LGD × EAD, di mana LGD = 1 − Recovery Rate dan EAD = Baki Debet + Accrual Bunga."
+    ],
+    "answer_index": 3,
+    "explanation": "Model ECL kolektif menggunakan rumus ECL = PD × LGD × EAD, dengan LGD = 1 − Recovery Rate dan EAD = Baki Debet + Accrual Bunga.",
+    "reference": "Bab 6.3 — Pendekatan Kolektif: Model ECL (PD × LGD × EAD) dan Contoh Perhitungan"
+  },
+  {
+    "id": 57,
+    "topic": "Perhitungan CKPN Kolektif (Model ECL)",
+    "difficulty": "Sedang",
+    "question": "Dalam komponen rumus ECL, definisi 'Loss Given Default (LGD)' dan 'Exposure at Default (EAD)' secara berurutan adalah...",
+    "options": [
+      "LGD adalah tingkat suku bunga efektif pinjaman korporasi; EAD adalah jumlah hari tunggakan pokok dan bunga debitur",
+      "LGD adalah total sisa pokok pinjaman ditambah bunga akrual; EAD adalah nilai selisih arus kas yang didiskonto dengan EIR",
+      "LGD adalah probabilitas terjadinya gagal bayar debitur; EAD adalah persentase agunan yang berhasil dijual kembali oleh bank",
+      "LGD adalah persentase kerugian yang ditanggung bank saat gagal bayar; EAD adalah total eksposur kredit belum terbayar saat default"
+    ],
+    "option_explanations": [
+      "Salah. Suku bunga efektif adalah EIR, bukan LGD; dan jumlah hari tunggakan bukan EAD.",
+      "Salah. Total sisa pokok ditambah bunga akrual adalah EAD (bukan LGD), sedangkan selisih arus kas terdiskonto adalah Cash Shortfall pada DCF.",
+      "Salah. Probabilitas gagal bayar adalah PD (Probability of Default), dan persentase pemulihan adalah Recovery Rate.",
+      "Benar. LGD adalah persentase kerugian yang ditanggung kreditur jika terjadi gagal bayar (1 − Recovery Rate), sedangkan EAD adalah nilai total eksposur kredit yang belum terbayar saat default (Baki Debet + Accrual Bunga)."
+    ],
+    "answer_index": 3,
+    "explanation": "LGD mengukur persentase kerugian jika terjadi default (1 − Recovery Rate), sedangkan EAD mengukur total eksposur kredit yang masih terutang saat default (Baki Debet + Accrual Bunga).",
+    "reference": "Bab 6.3 — Pendekatan Kolektif: Model ECL (PD × LGD × EAD) dan Contoh Perhitungan"
+  },
+  {
+    "id": 58,
+    "topic": "Perhitungan CKPN Kolektif (Model ECL)",
+    "difficulty": "Sedang",
+    "question": "Diketahui seorang debitur memiliki EAD sebesar Rp 100 Juta, PD sebesar 5%, dan Recovery Rate sebesar 20%. Berapakah nilai Expected Loss (EL) untuk 1 debitur tersebut?",
+    "options": [
+      "Rp 5 Juta (5% dari baki debet)",
+      "Rp 1 Juta (1% dari baki debet)",
+      "Rp 20 Juta (20% dari baki debet)",
+      "Rp 4 Juta (4% dari baki debet)"
+    ],
+    "option_explanations": [
+      "Salah. Nilai Rp 5 Juta mengabaikan faktor LGD (80%) dan hanya mengalikan PD 5% × Rp 100 Juta.",
+      "Salah. Nilai Rp 1 Juta diperoleh jika salah mengalikan PD (5%) dengan Recovery Rate (20%) langsung tanpa menghitung LGD = 1 − 20% = 80%.",
+      "Salah. Nilai Rp 20 Juta hanya mengalikan Recovery Rate 20% × Rp 100 Juta tanpa rumus ECL.",
+      "Benar. LGD = 1 − 20% = 80%. Maka EL = PD × LGD × EAD = 5% × 80% × Rp 100 Juta = Rp 4 Juta (4% dari baki debet)."
+    ],
+    "answer_index": 3,
+    "explanation": "Dengan LGD = 1 − 20% = 80%, maka EL = 5% × 80% × Rp 100 Juta = Rp 4 Juta.",
+    "reference": "Bab 6.3 — Pendekatan Kolektif: Model ECL (PD × LGD × EAD) dan Contoh Perhitungan"
+  },
+  {
+    "id": 59,
+    "topic": "Perhitungan CKPN Kolektif (Model ECL)",
+    "difficulty": "Sulit",
+    "question": "Suatu portofolio kredit homogen terdiri atas 50 debitur dengan Baki Debet Rp 180 Juta dan Accrual Bunga Rp 20 Juta per debitur. Jika PD = 4% dan Recovery Rate = 25%, berapakah total ECL portofolio tersebut?",
+    "options": [
+      "Rp 270 Juta",
+      "Rp 300 Juta",
+      "Rp 400 Juta",
+      "Rp 100 Juta"
+    ],
+    "option_explanations": [
+      "Salah. Rp 270 Juta terjadi bila lupa memasukkan Accrual Bunga Rp 20 Juta ke dalam perhitungan EAD.",
+      "Benar. EAD per debitur = Rp 180 Jt + Rp 20 Jt = Rp 200 Jt → Total EAD = 50 × Rp 200 Jt = Rp 10 Miliar. LGD = 1 − 25% = 75%. Total ECL = 4% × 75% × Rp 10 Miliar = Rp 300 Juta.",
+      "Salah. Rp 400 Juta terjadi bila mengabaikan LGD (75%) dan hanya mengalikan PD 4% × Rp 10 Miliar.",
+      "Salah. Rp 100 Juta terjadi bila salah menggunakan Recovery Rate (25%) sebagai pengganti LGD (75%)."
+    ],
+    "answer_index": 1,
+    "explanation": "EAD per debitur = Rp 200 Jt (total Rp 10 Miliar untuk 50 debitur) dan LGD = 75%; sehingga Total ECL = 4% × 75% × Rp 10 Miliar = Rp 300 Juta.",
+    "reference": "Bab 6.3 — Pendekatan Kolektif: Model ECL (PD × LGD × EAD) dan Contoh Perhitungan"
+  },
+  {
+    "id": 60,
+    "topic": "Perhitungan CKPN Kolektif (Model ECL)",
+    "difficulty": "Sulit",
+    "question": "Sebuah portofolio memiliki total EAD sebesar Rp 20 Miliar, PD sebesar 6%, dan nilai ECL yang terbentuk sebesar Rp 840 Juta. Berapakah persentase Recovery Rate dari portofolio tersebut?",
+    "options": [
+      "30%",
+      "20%",
+      "70%",
+      "42%"
+    ],
+    "option_explanations": [
+      "Benar. Dari ECL = PD × LGD × EAD → 840 Jt = 6% × LGD × 20.000 Jt → 840 = 1.200 × LGD → LGD = 70%. Maka Recovery Rate = 1 − LGD = 1 − 70% = 30%.",
+      "Salah. Jika Recovery Rate 20% (LGD 80%), maka ECL yang terbentuk seharusnya Rp 960 Juta, bukan Rp 840 Juta.",
+      "Salah. 70% adalah nilai LGD (Loss Given Default), bukan Recovery Rate; Recovery Rate = 1 − LGD = 30%.",
+      "Salah. 42% adalah rasio ECL terhadap total EAD dalam permil (4,2%), bukan persentase Recovery Rate."
+    ],
+    "answer_index": 0,
+    "explanation": "LGD = Rp 840 Jt ÷ (6% × Rp 20.000 Jt) = 70%, sehingga Recovery Rate = 100% − 70% = 30%.",
+    "reference": "Bab 6.3 — Pendekatan Kolektif: Model ECL (PD × LGD × EAD) dan Contoh Perhitungan"
+  },
+  {
+    "id": 61,
+    "topic": "Perhitungan CKPN Individual & IFRS 9",
+    "difficulty": "Mudah",
+    "question": "Tiga metode evaluasi yang digunakan pengelola account pada Pendekatan Individual perhitungan CKPN adalah...",
+    "options": [
+      "Laporan Laba Rugi, Neraca (Posisi Keuangan), dan Laporan Arus Kas",
+      "Probability of Default (PD), Loss Given Default (LGD), dan Exposure at Default (EAD)",
+      "Lancar, Dalam Perhatian Khusus (DPK), dan Kurang Lancar",
+      "Discounted Cash Flow (DCF), Fair Value of Collateral, dan Mix (Kombinasi)"
+    ],
+    "option_explanations": [
+      "Salah. Laba Rugi, Neraca, dan Arus Kas adalah jenis laporan keuangan, bukan metode perhitungan CKPN individual.",
+      "Salah. PD, LGD, dan EAD merupakan 3 parameter utama pada pendekatan kolektif (model ECL), bukan metode evaluasi individual.",
+      "Salah. Lancar, DPK, dan Kurang Lancar adalah kategori kolektibilitas kredit, bukan metode evaluasi CKPN individual.",
+      "Benar. Tiga metode evaluasi pendekatan individual CKPN adalah Discounted Cash Flow (DCF), Fair Value of Collateral, dan Mix (kombinasi keduanya)."
+    ],
+    "answer_index": 3,
+    "explanation": "Pendekatan individual CKPN mengevaluasi Cash Shortfall menggunakan tiga metode: Discounted Cash Flow (DCF), Fair Value of Collateral, atau Mix.",
+    "reference": "Bab 6.4 — Pendekatan Individual: Metode Evaluasi, Model Makroekonomi, dan Prinsip IFRS 9 / PSAK 71"
+  },
+  {
+    "id": 62,
+    "topic": "Perhitungan CKPN Individual & IFRS 9",
+    "difficulty": "Sedang",
+    "question": "Pada metode Discounted Cash Flow (DCF) dalam pendekatan individual CKPN, tingkat diskonto yang digunakan untuk menghitung nilai kini estimasi arus kas masa datang debitur adalah...",
+    "options": [
+      "Suku bunga deposito berjangka 12 bulan yang berlaku di kantor cabang",
+      "Persentase Recovery Rate historis dari portofolio kredit ritel bank",
+      "Tingkat inflasi tahunan rata-rata pada skenario makroekonomi downside",
+      "Suku bunga efektif (Effective Interest Rate / EIR) dari kredit tersebut"
+    ],
+    "option_explanations": [
+      "Salah. Suku bunga deposito tidak digunakan sebagai tingkat diskonto arus kas kredit pada metode DCF.",
+      "Salah. Recovery Rate adalah komponen LGD pada pendekatan kolektif, bukan tingkat diskonto DCF.",
+      "Salah. Inflasi adalah variabel dalam macroeconomic forecast, bukan tingkat diskonto pada rumus DCF kredit.",
+      "Benar. Pada metode DCF, estimasi arus kas masa datang dari debitur didiskonto menggunakan suku bunga efektif (Effective Interest Rate / EIR) kredit, lalu selisihnya dengan nilai tercatat menjadi Cash Shortfall (CKPN)."
+    ],
+    "answer_index": 3,
+    "explanation": "Metode DCF mendiskonto estimasi arus kas masa depan debitur menggunakan suku bunga efektif (EIR) kredit untuk menentukan Cash Shortfall (CKPN).",
+    "reference": "Bab 6.4 — Pendekatan Individual: Metode Evaluasi, Model Makroekonomi, dan Prinsip IFRS 9 / PSAK 71"
+  },
+  {
+    "id": 63,
+    "topic": "Perhitungan CKPN Individual & IFRS 9",
+    "difficulty": "Sedang",
+    "question": "Dalam metode Fair Value of Collateral pada pendekatan individual CKPN, dua faktor penting yang harus diperhitungkan saat menggunakan nilai wajar agunan sebagai sumber arus kas pemulihan adalah...",
+    "options": [
+      "Volume transaksi harian rekening giro dan saldo tabungan nasabah",
+      "Jumlah karyawan debitur dan lokasi kantor cabang penerbit kredit",
+      "Biaya penjualan agunan dan waktu eksekusi agunan tersebut",
+      "Harga beli awal agunan saat dibangun tanpa melihat kondisi pasar kini"
+    ],
+    "option_explanations": [
+      "Salah. Volume transaksi giro dan saldo tabungan bukan parameter penyesuaian nilai wajar agunan.",
+      "Salah. Jumlah karyawan debitur dan lokasi cabang bukan faktor pengurang nilai wajar agunan.",
+      "Benar. Metode Fair Value of Collateral menggunakan nilai wajar agunan setelah memperhitungkan biaya penjualan dan waktu eksekusi sebagai sumber estimasi arus kas pemulihan.",
+      "Salah. Metode ini menggunakan nilai wajar (fair value) terkini, bukan harga beli awal historis."
+    ],
+    "answer_index": 2,
+    "explanation": "Metode Fair Value of Collateral menilai estimasi pemulihan dari nilai wajar agunan dengan memperhitungkan biaya penjualan serta waktu eksekusi.",
+    "reference": "Bab 6.4 — Pendekatan Individual: Metode Evaluasi, Model Makroekonomi, dan Prinsip IFRS 9 / PSAK 71"
+  },
+  {
+    "id": 64,
+    "topic": "Perhitungan CKPN Individual & IFRS 9",
+    "difficulty": "Mudah",
+    "question": "Dalam Macroeconomics Model untuk perhitungan ECL, tiga skenario arus kas (cash flows) yang diterapkan guna menghasilkan Probability Weighted Outcome adalah...",
+    "options": [
+      "Baseline, Upside, dan Downside",
+      "Jangka pendek, jangka menengah, dan jangka panjang",
+      "Kolektif, Individual, dan Kombinasi (Mix)",
+      "Lancar, Kurang Lancar, dan Macet secara berurutan"
+    ],
+    "option_explanations": [
+      "Benar. Macroeconomics Model menerapkan 3 skenario arus kas yaitu Baseline (kondisi paling mungkin terjadi), Upside (optimis/membaik), dan Downside (pesimis/memburuk).",
+      "Salah. Jangka pendek, menengah, dan panjang adalah klasifikasi horizon waktu, bukan 3 skenario arus kas makroekonomi.",
+      "Salah. Kolektif, Individual, dan Mix adalah metode evaluasi CKPN, bukan 3 skenario arus kas.",
+      "Salah. Lancar, Kurang Lancar, dan Macet adalah kategori kolektibilitas kredit, bukan skenario makroekonomi."
+    ],
+    "answer_index": 0,
+    "explanation": "Perhitungan ECL memperhitungkan Probability Weighted Outcome dan Macroeconomic Forecast melalui 3 skenario arus kas: Baseline, Upside, dan Downside.",
+    "reference": "Bab 6.4 — Pendekatan Individual: Metode Evaluasi, Model Makroekonomi, dan Prinsip IFRS 9 / PSAK 71"
+  },
+  {
+    "id": 65,
+    "topic": "Perhitungan CKPN Individual & IFRS 9",
+    "difficulty": "Sedang",
+    "question": "Tiga prinsip utama perhitungan kerugian kredit ekspektasian pada IFRS 9 / PSAK 71 menurut modul adalah...",
+    "options": [
+      "Time value of money, informasi forward-looking, dan jumlah tidak bias probabilitas tertimbang",
+      "Biaya historis semata, pencatatan setelah terjadi gagal bayar nyata, serta pengabaian proyeksi ekonomi masa depan",
+      "Fokus pada nilai buku agunan saja, mengabaikan arus kas operasional, serta menyamakan seluruh risiko debitur",
+      "Penilaian hanya dari satu skenario paling optimis, tanpa diskonto arus kas, serta menggunakan tarif persentase tetap"
+    ],
+    "option_explanations": [
+      "Benar. Tiga prinsip utama IFRS 9 / PSAK 71 pada modul adalah (1) time value of money, (2) informasi wajar dan terdukung (forward-looking), dan (3) jumlah yang tidak bias dan probabilitas tertimbang (unbiased and probability-weighted amount).",
+      "Salah. Pencatatan baru setelah terjadi gagal bayar nyata tanpa proyeksi masa depan bertentangan dengan prinsip forward-looking IFRS 9 / PSAK 71.",
+      "Salah. IFRS 9 / PSAK 71 tidak hanya melihat nilai buku agunan maupun menyamakan seluruh risiko debitur.",
+      "Salah. Menggunakan satu skenario optimis dan tanpa diskonto bertentangan dengan prinsip unbiased probability-weighted dan time value of money."
+    ],
+    "answer_index": 0,
+    "explanation": "Tiga prinsip utama IFRS 9 / PSAK 71 adalah time value of money, informasi wajar & terdukung (forward-looking), dan jumlah tidak bias & probabilitas tertimbang.",
+    "reference": "Bab 6.4 — Pendekatan Individual: Metode Evaluasi, Model Makroekonomi, dan Prinsip IFRS 9 / PSAK 71"
+  },
+  {
+    "id": 66,
+    "topic": "Unit Kompetensi & Pengertian Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Tiga Kriteria Unjuk Kerja (KUK 1.1 hingga KUK 1.3) dalam Elemen Kompetensi 1 'Mengelola Dokumen' secara berurutan adalah...",
+    "options": [
+      "Memverifikasi data aset, menganalisis kualitas aset, dan menilai kualitas aset perbankan",
+      "Mencatat dokumen, menyimpan dokumen, dan melakukan administrasi keluar masuk dokumen",
+      "Menerbitkan kewajiban pihak ketiga, membukukan pembayaran nasabah, dan mengaudit kas harian",
+      "Mengidentifikasi jenis laporan, menyusun laporan manual bank, dan menyampaikan laporan berkala"
+    ],
+    "option_explanations": [
+      "Salah. Memverifikasi data, menganalisis, dan menilai kualitas aset merupakan KUK 3.1 hingga 3.3 pada Elemen Kompetensi 3.",
+      "Benar. Elemen Kompetensi 1 (Mengelola dokumen) mencakup KUK 1.1 mencatat dokumen, KUK 1.2 menyimpan dokumen, dan KUK 1.3 melakukan administrasi keluar dan masuk dokumen.",
+      "Salah. Penerbitan kewajiban pihak ketiga dan pembukuan pembayaran nasabah merupakan KUK 2.1 dan 2.2 pada Elemen Kompetensi 2.",
+      "Salah. Identifikasi jenis laporan, proses penyusunan, dan penyampaian laporan merupakan bagian dari Elemen Kompetensi 5."
+    ],
+    "answer_index": 1,
+    "explanation": "Elemen Kompetensi 1 (Mengelola dokumen) terdiri dari 3 KUK: mencatat dokumen (1.1), menyimpan dokumen (1.2), serta melakukan administrasi keluar dan masuk dokumen (1.3).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 67,
+    "topic": "Unit Kompetensi & Pengertian Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Aktivitas memverifikasi data pendukung perubahan nilai cadangan kerugian aset dan menghitung cadangan kerugian aset sesuai prosedur masing-masing termasuk dalam...",
+    "options": [
+      "KUK 3.1 dan KUK 3.2 pada Elemen Kompetensi Menilai Kualitas Aset Perbankan",
+      "KUK 2.1 dan KUK 2.2 pada Elemen Kompetensi Mengelola Administrasi Pembayaran",
+      "KUK 5.3 dan KUK 5.4 pada Elemen Kompetensi Menyusun Laporan Administrasi Perbankan",
+      "KUK 4.1 dan KUK 4.2 pada Elemen Kompetensi Menghitung Cadangan Kerugian Aset"
+    ],
+    "option_explanations": [
+      "Salah. KUK 3.1 dan KUK 3.2 berfokus pada verifikasi data pendukung perubahan kualitas aset serta analisis kualitas aset sesuai peraturan.",
+      "Salah. KUK 2.1 dan KUK 2.2 berkaitan dengan penerbitan kewajiban pembayaran pihak ketiga dan pembukuan pembayaran kewajiban nasabah.",
+      "Salah. KUK 5.3 dan KUK 5.4 mengatur pelaksanaan penyampaian laporan serta pembuatan laporan administrasi perbankan sesuai prosedur.",
+      "Benar. Elemen Kompetensi 4 (Menghitung cadangan kerugian aset) memiliki dua KUK, yakni KUK 4.1 memverifikasi data pendukung perubahan nilai cadangan dan KUK 4.2 menghitung cadangan kerugian aset."
+    ],
+    "answer_index": 3,
+    "explanation": "Elemen Kompetensi 4 (Menghitung cadangan kerugian aset) terdiri dari KUK 4.1 (memverifikasi data pendukung perubahan nilai cadangan) dan KUK 4.2 (menghitung cadangan kerugian aset).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 68,
+    "topic": "Unit Kompetensi & Pengertian Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Dalam Elemen Kompetensi 5 (Menyusun Laporan Administrasi Perbankan), dua Kriteria Unjuk Kerja awal (KUK 5.1 dan KUK 5.2) menuntut petugas mampu...",
+    "options": [
+      "Mencatat mutasi dokumen harian di register cabang, dan menyimpan arsip fisik dalam ruang penyimpanan",
+      "Menganalisis kualitas aset produktif sesuai aturan, dan menetapkan tingkat kolektibilitas kredit nasabah",
+      "Mengidentifikasi jenis laporan beserta peruntukannya, lalu proses penyusunan sesuai manual bank",
+      "Menerbitkan instruksi pembayaran tagihan vendor, dan melakukan rekonsiliasi saldo kewajiban bunga nasabah"
+    ],
+    "option_explanations": [
+      "Salah. Pencatatan dan penyimpanan dokumen administrasi merupakan lingkup KUK 1.1 dan KUK 1.2 pada Elemen Kompetensi 1.",
+      "Salah. Analisis dan penilaian kualitas aset merupakan lingkup KUK 3.2 dan KUK 3.3 pada Elemen Kompetensi 3.",
+      "Benar. KUK 5.1 adalah mengidentifikasi jenis laporan dan peruntukannya, sedangkan KUK 5.2 adalah mengidentifikasi proses penyusunan/pembuatan laporan sesuai manual bank.",
+      "Salah. Penerbitan tagihan vendor dan pembayaran kewajiban nasabah merupakan lingkup Elemen Kompetensi 2."
+    ],
+    "answer_index": 2,
+    "explanation": "Elemen Kompetensi 5 terdiri atas 4 KUK, dimulai dari identifikasi jenis laporan & peruntukannya (5.1) dan identifikasi proses penyusunan sesuai manual bank (5.2).",
+    "reference": "Bab 1.1 — Elemen Kompetensi dan Kriteria Unjuk Kerja (KUK)"
+  },
+  {
+    "id": 69,
+    "topic": "Unit Kompetensi & Pengertian Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Manakah yang BUKAN termasuk dalam empat Tujuan Pembelajaran Umum modul Mengelola Administrasi Perbankan?",
+    "options": [
+      "Menetapkan strategi pemasaran produk kredit ritel dan target ekspansi cabang baru",
+      "Memahami pengelolaan administrasi dokumen transaksi perbankan secara sistematis",
+      "Memahami penyusunan laporan administrasi perbankan sesuai prosedur yang berlaku",
+      "Menilai kualitas aset perbankan serta menghitung nilai cadangan kerugian aset bank"
+    ],
+    "option_explanations": [
+      "Benar. Penetapan strategi pemasaran produk ritel dan target ekspansi cabang tidak tercantum dalam empat Tujuan Pembelajaran Umum modul ini.",
+      "Salah. Memahami pengelolaan administrasi dokumen transaksi perbankan adalah Tujuan Pembelajaran Umum pertama pada Bab 1.2.",
+      "Salah. Memahami penyusunan laporan administrasi perbankan adalah Tujuan Pembelajaran Umum kedua pada Bab 1.2.",
+      "Salah. Menilai kualitas aset perbankan dan menghitung nilai cadangan kerugian aset adalah Tujuan Pembelajaran Umum ketiga dan keempat."
+    ],
+    "answer_index": 0,
+    "explanation": "Empat Tujuan Pembelajaran Umum modul ini adalah memahami pengelolaan dokumen transaksi, penyusunan laporan administrasi, menilai kualitas aset, dan menghitung nilai cadangan kerugian aset.",
+    "reference": "Bab 1.2 — Tujuan Pembelajaran Umum dan Peta Bahasan"
+  },
+  {
+    "id": 70,
+    "topic": "Unit Kompetensi & Pengertian Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Kegiatan pengelolaan sistem informasi perbankan, transformasi digital, dan keamanan data dalam enam aspek operasional Administrasi Perbankan termasuk dalam aspek...",
+    "options": [
+      "Pengelolaan Keuangan",
+      "Kepatuhan dan Regulasi",
+      "Inovasi dan Teknologi",
+      "Sumber Daya Manusia"
+    ],
+    "option_explanations": [
+      "Salah. Aspek Pengelolaan Keuangan berfokus pada perencanaan anggaran, pembukuan, manajemen kas, aset, dan liabilitas.",
+      "Salah. Aspek Kepatuhan dan Regulasi berfokus pada pemenuhan seluruh ketentuan hukum, standar akuntansi, dan aturan otoritas.",
+      "Benar. Aspek Inovasi dan Teknologi mencakup pengelolaan sistem informasi perbankan, transformasi digital, dan keamanan data.",
+      "Salah. Aspek Sumber Daya Manusia berfokus pada rekrutmen, pelatihan, pengembangan kompetensi, dan manajemen kinerja pegawai."
+    ],
+    "answer_index": 2,
+    "explanation": "Enam aspek operasional Administrasi Perbankan meliputi Pengelolaan Keuangan, Pelayanan Nasabah, Manajemen Risiko, Kepatuhan dan Regulasi, Inovasi dan Teknologi, serta SDM.",
+    "reference": "Bab 1.3 — Pengertian dan Enam Aspek Administrasi Perbankan"
+  },
+  {
+    "id": 71,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Pada tabel 10 bidang tata kelola dokumen administrasi perbankan, struktur/fungsi kunci serta kebijakan utama dari bidang Administrasi Keuangan adalah...",
+    "options": [
+      "Kepala divisi kredit bersama tim analisis kredit dan petugas pinjaman yang mematuhi kebijakan pemberian pinjaman",
+      "Tim keuangan (manajer keuangan, treasury, akuntan, analis) yang mematuhi standar akuntansi demi transparansi",
+      "Manajer operasional bersama tim staf operasional yang berpedoman pada Prosedur Standar Operasional (SOP) transaksi",
+      "Unit pengelola investasi bersama penasihat investasi yang memasarkan deposito, obligasi, dan saham kepada nasabah"
+    ],
+    "option_explanations": [
+      "Salah. Struktur dan kebijakan tersebut merupakan karakteristik bidang Administrasi Kredit, bukan Administrasi Keuangan.",
+      "Benar. Administrasi Keuangan dijalankan tim keuangan (manajer keuangan, treasury, akuntan, dan analis) dengan kebijakan mematuhi standar akuntansi dan kebijakan internal demi transparansi keuangan.",
+      "Salah. Struktur manajer operasional dan SOP untuk tiap jenis transaksi harian merupakan cakupan bidang Administrasi Operasional.",
+      "Salah. Pengelolaan portofolio dan penawaran deposito, obligasi, serta saham merupakan lingkup bidang Administrasi Investasi."
+    ],
+    "answer_index": 1,
+    "explanation": "Bidang Administrasi Keuangan berfokus pada ALMA dan pengelolaan kas oleh tim keuangan (manajer keuangan, treasury, akuntan, analis) sesuai standar akuntansi dan kebijakan internal.",
+    "reference": "Bab 2.1 — Tata Kelola Dokumen pada Sepuluh Bidang Administrasi Perbankan"
+  },
+  {
+    "id": 72,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Pada bidang Administrasi Kredit dalam 10 bidang administrasi perbankan, tiga proses inti yang dikelola meliputi...",
+    "options": [
+      "Pengelolaan anggaran tahunan, laporan keuangan, dan analisis biaya cabang",
+      "Rekrutmen pegawai baru, pelatihan teknis, dan evaluasi kinerja karyawan",
+      "Strategi pemasaran produk, riset kebutuhan nasabah, dan analisis pasar",
+      "Aplikasi pinjaman, analisis risiko, dan penilaian kelayakan kredit"
+    ],
+    "option_explanations": [
+      "Salah. Pengelolaan anggaran, laporan keuangan, dan analisis biaya merupakan proses utama bidang Administrasi Keuangan.",
+      "Salah. Rekrutmen, pelatihan, dan evaluasi kinerja karyawan merupakan proses utama bidang Administrasi SDM (Human Capital).",
+      "Salah. Strategi pemasaran produk dan analisis pasar merupakan proses utama bidang Administrasi Pemasaran.",
+      "Benar. Proses inti Administrasi Kredit mencakup pengelolaan aplikasi pinjaman, analisis risiko kredit, dan penilaian kelayakan sesuai kebijakan otoritas keuangan."
+    ],
+    "answer_index": 3,
+    "explanation": "Bidang Administrasi Kredit berfokus pada pinjaman dan risiko kredit dengan proses inti aplikasi pinjaman, analisis risiko, dan penilaian kelayakan sesuai kebijakan otoritas keuangan.",
+    "reference": "Bab 2.1 — Tata Kelola Dokumen pada Sepuluh Bidang Administrasi Perbankan"
+  },
+  {
+    "id": 73,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Acuan kebijakan utama yang wajib diterapkan oleh manajer dan tim staf pada bidang Administrasi Operasional untuk setiap jenis transaksi harian adalah...",
+    "options": [
+      "Prosedur Standar Operasional (SOP) untuk setiap jenis transaksi",
+      "Strategi penelitian pasar guna memahami preferensi segmen nasabah",
+      "Kebijakan pelindungan perangkat lunak dan keamanan data sensitif TI",
+      "Pedoman pemberian nasihat portofolio obligasi dan saham bagi investor"
+    ],
+    "option_explanations": [
+      "Benar. Modul menetapkan kebijakan utama bidang Administrasi Operasional adalah penerapan Prosedur Standar Operasional (SOP) untuk setiap jenis transaksi harian.",
+      "Salah. Penelitian pasar untuk memahami kebutuhan dan preferensi nasabah merupakan aktivitas bidang Administrasi Pemasaran.",
+      "Salah. Penerapan kebijakan pelindungan data dan informasi sensitif merupakan cakupan bidang Administrasi TI.",
+      "Salah. Pemberian nasihat portofolio investasi dan produk pasar modal merupakan cakupan bidang Administrasi Investasi."
+    ],
+    "answer_index": 0,
+    "explanation": "Administrasi Operasional berfokus pada transaksi harian dan proses bisnis dengan kebijakan utama berupa penerapan SOP untuk setiap jenis transaksi.",
+    "reference": "Bab 2.1 — Tata Kelola Dokumen pada Sepuluh Bidang Administrasi Perbankan"
+  },
+  {
+    "id": 74,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Perbedaan fokus utama antara bidang Administrasi Pemasaran dan bidang Administrasi SDM (Human Capital) pada 10 bidang administrasi perbankan adalah...",
+    "options": [
+      "Administrasi Pemasaran berfokus pada transaksi harian cabang, sedangkan Administrasi SDM berfokus pada portofolio investasi bank",
+      "Administrasi Pemasaran berfokus pada kepatuhan regulasi hukum, sedangkan Administrasi SDM berfokus pada keamanan sistem informasi",
+      "Administrasi Pemasaran berfokus pada penilaian kelayakan kredit, sedangkan Administrasi SDM berfokus pada pengawasan mutu layanan",
+      "Administrasi Pemasaran fokus pada strategi dan analisis pasar, sedangkan SDM fokus pada kinerja, rekrutmen, dan pelatihan"
+    ],
+    "option_explanations": [
+      "Salah. Transaksi harian merupakan fokus Administrasi Operasional, sedangkan portofolio investasi merupakan fokus Administrasi Investasi.",
+      "Salah. Kepatuhan regulasi hukum merupakan fokus Administrasi Risiko, dan keamanan sistem informasi merupakan fokus Administrasi TI.",
+      "Salah. Penilaian kelayakan kredit merupakan fokus Administrasi Kredit, dan pengawasan mutu layanan termasuk Administrasi Audit & Pengawasan.",
+      "Benar. Administrasi Pemasaran mengelola strategi pemasaran produk dan analisis pasar, sedangkan Administrasi SDM mengelola rekrutmen, pelatihan, pengembangan karyawan, dan manajemen kinerja."
+    ],
+    "answer_index": 3,
+    "explanation": "Administrasi Pemasaran menitikberatkan strategi produk dan riset/analisis pasar, sedangkan Administrasi SDM menangani rekrutmen, pelatihan, pengembangan karier, dan manajemen kinerja.",
+    "reference": "Bab 2.1 — Tata Kelola Dokumen pada Sepuluh Bidang Administrasi Perbankan"
+  },
+  {
+    "id": 75,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Sebuah unit di bank melakukan pemeriksaan kepatuhan dan efisiensi operasional sekaligus memantau mutu produk serta kualitas layanan perbankan. Unit tersebut menjalankan fungsi bidang...",
+    "options": [
+      "Administrasi Layanan Nasabah",
+      "Administrasi Operasional",
+      "Administrasi Audit dan Pengawasan",
+      "Administrasi Pemasaran"
+    ],
+    "option_explanations": [
+      "Salah. Administrasi Layanan Nasabah berfokus pada dukungan layanan pelanggan dan pengelolaan CRM untuk kepuasan serta loyalitas nasabah.",
+      "Salah. Administrasi Operasional berfokus pada pelaksanaan transaksi harian dan pelaporan operasional berdasarkan SOP.",
+      "Benar. Bidang Administrasi Audit & Pengawasan memiliki dua proses utama, yakni Audit Internal (memastikan kepatuhan & efisiensi operasional) dan Pengawasan Kualitas (memantau kualitas layanan & produk).",
+      "Salah. Administrasi Pemasaran berfokus pada penyusunan strategi pemasaran produk dan penelitian pasar untuk mengenali kebutuhan nasabah."
+    ],
+    "answer_index": 2,
+    "explanation": "Bidang Administrasi Audit & Pengawasan mencakup fungsi Audit Internal untuk kepatuhan/efisiensi operasional serta Pengawasan Kualitas untuk memantau mutu layanan dan produk.",
+    "reference": "Bab 2.1 — Tata Kelola Dokumen pada Sepuluh Bidang Administrasi Perbankan"
+  },
+  {
+    "id": 76,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Dalam 10 tahapan siklus hidup pengadministrasian dokumen (Bab 2.2), aktivitas pengiriman dokumen serta pemberitahuan kepada pihak berkepentingan dilakukan pada tahap...",
+    "options": [
+      "Tahap 6 (Distribusi Dokumen), tepat setelah Tahap 5 (Pengolahan Dokumen)",
+      "Tahap 2 (Penyimpanan Dokumen), tepat setelah Tahap 1 (Pengumpulan Dokumen)",
+      "Tahap 4 (Verifikasi & Validasi), tepat setelah Tahap 3 (Pencatatan & Entri Data)",
+      "Tahap 8 (Penyimpanan & Arsip), tepat setelah Tahap 7 (Pemantauan & Pengawasan)"
+    ],
+    "option_explanations": [
+      "Benar. Pada siklus 10 tahapan pengadministrasian dokumen, Tahap 5 adalah Pengolahan Dokumen dan diikuti Tahap 6 yaitu Distribusi Dokumen kepada pihak berkepentingan.",
+      "Salah. Tahap 2 adalah klasifikasi serta penyimpanan fisik maupun digital, bukan pengiriman dokumen kepada pihak berkepentingan.",
+      "Salah. Tahap 4 berfokus pada pemeriksaan kelengkapan, keabsahan, dan kesesuaian data dokumen sebelum dokumen diolah.",
+      "Salah. Tahap 8 berfokus pada penyimpanan jangka panjang (archiving) serta pemusnahan saat masa retensi dokumen berakhir."
+    ],
+    "answer_index": 0,
+    "explanation": "Pada 10 tahapan pengadministrasian dokumen, pengiriman dan pemberitahuan kepada pihak berkepentingan merupakan Tahap 6 (Distribusi Dokumen) setelah Pengolahan Dokumen (Tahap 5).",
+    "reference": "Bab 2.2 — Sepuluh Tahapan Pengadministrasian Dokumen"
+  },
+  {
+    "id": 77,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Sulit",
+    "question": "Manakah perbedaan aktivitas yang tepat antara Tahap 7 (Pemantauan & Pengawasan), Tahap 9 (Keamanan Dokumen), dan Tahap 10 (Evaluasi & Peningkatan Proses) pada 10 tahapan pengadministrasian dokumen?",
+    "options": [
+      "Tahap 7 mengumpulkan dokumen awal, Tahap 9 mengentri data ke sistem komputer, dan Tahap 10 mendistribusikan salinan ke nasabah",
+      "Tahap 7 memantau mutasi & audit, Tahap 9 mengamankan dokumen & hak akses, dan Tahap 10 mengevaluasi proses berkelanjutan",
+      "Tahap 7 memusnahkan arsip kedaluwarsa, Tahap 9 memverifikasi keabsahan tanda tangan, dan Tahap 10 mengklasifikasi berkas fisik",
+      "Tahap 7 menyusun dokumen operasional, Tahap 9 menyetor laporan ke regulator, dan Tahap 10 menghentikan seluruh akses sistem digital"
+    ],
+    "option_explanations": [
+      "Salah. Pengumpulan dokumen adalah Tahap 1, pencatatan & entri data adalah Tahap 3, dan distribusi dokumen adalah Tahap 6.",
+      "Benar. Tahap 7 meliputi monitoring pergerakan dokumen & audit berkala, Tahap 9 mencakup pengamanan fisik/elektronik & kontrol hak akses, dan Tahap 10 mengevaluasi efektivitas serta perbaikan berkelanjutan.",
+      "Salah. Pemusnahan arsip masuk Tahap 8 (Penyimpanan & Arsip), verifikasi masuk Tahap 4, dan klasifikasi penyimpanan masuk Tahap 2.",
+      "Salah. Penyusunan/pengolahan dokumen masuk Tahap 5, dan Tahap 10 bertujuan mengevaluasi serta meningkatkan efektivitas proses, bukan menghentikan akses."
+    ],
+    "answer_index": 1,
+    "explanation": "Tiga tahap akhir siklus pengadministrasian dokumen dibedakan atas monitoring & audit berkala (Tahap 7), pengamanan & kontrol hak akses (Tahap 9), serta evaluasi & perbaikan berkelanjutan (Tahap 10).",
+    "reference": "Bab 2.2 — Sepuluh Tahapan Pengadministrasian Dokumen"
+  },
+  {
+    "id": 78,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Pada Tahap 5 proses penyimpanan dokumen (Entri Data dan Metadata), fungsi utama dari pencatatan Metadata Dokumen menurut glosarium modul adalah...",
+    "options": [
+      "Menghapus seluruh salinan fisik dokumen dari gudang arsip agar bank hanya menyimpan file elektronik tanpa cadangan",
+      "Mendeskripsikan atribut dokumen secara terstruktur agar arsip mudah dicari dan dikelola kembali",
+      "Menggantikan tanda tangan persetujuan pejabat berwenang saat dokumen dikeluarkan kepada pihak eksternal bank",
+      "Menghitung nilai cadangan kerugian penurunan nilai aset keuangan secara otomatis pada sistem akuntansi cabang"
+    ],
+    "option_explanations": [
+      "Salah. Proses penyimpanan dokumen tetap mencakup penyimpanan fisik (Tahap 3) dan digital (Tahap 4), bukan menghapus seluruh fisik seketika.",
+      "Benar. Metadata Dokumen adalah informasi terstruktur yang mendeskripsikan dokumen (nomor indeks, tanggal buat, unit pemilik, tingkat kerahasiaan, dan masa retensi) agar mudah dicari dan dikelola.",
+      "Salah. Dokumen keluar tetap wajib memperoleh persetujuan pejabat berwenang pada Pilar 2 sebelum dikeluarkan.",
+      "Salah. Perhitungan CKPN menggunakan model ECL atau pendekatan individual, bukan fungsi dari metadata penyimpanan dokumen."
+    ],
+    "answer_index": 1,
+    "explanation": "Metadata dokumen memuat informasi terstruktur (seperti nomor indeks, tanggal buat, unit pemilik, kerahasiaan, dan masa retensi) guna memudahkan pencarian dan pengelolaan arsip.",
+    "reference": "Bab 2.3 — Sepuluh Tahapan Proses Penyimpanan Dokumen"
+  },
+  {
+    "id": 79,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Urutan Tahap 6, Tahap 7, dan Tahap 8 dalam 10 tahapan proses penyimpanan dokumen perbankan (Bab 2.3) yang tepat adalah...",
+    "options": [
+      "Klasifikasi Dokumen, Penyimpanan Fisik, lalu Penyimpanan Digital",
+      "Penyimpanan Jangka Panjang dan Arsip, Penghapusan Dokumen, lalu Evaluasi Proses Penyimpanan",
+      "Pengumpulan Dokumen, Entri Data dan Metadata, lalu Penghapusan Dokumen",
+      "Keamanan Dokumen, Pemeliharaan dan Pemantauan, lalu Penyimpanan Jangka Panjang dan Arsip"
+    ],
+    "option_explanations": [
+      "Salah. Klasifikasi Dokumen, Penyimpanan Fisik, dan Penyimpanan Digital merupakan urutan Tahap 2, Tahap 3, dan Tahap 4.",
+      "Salah. Urutan tersebut merupakan Tahap 8, Tahap 9, dan Tahap 10, bukan Tahap 6, 7, dan 8.",
+      "Salah. Pengumpulan Dokumen adalah Tahap 1, Entri Data dan Metadata adalah Tahap 5, dan Penghapusan Dokumen adalah Tahap 9.",
+      "Benar. Setelah Entri Data dan Metadata (Tahap 5), urutan berikutnya adalah Tahap 6 Keamanan Dokumen, Tahap 7 Pemeliharaan dan Pemantauan, serta Tahap 8 Penyimpanan Jangka Panjang dan Arsip."
+    ],
+    "answer_index": 3,
+    "explanation": "Dalam 10 tahapan proses penyimpanan dokumen, Tahap 6 hingga 8 secara berurutan adalah Keamanan Dokumen (6), Pemeliharaan dan Pemantauan (7), serta Penyimpanan Jangka Panjang dan Arsip (8).",
+    "reference": "Bab 2.3 — Sepuluh Tahapan Proses Penyimpanan Dokumen"
+  },
+  {
+    "id": 80,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Dua langkah pelaksanaan yang terdapat pada Pilar 5 (Pelaporan & Audit) dalam Administrasi Keluar dan Masuk Dokumen (Bab 2.4) adalah...",
+    "options": [
+      "Penerimaan dokumen dari nasabah serta pencatatan awal pada buku register dokumen masuk kantor cabang",
+      "Persetujuan dokumen keluar oleh pejabat berwenang serta penyimpanan salinan arsip (file copy) di unit kerja",
+      "Pelaporan posisi dan mutasi dokumen secara periodik serta audit berkala atas kepatuhan tata kelola dokumen",
+      "Pemberian kode indeksasi metadata dokumen serta pengorganisasian berkas secara sistematis di lemari arsip"
+    ],
+    "option_explanations": [
+      "Salah. Penerimaan dokumen dan pencatatan awal di register merupakan langkah pada Pilar 1 (Pengelolaan Dokumen Masuk).",
+      "Salah. Persetujuan pejabat berwenang dan penyimpanan salinan arsip merupakan langkah pada Pilar 2 (Pengelolaan Dokumen Keluar).",
+      "Benar. Pilar 5 (Pelaporan & Audit) terdiri dari pelaporan posisi dan mutasi dokumen secara periodik serta pelaksanaan audit berkala atas kepatuhan tata kelola dokumen.",
+      "Salah. Indeksasi dan pengorganisasian berkas merupakan langkah pada Pilar 3 (Sistem Indeksasi & Pengorganisasian)."
+    ],
+    "answer_index": 2,
+    "explanation": "Pilar 5 Administrasi Keluar dan Masuk Dokumen (Pelaporan & Audit) mencakup pelaporan posisi serta mutasi dokumen secara periodik dan audit berkala atas kepatuhan tata kelola.",
+    "reference": "Bab 2.4 — Administrasi Keluar dan Masuk Dokumen"
+  },
+  {
+    "id": 81,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Sulit",
+    "question": "Seorang staf operasional menerima dokumen asli perjanjian dari pihak eksternal lalu langsung memasukkannya ke lemari penyimpanan tanpa mencatat di buku register dan tanpa memeriksa kelengkapan tanda tangan. Dua langkah pada Pilar 1 (Pengelolaan Dokumen Masuk) yang dilanggar adalah...",
+    "options": [
+      "Pencatatan awal (register dokumen masuk) serta verifikasi kelengkapan dan keabsahan dokumen",
+      "Persetujuan dokumen keluar oleh pejabat berwenang serta penyimpanan salinan (file copy) arsip unit",
+      "Penghapusan dokumen terjadwal serta evaluasi berkala atas efektivitas proses penyimpanan fisik",
+      "Distribusi dokumen kepada pihak eksternal serta pelaporan mutasi dokumen kepada dewan direksi"
+    ],
+    "option_explanations": [
+      "Benar. Pilar 1 mewajibkan tiga langkah berurutan: penerimaan dokumen, pencatatan awal (register dokumen masuk), dan verifikasi kelengkapan serta keabsahan sebelum disimpan.",
+      "Salah. Persetujuan dokumen keluar dan penyimpanan file copy merupakan prosedur pada Pilar 2 untuk dokumen yang akan keluar, bukan dokumen masuk.",
+      "Salah. Penghapusan terjadwal dan evaluasi penyimpanan merupakan tahap akhir (Tahap 9 dan 10) pada proses penyimpanan, bukan langkah Pilar 1.",
+      "Salah. Pelanggaran staf terjadi pada saat menerima dokumen masuk karena melewatkan pencatatan awal dan verifikasi kelengkapan/keabsahan."
+    ],
+    "answer_index": 0,
+    "explanation": "Pilar 1 (Pengelolaan Dokumen Masuk) mengharuskan dokumen yang diterima langsung dicatat dalam register dokumen masuk dan diverifikasi kelengkapan serta keabsahannya.",
+    "reference": "Bab 2.4 — Administrasi Keluar dan Masuk Dokumen"
+  },
+  {
+    "id": 82,
+    "topic": "Mengelola Dokumen Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Ciri khusus pada 10 Tahapan Proses Penyimpanan Dokumen (Bab 2.3) dibandingkan 10 Tahapan Pengadministrasian Dokumen (Bab 2.2) adalah...",
+    "options": [
+      "Menghapus seluruh langkah pengamanan dokumen serta pemeliharaan arsip karena sudah terwakili oleh klasifikasi",
+      "Tidak mengenal tahap pemusnahan atau penghapusan dokumen karena seluruh berkas wajib disimpan selamanya tanpa batas",
+      "Memisahkan tahap Penyimpanan Fisik (Tahap 3), Penyimpanan Digital (Tahap 4), dan Entri Data & Metadata (Tahap 5)",
+      "Langsung memulai proses dari distribusi dokumen kepada pihak ketiga sebelum melakukan pengumpulan dan klasifikasi"
+    ],
+    "option_explanations": [
+      "Salah. Bab 2.3 tetap mencantumkan Keamanan Dokumen (Tahap 6) serta Pemeliharaan dan Pemantauan (Tahap 7) secara terpisah.",
+      "Salah. Bab 2.3 secara eksplisit mencantumkan Tahap 9 yaitu Penghapusan Dokumen (pemusnahan terjadwal) setelah masa arsip berakhir.",
+      "Benar. Bab 2.3 merinci penyimpanan menjadi tahap terpisah: Klasifikasi (2), Penyimpanan Fisik (3), Penyimpanan Digital (4), dan Entri Data & Metadata (5) guna memastikan akses cepat dan aman.",
+      "Salah. Sama seperti Bab 2.2, proses penyimpanan pada Bab 2.3 diawali dari Tahap 1 Pengumpulan Dokumen lalu Tahap 2 Klasifikasi."
+    ],
+    "answer_index": 2,
+    "explanation": "Sepuluh tahapan proses penyimpanan (Bab 2.3) secara khusus memisahkan Klasifikasi (2), Penyimpanan Fisik (3), Penyimpanan Digital (4), dan Entri Data & Metadata (5).",
+    "reference": "Bab 2.3 — Sepuluh Tahapan Proses Penyimpanan Dokumen"
+  },
+  {
+    "id": 83,
+    "topic": "Mengelola Administrasi Pembayaran",
+    "difficulty": "Mudah",
+    "question": "Secara garis besar, ruang lingkup utama Administrasi Pembayaran menurut Bab 3 modul mencakup tiga kegiatan pokok, yaitu...",
+    "options": [
+      "Penetapan suku bunga kredit, pemasaran produk tabungan, dan evaluasi kinerja pegawai cabang",
+      "Pencatatan, pemrosesan, dan pengawasan seluruh pembayaran agar efisien, transparan, dan patuh",
+      "Penilaian agunan properti, penghapusan kredit macet, dan perhitungan cadangan kerugian individual",
+      "Perancangan perangkat lunak perbankan, enkripsi jaringan TI, dan pengelolaan portofolio saham bank"
+    ],
+    "option_explanations": [
+      "Salah. Penetapan suku bunga, pemasaran produk, dan evaluasi pegawai bukan cakupan inti dari pengelolaan administrasi pembayaran.",
+      "Benar. Bab 3 menjelaskan administrasi pembayaran meliputi pencatatan, pemrosesan, dan pengawasan seluruh transaksi pembayaran demi efisiensi, transparansi, akurasi, dan kepatuhan regulasi.",
+      "Salah. Penilaian agunan dan perhitungan CKPN merupakan cakupan Bab 5 dan Bab 6, bukan ruang lingkup administrasi pembayaran.",
+      "Salah. Pengelolaan perangkat lunak, enkripsi, dan portofolio saham termasuk bidang Administrasi TI dan Administrasi Investasi."
+    ],
+    "answer_index": 1,
+    "explanation": "Administrasi pembayaran mencakup pencatatan, pemrosesan, dan pengawasan seluruh transaksi pembayaran agar berjalan efisien, transparan, akurat, dan patuh regulasi perpajakan serta perbankan.",
+    "reference": "Bab 3 — Mengelola Administrasi Pembayaran"
+  },
+  {
+    "id": 84,
+    "topic": "Mengelola Administrasi Pembayaran",
+    "difficulty": "Mudah",
+    "question": "Dua praktik terbaik yang ditetapkan modul pada Tahap 1 (Pencatatan Pembayaran) dalam Kerangka Umum Pengelolaan Administrasi Pembayaran adalah...",
+    "options": [
+      "Seluruh tagihan dibayar tunai terlebih dahulu tanpa faktur lalu dicatat secara manual pada akhir tahun buku",
+      "Cukup menyimpan pesan lisan dari vendor tanpa kontrak dan hanya merekonsiliasi pembayaran bernilai sangat besar",
+      "Menyerahkan pencatatan seluruh transaksi kepada vendor eksternal tanpa melakukan entri pada sistem akuntansi bank",
+      "Setiap pembayaran didukung dokumen sah yang tersimpan rapi dan dicatat dalam sistem akuntansi"
+    ],
+    "option_explanations": [
+      "Salah. Pembayaran wajib didukung dokumen sah sebelum diproses dan dicatat sistematis pada perangkat lunak manajemen keuangan.",
+      "Salah. Setiap transaksi pembayaran membutuhkan dokumen pendukung sah yang dapat diaudit serta pencatatan menyeluruh di sistem.",
+      "Salah. Bank wajib mencatat seluruh transaksi pembayarannya sendiri pada sistem akuntansi atau perangkat lunak manajemen keuangan internal.",
+      "Benar. Tahap 1 (Pencatatan Pembayaran) mensyaratkan dokumen pendukung sah (faktur, kontrak, nota pembelian) tersimpan rapi serta seluruh transaksi dicatat pada sistem akuntansi/keuangan."
+    ],
+    "answer_index": 3,
+    "explanation": "Tahap 1 Kerangka Umum Administrasi Pembayaran menekankan kelengkapan dokumen pendukung sah (faktur, kontrak, nota pembelian) dan pencatatan dalam sistem akuntansi.",
+    "reference": "Bab 3.1 — Kerangka Umum Pengelolaan Administrasi Pembayaran (7 Tahap)"
+  },
+  {
+    "id": 85,
+    "topic": "Mengelola Administrasi Pembayaran",
+    "difficulty": "Mudah",
+    "question": "Pada Tahap 2 (Proses Persetujuan) dalam Kerangka Umum Pengelolaan Administrasi Pembayaran, mekanisme pengendalian yang wajib dilakukan sebelum dana dibayarkan adalah...",
+    "options": [
+      "Otorisasi oleh atasan atau departemen keuangan disertai tanda tangan dan inisialisasi pihak berwenang",
+      "Pengiriman dana langsung oleh staf pencatat agar pembayaran selesai lebih cepat tanpa perlu tanda tangan atasan",
+      "Penyusunan laporan berkala tahunan dan pelaksanaan pelatihan karyawan sebelum satu transaksi dapat dibayar",
+      "Verifikasi mutasi rekening pribadi penerima di luar sistem bank untuk menggantikan dokumen faktur dan kontrak"
+    ],
+    "option_explanations": [
+      "Benar. Tahap 2 mewajibkan prosedur otorisasi oleh atasan atau departemen keuangan sebelum diproses serta penandatanganan dan inisialisasi seluruh dokumen pembayaran oleh pihak berwenang.",
+      "Salah. Pemrosesan pembayaran tanpa persetujuan dan tanda tangan pejabat berwenang melanggar prosedur pengendalian Tahap 2.",
+      "Salah. Pelaporan berkala (Tahap 5) dan pelatihan karyawan (Tahap 7) merupakan tahap terpisah dari otorisasi transaksi di Tahap 2.",
+      "Salah. Otorisasi pembayaran tetap berpijak pada verifikasi dokumen sah dan persetujuan berjenjang atasan atau departemen keuangan."
+    ],
+    "answer_index": 0,
+    "explanation": "Sebelum dana dibayarkan, Tahap 2 (Proses Persetujuan) mensyaratkan otorisasi atasan/departemen keuangan serta tanda tangan dan inisialisasi dari pihak berwenang.",
+    "reference": "Bab 3.1 — Kerangka Umum Pengelolaan Administrasi Pembayaran (7 Tahap)"
+  },
+  {
+    "id": 86,
+    "topic": "Mengelola Administrasi Pembayaran",
+    "difficulty": "Sedang",
+    "question": "Dua aspek utama yang menjadi fokus Tahap 6 (Kepatuhan terhadap Regulasi) dalam Kerangka Umum Pengelolaan Administrasi Pembayaran (7 Tahap) adalah...",
+    "options": [
+      "Pemilihan kanal pembayaran elektronik tercepat serta penghapusan bukti transaksi setelah rekonsiliasi harian selesai",
+      "Pelatihan akurasi prosedur bagi pegawai baru serta peningkatan kesadaran terhadap risiko penipuan internal",
+      "Penyusunan rincian pembayaran per kategori vendor serta analisis pembayaran yang mengalami keterlambatan",
+      "Kepatuhan hukum perpajakan dan perbankan serta penyimpanan bukti pembayaran sesuai masa retensi"
+    ],
+    "option_explanations": [
+      "Salah. Pengelolaan metode dan rekonsiliasi masuk Tahap 3, dan bukti pembayaran tidak boleh langsung dihapus melainkan disimpan sesuai masa retensi.",
+      "Salah. Pelatihan prosedur dan kesadaran keamanan terhadap risiko fraud merupakan fokus Tahap 7 (Pelatihan & Pengembangan Karyawan).",
+      "Salah. Penyusunan laporan berkala dan analisis pembayaran terlambat merupakan fokus Tahap 5 (Pelaporan Pembayaran).",
+      "Benar. Tahap 6 menekankan kepatuhan hukum (perpajakan dan regulasi perbankan) serta penyimpanan bukti pembayaran sesuai masa retensi hukum maupun kebijakan internal bank."
+    ],
+    "answer_index": 3,
+    "explanation": "Tahap 6 (Kepatuhan terhadap Regulasi) menuntut kepatuhan pada ketentuan perpajakan dan regulasi perbankan serta penyimpanan bukti pembayaran sesuai masa retensi berlaku.",
+    "reference": "Bab 3.1 — Kerangka Umum Pengelolaan Administrasi Pembayaran (7 Tahap)"
+  },
+  {
+    "id": 87,
+    "topic": "Pembayaran Pihak Ketiga vs. Nasabah",
+    "difficulty": "Sedang",
+    "question": "Pada Tahap 5 penerbitan kewajiban pembayaran kepada pihak ketiga (Penyimpanan dan Pencatatan), tiga elemen yang wajib dibukukan ke buku besar (general ledger) adalah...",
+    "options": [
+      "Nomor indeks arsip, tingkat kolektibilitas, dan estimasi nilai wajar agunan",
+      "Nama nasabah penyimpan, suku bunga efektif kredit, dan proyeksi inflasi tahunan",
+      "Tanggal transaksi, jumlah pembayaran, dan pihak penerima",
+      "Nomor surat permohonan nasabah, metode pembayaran, dan nilai pengembalian dana"
+    ],
+    "option_explanations": [
+      "Salah. Kolektibilitas dan nilai wajar agunan merupakan variabel penilaian kualitas aset dan CKPN, bukan elemen buku besar pembayaran vendor.",
+      "Salah. Nama nasabah dicatat pada pembayaran kewajiban ke nasabah (KUK 2.2), sedangkan suku bunga efektif dan inflasi terkait perhitungan CKPN.",
+      "Benar. Pada Tahap 5 pembayaran ke pihak ketiga (KUK 2.1), transaksi dibukukan ke buku besar meliputi tanggal, jumlah pembayaran, dan identitas pihak ketiga penerima.",
+      "Salah. Surat permohonan nasabah dan metode pembayaran merupakan dokumen dan elemen tambahan khusus pembayaran kewajiban kepada nasabah."
+    ],
+    "answer_index": 2,
+    "explanation": "Pada pembayaran kewajiban kepada pihak ketiga (Tahap 5 Bab 3.2), pembukuan ke buku besar wajib mencatat tanggal transaksi, jumlah pembayaran, dan pihak penerima.",
+    "reference": "Bab 3.2 — Penerbitan Kewajiban Pembayaran kepada Pihak Ketiga (8 Tahap)"
+  },
+  {
+    "id": 88,
+    "topic": "Pembayaran Pihak Ketiga vs. Nasabah",
+    "difficulty": "Sedang",
+    "question": "Pada 8 tahap penerbitan kewajiban pembayaran kepada pihak ketiga, tujuan pelaksanaan Tahap 7 (Kepatuhan dan Audit) dan Tahap 8 (Pelatihan dan Kesadaran Karyawan) secara berurutan adalah...",
+    "options": [
+      "Menjamin kepatuhan pajak/keuangan serta audit deteksi kesalahan, dan melatih dokumentasi serta integritas",
+      "Mengidentifikasi jenis tagihan vendor beserta dasar hukumnya, dan memverifikasi keakuratan nomor rekening pihak ketiga",
+      "Memperoleh tanda tangan persetujuan manajer keuangan, dan memilih metode transfer bank atau cek untuk eksekusi dana",
+      "Menyimpan salinan faktur ke dalam ruang arsip fisik, dan menyusun laporan posisi pembayaran kepada seluruh vendor eksternal"
+    ],
+    "option_explanations": [
+      "Benar. Tahap 7 memastikan kepatuhan regulasi perpajakan/keuangan dan menjalankan audit internal untuk mendeteksi penyimpangan, sedangkan Tahap 8 melatih dokumentasi akurat serta kesadaran risiko dan integritas.",
+      "Salah. Identifikasi jenis tagihan dan verifikasi nomor rekening pihak ketiga merupakan aktivitas awal pada Tahap 1 dan Tahap 2.",
+      "Salah. Persetujuan manajer merupakan Tahap 3 dan pemilihan metode serta jadwal pembayaran merupakan Tahap 4.",
+      "Salah. Penyimpanan arsip merupakan Tahap 5 dan rekonsiliasi serta pelaporan status kewajiban merupakan Tahap 6."
+    ],
+    "answer_index": 0,
+    "explanation": "Tahap 7 pembayaran pihak ketiga berfokus pada kepatuhan perpajakan/keuangan dan audit internal berkala, sedangkan Tahap 8 berfokus pada pelatihan prosedur dan kesadaran risiko/integritas.",
+    "reference": "Bab 3.2 — Penerbitan Kewajiban Pembayaran kepada Pihak Ketiga (8 Tahap)"
+  },
+  {
+    "id": 89,
+    "topic": "Pembayaran Pihak Ketiga vs. Nasabah",
+    "difficulty": "Mudah",
+    "question": "Pada Tahap 4 dan Tahap 6 pembukuan serta pembayaran kewajiban kepada nasabah (Bab 3.3), aktivitas utama yang dilaksanakan bank adalah...",
+    "options": [
+      "Mengumpulkan surat permohonan nasabah dan bukti transaksi sebelumnya, lalu meminta tanda tangan persetujuan atasan",
+      "Memilih metode pembayaran serta jadwal tepat waktu, lalu melaksanakan rekonsiliasi dan pelaporan berkala",
+      "Mengidentifikasi jenis kewajiban seperti bunga atau refund, lalu menyusun program pelatihan kesadaran risiko pegawai",
+      "Menghitung rasio kecukupan cadangan kerugian kredit, lalu menyerahkan laporan investasi kepada regulator pasar modal"
+    ],
+    "option_explanations": [
+      "Salah. Pengumpulan surat permohonan/bukti transaksi dan proses persetujuan merupakan aktivitas Tahap 2 dan Tahap 3.",
+      "Benar. Tahap 4 mencakup penentuan metode pembayaran (transfer bank, cek, elektronik) dan penjadwalan tepat waktu sesuai perjanjian, sementara Tahap 6 mencakup rekonsiliasi dan pelaporan berkala.",
+      "Salah. Identifikasi jenis kewajiban merupakan Tahap 1, sedangkan pelatihan dan kesadaran karyawan merupakan Tahap 8.",
+      "Salah. Perhitungan CKPN dan laporan pasar modal tidak termasuk dalam tahapan pembayaran kewajiban kepada nasabah."
+    ],
+    "answer_index": 1,
+    "explanation": "Pada pembayaran kewajiban nasabah, Tahap 4 menetapkan metode dan jadwal pembayaran tepat waktu, sedangkan Tahap 6 melaksanakan rekonsiliasi berkala dan penyusunan laporan status kewajiban.",
+    "reference": "Bab 3.3 — Pembukuan dan Pembayaran Kewajiban kepada Nasabah (8 Tahap)"
+  },
+  {
+    "id": 90,
+    "topic": "Pembayaran Pihak Ketiga vs. Nasabah",
+    "difficulty": "Sulit",
+    "question": "Sebuah bank mengalami keterlambatan pembayaran tagihan kontraktor pemeliharaan gedung sekaligus keterlambatan pembayaran klaim jaminan kepada nasabah. Pasangan risiko utama yang paling tepat untuk kedua keterlambatan tersebut menurut tabel perbandingan Bab 3.4 adalah...",
+    "options": [
+      "Risiko pengaduan nasabah dan pencabutan izin usaha untuk pihak ketiga; sanksi pajak vendor untuk keterlambatan pembayaran ke nasabah",
+      "Denda kontrak dan gangguan pasokan untuk pihak ketiga; pelanggaran perjanjian, pengaduan, hukum, dan reputasi untuk nasabah",
+      "Kenaikan nilai tukar valuta asing untuk pihak ketiga; penurunan kualitas agunan kredit untuk keterlambatan pembayaran ke nasabah",
+      "Penghapusan kewajiban pembayaran secara otomatis untuk pihak ketiga; pembatalan buku besar harian untuk keterlambatan ke nasabah"
+    ],
+    "option_explanations": [
+      "Salah. Pengaduan nasabah merupakan risiko keterlambatan kewajiban nasabah, sedangkan sanksi pajak/denda kontrak vendor terkait pihak ketiga.",
+      "Benar. Keterlambatan pembayaran pihak ketiga berisiko denda/penalti kontrak, sanksi pajak, dan terganggunya pasokan operasional; sedangkan ke nasabah berisiko pelanggaran perjanjian, pengaduan, risiko hukum, dan reputasi.",
+      "Salah. Fluktuasi kurs dan penurunan kualitas agunan kredit bukan risiko spesifik yang dibandingkan pada matriks Bab 3.4.",
+      "Salah. Keterlambatan pembayaran tidak menghapus kewajiban maupun membatalkan buku besar, melainkan memunculkan penalti, pengaduan, dan risiko hukum."
+    ],
+    "answer_index": 1,
+    "explanation": "Keterlambatan ke pihak ketiga menimbulkan risiko denda kontrak, sanksi pajak, dan gangguan pasokan; keterlambatan ke nasabah memicu pelanggaran perjanjian, pengaduan, risiko hukum, dan reputasi.",
+    "reference": "Bab 3.4 — Perbandingan Ringkas: Pembayaran ke Pihak Ketiga vs. Pembayaran ke Nasabah"
+  },
+  {
+    "id": 91,
+    "topic": "Pembayaran Pihak Ketiga vs. Nasabah",
+    "difficulty": "Sulit",
+    "question": "Saat memproses pembayaran faktur vendor pengadaan, staf keuangan mendapati faktur tidak dilampiri kontrak atau berita acara serah terima dan belum ditandatangani manajer berwenang. Berdasarkan Bab 3.1 dan 3.2, tindakan yang paling tepat adalah...",
+    "options": [
+      "Tetap mentransfer dana lebih dahulu agar terhindar dari denda lalu meminta tanda tangan persetujuan manajer di akhir bulan",
+      "Membukukan transaksi sebagai pembayaran kewajiban kepada nasabah agar dapat diproses tanpa memerlukan faktur kontrak",
+      "Langsung memusnahkan faktur tagihan tersebut dan menghapus nama vendor dari sistem akuntansi tanpa pemberitahuan",
+      "Menunda pemrosesan dana hingga dokumen pendukung sah lengkap diverifikasi dan otorisasi pejabat berwenang diperoleh"
+    ],
+    "option_explanations": [
+      "Salah. Memproses dana tanpa kelengkapan dokumen pendukung sah dan otorisasi terlebih dahulu melanggar pengendalian pembayaran dan rawan fraud.",
+      "Salah. Tagihan vendor merupakan kewajiban pihak ketiga (KUK 2.1), dan pembayaran ke nasabah pun tetap membutuhkan dokumen pendukung dan otorisasi.",
+      "Salah. Dokumen tagihan tidak boleh dimusnahkan sepihak; staf harus meminta kelengkapan dokumen pendukung dan otorisasi sesuai prosedur.",
+      "Benar. Sesuai Tahap 2 (Dokumen Pendukung) dan Tahap 3 (Prosedur Persetujuan), pembayaran tidak boleh diproses sebelum dokumen dasar hukum lengkap terverifikasi dan persetujuan berjenjang ditandatangani."
+    ],
+    "answer_index": 3,
+    "explanation": "Setiap kewajiban pembayaran wajib diverifikasi kelengkapan dokumen pendukung sahnya (Tahap 2) dan memperoleh persetujuan/tanda tangan pejabat berwenang (Tahap 3) sebelum dana diproses.",
+    "reference": "Bab 3.2 — Penerbitan Kewajiban Pembayaran kepada Pihak Ketiga (8 Tahap)"
+  },
+  {
+    "id": 92,
+    "topic": "Mengelola Administrasi Pembayaran",
+    "difficulty": "Sedang",
+    "question": "Dalam Kerangka Umum Pengelolaan Administrasi Pembayaran (Bab 3.1), fungsi utama dari dilakukannya 'Rekonsiliasi Pembayaran' secara rutin pada Tahap 3 adalah...",
+    "options": [
+      "Menggantikan fungsi audit internal berkala sehingga bank tidak lagi memerlukan pengawasan transaksi pembayaran",
+      "Membatasi metode pembayaran bank hanya pada penggunaan cek fisik agar mudah dicatat secara manual di cabang",
+      "Memastikan seluruh pembayaran dari berbagai metode telah tercatat benar dalam laporan keuangan",
+      "Menghapus kewajiban pemenuhan dokumen kontrak dan nota pembelian pada transaksi pembayaran berulang setiap bulan"
+    ],
+    "option_explanations": [
+      "Salah. Rekonsiliasi rutin tidak menggantikan pengawasan pembayaran dan audit internal yang tetap dijalankan pada Tahap 4.",
+      "Salah. Tahap 3 justru mengelola beragam metode pembayaran (transfer bank, cek, dan pembayaran elektronik) disertai rekonsiliasi rutin.",
+      "Benar. Pada Tahap 3 (Pengelolaan Metode Pembayaran), rekonsiliasi pembayaran dilakukan secara rutin guna memastikan seluruh pembayaran tercatat benar dalam laporan keuangan.",
+      "Salah. Setiap transaksi pembayaran tetap memerlukan dokumen pendukung sah sesuai Tahap 1 meskipun dilakukan secara rutin."
+    ],
+    "answer_index": 2,
+    "explanation": "Rekonsiliasi pembayaran rutin pada Tahap 3 bertujuan menjamin seluruh transaksi dari berbagai metode pembayaran telah tercatat akurat dalam laporan keuangan.",
+    "reference": "Bab 3.1 — Kerangka Umum Pengelolaan Administrasi Pembayaran (7 Tahap)"
+  },
+  {
+    "id": 93,
+    "topic": "Laporan Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Lima kelompok pemangku kepentingan yang menerima informasi strategis dari Laporan Administrasi Perbankan menurut Bab 4.1 modul adalah...",
+    "options": [
+      "Manajemen, dewan direksi, regulator, auditor, dan investor",
+      "Vendor pengadaan, perusahaan pelayaran, agen asuransi, notaris, dan petugas bea cukai",
+      "Debitur ritel, peserta tender, konsultan pemasaran, serikat pekerja, dan perusahaan iklan",
+      "Kepala cabang pembantu, teller harian, petugas keamanan, kurir arsip, dan staf logistik"
+    ],
+    "option_explanations": [
+      "Benar. Bab 4.1 menyebutkan Laporan Administrasi Perbankan menyediakan informasi strategis bagi lima pemangku kepentingan: manajemen, dewan direksi, regulator, auditor, dan investor.",
+      "Salah. Pihak-pihak tersebut bukan lima pemangku kepentingan penerima Laporan Administrasi Perbankan yang tercantum pada Bab 4.1.",
+      "Salah. Kelompok tersebut tidak disebutkan sebagai lima pemangku kepentingan strategis Laporan Administrasi Perbankan di Bab 4.1.",
+      "Salah. Peran-peran operasional tersebut merupakan pelaksana internal, bukan lima kategori pemangku kepentingan strategis pada Bab 4.1."
+    ],
+    "answer_index": 0,
+    "explanation": "Laporan Administrasi Perbankan menjamin transparansi, akuntabilitas, dan kepatuhan regulasi dengan menyediakan informasi strategis bagi manajemen, dewan direksi, regulator, auditor, dan investor.",
+    "reference": "Bab 4.1 — Peran Strategis Laporan Administrasi Perbankan"
+  },
+  {
+    "id": 94,
+    "topic": "Laporan Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Dua jenis laporan spesifik yang termasuk kategori 'Laporan Kinerja Operasional' beserta peruntukannya pada tabel 7 jenis laporan (Bab 4.2) adalah...",
+    "options": [
+      "Laporan Laba Rugi dan Laporan Arus Kas untuk investor (evaluasi kesehatan finansial) dan regulator (standar akuntansi)",
+      "Laporan Kegiatan Pencucian Uang dan Laporan Audit Internal untuk regulator (kepatuhan hukum) dan manajemen (kontrol internal)",
+      "Laporan Volume Transaksi dan Laporan Kualitas Layanan untuk manajemen (area perbaikan) dan dewan direksi (evaluasi kinerja)",
+      "Laporan Kinerja Investasi dan proyeksi portofolio untuk investor serta regulator kepatuhan pasar modal"
+    ],
+    "option_explanations": [
+      "Salah. Laporan Laba Rugi dan Laporan Arus Kas merupakan jenis spesifik pada kategori Laporan Keuangan, bukan Laporan Kinerja Operasional.",
+      "Salah. Laporan APU dan Audit Internal merupakan jenis spesifik pada kategori Laporan Kepatuhan, bukan Laporan Kinerja Operasional.",
+      "Benar. Laporan Kinerja Operasional mencakup Laporan Volume Transaksi dan Laporan Kualitas Layanan yang diperuntukkan bagi Manajemen (identifikasi perbaikan) dan Dewan Direksi (evaluasi operasional).",
+      "Salah. Laporan Kinerja Investasi merupakan jenis spesifik pada kategori Laporan Pasar Modal, bukan Laporan Kinerja Operasional."
+    ],
+    "answer_index": 2,
+    "explanation": "Kategori Laporan Kinerja Operasional meliputi Laporan Volume Transaksi dan Laporan Kualitas Layanan bagi Manajemen (area perbaikan) serta Dewan Direksi (evaluasi kinerja operasional).",
+    "reference": "Bab 4.2 — Tujuh Jenis Laporan Administrasi Perbankan dan Peruntukannya"
+  },
+  {
+    "id": 95,
+    "topic": "Laporan Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Dalam tabel 7 jenis laporan administrasi perbankan (Bab 4.2), Laporan Kinerja Investasi yang memuat hasil investasi serta proyeksi masa depan tergolong dalam kategori...",
+    "options": [
+      "Laporan Analisis Segmen, diperuntukkan khusus bagi kepala cabang dalam menentukan target kredit mikro",
+      "Laporan Pasar Modal, diperuntukkan bagi manajemen, investor, dan regulator pasar modal",
+      "Laporan Cadangan Kerugian, diperuntukkan bagi auditor eksternal untuk memverifikasi kelengkapan dokumen arsip",
+      "Laporan Manajemen Risiko, diperuntukkan bagi dewan direksi guna memantau jumlah keluhan nasabah harian"
+    ],
+    "option_explanations": [
+      "Salah. Laporan Analisis Segmen menyajikan kinerja Retail Banking, Corporate Banking, dan Treasury untuk evaluasi kontribusi tiap segmen.",
+      "Benar. Laporan Kinerja Investasi (hasil investasi & proyeksi masa depan) termasuk kategori Laporan Pasar Modal untuk Manajemen & Investor (efektivitas portofolio) serta Regulator (kepatuhan pasar modal).",
+      "Salah. Laporan Cadangan Kerugian adalah Laporan CKPN bagi Manajemen (kecukupan cadangan) dan Auditor (kepatuhan standar akuntansi).",
+      "Salah. Laporan Manajemen Risiko berfokus pada Risiko Kredit, Risiko Pasar, dan Risiko Operasional, bukan kinerja investasi pasar modal."
+    ],
+    "answer_index": 1,
+    "explanation": "Laporan Kinerja Investasi termasuk kategori Laporan Pasar Modal yang diperuntukkan bagi manajemen dan investor (evaluasi efektivitas portofolio) serta regulator (kepatuhan pasar modal).",
+    "reference": "Bab 4.2 — Tujuh Jenis Laporan Administrasi Perbankan dan Peruntukannya"
+  },
+  {
+    "id": 96,
+    "topic": "Laporan Administrasi Perbankan",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan tabel 7 jenis laporan (Bab 4.2), perbedaan peruntukan Laporan Keuangan bagi Manajemen, Investor, dan Regulator secara berurutan adalah...",
+    "options": [
+      "Mitigasi risiko gagal bayar (Manajemen), penilaian kualitas layanan cabang (Investor), dan audit internal (Regulator)",
+      "Evaluasi kontribusi segmen (Manajemen), pemantauan volume transaksi harian (Investor), dan proyeksi saham (Regulator)",
+      "Kepatuhan standar akuntansi (Manajemen), analisis kinerja keuangan (Investor), dan evaluasi kesehatan finansial (Regulator)",
+      "Analisis kinerja keuangan (Manajemen), evaluasi kesehatan finansial (Investor), dan kepatuhan standar akuntansi (Regulator)"
+    ],
+    "option_explanations": [
+      "Salah. Mitigasi risiko merupakan peruntukan Laporan Manajemen Risiko, kualitas layanan pada Laporan Kinerja Operasional, dan audit internal pada Kepatuhan.",
+      "Salah. Evaluasi segmen adalah Laporan Analisis Segmen, volume transaksi adalah Laporan Kinerja Operasional, dan investasi adalah Laporan Pasar Modal.",
+      "Salah. Pemetaan peruntukan pada opsi ini tertukar antar ketiga pemangku kepentingan dibandingkan tabel Bab 4.2 modul.",
+      "Benar. Laporan Keuangan digunakan Manajemen untuk analisis kinerja keuangan, Investor untuk evaluasi kesehatan finansial, dan Regulator untuk memastikan kepatuhan terhadap standar akuntansi."
+    ],
+    "answer_index": 3,
+    "explanation": "Laporan Keuangan (Laba Rugi, Neraca, Arus Kas) diperuntukkan bagi Manajemen (analisis kinerja), Investor (evaluasi kesehatan finansial), dan Regulator (kepatuhan standar akuntansi).",
+    "reference": "Bab 4.2 — Tujuh Jenis Laporan Administrasi Perbankan dan Peruntukannya"
+  },
+  {
+    "id": 97,
+    "topic": "Laporan Administrasi Perbankan",
+    "difficulty": "Mudah",
+    "question": "Dalam kategori Laporan Manajemen Risiko pada tabel Bab 4.2, risiko suku bunga serta nilai tukar dan risiko proses operasional internal masing-masing dilaporkan dalam...",
+    "options": [
+      "Laporan Risiko Pasar dan Laporan Risiko Operasional",
+      "Laporan Risiko Kredit dan Laporan Audit Internal",
+      "Laporan Volume Transaksi dan Laporan Kinerja Segmen",
+      "Laporan Risiko Operasional dan Laporan Risiko Kredit"
+    ],
+    "option_explanations": [
+      "Benar. Tabel Bab 4.2 mendefinisikan Risiko Pasar terkait suku bunga dan nilai tukar, sedangkan Risiko Operasional terkait proses operasional internal (selain Risiko Kredit untuk gagal bayar debitur).",
+      "Salah. Risiko Kredit berkaitan dengan potensi kerugian gagal bayar debitur, dan Laporan Audit Internal masuk kategori Laporan Kepatuhan.",
+      "Salah. Volume Transaksi masuk Laporan Kinerja Operasional dan Kinerja Segmen masuk Laporan Analisis Segmen.",
+      "Salah. Risiko suku bunga dan nilai tukar merupakan cakupan Risiko Pasar, bukan Risiko Operasional; dan proses internal bukan Risiko Kredit."
+    ],
+    "answer_index": 0,
+    "explanation": "Kategori Laporan Manajemen Risiko dalam modul mencakup Risiko Kredit (gagal bayar debitur), Risiko Pasar (suku bunga & nilai tukar), dan Risiko Operasional (proses operasional internal).",
+    "reference": "Bab 4.2 — Tujuh Jenis Laporan Administrasi Perbankan dan Peruntukannya"
+  },
+  {
+    "id": 98,
+    "topic": "Proses Penyusunan Laporan",
+    "difficulty": "Sedang",
+    "question": "Dalam 9 tahap proses penyusunan laporan sesuai manual bank (Bab 4.3), aktivitas yang dilaksanakan pada Tahap 1 (Persiapan dan Perencanaan) serta Tahap 3 (Analisis Data) adalah...",
+    "options": [
+      "Menghimpun data dari Core Banking System pada Tahap 1, serta mendistribusikan laporan ke regulator pada Tahap 3",
+      "Membuat visualisasi grafik dan diagram pada Tahap 1, serta memperoleh tanda tangan pejabat berwenang pada Tahap 3",
+      "Menyimpan arsip laporan periode lalu pada Tahap 1, serta melakukan tinjauan kepatuhan internal pada Tahap 3",
+      "Menetapkan tujuan dan jenis laporan di Tahap 1, lalu menganalisis tren, pola, dan temuan di Tahap 3"
+    ],
+    "option_explanations": [
+      "Salah. Pengumpulan data dari Core Banking System berada pada Tahap 2, sedangkan distribusi laporan berada pada Tahap 7.",
+      "Salah. Pembuatan visualisasi grafik/tabel berada pada Tahap 4 (Penyusunan Laporan), dan penandatanganan pejabat pada Tahap 6 (Persetujuan).",
+      "Salah. Pengarsipan dokumen pendukung berada pada Tahap 9 (Dokumentasi), sedangkan tinjauan internal berada pada Tahap 5 (Review dan Validasi).",
+      "Benar. Tahap 1 menetapkan tujuan laporan dan mengidentifikasi jenis laporan yang dibutuhkan; Tahap 3 menganalisis tren/pola/informasi penting lalu merumuskan temuan."
+    ],
+    "answer_index": 3,
+    "explanation": "Tahap 1 proses manual bank menetapkan tujuan dan jenis laporan, diikuti pengumpulan & verifikasi data (Tahap 2), lalu analisis tren/pola dan perumusan temuan (Tahap 3).",
+    "reference": "Bab 4.3 — Proses Penyusunan Laporan Sesuai Manual Bank (9 Tahap)"
+  },
+  {
+    "id": 99,
+    "topic": "Proses Penyusunan Laporan",
+    "difficulty": "Mudah",
+    "question": "Dua tahap terakhir (Tahap 8 dan Tahap 9) dalam 9 tahap penyusunan laporan sesuai manual bank (Bab 4.3) adalah...",
+    "options": [
+      "Review & Validasi (tinjauan internal) serta Persetujuan (tanda tangan kepala departemen atau manajer)",
+      "Pengumpulan Data (cross-check Core Banking System) serta Analisis Data (perumusan temuan strategis)",
+      "Tindak Lanjut & Monitoring pelaksanaan rekomendasi serta Dokumentasi catatan pendukung dan arsip",
+      "Penyusunan Laporan (format standar & grafik) serta Distribusi (penyampaian kepada pemangku kepentingan)"
+    ],
+    "option_explanations": [
+      "Salah. Review & Validasi serta Persetujuan merupakan Tahap 5 dan Tahap 6 sebelum laporan didistribusikan pada Tahap 7.",
+      "Salah. Pengumpulan Data dan Analisis Data merupakan tahap awal, yakni Tahap 2 dan Tahap 3 pada manual bank.",
+      "Benar. Tahap 8 adalah Tindak Lanjut & Monitoring atas pelaksanaan rekomendasi dan evaluasi berkala, sedangkan Tahap 9 adalah Dokumentasi catatan pendukung serta pembangunan arsip laporan.",
+      "Salah. Penyusunan Laporan dan Distribusi masing-masing merupakan Tahap 4 dan Tahap 7 dalam siklus 9 tahap."
+    ],
+    "answer_index": 2,
+    "explanation": "Setelah laporan didistribusikan (Tahap 7), siklus manual bank ditutup dengan Tindak Lanjut & Monitoring (Tahap 8) dan Dokumentasi catatan pendukung serta arsip laporan (Tahap 9).",
+    "reference": "Bab 4.3 — Proses Penyusunan Laporan Sesuai Manual Bank (9 Tahap)"
+  },
+  {
+    "id": 100,
+    "topic": "Prosedur & Regulasi Penyusunan Laporan",
+    "difficulty": "Sedang",
+    "question": "Pada 8 tahap Prosedur dan Regulasi Penyusunan Laporan (Bab 4.4), fungsi utama tanda tangan pejabat berwenang pada Tahap 6 serta isi tambahan pada Tahap 4 (Analisis dan Rekomendasi) adalah...",
+    "options": [
+      "Tanda tangan pejabat sebagai bukti akuntabilitas pada Tahap 6, dan rekomendasi mitigasi konkret di Tahap 4",
+      "Tanda tangan pejabat untuk menggantikan uji kelayakan pada Tahap 5, dan penghapusan grafik pada Tahap 4 agar laporan singkat",
+      "Tanda tangan pejabat agar laporan bebas dari pengarsipan pada Tahap 7, dan penghapusan data historis pada Tahap 4",
+      "Tanda tangan pejabat hanya untuk laporan internal cabang, dan rekomendasi tanpa langkah mitigasi agar fleksibel"
+    ],
+    "option_explanations": [
+      "Benar. Bab 4.4 menegaskan Tahap 4 memuat analisis mendalam disertai rekomendasi dan langkah mitigasi konkret, serta Tahap 6 mewajibkan tanda tangan pejabat berwenang sebagai bukti akuntabilitas.",
+      "Salah. Uji kelayakan tetap wajib dilakukan pada Tahap 5, dan penggunaan grafik/tabel justru dianjurkan pada Tahap 3 agar laporan jelas.",
+      "Salah. Tahap 7 tetap mewajibkan pengarsipan salinan laporan beserta dokumen pendukungnya untuk keperluan audit.",
+      "Salah. Persetujuan manajemen dan tanda tangan pejabat berwenang berlaku sebelum publikasi/distribusi termasuk ke regulator, dan mitigasi harus konkret."
+    ],
+    "answer_index": 0,
+    "explanation": "Dalam prosedur regulasi Bab 4.4, Tahap 4 menyajikan analisis mendalam beserta rekomendasi dan langkah mitigasi konkret, sementara Tahap 6 mensyaratkan tanda tangan pejabat sebagai bukti akuntabilitas.",
+    "reference": "Bab 4.4 — Prosedur dan Regulasi Penyusunan Laporan (8 Tahap)"
+  },
+  {
+    "id": 101,
+    "topic": "Prosedur & Regulasi Penyusunan Laporan",
+    "difficulty": "Sulit",
+    "question": "Penekanan teknis yang secara eksplisit ditambahkan pada 8 Tahap Prosedur & Regulasi Penyusunan Laporan (Bab 4.4) dibandingkan 9 Tahap Manual Bank (Bab 4.3) meliputi...",
+    "options": [
+      "Penghapusan proses pengumpulan data sistem perbankan, pengabaian verifikasi akurasi, serta peniadaan tindak lanjut rekomendasi",
+      "Acuan panduan BI/OJK & PSAK, struktur 4 bagian format resmi laporan, serta uji kelayakan pemangku kepentingan",
+      "Kewajiban penggunaan satu jenis grafik lingkaran saja, larangan distribusi kepada direksi, serta pengurangan tahap persetujuan",
+      "Pemisahan laporan menjadi 15 format khusus cabang, penghapusan arsip pendukung audit, serta pelaporan lisan tanpa dokumen"
+    ],
+    "option_explanations": [
+      "Salah. Pengumpulan data valid, verifikasi akurasi (Tahap 2), dan tindak lanjut perbaikan proses (Tahap 8) tetap menjadi bagian wajib Bab 4.4.",
+      "Benar. Bab 4.4 secara eksplisit menambahkan acuan BI/OJK dan PSAK (Tahap 1), 4 komponen format resmi (sampul, halaman judul, daftar isi, rincian laporan) di Tahap 3, dan uji kelayakan di Tahap 5.",
+      "Salah. Bab 4.4 tetap mewajibkan persetujuan manajemen (Tahap 6), distribusi ke manajemen/direksi/regulator (Tahap 7), dan visualisasi yang jelas.",
+      "Salah. Bab 4.4 justru menekankan format resmi tertulis yang terstruktur lengkap dengan pengarsipan dokumen pendukung untuk audit."
+    ],
+    "answer_index": 1,
+    "explanation": "Bab 4.4 memperkaya manual internal dengan penegasan kepatuhan panduan BI/OJK & PSAK (Tahap 1), struktur format resmi 4 komponen (Tahap 3), dan uji kelayakan (Tahap 5).",
+    "reference": "Bab 4.4 — Prosedur dan Regulasi Penyusunan Laporan (8 Tahap)"
+  },
+  {
+    "id": 102,
+    "topic": "Proses Penyusunan Laporan",
+    "difficulty": "Sulit",
+    "question": "Sebuah tim pelaporan menarik data transaksi dari Core Banking System lalu langsung memasukkannya ke tabel laporan tanpa membandingkannya dengan laporan periode sebelumnya maupun dokumen internal. Aktivitas kunci pada Tahap 2 (Pengumpulan Data) yang terlewatkan adalah...",
+    "options": [
+      "Penentuan tujuan strategis laporan dan identifikasi kategori laporan pada tahap perencanaan",
+      "Verifikasi data melalui cross-check terhadap berbagai sumber data pendukung",
+      "Penandatanganan lembar pengesahan laporan oleh kepala departemen atau manajer berwenang",
+      "Pemantauan efektivitas pelaksanaan rekomendasi laporan serta evaluasi berkala proses pelaporan"
+    ],
+    "option_explanations": [
+      "Salah. Penetapan tujuan dan identifikasi jenis laporan merupakan aktivitas Tahap 1 (Persiapan dan Perencanaan), bukan Tahap 2.",
+      "Benar. Pada Tahap 2 (Pengumpulan Data), selain menghimpun data dari Core Banking System, laporan sebelumnya, dan dokumen internal, tim wajib melakukan verifikasi data melalui cross-check sumber.",
+      "Salah. Persetujuan dan penandatanganan oleh pejabat berwenang merupakan aktivitas Tahap 6 setelah laporan selesai disusun dan direview.",
+      "Salah. Pemantauan tindak lanjut rekomendasi dan evaluasi berkala merupakan aktivitas Tahap 8 setelah laporan didistribusikan."
+    ],
+    "answer_index": 1,
+    "explanation": "Tahap 2 penyusunan laporan mewajibkan penghimpunan data dari Core Banking System, laporan keuangan sebelumnya, dan dokumen internal yang diikuti verifikasi melalui cross-check sumber.",
+    "reference": "Bab 4.3 — Proses Penyusunan Laporan Sesuai Manual Bank (9 Tahap)"
+  },
+  {
+    "id": 103,
+    "topic": "Menilai Kualitas Aset Perbankan",
+    "difficulty": "Sedang",
+    "question": "Sebuah bank secara berkala meninjau portofolio kreditnya agar dapat segera mendeteksi aset yang berpotensi bermasalah, mengukur imbal hasilnya, memaksimalkan pemanfaatan dana, dan memperbaiki komposisi kredit. Kegiatan tersebut mewujudkan...",
+    "options": [
+      "Empat komponen Aset Non Produktif yang berpotensi menimbulkan kerugian bank",
+      "Empat kategori kolektibilitas kredit bermasalah menurut PBI No. 14/15/PBI/2012",
+      "Empat tahapan distribusi dan pengarsipan laporan administrasi kepada regulator",
+      "Empat tujuan penilaian kualitas aset perbankan menurut Bab 5.1 modul"
+    ],
+    "option_explanations": [
+      "Salah. Empat komponen Aset Non Produktif meliputi AYDA, properti terbengkalai, rekening antar kantor, dan suspense account.",
+      "Salah. Modul membagi kolektibilitas kredit menjadi 5 kategori (Lancar, DPK, Kurang Lancar, Diragukan, dan Macet).",
+      "Salah. Distribusi dan pengarsipan laporan merupakan bagian dari Bab 4 tentang penyusunan laporan administrasi perbankan.",
+      "Benar. Empat tujuan penilaian kualitas aset adalah mengidentifikasi aset berisiko tinggi, mengukur kemampuan aset menghasilkan pendapatan, mengoptimalkan penggunaan aset, dan meningkatkan kualitas portofolio."
+    ],
+    "answer_index": 3,
+    "explanation": "Empat tujuan penilaian kualitas aset meliputi identifikasi aset berisiko tinggi, pengukuran kemampuan menghasilkan pendapatan, optimalisasi penggunaan aset, dan peningkatan kualitas portofolio.",
+    "reference": "Bab 5.1 — Pengertian dan Tujuan Penilaian Kualitas Aset"
+  },
+  {
+    "id": 104,
+    "topic": "Klasifikasi Aset Bank",
+    "difficulty": "Sedang",
+    "question": "Berdasarkan klasifikasi PBI No. 14/15/PBI/2012 pada Bab 5.2 modul, manakah aset berikut yang BUKAN termasuk komponen Aset Produktif bank?",
+    "options": [
+      "Kredit, surat berharga, dan penempatan dana antarbank",
+      "Tagihan akseptasi, tagihan derivatif, dan penyertaan modal",
+      "Agunan yang Diambil Alih (AYDA) dan properti terbengkalai",
+      "Tagihan reverse repo dan transaksi rekening administratif (off-balance sheet)"
+    ],
+    "option_explanations": [
+      "Salah. Kredit, surat berharga, dan penempatan dana antarbank merupakan tiga komponen utama dalam kelompok Aset Produktif.",
+      "Salah. Tagihan akseptasi, tagihan derivatif, dan penyertaan termasuk dalam 9 komponen Aset Produktif berdasarkan PBI 14/15/PBI/2012.",
+      "Benar. AYDA dan properti terbengkalai (abandoned property) merupakan komponen Aset Non Produktif yang memiliki potensi kerugian, bukan Aset Produktif.",
+      "Salah. Tagihan reverse repo dan transaksi rekening administratif (seperti bank garansi/LC) termasuk kategori Aset Produktif."
+    ],
+    "answer_index": 2,
+    "explanation": "Aset Produktif mencakup kredit, surat berharga, penempatan antarbank, tagihan akseptasi, reverse repo, tagihan derivatif, penyertaan, dan TRA; sedangkan AYDA dan properti terbengkalai adalah Aset Non Produktif.",
+    "reference": "Bab 5.2 — Klasifikasi Aset Bank: Aset Produktif vs. Aset Non Produktif"
+  },
+  {
+    "id": 105,
+    "topic": "Klasifikasi Aset Bank",
+    "difficulty": "Mudah",
+    "question": "Dalam komponen Aset Non Produktif menurut Bab 5.2 dan Glosarium modul, definisi yang tepat bagi 'Abandoned Property' dan 'Rekening Antar Kantor (RAK)' secara berurutan adalah...",
+    "options": [
+      "Properti bank yang tidak dipakai operasional usaha, dan akun pencatat mutasi antar cabang/unit",
+      "Agunan debitur macet yang dibeli bank lewat lelang, dan rekening tunda sementara untuk transaksi belum teridentifikasi",
+      "Penempatan dana berjangka di bank lain, dan komitmen pembiayaan off-balance sheet seperti fasilitas bank garansi",
+      "Pembelian surat berharga dengan janji jual kembali, dan tagihan kontrak derivatif untuk lindung nilai mata uang"
+    ],
+    "option_explanations": [
+      "Benar. Abandoned property adalah properti milik bank yang tidak digunakan lagi untuk kegiatan operasional usaha, sedangkan RAK adalah akun internal pencatat mutasi transaksi antar cabang/unit.",
+      "Salah. Agunan debitur macet yang diambil alih disebut AYDA, sedangkan rekening penampung sementara disebut Suspense Account.",
+      "Salah. Penempatan antarbank dan transaksi rekening administratif (komitmen off-balance sheet) tergolong Aset Produktif, bukan Aset Non Produktif.",
+      "Salah. Pembelian surat berharga dengan janji jual kembali (reverse repo) dan tagihan derivatif merupakan komponen Aset Produktif."
+    ],
+    "answer_index": 0,
+    "explanation": "Empat komponen Aset Non Produktif adalah AYDA, Abandoned Property (properti terbengkalai tak dipakai operasional), Rekening Antar Kantor (mutasi antar cabang/unit), dan Suspense Account.",
+    "reference": "Bab 5.2 — Klasifikasi Aset Bank: Aset Produktif vs. Aset Non Produktif"
+  },
+  {
+    "id": 106,
+    "topic": "Lima Kategori Kualitas Aset Kredit",
+    "difficulty": "Mudah",
+    "question": "Menurut tabel 5 kategori kualitas aset kredit pada Bab 5.3 modul, perbedaan karakteristik antara Kolektibilitas 1 (Lancar) dan Kolektibilitas 3 (Kurang Lancar) adalah...",
+    "options": [
+      "Kolektibilitas 1 menunjukkan tanda awal masalah yang bisa dikelola, sedangkan Kolektibilitas 3 sudah tidak dapat dipulihkan sama sekali",
+      "Kolektibilitas 1 memiliki kemungkinan pemulihan rendah, sedangkan Kolektibilitas 3 bebas dari seluruh potensi kerugian kredit",
+      "Kol 1 berisiko rendah dan dibayar tepat waktu, sedangkan Kol 3 merupakan aset berisiko dengan potensi gagal bayar",
+      "Kolektibilitas 1 hanya berlaku untuk aset non produktif bank, sedangkan Kolektibilitas 3 khusus untuk surat berharga pemerintah"
+    ],
+    "option_explanations": [
+      "Salah. Tanda awal masalah yang masih dapat dikelola adalah ciri Kolektibilitas 2 (DPK), dan tidak dapat dipulihkan adalah Kolektibilitas 5 (Macet).",
+      "Salah. Kemungkinan pemulihan rendah merupakan ciri Kolektibilitas 4 (Diragukan), sedangkan Kolektibilitas 3 justru sudah berpotensi gagal bayar.",
+      "Benar. Modul mendefinisikan Kolektibilitas 1 (Lancar) sebagai aset berisiko rendah yang dibayar tepat waktu, sedangkan Kolektibilitas 3 (Kurang Lancar/Berisiko) sebagai aset berisiko dengan potensi gagal bayar.",
+      "Salah. Lima kategori kolektibilitas pada Bab 5.3 merupakan klasifikasi kualitas aset kredit dari Lancar (1) hingga Macet (5)."
+    ],
+    "answer_index": 2,
+    "explanation": "Kolektibilitas 1 (Lancar) berarti risiko rendah dan debitur membayar tepat waktu, sedangkan Kolektibilitas 3 (Kurang Lancar/Berisiko) menunjukkan aset berisiko dengan potensi gagal bayar.",
+    "reference": "Bab 5.3 — Lima Kategori Kualitas Aset Kredit (Kolektibilitas)"
+  },
+  {
+    "id": 107,
+    "topic": "Klasifikasi Aset Bank",
+    "difficulty": "Sedang",
+    "question": "Pada neraca suatu bank terdapat empat pos: (1) Penempatan dana antarbank, (2) Tagihan akseptasi, (3) Bangunan eks kantor cabang yang sudah tidak dipakai operasional, dan (4) Rekening penampung sementara transaksi belum selesai. Pengelompokan yang tepat menurut PBI No. 14/15/PBI/2012 adalah...",
+    "options": [
+      "Pos (1) dan (3) adalah Aset Produktif; pos (2) dan (4) adalah Aset Non Produktif",
+      "Pos (1) dan (2) adalah Aset Produktif; pos (3) dan (4) adalah Aset Non Produktif",
+      "Pos (2) dan (4) adalah Aset Produktif; pos (1) dan (3) adalah Aset Non Produktif",
+      "Seluruh pos (1), (2), (3), dan (4) digolongkan sebagai Aset Produktif karena tercatat pada neraca bank"
+    ],
+    "option_explanations": [
+      "Salah. Bangunan eks cabang yang terbengkalai (abandoned property) adalah Aset Non Produktif, sedangkan tagihan akseptasi adalah Aset Produktif.",
+      "Benar. Penempatan antarbank dan tagihan akseptasi termasuk Aset Produktif untuk memperoleh penghasilan, sedangkan properti terbengkalai (3) dan suspense account (4) termasuk Aset Non Produktif.",
+      "Salah. Penempatan dana antarbank adalah Aset Produktif, sedangkan rekening penampung sementara (suspense account) adalah Aset Non Produktif.",
+      "Salah. Tidak semua aset di neraca adalah Aset Produktif; aset yang tidak menghasilkan penghasilan dan berpotensi rugi digolongkan Aset Non Produktif."
+    ],
+    "answer_index": 1,
+    "explanation": "Penempatan antarbank dan tagihan akseptasi tergolong Aset Produktif, sementara properti terbengkalai (abandoned property) dan suspense account tergolong Aset Non Produktif.",
+    "reference": "Bab 5.2 — Klasifikasi Aset Bank: Aset Produktif vs. Aset Non Produktif"
+  },
+  {
+    "id": 108,
+    "topic": "Lima Kategori Kualitas Aset Kredit",
+    "difficulty": "Sedang",
+    "question": "Dari hasil peninjauan portofolio, Debitur A menunjukkan tanda awal kesulitan namun masih dapat dikelola, sedangkan Debitur B mengalami masalah pembayaran signifikan dengan kemungkinan pemulihan yang rendah. Penetapan kolektibilitas keduanya secara berurutan adalah...",
+    "options": [
+      "Kolektibilitas 1 (Lancar) dan Kolektibilitas 3 (Kurang Lancar)",
+      "Kolektibilitas 3 (Kurang Lancar) dan Kolektibilitas 5 (Macet)",
+      "Kolektibilitas 2 (Dalam Perhatian Khusus) dan Kolektibilitas 5 (Macet)",
+      "Kolektibilitas 2 (Dalam Perhatian Khusus) dan Kolektibilitas 4 (Diragukan)"
+    ],
+    "option_explanations": [
+      "Salah. Kol 1 adalah debitur tepat waktu tanpa tanda masalah, dan Kol 3 adalah aset berisiko dengan potensi gagal bayar (belum pemulihan rendah).",
+      "Salah. Tanda awal masalah yang masih dapat dikelola adalah Kol 2 (DPK), sedangkan Kol 5 (Macet) adalah aset yang tidak dapat dipulihkan.",
+      "Salah. Debitur B masih memiliki kemungkinan pemulihan walau rendah (Kol 4 Diragukan), belum sepenuhnya tak tertagih seperti Kol 5 (Macet).",
+      "Benar. Aset yang menunjukkan tanda awal masalah namun masih dapat dikelola adalah Kol 2 (DPK), dan aset dengan masalah pembayaran signifikan serta peluang pemulihan rendah adalah Kol 4 (Diragukan)."
+    ],
+    "answer_index": 3,
+    "explanation": "Sesuai klasifikasi 5 kolektibilitas modul, tanda awal masalah yang masih dapat dikelola masuk Kol 2 (DPK) dan masalah pembayaran signifikan dengan pemulihan rendah masuk Kol 4 (Diragukan).",
+    "reference": "Bab 5.3 — Lima Kategori Kualitas Aset Kredit (Kolektibilitas)"
+  },
+  {
+    "id": 109,
+    "topic": "Cadangan Kerugian Penurunan Nilai (CKPN)",
+    "difficulty": "Mudah",
+    "question": "Tujuan utama pembentukan Cadangan Kerugian Penurunan Nilai (CKPN) dalam manajemen risiko perbankan menurut Bab 6.1 modul adalah...",
+    "options": [
+      "Mengurangi risiko kerugian penurunan nilai aset serta melindungi kesehatan finansial bank",
+      "Menghapus seluruh kewajiban pembayaran pajak penghasilan bank atas pendapatan bunga kredit ritel",
+      "Meningkatkan rasio biaya operasional cabang agar anggaran tahunan unit bisnis dapat dinaikkan",
+      "Menggantikan kebutuhan analisis kelayakan kredit sehingga bank dapat menyalurkan pinjaman tanpa agunan"
+    ],
+    "option_explanations": [
+      "Benar. Bab 6.1 menegaskan pembentukan CKPN bertujuan mengurangi risiko kerugian akibat menurunnya nilai aset serta melindungi kesehatan finansial bank dari potensi gagal bayar atau penurunan nilai aset lain.",
+      "Salah. Pembentukan CKPN merupakan cadangan manajemen risiko dan standar akuntansi, bukan sarana penghapusan kewajiban pajak bank.",
+      "Salah. CKPN dibentuk untuk menyerap potensi kerugian penurunan nilai aset keuangan, bukan untuk menaikkan anggaran biaya operasional.",
+      "Salah. Analisis kelayakan kredit tetap wajib dilakukan di Administrasi Kredit; CKPN tidak menggantikan mitigasi risiko awal."
+    ],
+    "answer_index": 0,
+    "explanation": "Pembentukan CKPN bertujuan mengurangi risiko kerugian penurunan nilai aset serta melindungi kesehatan finansial bank terhadap potensi gagal bayar debitur atau penurunan nilai aset lainnya.",
+    "reference": "Bab 6.1 — Pengertian dan Tujuan Pembentukan CKPN"
+  },
+  {
+    "id": 110,
+    "topic": "Cadangan Kerugian Penurunan Nilai (CKPN)",
+    "difficulty": "Sedang",
+    "question": "Pada perhitungan CKPN menggunakan Pendekatan Individual (Bab 6.2), pihak pelaksana serta jenis aset keuangan yang menjadi sasarannya adalah...",
+    "options": [
+      "Tim pemasaran produk, dengan sasaran seluruh kredit mikro homogen dalam jumlah ribuan rekening tanpa penurunan nilai",
+      "Staf kearsipan dokumen, dengan sasaran seluruh properti terbengkalai dan rekening antar kantor yang belum direkonsiliasi",
+      "Auditor eksternal, dengan sasaran seluruh tagihan vendor pengadaan dan biaya operasional rutin bulanan bank",
+      "Pengelola account, untuk aset keuangan signifikan individual seperti debitur korporasi besar yang menurun nilainya"
+    ],
+    "option_explanations": [
+      "Salah. Portofolio aset homogen berjumlah besar dinilai memakai Pendekatan Kolektif (model ECL), dan bukan dilakukan oleh tim pemasaran.",
+      "Salah. Pendekatan Individual dilakukan pengelola account atas aset keuangan signifikan dengan memproyeksikan cash shortfall.",
+      "Salah. Tagihan vendor adalah kewajiban pembayaran (Bab 3), bukan aset keuangan yang dihitung CKPN-nya oleh pengelola account.",
+      "Benar. Pendekatan Individual dilakukan oleh pengelola account untuk menilai aset keuangan signifikan secara individual (misal debitur korporasi/komersial besar yang mengalami penurunan nilai)."
+    ],
+    "answer_index": 3,
+    "explanation": "Pendekatan Individual CKPN dilakukan oleh pengelola account dengan sasaran aset keuangan signifikan secara individual (seperti debitur korporasi/komersial besar yang mengalami penurunan nilai).",
+    "reference": "Bab 6.2 — Dua Metode Perhitungan CKPN"
+  },
+  {
+    "id": 111,
+    "topic": "Perhitungan CKPN Kolektif (Model ECL)",
+    "difficulty": "Mudah",
+    "question": "Dalam contoh perhitungan ECL pada Bab 6.3 modul, dua indikator historis yang digunakan sebagai proksi untuk parameter PD dan Recovery Rate secara berurutan adalah...",
+    "options": [
+      "Accrual Bunga sebagai proksi PD dan Baki Debet (Outstanding) sebagai proksi Recovery Rate",
+      "Effective Interest Rate (EIR) sebagai proksi PD dan Nilai Wajar Agunan sebagai proksi Recovery Rate",
+      "Historical Default Rate sebagai proksi PD dan Historical Collection sebagai proksi Recovery Rate",
+      "Pertumbuhan PDB sebagai proksi PD dan Tingkat Inflasi tahunan sebagai proksi Recovery Rate"
+    ],
+    "option_explanations": [
+      "Salah. Penjumlahan Baki Debet dan Accrual Bunga merupakan rumus komponen Exposure at Default (EAD), bukan proksi PD dan Recovery Rate.",
+      "Salah. EIR dan Nilai Wajar Agunan merupakan elemen pada metode evaluasi Pendekatan Individual (DCF dan Fair Value of Collateral).",
+      "Benar. Pada kasus perhitungan modul Bab 6.3, Historical Default Rate digunakan sebagai proksi Probability of Default (PD) dan Historical Collection digunakan sebagai proksi Recovery Rate.",
+      "Salah. Pertumbuhan PDB dan inflasi merupakan contoh variabel dalam Macroeconomic Forecast, bukan proksi historis PD dan Recovery Rate di Bab 6.3."
+    ],
+    "answer_index": 2,
+    "explanation": "Pada ilustrasi ECL kolektif Bab 6.3, parameter historis yang dijadikan proksi adalah Historical Default Rate (untuk PD) dan Historical Collection (untuk Recovery Rate).",
+    "reference": "Bab 6.3 — Pendekatan Kolektif: Model ECL (PD × LGD × EAD) dan Contoh Perhitungan"
+  },
+  {
+    "id": 112,
+    "topic": "Perhitungan CKPN Kolektif (Model ECL)",
+    "difficulty": "Sedang",
+    "question": "Apabila PD dan EAD suatu portofolio kredit tetap konstan, sementara Recovery Rate meningkat dari 20% menjadi 45%, bagaimana dampaknya terhadap LGD dan nilai ECL yang dibentuk?",
+    "options": [
+      "LGD turun dari 80% menjadi 55%, sehingga nilai ECL yang harus dibentuk ikut menurun",
+      "LGD naik dari 20% menjadi 45%, sehingga nilai ECL yang harus dibentuk ikut meningkat",
+      "LGD tetap berada pada angka 80%, sehingga nilai ECL tidak mengalami perubahan sama sekali",
+      "LGD turun menjadi 25%, sehingga nilai ECL berkurang menjadi nol karena agunan dianggap lunas"
+    ],
+    "option_explanations": [
+      "Benar. Karena LGD = 1 − Recovery Rate, kenaikan Recovery Rate dari 20% ke 45% menurunkan LGD dari 80% menjadi 55%, yang secara proporsional menurunkan ECL (PD × LGD × EAD).",
+      "Salah. LGD bukan sama dengan Recovery Rate melainkan 1 − Recovery Rate; kenaikan pemulihan justru memperkecil tingkat kerugian.",
+      "Salah. Setiap perubahan Recovery Rate langsung memengaruhi LGD karena keduanya berhubungan terbalik (LGD = 1 − Recovery Rate).",
+      "Salah. Selisih 45% − 20% = 25% adalah besar penurunannya, bukan nilai LGD barunya; LGD baru adalah 100% − 45% = 55%."
+    ],
+    "answer_index": 0,
+    "explanation": "Berdasarkan rumus LGD = 1 − Recovery Rate dan ECL = PD × LGD × EAD, peningkatan Recovery Rate dari 20% ke 45% menurunkan LGD dari 80% menjadi 55% sehingga ECL menurun.",
+    "reference": "Bab 6.3 — Pendekatan Kolektif: Model ECL (PD × LGD × EAD) dan Contoh Perhitungan"
+  },
+  {
+    "id": 113,
+    "topic": "Perhitungan CKPN Kolektif (Model ECL)",
+    "difficulty": "Sulit",
+    "question": "Bank X mengelola kelompok pinjaman modal kerja bagi 80 nasabah berkarakteristik sama. Tiap nasabah tercatat memiliki Baki Debet Rp 120 Juta dan Accrual Bunga Rp 5 Juta, dengan asumsi PD 3% serta Recovery Rate 40%. Berapakah total CKPN (ECL) kelompok pinjaman tersebut?",
+    "options": [
+      "Rp 120 Juta (1,2% dari total EAD portofolio Rp 10 Miliar)",
+      "Rp 180 Juta (1,8% dari total EAD portofolio Rp 10 Miliar)",
+      "Rp 172,8 Juta (1,8% dari total Baki Debet Rp 9,6 Miliar)",
+      "Rp 300 Juta (3,0% dari total EAD portofolio Rp 10 Miliar)"
+    ],
+    "option_explanations": [
+      "Salah. Angka Rp 120 Juta keliru menggunakan Recovery Rate 40% langsung sebagai LGD (3% × 40% × Rp 10 Miliar), padahal LGD = 1 − 40% = 60%.",
+      "Benar. EAD per debitur = Rp 120 Jt + Rp 5 Jt = Rp 125 Jt; Total EAD = 80 × Rp 125 Jt = Rp 10 Miliar; LGD = 1 − 40% = 60%; ECL = 3% × 60% × Rp 10 Miliar = Rp 180 Juta.",
+      "Salah. Angka Rp 172,8 Juta mengabaikan Accrual Bunga Rp 5 Juta per debitur; sesuai rumus modul, EAD = Baki Debet + Accrual Bunga.",
+      "Salah. Angka Rp 300 Juta hanya mengalikan PD 3% dengan EAD Rp 10 Miliar tanpa memperhitungkan faktor LGD sebesar 60%."
+    ],
+    "answer_index": 1,
+    "explanation": "EAD per debitur = Rp 120 Jt + Rp 5 Jt = Rp 125 Jt (Total EAD = 80 × Rp 125 Jt = Rp 10 Miliar). Dengan LGD = 1 − 40% = 60%, maka ECL = 3% × 60% × Rp 10 Miliar = Rp 180 Juta.",
+    "reference": "Bab 6.3 — Pendekatan Kolektif: Model ECL (PD × LGD × EAD) dan Contoh Perhitungan"
+  },
+  {
+    "id": 114,
+    "topic": "Perhitungan CKPN Kolektif (Model ECL)",
+    "difficulty": "Sulit",
+    "question": "Suatu portofolio kredit memiliki total EAD sebesar Rp 25 Miliar, Recovery Rate sebesar 30%, dan nilai ECL (CKPN) yang terbentuk sebesar Rp 700 Juta. Berapakah persentase Probability of Default (PD) portofolio tersebut?",
+    "options": [
+      "2,8%",
+      "4,0%",
+      "9,3%",
+      "5,6%"
+    ],
+    "option_explanations": [
+      "Salah. Persentase 2,8% hanya membagi Rp 700 Juta dengan Rp 25 Miliar (ECL ÷ EAD) tanpa memperhitungkan pembagian dengan LGD 70%.",
+      "Benar. LGD = 1 − 30% = 70%. Dari rumus ECL = PD × LGD × EAD, diperoleh PD = Rp 700 Juta ÷ (70% × Rp 25.000 Juta) = 700 ÷ 17.500 = 4,0%.",
+      "Salah. Persentase 9,3% keliru menggunakan Recovery Rate 30% sebagai LGD (700 ÷ (30% × 25.000)), padahal LGD = 1 − 30% = 70%.",
+      "Salah. Jika PD = 5,6%, LGD = 70%, dan EAD = Rp 25 Miliar, maka ECL seharusnya Rp 980 Juta, bukan Rp 700 Juta."
+    ],
+    "answer_index": 1,
+    "explanation": "Dengan LGD = 1 − 30% = 70%, maka PD = ECL ÷ (LGD × EAD) = Rp 700 Juta ÷ (0,70 × Rp 25.000 Juta) = Rp 700 Juta ÷ Rp 17.500 Juta = 4,0%.",
+    "reference": "Bab 6.3 — Pendekatan Kolektif: Model ECL (PD × LGD × EAD) dan Contoh Perhitungan"
+  },
+  {
+    "id": 115,
+    "topic": "Perhitungan CKPN Kolektif (Model ECL)",
+    "difficulty": "Sulit",
+    "question": "Seorang debitur memiliki Baki Debet Rp 450 Juta dan Accrual Bunga Rp 50 Juta. Jika PD = 8% dan LGD = 75%, berapakah nilai Expected Credit Loss (ECL) debitur tersebut beserta persentasenya terhadap EAD?",
+    "options": [
+      "Rp 27 Juta (6% dari Baki Debet Rp 450 Juta)",
+      "Rp 10 Juta (2% dari total EAD Rp 500 Juta)",
+      "Rp 40 Juta (8% dari total EAD Rp 500 Juta)",
+      "Rp 30 Juta (6% dari total EAD Rp 500 Juta)"
+    ],
+    "option_explanations": [
+      "Salah. Perhitungan Rp 27 Juta melupakan komponen Accrual Bunga Rp 50 Juta padahal EAD = Baki Debet + Accrual Bunga.",
+      "Salah. Angka Rp 10 Juta keliru menggunakan (1 − 75% = 25%) sebagai LGD, padahal soal sudah langsung menyebutkan LGD = 75%.",
+      "Salah. Angka Rp 40 Juta hanya menghitung PD × EAD (8% × Rp 500 Juta) tanpa mengalikannya dengan LGD sebesar 75%.",
+      "Benar. EAD = Rp 450 Jt + Rp 50 Jt = Rp 500 Jt. Maka ECL = 8% × 75% × Rp 500 Jt = Rp 30 Juta, yang setara 6% dari EAD."
+    ],
+    "answer_index": 3,
+    "explanation": "EAD = Rp 450 Juta + Rp 50 Juta = Rp 500 Juta. Karena LGD sudah diketahui 75%, maka ECL = 8% × 75% × Rp 500 Juta = Rp 30 Juta (6% dari EAD).",
+    "reference": "Bab 6.3 — Pendekatan Kolektif: Model ECL (PD × LGD × EAD) dan Contoh Perhitungan"
+  },
+  {
+    "id": 116,
+    "topic": "Perhitungan CKPN Individual & IFRS 9",
+    "difficulty": "Sedang",
+    "question": "Dalam metode Discounted Cash Flow (DCF) pada Pendekatan Individual CKPN (Bab 6.4), yang dimaksud dengan 'Cash Shortfall' adalah...",
+    "options": [
+      "Selisih antara total dana pihak ketiga bank dengan total kredit yang disalurkan selama satu tahun buku",
+      "Selisih antara harga beli agunan awal dengan nilai nominal pembayaran pajak penjualan properti oleh debitur",
+      "Selisih nilai tercatat aset keuangan dengan nilai kini arus kas masa datang yang didiskonto EIR",
+      "Selisih antara jumlah debitur lancar dengan jumlah debitur macet pada portofolio kredit ritel homogen bank"
+    ],
+    "option_explanations": [
+      "Salah. Selisih dana pihak ketiga dengan penyaluran kredit berkaitan dengan pengelolaan likuiditas/ALMA, bukan Cash Shortfall DCF.",
+      "Salah. Penilaian menggunakan agunan merupakan metode Fair Value of Collateral, bukan definisi Cash Shortfall pada metode DCF.",
+      "Benar. Pada metode DCF, selisih antara nilai tercatat (arus kas kontraktual) dan nilai kini estimasi arus kas masa datang yang didiskonto dengan Effective Interest Rate (EIR) disebut Cash Shortfall (CKPN).",
+      "Salah. Rasio jumlah debitur gagal bayar pada portofolio homogen berkaitan dengan estimasi Probability of Default (PD) kolektif."
+    ],
+    "answer_index": 2,
+    "explanation": "Pada metode DCF pendekatan individual, Cash Shortfall (nilai CKPN) adalah selisih antara nilai tercatat aset dan nilai kini estimasi arus kas masa datang debitur yang didiskonto memakai EIR.",
+    "reference": "Bab 6.4 — Pendekatan Individual: Metode Evaluasi, Model Makroekonomi, dan Prinsip IFRS 9 / PSAK 71"
+  },
+  {
+    "id": 117,
+    "topic": "Perhitungan CKPN Individual & IFRS 9",
+    "difficulty": "Mudah",
+    "question": "Dalam tiga metode evaluasi Pendekatan Individual CKPN (Bab 6.4), cara kerja metode 'Mix' (Kombinasi) adalah...",
+    "options": [
+      "Mengombinasikan metode DCF (arus kas operasional debitur) dan Fair Value of Collateral (penjualan agunan)",
+      "Mengombinasikan rumus PD × LGD × EAD dari portofolio ritel dengan perhitungan saldo rekening antar kantor cabang",
+      "Mengombinasikan hasil laporan laba rugi tahun berjalan dengan anggaran belanja pemasaran produk kredit bank",
+      "Mengombinasikan nilai nominal baki debet awal tanpa diskonto dengan taksiran harga beli baru agunan tanpa biaya jual"
+    ],
+    "option_explanations": [
+      "Benar. Metode Mix mengombinasikan proyeksi arus kas operasional debitur melalui Discounted Cash Flow (DCF) dengan nilai pemulihan penjualan sebagian/sisa agunan (Fair Value of Collateral).",
+      "Salah. Rumus PD × LGD × EAD adalah Pendekatan Kolektif dan rekening antar kantor bukan metode evaluasi Pendekatan Individual.",
+      "Salah. Laporan laba rugi dan anggaran pemasaran tidak digunakan sebagai rumus kombinasi valuasi pemulihan debitur individual.",
+      "Salah. DCF mewajibkan pendiskontoan dengan EIR dan Fair Value of Collateral tetap memperhitungkan biaya penjualan serta waktu eksekusi."
+    ],
+    "answer_index": 0,
+    "explanation": "Metode Mix pada Pendekatan Individual mengombinasikan metode Discounted Cash Flow (arus kas operasional debitur) dan Fair Value of Collateral (penjualan sebagian/sisa agunan).",
+    "reference": "Bab 6.4 — Pendekatan Individual: Metode Evaluasi, Model Makroekonomi, dan Prinsip IFRS 9 / PSAK 71"
+  },
+  {
+    "id": 118,
+    "topic": "Perhitungan CKPN Individual & IFRS 9",
+    "difficulty": "Sedang",
+    "question": "Empat contoh variabel makroekonomi yang diproyeksikan dalam Macroeconomic Forecast pada model perhitungan ECL menurut Bab 6.4 modul adalah...",
+    "options": [
+      "Jumlah kantor cabang, jumlah karyawan SDM, volume warkat cek, dan usia dokumen arsip",
+      "Baki debet per debitur, bunga akrual, biaya penjualan agunan, dan waktu eksekusi lelang",
+      "Pertumbuhan PDB, inflasi, suku bunga, dan nilai tukar",
+      "Jumlah pengaduan nasabah, tingkat kepuasan CRM, jam operasional sistem, dan biaya audit"
+    ],
+    "option_explanations": [
+      "Salah. Keempat variabel tersebut merupakan indikator operasional internal bank, bukan variabel makroekonomi eksternal.",
+      "Salah. Keempat indikator tersebut merupakan parameter internal kontrak kredit (EAD dan agunan), bukan proyeksi makroekonomi.",
+      "Benar. Modul secara spesifik mencontohkan proyeksi variabel makroekonomi dalam Macroeconomic Forecast meliputi pertumbuhan PDB, inflasi, suku bunga, dan nilai tukar.",
+      "Salah. Indikator tersebut mencerminkan kualitas layanan dan pengendalian operasional, bukan variabel Macroeconomic Forecast."
+    ],
+    "answer_index": 2,
+    "explanation": "Model makroekonomi ECL memproyeksikan variabel ekonomi seperti pertumbuhan PDB, inflasi, suku bunga, dan nilai tukar ke dalam tiga skenario arus kas (Baseline, Upside, Downside).",
+    "reference": "Bab 6.4 — Pendekatan Individual: Metode Evaluasi, Model Makroekonomi, dan Prinsip IFRS 9 / PSAK 71"
+  },
+  {
+    "id": 119,
+    "topic": "Perhitungan CKPN Individual & IFRS 9",
+    "difficulty": "Sedang",
+    "question": "Dalam tiga prinsip utama IFRS 9 / PSAK 71 pada Bab 6.4 modul, cakupan 'informasi wajar dan terdukung (forward-looking)' serta makna 'Time Value of Money' secara berurutan adalah...",
+    "options": [
+      "Hanya menggunakan data kerugian masa lalu yang sudah terjadi; serta arus kas masa datang dijumlahkan nominal tanpa diskonto",
+      "Mencakup peristiwa masa lalu, kondisi kini, dan perkiraan ekonomi masa depan; serta arus kas masa datang wajib didiskonto",
+      "Hanya memakai skenario optimis ekonomi masa depan; serta arus kas masa datang dihitung menggunakan nilai tukar historis",
+      "Mengabaikan kondisi ekonomi saat ini demi kesederhanaan; serta mengganti pendiskontoan dengan persentase cadangan tetap"
+    ],
+    "option_explanations": [
+      "Salah. Pendekatan IFRS 9/PSAK 71 bersifat forward-looking (bukan sekadar kerugian masa lalu) dan mewajibkan pendiskontoan arus kas.",
+      "Benar. Prinsip forward-looking menggabungkan peristiwa masa lalu, kondisi ekonomi kini, dan perkiraan masa depan, sedangkan Time Value of Money mewajibkan pendiskontoan arus kas masa datang.",
+      "Salah. IFRS 9/PSAK 71 menuntut hasil tidak bias dengan probabilitas tertimbang berbagai skenario, bukan hanya skenario optimis.",
+      "Salah. Kondisi ekonomi kini wajib dipertimbangkan dalam informasi terdukung, dan pendiskontoan wajib diterapkan untuk nilai waktu uang."
+    ],
+    "answer_index": 1,
+    "explanation": "Prinsip IFRS 9 / PSAK 71 mencakup Time Value of Money (pendiskontoan arus kas masa datang), informasi forward-looking (masa lalu, kini, dan perkiraan masa depan), serta hasil tidak bias & probabilitas tertimbang.",
+    "reference": "Bab 6.4 — Pendekatan Individual: Metode Evaluasi, Model Makroekonomi, dan Prinsip IFRS 9 / PSAK 71"
+  },
+  {
+    "id": 120,
+    "topic": "Perhitungan CKPN Individual & IFRS 9",
+    "difficulty": "Sulit",
+    "question": "Bank harus menghitung CKPN untuk dua kelompok aset: (1) 2.500 rekening kredit konsumer homogen berskala kecil, dan (2) satu debitur korporasi besar bermasalah yang masih menghasilkan arus kas parsial sekaligus memiliki agunan gedung untuk dijual sebagian. Kombinasi metode yang paling tepat adalah...",
+    "options": [
+      "Pendekatan Individual metode DCF untuk kelompok (1), dan Pendekatan Kolektif (model ECL) untuk debitur (2)",
+      "Pendekatan Kolektif untuk kelompok (1), dan Pendekatan Individual metode Fair Value of Collateral murni untuk debitur (2)",
+      "Pendekatan Individual metode Mix untuk kelompok (1), dan penghapusan langsung tanpa perhitungan CKPN untuk debitur (2)",
+      "Pendekatan Kolektif (PD × LGD × EAD) untuk kelompok (1), dan Pendekatan Individual metode Mix untuk debitur (2)"
+    ],
+    "option_explanations": [
+      "Salah. Pendekatannya tertukar: ribuan kredit homogen dinilai secara kolektif, sedangkan debitur korporasi besar signifikan dinilai secara individual.",
+      "Salah. Karena debitur (2) masih memiliki arus kas operasional parsial di samping agunan, metode yang tepat adalah Mix, bukan Fair Value of Collateral murni.",
+      "Salah. Menilai 2.500 kredit homogen secara individual tidak sesuai Bab 6.2, dan debitur bermasalah signifikan wajib dievaluasi CKPN individual.",
+      "Benar. Portofolio kredit homogen berskala banyak menggunakan Pendekatan Kolektif (ECL = PD × LGD × EAD), sedangkan debitur korporasi besar dengan arus kas operasional parsial plus penjualan sebagian agunan menggunakan Pendekatan Individual metode Mix."
+    ],
+    "answer_index": 3,
+    "explanation": "Portofolio kredit homogen dihitung dengan Pendekatan Kolektif (PD × LGD × EAD), sedangkan debitur korporasi besar dengan arus kas parsial dan penjualan sebagian agunan dievaluasi menggunakan Pendekatan Individual metode Mix.",
+    "reference": "Bab 6.2 & Bab 6.4 — Metode Perhitungan CKPN Kolektif dan Individual"
+  }
+]
